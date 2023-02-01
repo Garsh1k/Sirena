@@ -1,0 +1,28 @@
+- type: entity
+  name: box of underwear
+  description: loading
+  id: BoxUnder
+  parent: BaseStorageItem
+  components:
+  - type: Sprite
+    netsync: false
+    sprite: Objects/Storage/boxes.rsi
+    state: box_hug
+  - type: Item
+    sprite: Objects/Storage/boxes.rsi
+    size: 3
+  - type: Storage
+    capacity: 3
+    size: 1
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: StorageFill
+    contents:
+      - id: UnderwearBottomBase
+      - id: UnderwearTopBase
+      - id: boxers
+  - type: Tag
+    tags:
+    - Trash
+    - Recyclable
