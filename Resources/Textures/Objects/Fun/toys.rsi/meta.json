@@ -1,7 +1,7 @@
 {
   "version": 1,
   "license": "CC-BY-SA-3.0",
-  "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/e1142f20f5e4661cb6845cfcf2dd69f864d67432, orb, orb-inhand-left and orb-inhand-right created by Pancake",
+  "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/e1142f20f5e4661cb6845cfcf2dd69f864d67432, orb, orb-inhand-left and orb-inhand-right created by Pancake, PlushieRouter - BasedUser#2215 201731509223292928, PlushAurora - SWG#6421 481693809806278657",
   "size": {
     "x": 32,
     "y": 32
@@ -313,6 +313,12 @@
         {
             "name": "orb-inhand-right",
             "directions": 4
-        }
+        },
+		{
+			"name": "PlushieRouter"
+		},
+		{
+			"name": "PlushAurora"
+		}
     ]
 }
