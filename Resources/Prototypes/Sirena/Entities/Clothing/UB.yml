@@ -24,13 +24,3 @@
   - type: Sprite
     sprite: Sirena/underwearb/boxers.rsi
     state: icon
-
-- type: entity
-  parent: UnderwearBottomBase
-  id: capbox
-  name: capbox
-  description: Don't look at me like that. I'll fix it later.
-  components:
-  - type: Sprite
-    sprite: Sirena/underwearb/capbox.rsi
-    state: icon
