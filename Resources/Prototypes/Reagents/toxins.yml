@@ -15,9 +15,23 @@
     Poison:
       effects:
       - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           types:
             Poison: 2
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+        damage:
+          types:
+            Poison: -2
+          groups:
+            Brute: -0.35
+            Burn: -0.35
 
 - type: reagent
   id: CarpoToxin
@@ -36,15 +50,32 @@
     Poison:
       effects:
       - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           types:
             Poison: 4
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+        damage:
+          types:
+            Poison: -4
+          groups:
+            Brute: -0.35
+            Burn: -0.35
       - !type:PopupMessage
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         type: Local
         visualType: MediumCaution
         messages: [ "generic-reagent-effect-burning-insides" ]
         probability: 0.33
-
 
 - type: reagent
   id: ChloralHydrate
@@ -74,9 +105,25 @@
         - !type:ReagentThreshold
           reagent: ChloralHydrate
           min: 20
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           types:
             Poison: 1.5
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentThreshold
+          reagent: ChloralHydrate
+          min: 20
+        - !type:OrganType
+          type: Slime
+        damage:
+          types:
+            Poison: -1.5
+          groups:
+            Brute: -0.35
+            Burn: -0.35
 
 - type: reagent
   id: Mold
@@ -90,9 +137,23 @@
     Poison:
       effects:
       - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           types:
-            Poison: 1
+            Poison: 1.0
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+        damage:
+          types:
+            Poison: -1.0
+          groups:
+            Brute: -0.35
+            Burn: -0.35
       - !type:ChemCauseRandomDisease
         conditions:
         - !type:ReagentThreshold
@@ -131,20 +192,56 @@
       - !type:HealthChange
         scaleByQuantity: true
         ignoreResistances: false
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           groups:
             Caustic: 0.5
+      - !type:HealthChange
+        scaleByQuantity: true
+        ignoreResistances: false
+        conditions:
+        - !type:OrganType
+          type: Slime
+        damage:
+          groups:
+            Caustic: -0.5
+            Brute: -0.15
+            Burn: -0.15
       - !type:Emote
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         emote: Scream
         probability: 0.3
   metabolisms:
     Poison:
       effects:
       - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           groups:
             Caustic: 2
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+        damage:
+          groups:
+            Caustic: -2
+            Brute: -0.35
+            Burn: -0.35
       - !type:PopupMessage
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         type: Local
         visualType: Large
         messages: [ "generic-reagent-effect-burning-insides" ]
@@ -167,20 +264,56 @@
       - !type:HealthChange
         scaleByQuantity: true
         ignoreResistances: false
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           groups:
             Caustic: 0.3
+      - !type:HealthChange
+        scaleByQuantity: true
+        ignoreResistances: false
+        conditions:
+        - !type:OrganType
+          type: Slime
+        damage:
+          groups:
+            Caustic: -0.3
+            Brute: -0.15
+            Burn: -0.15
       - !type:Emote
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         emote: Scream
         probability: 0.2
   metabolisms:
     Poison:
       effects:
       - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           groups:
             Caustic: 2
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+        damage:
+          groups:
+            Caustic: -2
+            Brute: -0.35
+            Burn: -0.35
       - !type:PopupMessage
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         type: Local
         visualType: Large
         messages: [ "generic-reagent-effect-burning-insides" ]
@@ -210,20 +343,57 @@
       - !type:HealthChange
         scaleByQuantity: true
         ignoreResistances: false
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           groups:
             Caustic: 0.1
+      - !type:HealthChange
+        scaleByQuantity: true
+        ignoreResistances: false
+        conditions:
+        - !type:OrganType
+          type: Slime
+        damage:
+          groups:
+            Caustic: -0.1
+            Brute: -0.15
+            Burn: -0.15
       - !type:Emote
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         emote: Scream
         probability: 0.1
   metabolisms:
     Poison:
       effects:
       - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           types:
             Poison: 2
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+        damage:
+          types:
+            Poison: -2
+          groups:
+            Brute: -0.35
+            Burn: -0.35
       - !type:PopupMessage
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         type: Local
         visualType: Large
         messages: [ "generic-reagent-effect-burning-insides" ]
@@ -316,11 +486,27 @@
         conditions:
         - !type:ReagentThreshold
           min: 45
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           groups:
             Brute: 2
             Toxin: 2
             Airloss: 2
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentThreshold
+          min: 45
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
+        damage:
+          groups:
+            Brute: 1.65
+            Toxin: -2
+            Airloss: 2
+            Burn: -0.35
       - !type:PopupMessage
         type: Local
         messages: [ "histamine-effect-light-itchiness" ]
@@ -375,9 +561,23 @@
     Poison:
       effects:
       - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           types:
             Poison: 6
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+        damage:
+          types:
+            Poison: -6
+          groups:
+            Brute: -0.35
+            Burn: -0.35
 
 - type: reagent
   id: VentCrud
@@ -389,13 +589,31 @@
   metabolisms:
     Poison:
       effects:
-        - !type:HealthChange
-          damage:
-            types:
-              Poison: 2
-        - !type:ChemCauseDisease ##Since this mostly just comes from the event you won't ingest that much
-          causeChance: 0.6
-          disease: VentCough
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
+        damage:
+          types:
+            Poison: 2
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+        damage:
+          types:
+            Poison: -2
+          groups:
+            Brute: -0.35
+            Burn: -0.35
+      - !type:ChemCauseDisease ##Since this mostly just comes from the event you won't ingest that much
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
+        causeChance: 0.6
+        disease: VentCough
 
 - type: reagent
   id: Corpium
