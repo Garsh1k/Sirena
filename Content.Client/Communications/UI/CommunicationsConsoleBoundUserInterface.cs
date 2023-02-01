@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using Content.Shared.Communications;
 using Robust.Client.GameObjects;
 using Robust.Shared.GameObjects;
@@ -58,7 +58,7 @@ namespace Content.Client.Communications.UI
 
         public void AnnounceButtonPressed(string message)
         {
-            var msg = message.Length <= 256 ? message.Trim() : $"{message.Trim().Substring(0, 256)}...";
+            var msg = message.Length <= 1024 ? message.Trim() : $"{message.Trim().Substring(0, 1024)}...";
             SendMessage(new CommunicationsConsoleAnnounceMessage(msg));
         }
 
