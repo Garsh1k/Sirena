@@ -6,7 +6,7 @@
   - type: StorageFill
     contents:
       - id: BoxSurvival
-
+      - id: BoxUnder
 #- type: entity
 #  noSpawn: true
 #  parent: ClothingBackpackSatchelClown
@@ -25,7 +25,8 @@
     contents:
       - id: BoxSurvivalSecurity
       - id: Flash
-
+      - id: BoxUnder
+      
 - type: entity
   noSpawn: true
   parent: ClothingBackpackSatchelMedical
@@ -34,7 +35,8 @@
   - type: StorageFill
     contents:
       - id: BoxSurvivalMedical
-
+      - id: BoxUnder
+      
 - type: entity
   noSpawn: true
   parent: ClothingBackpackSatchelCaptain
@@ -45,7 +47,8 @@
       - id: BoxSurvival
       #- name: StationCharter
       #- name: TelescopicBaton
-
+      - id: BoxUnder
+      
 - type: entity
   noSpawn: true
   parent: ClothingBackpackSatchelEngineering
@@ -54,7 +57,8 @@
   - type: StorageFill
     contents:
       - id: BoxSurvivalEngineering
-
+      - id: BoxUnder
+      
 - type: entity
   noSpawn: true
   parent: ClothingBackpackSatchelScience
@@ -63,7 +67,8 @@
   - type: StorageFill
     contents:
       - id: BoxSurvival
-
+      - id: BoxUnder
+      
 - type: entity
   noSpawn: true
   parent: ClothingBackpackSatchelHydroponics
@@ -72,7 +77,8 @@
   - type: StorageFill
     contents:
       - id: BoxSurvival
-
+      - id: BoxUnder
+      
 - type: entity
   noSpawn: true
   parent: ClothingBackpackSatchelChemistry
@@ -81,7 +87,8 @@
   - type: StorageFill
     contents:
       - id: BoxSurvival
-
+      - id: BoxUnder
+      
 - type: entity
   noSpawn: true
   parent: ClothingBackpackSatchel
@@ -92,7 +99,8 @@
       - id: BoxSurvival
       - id: Bible
       - id: RubberStampChaplain
-
+      - id: BoxUnder
+      
 - type: entity
   noSpawn: true
   parent: ClothingBackpackSatchel
@@ -103,7 +111,8 @@
         - id: BoxSurvival
         - id: AcousticGuitarInstrument
         - id: SaxophoneInstrument
-
+        - id: BoxUnder
+      
 - type: entity
   noSpawn: true
   parent: ClothingBackpackSatchel
@@ -113,7 +122,8 @@
       contents:
         - id: BoxSurvival
         - id: BookRandom
-
+        - id: BoxUnder
+      
 - type: entity
   noSpawn: true
   parent: ClothingBackpackSatchel
@@ -126,7 +136,8 @@
       - id: CigPackBlack
       - id: BoxForensicPad
       - id: HandLabeler
-
+      - id: BoxUnder
+      
 - type: entity
   noSpawn: true
   parent: ClothingBackpackSatchelSalvage
@@ -135,7 +146,8 @@
     - type: StorageFill
       contents:
         - id: BoxSurvival
-
+        - id: BoxUnder
+      
 - type: entity
   noSpawn: true
   parent: ClothingBackpackSatchel
