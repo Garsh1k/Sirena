@@ -1,0 +1,36 @@
+- type: entity
+  parent: Clothing
+  id: UnderwearBottomBase
+  name: panties
+  description: Don't look at me like that. I'll fix it later.
+  components:
+  - type: Sprite
+    sprite: Sirena/underwearb/panties.rsi
+    state: icon
+  - type: Item
+    size: 1
+  - type: Clothing
+    slots: [underwearb]
+  - type: Tag
+    tags:
+      - underwearb
+
+- type: entity
+  parent: UnderwearBottomBase
+  id: boxers
+  name: boxers
+  description: Don't look at me like that. I'll fix it later.
+  components:
+  - type: Sprite
+    sprite: Sirena/underwearb/boxers.rsi
+    state: icon
+
+- type: entity
+  parent: UnderwearBottomBase
+  id: capbox
+  name: capbox
+  description: Don't look at me like that. I'll fix it later.
+  components:
+  - type: Sprite
+    sprite: Sirena/underwearb/capbox.rsi
+    state: icon

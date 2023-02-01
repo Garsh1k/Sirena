@@ -1,0 +1,66 @@
+- type: entity
+  parent: Clothing
+  id: SocksBase
+  name: socks
+  description: Don't look at me like that. I'll fix it later.
+  components:
+  - type: Sprite
+    sprite: Sirena/socks/socksknee.rsi
+    state: icon    
+  - type: Item
+    size: 5
+  - type: Clothing
+    slots: [socks]
+  - type: Tag
+    tags:
+      - socks
+
+- type: entity
+  parent: SocksBase
+  id: ClothingUnderSocksBee
+  name: bee socks
+  description: Make them loins buzz!
+  components:
+  - type: Sprite
+    sprite: Clothing/Under/Socks/bee.rsi
+    state: icon
+
+- type: entity
+  parent: SocksBase
+  id: ClothingUnderSocksCoder
+  name: coder socks
+  description: It's time to code sisters!!11!
+  components:
+  - type: Sprite
+    sprite: Clothing/Under/Socks/coder.rsi
+    state: icon
+
+- type: entity
+  parent: SocksBase
+  id: socksnorm
+  name: socksnorm
+  description: Don't look at me like that. I'll fix it later.
+  components:
+  - type: Sprite
+    sprite: Sirena/socks/socksnorm.rsi
+    state: icon
+
+- type: entity
+  parent: SocksBase
+  id: socksshort
+  name: socksshort
+  description: Don't look at me like that. I'll fix it later.
+  components:
+  - type: Sprite
+    sprite: Sirena/socks/socksshort.rsi
+    state: icon
+
+- type: entity
+  parent: SocksBase
+  id: socksthigh
+  name: socksthigh
+  description: Don't look at me like that. I'll fix it later.
+  components:
+  - type: Sprite
+    sprite: Sirena/socks/socksthigh.rsi
+    state: icon
