@@ -1,0 +1,36 @@
+- type: entity
+  parent: Clothing
+  id: UnderwearTopBase
+  name: bra
+  description: Don't look at me like that. I'll fix it later.
+  components:
+  - type: Sprite
+    sprite: Sirena/underweart/bra.rsi
+    state: icon
+  - type: Item
+    size: 1
+  - type: Clothing
+    slots: [underweart]
+  - type: Tag
+    tags:
+      - underweart
+
+- type: entity
+  parent: UnderwearTopBase
+  id: sportsbra
+  name: sports bra
+  description: Don't look at me like that. I'll fix it later.
+  components:
+  - type: Sprite
+    sprite: Sirena/underweart/sportsbra.rsi
+    state: icon
+
+- type: entity
+  parent: UnderwearTopBase
+  id: sportsbraalt
+  name: sports bra alt
+  description: Don't look at me like that. I'll fix it later.
+  components:
+  - type: Sprite
+    sprite: Sirena/underweart/sportsbraalt.rsi
+    state: icon

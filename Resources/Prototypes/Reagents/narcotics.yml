@@ -67,10 +67,26 @@
         conditions:
         - !type:ReagentThreshold
           min: 20
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           types:
             Poison: 2 # this is added to the base damage of the meth.
             Asphyxiation: 2
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentThreshold
+          min: 20
+        - !type:OrganType
+          type: Slime
+        damage:
+          types:
+            Poison: -2 # this is added to the base damage of the meth.
+            Asphyxiation: 2
+          groups:
+            Brute: -0.35
+            Burn: -0.35            
       - !type:Jitter
       - !type:GenericStatusEffect
         key: Stun
@@ -189,9 +205,24 @@
         conditions:
         - !type:ReagentThreshold
           min: 60
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           types:
             Poison: 1
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentThreshold
+          min: 60
+        - !type:OrganType
+          type: Slime
+        damage:
+          types:
+            Poison: -1
+          groups:
+            Brute: -0.35
+            Burn: -0.35
       - !type:GenericStatusEffect
         conditions:
         - !type:ReagentThreshold
