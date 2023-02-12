@@ -1,0 +1,208 @@
+- type: entity
+  parent: BaseItem
+  id: BaseDaki
+  abstract: true
+  name: Дакимакура
+  description: Большая подушка, на которой изображена девушка в неприличной позе. Тоже двухмерная!
+  components:
+  - type: Sprite
+    sprite: Sirena/Objects/Fun/daki.rsi
+    netsync: false
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Sirena/Items/pillow_hit.ogg
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Sirena/Items/pillow_hit.ogg
+    damage:
+      types:
+        Blunt: 0
+
+- type: entity
+  parent: BaseDaki
+  id: DakiChaika
+  components:
+  - type: Sprite
+    state: daki_chaika
+
+- type: entity
+  parent: BaseDaki
+  id: DakiHaruko
+  components:
+  - type: Sprite
+    state: daki_haruko
+
+- type: entity
+  parent: BaseDaki
+  id: DakiKurisu
+  components:
+  - type: Sprite
+    state: daki_kurisu
+
+- type: entity
+  parent: BaseDaki
+  id: DakiYaranaika
+  components:
+  - type: Sprite
+    state: daki_yaranaika
+
+- type: entity
+  parent: BaseDaki
+  id: DakiReisen
+  components:
+  - type: Sprite
+    state: daki_reisen
+
+- type: entity
+  parent: BaseDaki
+  id: DakiNaga
+  components:
+  - type: Sprite
+    state: daki_naga
+
+- type: entity
+  parent: BaseDaki
+  id: DakiHolo
+  components:
+  - type: Sprite
+    state: daki_holo
+
+- type: entity
+  parent: BaseDaki
+  id: DakiNarsie
+  components:
+  - type: Sprite
+    state: daki_narsie
+
+- type: entity
+  parent: BaseDaki
+  id: DakiMarie
+  components:
+  - type: Sprite
+    state: daki_marie
+
+- type: entity
+  parent: BaseDaki
+  id: DakiYoko
+  components:
+  - type: Sprite
+    state: daki_yoko
+
+- type: entity
+  parent: BaseDaki
+  id: DakiToriel
+  components:
+  - type: Sprite
+    state: daki_toriel
+
+- type: entity
+  parent: BaseDaki
+  id: DakiPlutia
+  components:
+  - type: Sprite
+    state: daki_plutia
+
+- type: entity
+  parent: BaseDaki
+  id: DakiSueBowchief
+  components:
+  - type: Sprite
+    state: daki_sue_bowchief
+
+- type: entity
+  parent: BaseDaki
+  id: DakiCasca
+  components:
+  - type: Sprite
+    state: daki_casca
+
+- type: entity
+  parent: BaseDaki
+  id: DakiSquiggly
+  components:
+  - type: Sprite
+    state: daki_squiggly
+
+- type: entity
+  parent: BaseDaki
+  id: DakiPatchouli
+  components:
+  - type: Sprite
+    state: daki_patchouli
+
+- type: entity
+  parent: BaseDaki
+  id: DakiCamille
+  components:
+  - type: Sprite
+    state: daki_camille
+
+- type: entity
+  parent: BaseDaki
+  id: DakiRei
+  components:
+  - type: Sprite
+    state: daki_rei
+
+- type: entity
+  parent: BaseDaki
+  id: DakiTomoko
+  components:
+  - type: Sprite
+    state: daki_tomoko
+
+- type: entity
+  parent: BaseDaki
+  id: DakiElisabeth
+  components:
+  - type: Sprite
+    state: daki_elisabeth
+
+- type: entity
+  parent: BaseDaki
+  id: DakiSquid
+  components:
+  - type: Sprite
+    state: daki_squid
+
+- type: entity
+  parent: BaseDaki
+  id: DakiMugi
+  components:
+  - type: Sprite
+    state: daki_mugi
+
+- type: entity
+  parent: BaseDaki
+  id: DakiCallie
+  components:
+  - type: Sprite
+    state: daki_callie
+
+- type: entity
+  parent: BaseDaki
+  id: DakiIan
+  components:
+  - type: Sprite
+    state: daki_ian
+
+- type: entity
+  parent: BaseDaki
+  id: DakiFoxyGranpa
+  components:
+  - type: Sprite
+    state: daki_foxy_granpa
+
+- type: entity
+  parent: BaseDaki
+  id: DakiUmaru
+  components:
+  - type: Sprite
+    state: daki_umaru
+
+- type: entity
+  parent: BaseDaki
+  id: DakiJolyne
+  components:
+  - type: Sprite
+    state: daki_jolyne
