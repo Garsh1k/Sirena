@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Taken from https://github.com/SPLURT-Station/S.P.L.U.R.T-Station-13/tree/f83a6bb2ab5623f700d7732a432e7e50f1f4a571",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "daki_chaika"
+    },
+    {
+      "name": "daki_haruko"
+    },
+    {
+      "name": "daki_kurisu"
+    },
+    {
+      "name": "daki_yaranaika"
+    },
+    {
+      "name": "daki_reisen"
+    },
+    {
+      "name": "daki_naga"
+    },
+    {
+      "name": "daki_holo"
+    },
+    {
+      "name": "daki_narsie"
+    },
+    {
+      "name": "daki_marie"
+    },
+    {
+      "name": "daki_yoko"
+    },
+    {
+      "name": "daki_toriel"
+    },
+    {
+      "name": "daki_plutia"
+    },
+    {
+      "name": "daki_sue_bowchief"
+    },
+    {
+      "name": "daki_casca"
+    },
+    {
+      "name": "daki_squiggly"
+    },
+    {
+      "name": "daki_patchouli"
+    },
+    {
+      "name": "daki_camille"
+    },
+    {
+      "name": "daki_rei"
+    },
+    {
+      "name": "daki_tomoko"
+    },
+    {
+      "name": "daki_elisabeth"
+    },
+    {
+      "name": "daki_squid"
+    },
+    {
+      "name": "daki_mugi"
+    },
+    {
+      "name": "daki_callie"
+    },
+    {
+      "name": "daki_ian"
+    },
+    {
+      "name": "daki_foxy_granpa"
+    },
+    {
+      "name": "daki_umaru"
+    },
+    {
+      "name": "daki_jolyne"
+    }
+  ]
+}
