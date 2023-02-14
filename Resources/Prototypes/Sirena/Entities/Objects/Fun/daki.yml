@@ -2,8 +2,8 @@
   parent: BaseItem
   id: BaseDaki
   abstract: true
-  name: Дакимакура
-  description: Большая подушка, на которой изображена девушка в неприличной позе. Тоже двухмерная!
+  name: dakimakura
+  description: "A large pillow depicting a girl in a compromising position. Featuring as many dimensions as you."
   components:
   - type: Sprite
     sprite: Sirena/Objects/Fun/daki.rsi
