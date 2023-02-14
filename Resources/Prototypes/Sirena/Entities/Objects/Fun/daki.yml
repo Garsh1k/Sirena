@@ -23,186 +23,186 @@
   id: DakiChaika
   components:
   - type: Sprite
-    state: daki_chaika
+    state: chaika
 
 - type: entity
   parent: BaseDaki
   id: DakiHaruko
   components:
   - type: Sprite
-    state: daki_haruko
+    state: haruko
 
 - type: entity
   parent: BaseDaki
   id: DakiKurisu
   components:
   - type: Sprite
-    state: daki_kurisu
+    state: kurisu
 
 - type: entity
   parent: BaseDaki
   id: DakiYaranaika
   components:
   - type: Sprite
-    state: daki_yaranaika
+    state: yaranaika
 
 - type: entity
   parent: BaseDaki
   id: DakiReisen
   components:
   - type: Sprite
-    state: daki_reisen
+    state: reisen
 
 - type: entity
   parent: BaseDaki
   id: DakiNaga
   components:
   - type: Sprite
-    state: daki_naga
+    state: naga
 
 - type: entity
   parent: BaseDaki
   id: DakiHolo
   components:
   - type: Sprite
-    state: daki_holo
+    state: holo
 
 - type: entity
   parent: BaseDaki
   id: DakiNarsie
   components:
   - type: Sprite
-    state: daki_narsie
+    state: narsie
 
 - type: entity
   parent: BaseDaki
   id: DakiMarie
   components:
   - type: Sprite
-    state: daki_marie
+    state: marie
 
 - type: entity
   parent: BaseDaki
   id: DakiYoko
   components:
   - type: Sprite
-    state: daki_yoko
+    state: yoko
 
 - type: entity
   parent: BaseDaki
   id: DakiToriel
   components:
   - type: Sprite
-    state: daki_toriel
+    state: toriel
 
 - type: entity
   parent: BaseDaki
   id: DakiPlutia
   components:
   - type: Sprite
-    state: daki_plutia
+    state: plutia
 
 - type: entity
   parent: BaseDaki
   id: DakiSueBowchief
   components:
   - type: Sprite
-    state: daki_sue_bowchief
+    state: sue_bowchief
 
 - type: entity
   parent: BaseDaki
   id: DakiCasca
   components:
   - type: Sprite
-    state: daki_casca
+    state: casca
 
 - type: entity
   parent: BaseDaki
   id: DakiSquiggly
   components:
   - type: Sprite
-    state: daki_squiggly
+    state: squiggly
 
 - type: entity
   parent: BaseDaki
   id: DakiPatchouli
   components:
   - type: Sprite
-    state: daki_patchouli
+    state: patchouli
 
 - type: entity
   parent: BaseDaki
   id: DakiCamille
   components:
   - type: Sprite
-    state: daki_camille
+    state: camille
 
 - type: entity
   parent: BaseDaki
   id: DakiRei
   components:
   - type: Sprite
-    state: daki_rei
+    state: rei
 
 - type: entity
   parent: BaseDaki
   id: DakiTomoko
   components:
   - type: Sprite
-    state: daki_tomoko
+    state: tomoko
 
 - type: entity
   parent: BaseDaki
   id: DakiElisabeth
   components:
   - type: Sprite
-    state: daki_elisabeth
+    state: elisabeth
 
 - type: entity
   parent: BaseDaki
   id: DakiSquid
   components:
   - type: Sprite
-    state: daki_squid
+    state: squid
 
 - type: entity
   parent: BaseDaki
   id: DakiMugi
   components:
   - type: Sprite
-    state: daki_mugi
+    state: mugi
 
 - type: entity
   parent: BaseDaki
   id: DakiCallie
   components:
   - type: Sprite
-    state: daki_callie
+    state: callie
 
 - type: entity
   parent: BaseDaki
   id: DakiIan
   components:
   - type: Sprite
-    state: daki_ian
+    state: ian
 
 - type: entity
   parent: BaseDaki
   id: DakiFoxyGranpa
   components:
   - type: Sprite
-    state: daki_foxy_granpa
+    state: foxy_granpa
 
 - type: entity
   parent: BaseDaki
   id: DakiUmaru
   components:
   - type: Sprite
-    state: daki_umaru
+    state: umaru
 
 - type: entity
   parent: BaseDaki
   id: DakiJolyne
   components:
   - type: Sprite
-    state: daki_jolyne
+    state: jolyne
