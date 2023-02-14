@@ -1,5 +1,5 @@
 - type: entity
-  name: спавнер дакимакур
+  name: dakimakura spawner
   id: DakiSpawner
   parent: MarkerBase
   components:
