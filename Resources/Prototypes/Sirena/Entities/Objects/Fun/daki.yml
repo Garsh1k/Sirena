@@ -206,3 +206,10 @@
   components:
   - type: Sprite
     state: jolyne
+
+- type: entity
+  parent: BaseDaki
+  id: DakiImera
+  components:
+  - type: Sprite
+    state: imera
