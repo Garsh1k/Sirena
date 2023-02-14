@@ -84,3 +84,6 @@ ent-DakiUmaru = { ent-BaseDaki }
 
 ent-DakiJolyne = { ent-BaseDaki }
     .desc = { ent-BaseDaki.desc }
+
+ent-DakiImera = дакимера
+    .desc = { ent-BaseDaki.desc }
