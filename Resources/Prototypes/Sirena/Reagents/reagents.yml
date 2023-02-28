@@ -38,7 +38,10 @@
           max: 20
         type: Local
         visualType: Medium
-        messages: [ "arteicog-effect-1", "arteicog-effect-2", "arteicog-effect-3" ]
+        messages: 
+        - arteicog-effect-1
+        - arteicog-effect-2
+        - arteicog-effect-3
         probability: 0.25
       - !type:PopupMessage
         conditions:
@@ -47,7 +50,10 @@
           min: 30
         type: Local
         visualType: Medium
-        messages: [ "arteicog-effect-4", "arteicog-effect-5", "arteicog-effect-6" ]
+        messages: 
+        - arteicog-effect-4
+        - arteicog-effect-5
+        - arteicog-effect-6
         probability: 0.25
       - !type:GenericStatusEffect
         conditions:
@@ -106,7 +112,12 @@
       - !type:PopupMessage
         type: Local
         visualType: Medium
-        messages: [ "vinikefastatin-effect-1", "vinikefastatin-effect-2", "vinikefastatin-effect-3", "vinikefastatin-effect-4", "vinikefastatin-effect-5" ]
+        messages: 
+        - vinikefastatin-effect-1
+        - vinikefastatin-effect-2
+        - vinikefastatin-effect-3
+        - vinikefastatin-effect-4
+        - vinikefastatin-effect-5
         probability: 0.25
 
 - type: reagent
@@ -135,7 +146,11 @@
           reagent: Aphrodisiac_sirena
           max: 15
         visualType: Medium
-        messages: ["aphrodisiac-effect-1", "aphrodisiac-effect-2", "aphrodisiac-effect-3", "aphrodisiac-effect-4"]
+        messages: 
+        - aphrodisiac-effect-1
+        - aphrodisiac-effect-2
+        - aphrodisiac-effect-3
+        - aphrodisiac-effect-4
         probability: 0.25
       - !type:PopupMessage
         type: Local
@@ -145,7 +160,11 @@
           min: 15
           max: 30
         visualType: Medium
-        messages: ["aphrodisiac-effect-5", "aphrodisiac-effect-6", "aphrodisiac-effect-7", "aphrodisiac-effect-8"]
+        messages: 
+        - aphrodisiac-effect-5
+        - aphrodisiac-effect-6
+        - aphrodisiac-effect-7
+        - aphrodisiac-effect-8
         probability: 0.25
       - !type:PopupMessage
         type: Local
@@ -155,7 +174,11 @@
           min: 30
           max: 60
         visualType: Large
-        messages: ["aphrodisiac-effect-9", "aphrodisiac-effect-10", "aphrodisiac-effect-11", "aphrodisiac-effect-12"]
+        messages: 
+        - aphrodisiac-effect-9
+        - aphrodisiac-effect-10
+        - aphrodisiac-effect-11
+        - aphrodisiac-effect-12
         probability: 0.25
       - !type:PopupMessage
         type: Local
@@ -164,7 +187,10 @@
           reagent: Aphrodisiac_sirena
           min: 60
         visualType: Large
-        messages: ["aphrodisiac-effect-13", "aphrodisiac-effect-14", "aphrodisiac-effect-15"]
+        messages: 
+        - aphrodisiac-effect-13
+        - aphrodisiac-effect-14
+        - aphrodisiac-effect-15
         probability: 0.25
       - !type:PopupMessage
         type: Pvs
@@ -173,7 +199,10 @@
           reagent: Aphrodisiac_sirena
           min: 60
         visualType: Medium
-        messages: ["aphrodisiac-effect-16", "aphrodisiac-effect-17", "aphrodisiac-effect-18"]
+        messages: 
+        - aphrodisiac-effect-16
+        - aphrodisiac-effect-17
+        - aphrodisiac-effect-18
         probability: 0.3
       - !type:Jitter
         conditions:
