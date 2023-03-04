@@ -36,5 +36,11 @@
     ClothingShoesDameDane: 2
     ClothingOuterDameDane: 2
     ClothingOuterClownPriest: 1
+    # Sirena-Start
+    ClothingUniformJumpskirtArtistRed: 1
+    ClothingUniformJumpskirtArtistBlue: 1
+    ClothingUniformJumpskirtArtistGreen: 1
+    ClothingUniformJumpskirtArtistYellow: 1
+    # Sirena-End
   emaggedInventory:
     ClothingShoesBling: 1
