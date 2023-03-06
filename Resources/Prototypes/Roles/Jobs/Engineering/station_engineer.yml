@@ -4,9 +4,9 @@
   description: job-description-engineer
   playTimeTracker: JobStationEngineer
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Engineering
-      time: 18000 # Corvax-RoleTime
+    - !type:RoleTimeRequirement
+      role: JobTechnicalAssistant
+      time: 7200
   startingGear: StationEngineerGear
   icon: "StationEngineer"
   supervisors: job-supervisors-ce

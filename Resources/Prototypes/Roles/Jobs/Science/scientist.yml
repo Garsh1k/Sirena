@@ -4,9 +4,9 @@
   description: job-description-scientist
   playTimeTracker: JobScientist
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Science
-      time: 18000 # Corvax-RoleTime
+    - !type:RoleTimeRequirement
+      role: JobResearchAssistant
+      time: 7200
   startingGear: ScientistGear
   icon: "Scientist"
   supervisors: job-supervisors-rd

@@ -6,12 +6,7 @@
   requirements:
     - !type:RoleTimeRequirement
       role: JobSalvageSpecialist
-      time: 36000 # Corvax-RoleTime
-    - !type:DepartmentTimeRequirement
-      department: Cargo
-      time: 54000 # Corvax-RoleTime
-#    - !type:OverallPlaytimeRequirement
-#      time: 108000
+      time: 14400
   weight: 10
   startingGear: QuartermasterGear
   icon: "QuarterMaster"

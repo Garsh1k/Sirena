@@ -4,9 +4,9 @@
   description: job-description-detective
   playTimeTracker: JobDetective
   requirements:
-  - !type:DepartmentTimeRequirement
-    department: Security
-    time: 72000 # Corvax-RoleTime
+  - !type:RoleTimeRequirement
+    role: JobSecurityCadet
+    time: 7200
   startingGear: DetectiveGear
   icon: "Detective"
   supervisors: job-supervisors-hos

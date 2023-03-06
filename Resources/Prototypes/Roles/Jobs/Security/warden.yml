@@ -4,9 +4,9 @@
   description: job-description-warden
   playTimeTracker: JobWarden
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Security
-      time: 108000 # Corvax-RoleTime
+    - !type:RoleTimeRequirement
+      role: JobSecurityCadet
+      time: 14400
   startingGear: WardenGear
   icon: "Warden"
   supervisors: job-supervisors-hos

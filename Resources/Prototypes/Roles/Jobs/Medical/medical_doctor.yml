@@ -4,9 +4,9 @@
   description: job-description-doctor
   playTimeTracker: JobMedicalDoctor
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Medical
-      time: 7200 # Corvax-RoleTime
+    - !type:RoleTimeRequirement
+      role: JobMedicalIntern
+      time: 7200
   startingGear: DoctorGear
   icon: "MedicalDoctor"
   supervisors: job-supervisors-cmo
