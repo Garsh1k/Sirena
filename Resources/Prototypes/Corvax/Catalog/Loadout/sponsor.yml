@@ -2,116 +2,116 @@
 - type: loadout
   id: ClothingOuterAtmosianBomberJacketLoadout
   entity: ClothingOuterAtmosianBomberJacket
-  sponsorOnly: true
+  sponsorOnly: false
 
 - type: loadout
   id: ClothingMaskGasAtmosianLoadout
   entity: ClothingMaskGasAtmosian
-  sponsorOnly: true
+  sponsorOnly: false
 
 - type: loadout
   id: ClothingCloakAtmosianLoadout
   entity: ClothingCloakAtmosian
-  sponsorOnly: true
+  sponsorOnly: false
 
 # Fezory
 - type: loadout
   id: ClothingMaskSkullLoadout
   entity: ClothingMaskSkull
-  sponsorOnly: true
+  sponsorOnly: false
 
 - type: loadout
   id: ClothingCloakGamerLoadout
   entity: ClothingCloakGamer
-  sponsorOnly: true
+  sponsorOnly: false
 
 - type: loadout
   id: ClothingUniformJumpsuitSkeletonLoadout
   entity: ClothingUniformJumpsuitSkeleton
-  sponsorOnly: true
+  sponsorOnly: false
 
 # NEKISH
 - type: loadout
   id: OldHoSJumpsuitLoadout
   entity: ClothingUniformJumpsuitHoSOld
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity]
 
 - type: loadout
   id: OldHoSCoatLoadout
   entity: ClothingOuterCoatHoSOvercoat
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity]
 
 - type: loadout
   id: OldHoSCapLoadout
   entity: ClothingHeadHatCapHoS
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity]
 
 - type: loadout
   id: OldHoSGlovesLoadout
   entity: ClothingHandsGlovesLeatherHoS
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity]
 
 - type: loadout
   id: OldHoSBeltLoadout
   entity: ClothingBeltHoS
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity]
 
 - type: loadout
   id: OldHoSBackpackLoadout
   entity: ClothingBackpackSatchelHoS
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity]
 
 - type: loadout
   id: OldHoSBootsLoadout
   entity: ClothingShoesBootsJack
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity]
 
 - type: loadout
   id: OldHoSHeadsetLoadout
   entity: ClothingHeadsetSecurity
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity]
 
 # ken41k
 - type: loadout
   id: DivineWatchLoadout
   entity: ClothingHandsWatchDivine
-  sponsorOnly: true
+  sponsorOnly: false
 
 # jesuisunfou
 - type: loadout
   id: OldUSSPGlovesLoadout
   entity: ClothingHandsGlovesLeatherUSSPBlack
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity, IAA]
 
 - type: loadout
   id: OldUSSPCapLoadout
   entity: ClothingHeadHatCapUSSPBlack
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity, IAA]
 
 - type: loadout
   id: OldUSSPOvercoatLoadout
   entity: ClothingOuterCoatUSSPOvercoatBlack
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity, IAA]
 
 - type: loadout
   id: OldUSSPJumpsuitLoadout
   entity: ClothingUniformJumpsuitUSSPBlack
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity, IAA]
 
 - type: loadout
   id: OldUSSPShoesLoadout
   entity: ClothingShoesUSSPBlack
-  sponsorOnly: true
+  sponsorOnly: false
   whitelistJobs: [HeadOfSecurity, IAA]
