@@ -1,3 +1,15 @@
+ent-LoveBottle = heart bottle
+    .desc = Liquids storage bottle
+    .suffix = { "" }
+	
+ent-TreuBottle = triangular bottle
+    .desc = Liquids storage bottle
+    .suffix = { "" }
+	
+ent-ReagentBottle = square bottle
+    .desc = Fluid storage bottle
+    .suffix = { "" }
+
 ent-Artecalcet_sirena_ChemistryBottle = artecalcet jar
     .desc = Silver-based drug. Used in all mind-altering drugs. In its pure form it causes poisoning.
     .suffix = { "Sirena" }
