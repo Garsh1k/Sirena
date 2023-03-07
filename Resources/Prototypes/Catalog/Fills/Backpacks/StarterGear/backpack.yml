@@ -6,7 +6,6 @@
   - type: StorageFill
     contents:
       - id: BoxSurvival
-      - id: BoxUnder
 
 - type: entity
   noSpawn: true
@@ -18,7 +17,6 @@
       - id: BoxHug
       - id: RubberStampClown
       - id: CrayonRainbow
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -29,7 +27,6 @@
     contents:
       - id: BoxSurvivalSecurity
       - id: Flash
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -39,7 +36,6 @@
   - type: StorageFill
     contents:
       - id: BoxSurvivalMedical
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -51,7 +47,6 @@
       - id: BoxSurvival
       #- name: StationCharter
       #- name: TelescopicBaton
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -61,7 +56,6 @@
   - type: StorageFill
     contents:
       - id: BoxSurvivalEngineering
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -71,7 +65,6 @@
   - type: StorageFill
     contents:
       - id: BoxSurvival
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -81,7 +74,6 @@
   - type: StorageFill
     contents:
       - id: BoxSurvival
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -92,7 +84,6 @@
     contents:
       - id: BoxSurvival
       - id: RubberStampMime
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -102,7 +93,6 @@
   - type: StorageFill
     contents:
       - id: BoxSurvival
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -114,7 +104,6 @@
       - id: BoxSurvival
       - id: Bible
       - id: RubberStampChaplain
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -126,7 +115,6 @@
         - id: BoxSurvival
         - id: AcousticGuitarInstrument
         - id: SaxophoneInstrument
-        - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -137,7 +125,6 @@
       contents:
         - id: BoxSurvival
         - id: BookRandom
-        - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -151,7 +138,6 @@
       - id: CigPackBlack
       - id: HandLabeler
       - id: BoxForensicPad
-      - id: BoxUnder
       
 # ERT
 
@@ -168,7 +154,6 @@
         - id: MagazinePistolHighCapacityRubber
         - id: MagazinePistol
         - id: Handcuffs
-        - id: BoxUnder
 
 - type: entity
   noSpawn: true
@@ -183,7 +168,6 @@
         - id: WeaponPulseCarbine
         - id: BoxHandcuff
         - id: Handcuffs
-        - id: BoxUnder
         
 - type: entity
   noSpawn: true
@@ -196,7 +180,6 @@
         - id: WeaponPulseCarbine
         - id: Hypospray
         - id: MedkitAdvancedFilled
-        - id: BoxUnder
 
 - type: entity
   noSpawn: true
@@ -212,7 +195,6 @@
         - id: RCDAmmo
         - id: RCDAmmo
         - id: RCDAmmo
-        - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -227,7 +209,6 @@
         - id: BoxLightMixed
         - id: BoxLightMixed
         - id: Soap
-        - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -237,4 +218,3 @@
     - type: StorageFill
       contents:
         - id: BoxSurvival
-        - id: BoxUnder

@@ -1,7 +1,8 @@
 - type: entity
-  name: LoveBottle
+  name: LoveBottleI
   parent: BaseChemistryEmptyBottle
-  id: LoveBottle
+  description: A jar for storing liquids
+  id: LoveBottleI
   components:
   - type: Sprite
     sprite: Sirena/Objects/bottles.rsi
@@ -16,9 +17,10 @@
     fillBaseName: LoveBottle-
     
 - type: entity
-  name: TreuBottle
+  name: TreuBottleI
   parent: BaseChemistryEmptyBottle
-  id: TreuBottle
+  id: TreuBottleI
+  description: A jar for storing liquids
   components:
   - type: Sprite
     sprite: Sirena/Objects/bottles.rsi
@@ -33,9 +35,10 @@
     fillBaseName: TreuBottle-
     
 - type: entity
-  name: ReagentBottle
+  name: ReagentBottleI
   parent: BaseChemistryEmptyBottle
-  id: ReagentBottle
+  id: ReagentBottleI
+  description: A jar for storing liquids
   components:
   - type: Sprite
     sprite: Sirena/Objects/bottles.rsi
@@ -70,7 +73,7 @@
   id: Arteicog_sirena_ChemistryBottle
   name: jar of arteicog
   description: Artecalcet-based drug. Causes a sedative effect when exposed to a reasonable person. When overdosed, it puts the target to sleep.
-  parent: TreuBottle
+  parent: TreuBottleI
   components:
   - type: SolutionContainerManager
     solutions:
@@ -87,7 +90,7 @@
   id: Gadoiprinim_sirena_ChemistryBottle
   name: jar of gadoiprinim
   description: Artecalcet-based drug. Stimulates sexual arousal.
-  parent: ReagentBottle
+  parent: ReagentBottleI
   components:
   - type: SolutionContainerManager
     solutions:
@@ -121,7 +124,7 @@
   id: Aphrodisiac_sirena_ChemistryBottle
   name: jar of aphrodisiac
   description: Artecalcet-based drug. Stimulates sexual arousal.
-  parent: LoveBottle
+  parent: LoveBottleI
   components:
   - type: SolutionContainerManager
     solutions:

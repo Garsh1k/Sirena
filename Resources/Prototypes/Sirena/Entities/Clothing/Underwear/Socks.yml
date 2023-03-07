@@ -2,10 +2,10 @@
   parent: Clothing
   id: SocksBase
   name: socks
-  description: Don't look at me like that. I'll fix it later.
+  description: "You should not see this. If you see it, let Neko Dar#8948 know."
   components:
   - type: Sprite
-    sprite: Sirena/socks/socksknee.rsi
+    sprite: Sirena/Clothing/Underwear/Socks/socksknee.rsi
     state: icon    
   - type: Item
     size: 5
@@ -39,28 +39,25 @@
   parent: SocksBase
   id: socksnorm
   name: socksnorm
-  description: Don't look at me like that. I'll fix it later.
   components:
   - type: Sprite
-    sprite: Sirena/socks/socksnorm.rsi
+    sprite: Sirena/Clothing/Underwear/Socks/socksnorm.rsi
     state: icon
 
 - type: entity
   parent: SocksBase
   id: socksshort
   name: socksshort
-  description: Don't look at me like that. I'll fix it later.
   components:
   - type: Sprite
-    sprite: Sirena/socks/socksshort.rsi
+    sprite: Sirena/Clothing/Underwear/Socks/socksshort.rsi
     state: icon
 
 - type: entity
   parent: SocksBase
   id: socksthigh
   name: socksthigh
-  description: Don't look at me like that. I'll fix it later.
   components:
   - type: Sprite
-    sprite: Sirena/socks/socksthigh.rsi
+    sprite: Sirena/Clothing/Underwear/Socks/socksthigh.rsi
     state: icon

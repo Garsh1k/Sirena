@@ -1,11 +1,11 @@
 - type: entity
   parent: Clothing
   id: UnderwearBottomBase
+  description: "You should not see this. If you see it, let Neko Dar#8948 know."
   name: panties
-  description: Don't look at me like that. I'll fix it later.
   components:
   - type: Sprite
-    sprite: Sirena/underwearb/panties.rsi
+    sprite: Sirena/Clothing/Underwear/Bottom/panties.rsi
     state: icon
   - type: Item
     size: 1
@@ -19,8 +19,7 @@
   parent: UnderwearBottomBase
   id: boxers
   name: boxers
-  description: Don't look at me like that. I'll fix it later.
   components:
   - type: Sprite
-    sprite: Sirena/underwearb/boxers.rsi
+    sprite: Sirena/Clothing/Underwear/Bottom/boxers.rsi
     state: icon

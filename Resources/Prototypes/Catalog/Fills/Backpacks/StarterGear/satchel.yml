@@ -6,7 +6,6 @@
   - type: StorageFill
     contents:
       - id: BoxSurvival
-      - id: BoxUnder
 #- type: entity
 #  noSpawn: true
 #  parent: ClothingBackpackSatchelClown
@@ -25,7 +24,6 @@
     contents:
       - id: BoxSurvivalSecurity
       - id: Flash
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -35,7 +33,6 @@
   - type: StorageFill
     contents:
       - id: BoxSurvivalMedical
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -47,7 +44,6 @@
       - id: BoxSurvival
       #- name: StationCharter
       #- name: TelescopicBaton
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -57,7 +53,6 @@
   - type: StorageFill
     contents:
       - id: BoxSurvivalEngineering
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -67,7 +62,6 @@
   - type: StorageFill
     contents:
       - id: BoxSurvival
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -77,7 +71,6 @@
   - type: StorageFill
     contents:
       - id: BoxSurvival
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -87,7 +80,6 @@
   - type: StorageFill
     contents:
       - id: BoxSurvival
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -99,7 +91,6 @@
       - id: BoxSurvival
       - id: Bible
       - id: RubberStampChaplain
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -111,7 +102,6 @@
         - id: BoxSurvival
         - id: AcousticGuitarInstrument
         - id: SaxophoneInstrument
-        - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -122,7 +112,6 @@
       contents:
         - id: BoxSurvival
         - id: BookRandom
-        - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -136,7 +125,6 @@
       - id: CigPackBlack
       - id: BoxForensicPad
       - id: HandLabeler
-      - id: BoxUnder
       
 - type: entity
   noSpawn: true
@@ -146,7 +134,6 @@
     - type: StorageFill
       contents:
         - id: BoxSurvival
-        - id: BoxUnder
       
 - type: entity
   noSpawn: true
