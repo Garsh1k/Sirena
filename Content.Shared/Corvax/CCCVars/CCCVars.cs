@@ -1,4 +1,4 @@
-﻿using Robust.Shared.Configuration;
+using Robust.Shared.Configuration;
 
 namespace Content.Shared.Corvax.CCCVars;
 
@@ -51,40 +51,6 @@ public sealed class CCCVars
     public static readonly CVarDef<bool>
         QueueEnabled = CVarDef.Create("queue.enabled", false, CVar.SERVERONLY);
         
-    /**
-     * TTS (Text-To-Speech)
-     */
-
-    /// <summary>
-    /// URL of the TTS server API.
-    /// </summary>
-    public static readonly CVarDef<bool> TTSEnabled =
-        CVarDef.Create("tts.enabled", false, CVar.SERVERONLY);
-
-    /// <summary>
-    /// URL of the TTS server API.
-    /// </summary>
-    public static readonly CVarDef<string> TTSApiUrl =
-        CVarDef.Create("tts.api_url", "", CVar.SERVERONLY);
-
-    /// <summary>
-    /// Auth token of the TTS server API.
-    /// </summary>
-    public static readonly CVarDef<string> TTSApiToken =
-        CVarDef.Create("tts.api_token", "", CVar.SERVERONLY);
-
-    /// <summary>
-    /// Lobby / round end music volume.
-    /// </summary>
-    public static readonly CVarDef<float> TTSVolume =
-        CVarDef.Create("tts.volume", 0f, CVar.CLIENTONLY | CVar.ARCHIVE);
-
-    /// <summary>
-    /// Count of in-memory cached tts voice lines.
-    /// </summary>
-    public static readonly CVarDef<int> TTSMaxCache =
-        CVarDef.Create("tts.max_cache", 250, CVar.SERVERONLY | CVar.ARCHIVE);
-    
     /*
      * Peaceful Round End
      */
