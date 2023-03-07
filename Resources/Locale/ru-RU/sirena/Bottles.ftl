@@ -17,15 +17,3 @@ ent-Vinikefastatin_sirena_ChemistryBottle = бутылочка виникефа�
 ent-Aphrodisiac_sirena_ChemistryBottle = бутылочка афродизиака
     .desc = Препарат на основе артекальцета. Стимулирует сексуальное возбуждение.
     .suffix = { "Сирена" }
-
-ent-LoveBottleI = сердце бутылочка
-    .desc = Склянка для хранения жидкостей.
-    .suffix = { "" }
-	
-ent-TreuBottleI = треугольная бутылочка
-    .desc = Склянка для хранения жидкостей.
-    .suffix = { "" }
-	
-ent-ReagentBottleI = квадратная бутылочка
-    .desc = Склянка для хранения жидкостей.
-    .suffix = { "" }
