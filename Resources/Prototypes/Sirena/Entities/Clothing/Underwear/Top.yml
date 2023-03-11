@@ -32,3 +32,67 @@
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Top/sportsbraalt.rsi
     state: icon
+
+#Underwear-for-the-heads
+- type: entity
+  parent: UnderwearTopBase
+  id: cap_bra
+  name: cap_bra
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Top/heads/capitan/bra.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearTopBase
+  id: ce_bra
+  name: ce_bra
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Top/heads/ce/bra.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearTopBase
+  id: cmo_bra
+  name: cmo_bra
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Top/heads/cmo/bra.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearTopBase
+  id: hop_bra
+  name: hop_bra
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Top/heads/hop/bra.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearTopBase
+  id: hos_bra
+  name: hos_bra
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Top/heads/hos/bra.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearTopBase
+  id: qm_bra
+  name: qm_bra
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Top/heads/qm/bra.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearTopBase
+  id: rd_bra
+  name: rd_bra
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Top/heads/rd/bra.rsi
+    state: icon

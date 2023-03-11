@@ -23,3 +23,130 @@
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/boxers.rsi
     state: icon
+    
+#Underwear-for-the-heads
+- type: entity
+  parent: UnderwearBottomBase
+  id: cap_boxers
+  name: cap_boxers
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/capitan/boxers.rsi
+    state: icon
+
+- type: entity
+  parent: UnderwearBottomBase
+  id: ce_boxers
+  name: ce_boxers
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/ce/boxers.rsi
+    state: icon
+
+- type: entity
+  parent: UnderwearBottomBase
+  id: cmo_boxers
+  name: cmo_boxers
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/cmo/boxers.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearBottomBase
+  id: hop_boxers
+  name: hop_boxers
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/hop/boxers.rsi
+    state: icon
+
+- type: entity
+  parent: UnderwearBottomBase
+  id: hos_boxers
+  name: hos_boxers
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/hos/boxers.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearBottomBase
+  id: qm_boxers
+  name: qm_boxers
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/qm/boxers.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearBottomBase
+  id: rd_boxers
+  name: rd_boxers
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/rd/boxers.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearBottomBase
+  id: cap_panties
+  name: cap_panties
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/capitan/panties.rsi
+    state: icon
+
+- type: entity
+  parent: UnderwearBottomBase
+  id: ce_panties
+  name: ce_panties
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/ce/panties.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearBottomBase
+  id: cmo_panties
+  name: cmo_panties
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/cmo/panties.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearBottomBase
+  id: hop_panties
+  name: hop_panties
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/hop/panties.rsi
+    state: icon
+
+- type: entity
+  parent: UnderwearBottomBase
+  id: hos_panties
+  name: hos_panties
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/hos/panties.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearBottomBase
+  id: qm_panties
+  name: qm_panties
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/qm/panties.rsi
+    state: icon
+    
+- type: entity
+  parent: UnderwearBottomBase
+  id: rd_panties
+  name: rd_panties
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/heads/rd/panties.rsi
+    state: icon
