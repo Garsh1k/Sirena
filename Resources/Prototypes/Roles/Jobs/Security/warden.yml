@@ -5,7 +5,7 @@
   playTimeTracker: JobWarden
   requirements:
     - !type:RoleTimeRequirement
-      role: JobSecurityCadet
+      role: JobSecurityOfficer
       time: 14400
   startingGear: WardenGear
   icon: "Warden"

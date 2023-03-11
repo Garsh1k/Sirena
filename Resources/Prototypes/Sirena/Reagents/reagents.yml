@@ -209,12 +209,3 @@
         - !type:ReagentThreshold
           reagent: Aphrodisiac_sirena
           min: 60
-      - !type:GenericStatusEffect
-        conditions:
-        - !type:ReagentThreshold
-          reagent: Aphrodisiac_sirena
-          min: 60
-        key: ForcedSleep
-        component: ForcedSleeping
-        refresh: false
-        type: Add
