@@ -24,6 +24,7 @@
       - id: DoorRemoteCargo
       - id: RubberStampQm
       - id: ClothingHeadsetAltCargo
+      - id: BoxEncryptionKeyCargo
       - id: qm_boxers
       - id: qm_panties
       - id: qm_bra
@@ -76,7 +77,6 @@
       - id: ClothingNeckCloakHop
       - id: ClothingHeadHatHopcap
       - id: HoPIDCard
-        prob: 0.9
       - id: ClothingHeadsetCommand
       - id: BoxPDA
       - id: BoxID
@@ -93,10 +93,12 @@
       - id: DoorRemoteService
       - id: ClothingNeckGoldmedal
       - id: RubberStampHop
+      - id: BoxEncryptionKeyPassenger
+      - id: BoxEncryptionKeyService
       - id: hop_boxers
       - id: hop_panties
       - id: hop_bra
-      
+
 - type: entity
   id: LockerChiefEngineerFilled
   suffix: Filled
@@ -120,6 +122,7 @@
       - id: RubberStampCE
       - id: JetpackVoidFilled
       - id: ClothingHeadsetAltEngineering
+      - id: BoxEncryptionKeyEngineering
       - id: ce_boxers
       - id: ce_panties
       - id: ce_bra
@@ -151,10 +154,11 @@
       - id: MedicalTechFabCircuitboard
       - id: MaterialBiomass
         amount: 3
+      - id: BoxEncryptionKeyMedical
       - id: cmo_boxers
       - id: cmo_panties
       - id: cmo_bra
-      
+
 - type: entity
   id: LockerResearchDirectorFilled
   suffix: Filled
@@ -174,6 +178,8 @@
       - id: DoorRemoteResearch
       - id: RubberStampRd
       - id: ClothingHeadsetAltScience
+      - id: BoxEncryptionKeyScience
+      - id: BoxEncryptionKeyRobo
       - id: rd_boxers
       - id: rd_panties
       - id: rd_bra
@@ -221,6 +227,7 @@
       - id: RubberStampHos
       - id: SecurityTechFabCircuitboard
       - id: JetpackSecurityFilled
+      - id: BoxEncryptionKeySecurity
       - id: hos_boxers
       - id: hos_panties
       - id: hos_bra
