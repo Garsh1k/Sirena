@@ -1,5 +1,4 @@
-using Content.Shared.Mobs.Components;
-using Content.Shared.Mobs.Systems;
+using Content.Shared.Humanoid;
 using Content.Shared.Inventory;
 using Content.Shared.PDA;
 using Robust.Client.GameObjects;
@@ -17,7 +16,6 @@ public sealed class EntityJobInfoOverlay : Overlay
 {
     private readonly IEntityManager _entManager;
     private readonly SharedTransformSystem _transform;
-    private readonly MobStateSystem _mobStateSystem;
     private readonly IPrototypeManager _prototypeManager;
     private readonly InventorySystem _inventorySystem;
     private readonly ShaderInstance _shader;
@@ -29,7 +27,6 @@ public sealed class EntityJobInfoOverlay : Overlay
         _prototypeManager = protoManager;
         _inventorySystem = inventorySystem;
         _transform = _entManager.EntitySysManager.GetEntitySystem<SharedTransformSystem>();
-        _mobStateSystem = _entManager.EntitySysManager.GetEntitySystem<MobStateSystem>();
         _shader = protoManager.Index<ShaderPrototype>("unshaded").Instance();
     }
 
@@ -45,9 +42,9 @@ public sealed class EntityJobInfoOverlay : Overlay
         var rotationMatrix = Matrix3.CreateRotation(-rotation);
         handle.UseShader(_shader);
 
-        foreach (var mob in _entManager.EntityQuery<MobStateComponent>(true))
+        foreach (var hum in _entManager.EntityQuery<HumanoidAppearanceComponent>(true))
         {
-            if (!xformQuery.TryGetComponent(mob.Owner, out var xform) ||
+            if (!xformQuery.TryGetComponent(hum.Owner, out var xform) ||
                 xform.MapID != args.MapId)
             {
                 continue;
@@ -62,21 +59,21 @@ public sealed class EntityJobInfoOverlay : Overlay
             handle.SetTransform(matty);
 
             var icon = "NoId";
-            var icon_job = GetIcon(mob.Owner);
+            var icon_job = GetIcon(hum.Owner);
             if (icon_job != null)
                 icon = icon_job;
 
             var sprite_icon = new SpriteSpecifier.Rsi(new ResourcePath("/Textures/Interface/Misc/job_icons.rsi"), icon);
-            var _barTexture = _entManager.EntitySysManager.GetEntitySystem<SpriteSystem>().Frame0(sprite_icon);
+            var _iconTexture = _entManager.EntitySysManager.GetEntitySystem<SpriteSystem>().Frame0(sprite_icon);
 
             // Use the sprite itself if we know its bounds. This means short or tall sprites don't get overlapped
             // by the bar.
             float yOffset;
             float xOffset;
-            if (spriteQuery.TryGetComponent(mob.Owner, out var sprite))
+            if (spriteQuery.TryGetComponent(hum.Owner, out var sprite))
             {
-                yOffset = sprite.Bounds.Height + 7f;
-                xOffset = sprite.Bounds.Width + 7f;
+                yOffset = sprite.Bounds.Height + 7f; //sprite.Bounds.Height + 7f;
+                xOffset = sprite.Bounds.Width - 17f; //sprite.Bounds.Width + 7f;
             }
             else
             {
@@ -86,13 +83,11 @@ public sealed class EntityJobInfoOverlay : Overlay
 
             // Position above the entity (we've already applied the matrix transform to the entity itself)
             // Offset by the texture size for every do_after we have.
-            //var position = new Vector2(-_barTexture.Width / 2f / EyeManager.PixelsPerMeter,
-            //    yOffset / EyeManager.PixelsPerMeter);
             var position = new Vector2(xOffset / EyeManager.PixelsPerMeter,
                 yOffset / EyeManager.PixelsPerMeter);
 
             // Draw the underlying bar texture
-            handle.DrawTexture(_barTexture, position);
+            handle.DrawTexture(_iconTexture, position);
         }
 
         handle.UseShader(null);
@@ -145,7 +140,7 @@ public sealed class EntityJobInfoOverlay : Overlay
             }
         }
 
-        jobIcon = "NoId";
-        return false;
+        jobIcon = "CustomId";
+        return true; // For 'CustomId' icon we need send 'true' result;
     }
 }

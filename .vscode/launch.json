@@ -41,6 +41,14 @@
                 "Client"
             ],
             "preLaunchTask": "build"
+        },
+        {
+            "name": "Server/Client RELEASE",
+            "configurations": [
+                "Server",
+                "Client"
+            ],
+            "preLaunchTask": "build_release"
         }
     ]
 }
