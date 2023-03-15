@@ -25,9 +25,11 @@
       - id: RubberStampQm
       - id: ClothingHeadsetAltCargo
       - id: BoxEncryptionKeyCargo
-      - id: qm_boxers
-      - id: qm_panties
-      - id: qm_bra
+      # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersQM
+      - id: ClothingUnderwearBottomPantiesQM
+      - id: ClothingUnderwearTopBraQM
+      # Sirena-Underwear-End
 
 - type: entity
   id: LockerCaptainFilled
@@ -63,9 +65,11 @@
       - id: RubberStampCaptain
       - id: WeaponAntiqueLaser
       - id: JetpackCaptainFilled
-      - id: cap_boxers
-      - id: cap_panties
-      - id: cap_bra
+      # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersCap
+      - id: ClothingUnderwearBottomPantiesCap
+      - id: ClothingUnderwearTopBraCap
+      # Sirena-Underwear-End
       
 - type: entity
   id: LockerHeadOfPersonnelFilled
@@ -95,9 +99,11 @@
       - id: RubberStampHop
       - id: BoxEncryptionKeyPassenger
       - id: BoxEncryptionKeyService
-      - id: hop_boxers
-      - id: hop_panties
-      - id: hop_bra
+      # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersHOP
+      - id: ClothingUnderwearBottomPantiesHOP
+      - id: ClothingUnderwearTopBraHOP
+      # Sirena-Underwear-End
 
 - type: entity
   id: LockerChiefEngineerFilled
@@ -123,9 +129,11 @@
       - id: JetpackVoidFilled
       - id: ClothingHeadsetAltEngineering
       - id: BoxEncryptionKeyEngineering
-      - id: ce_boxers
-      - id: ce_panties
-      - id: ce_bra
+      # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersCE
+      - id: ClothingUnderwearBottomPantiesCE
+      - id: ClothingUnderwearTopBraCE
+      # Sirena-Underwear-End
 
 - type: entity
   id: LockerChiefMedicalOfficerFilled
@@ -155,9 +163,11 @@
       - id: MaterialBiomass
         amount: 3
       - id: BoxEncryptionKeyMedical
-      - id: cmo_boxers
-      - id: cmo_panties
-      - id: cmo_bra
+      # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersCMO
+      - id: ClothingUnderwearBottomPantiesCMO
+      - id: ClothingUnderwearTopBraCMO
+      # Sirena-Underwear-End
 
 - type: entity
   id: LockerResearchDirectorFilled
@@ -180,9 +190,11 @@
       - id: ClothingHeadsetAltScience
       - id: BoxEncryptionKeyScience
       - id: BoxEncryptionKeyRobo
-      - id: rd_boxers
-      - id: rd_panties
-      - id: rd_bra
+      # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersRD
+      - id: ClothingUnderwearBottomPantiesRD
+      - id: ClothingUnderwearTopBraRD
+      # Sirena-Underwear-End
 
 - type: entity
   id: LockerHeadOfSecurityFilled
@@ -228,6 +240,8 @@
       - id: SecurityTechFabCircuitboard
       - id: JetpackSecurityFilled
       - id: BoxEncryptionKeySecurity
-      - id: hos_boxers
-      - id: hos_panties
-      - id: hos_bra
+      # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersHOS
+      - id: ClothingUnderwearBottomPantiesHOS
+      - id: ClothingUnderwearTopBraHOS
+      # Sirena-Underwear-End

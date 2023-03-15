@@ -1,119 +1,119 @@
-ent-SocksBase = высокие носки
+ent-ClothingUnderwearSocksHigh = высокие носки
     .desc = Высокие носки Nanotrasen для сотрудников станции. Покрашены в белый цвет.
     .suffix = { "" }
 
-ent-socksnorm = носки
+ent-ClothingUnderwearSocksNormal = носки
     .desc = Стандартные носки Nanotrasen для сотрудников станции. Покрашены в белый цвет.
     .suffix = { "" }
 
-ent-socksshort = короткие носки
+ent-ClothingUnderwearSocksShort = короткие носки
     .desc = Короткие носки Nanotrasen для сотрудников станции. Покрашены в белый цвет.
     .suffix = { "" }
 
-ent-socksthigh = чулки
+ent-ClothingUnderwearSocksThigh = чулки
     .desc = Стандартные чулки Nanotrasen для сотрудников станции. Покрашены в белый цвет.
     .suffix = { "" }
 
-ent-UnderwearBottomBase = трусики
+ent-ClothingUnderwearBottomPantiesWhite = трусики
     .desc = Стандартное нижнее бельё Nanotrasen для сотрудниц станции. Покрашены в белый цвет.
     .suffix = { "" }
 
-ent-boxers = боксеры
+ent-ClothingUnderwearBottomBoxersWhite = боксеры
     .desc = Стандартное нижнее бельё Nanotrasen для сотрудников станции. Покрашены в белый цвет.
     .suffix = { "" }
 
-ent-UnderwearTopBase = бра
+ent-ClothingUnderwearTopBraWhite = бра
     .desc = Стандартный лифчик Nanotrasen для сотрудниц станции. Покрашен в белый цвет.
     .suffix = { "" }
 
-ent-sportsbra = спортивное бра
+ent-ClothingUnderwearTopBraSports = спортивное бра
     .desc = Лифчик для занятий спортом. Покрашен в белый цвет.
     .suffix = { "" }
 
-ent-sportsbraalt = альтернативное спортивное бра
+ent-ClothingUnderwearTopBraSportsAlternative = альтернативное спортивное бра
     .desc = Лифчик для занятий спортом. Альтернативная версия. Покрашен в белый цвет.
     .suffix = { "" }
 	
-ent-cap_boxers = боксеры капитана
+ent-ClothingUnderwearBottomBoxersCap = боксеры капитана
     .desc = Стандартное нижнее бельё капитана станции.
     .suffix = { "" }
 
-ent-ce_boxers = боксеры СИ
+ent-ClothingUnderwearBottomBoxersCE = боксеры СИ
     .desc = Стандартное нижнее бельё старшено инженера станции.
     .suffix = { "" }
 
-ent-cmo_boxers = боксеры ГВ
+ent-ClothingUnderwearBottomBoxersCMO = боксеры ГВ
     .desc = Стандартное нижнее бельё главного врача станции. Почему-то они пахнут хлоралгидратом...
     .suffix = { "" }
 
-ent-hop_boxers = боксеры ГП
+ent-ClothingUnderwearBottomBoxersHOP = боксеры ГП
     .desc = Стандартное нижнее бельё главы персонала станции.
     .suffix = { "" }
 
-ent-hos_boxers = боксеры ГСБ
+ent-ClothingUnderwearBottomBoxersHOS = боксеры ГСБ
     .desc = Стандартное нижнее бельё главы службы безопасности станции.
     .suffix = { "" }
 
-ent-qm_boxers = боксеры КМ
+ent-ClothingUnderwearBottomBoxersQM = боксеры КМ
     .desc = Стандартное нижнее бельё квартирмейстера станции.
     .suffix = { "" }
 
-ent-rd_boxers = боксеры НР
+ent-ClothingUnderwearBottomBoxersRD = боксеры НР
     .desc = Стандартное нижнее бельё научного руководителя станции.
     .suffix = { "" }
 
-ent-cap_panties = трусики капитана
+ent-ClothingUnderwearBottomPantiesCap = трусики капитана
     .desc = Стандартное нижнее бельё капитана станции.
     .suffix = { "" }
 
-ent-ce_panties = трусики СИ
+ent-ClothingUnderwearBottomPantiesCE = трусики СИ
     .desc = Стандартное нижнее бельё старшено инженера станции.
     .suffix = { "" }
 
-ent-cmo_panties = трусики ГВ
+ent-ClothingUnderwearBottomPantiesCMO = трусики ГВ
     .desc = Стандартное нижнее бельё главного врача станции. Почему-то они пахнут хлоралгидратом...
     .suffix = { "" }
 
-ent-hop_panties = трусики ГП
+ent-ClothingUnderwearBottomPantiesHOP = трусики ГП
     .desc = Стандартное нижнее бельё главы персонала станции.
     .suffix = { "" }
 
-ent-hos_panties = трусики ГСБ
+ent-ClothingUnderwearBottomPantiesHOS = трусики ГСБ
     .desc = Стандартное нижнее бельё главы службы безопасности станции.
     .suffix = { "" }
 
-ent-qm_panties = трусики КМ
+ent-ClothingUnderwearBottomPantiesQM = трусики КМ
     .desc = Стандартное нижнее бельё квартирмейстера станции.
     .suffix = { "" }
 
-ent-rd_panties = трусики НР
+ent-ClothingUnderwearBottomPantiesRD = трусики НР
     .desc = Стандартное нижнее бельё научного руководителя станции.
     .suffix = { "" }
 	
-ent-cap_bra = бра капитана
+ent-ClothingUnderwearTopBraCap = бра капитана
     .desc = Стандартное нижнее бельё капитана станции.
     .suffix = { "" }
 
-ent-ce_bra = бра СИ
+ent-ClothingUnderwearTopBraCE = бра СИ
     .desc = Стандартное нижнее бельё старшено инженера станции.
     .suffix = { "" }
 
-ent-cmo_bra = бра ГВ
+ent-ClothingUnderwearTopBraCMO = бра ГВ
     .desc = Стандартное нижнее бельё главного врача станции. Почему-то оно пахнет хлоралгидратом...
     .suffix = { "" }
 
-ent-hop_bra = бра ГП
+ent-ClothingUnderwearTopBraHOP = бра ГП
     .desc = Стандартное нижнее бельё главы персонала станции.
     .suffix = { "" }
 
-ent-hos_bra = бра ГСБ
+ent-ClothingUnderwearTopBraHOS = бра ГСБ
     .desc = Стандартное нижнее бельё главы службы безопасности станции.
     .suffix = { "" }
 
-ent-qm_bra = бра КМ
+ent-ClothingUnderwearTopBraQM = бра КМ
     .desc = Стандартное нижнее бельё квартирмейстера станции.
     .suffix = { "" }
 
-ent-rd_bra = бра РД
+ent-ClothingUnderwearTopBraRD = бра РД
     .desc = Стандартное нижнее бельё научного руководителя станции.
     .suffix = { "" }

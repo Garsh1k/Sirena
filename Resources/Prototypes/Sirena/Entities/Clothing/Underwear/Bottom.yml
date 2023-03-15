@@ -1,11 +1,11 @@
 - type: entity
+  abstract: true
   parent: Clothing
-  id: UnderwearBottomBase
+  id: ClothingUnderwearBottomBase
+  name: based underwearb
   description: "You should not see this. If you see it, let Neko Dar#8948 know."
-  name: panties
   components:
   - type: Sprite
-    sprite: Sirena/Clothing/Underwear/Bottom/panties.rsi
     state: icon
   - type: Item
     size: 1
@@ -16,137 +16,148 @@
       - underwearb
 
 - type: entity
-  parent: UnderwearBottomBase
-  id: boxers
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomPantiesWhite
+  name: panties
+  description: Standard Nanotrasen underwear for station female employees. Painted white.
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/panties.rsi
+
+- type: entity
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomBoxersWhite
   name: boxers
+  description: Standard Nanotrasen underwear for station employees. Dyed white.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/boxers.rsi
-    state: icon
     
 #Underwear-for-the-heads
 - type: entity
-  parent: UnderwearBottomBase
-  id: cap_boxers
-  name: cap_boxers
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomBoxersCap
+  name: captain's boxers
+  description: Standard station captain's underwear.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/capitan/boxers.rsi
-    state: icon
 
 - type: entity
-  parent: UnderwearBottomBase
-  id: ce_boxers
-  name: ce_boxers
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomBoxersCE
+  name: chief engineer's boxers
+  description: Standard station chief engineer underwear.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/ce/boxers.rsi
-    state: icon
 
 - type: entity
-  parent: UnderwearBottomBase
-  id: cmo_boxers
-  name: cmo_boxers
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomBoxersCMO
+  name: chief medical officer's boxers
+  description: Standard station chief physician's underwear. For some reason they smell like chloral hydrate...
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/cmo/boxers.rsi
     state: icon
     
 - type: entity
-  parent: UnderwearBottomBase
-  id: hop_boxers
-  name: hop_boxers
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomBoxersHOP
+  name: head of personnel's boxers
+  description: The standard underwear of the station's chief of staff.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/hop/boxers.rsi
     state: icon
 
 - type: entity
-  parent: UnderwearBottomBase
-  id: hos_boxers
-  name: hos_boxers
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomBoxersHOS
+  name: head of security's boxers
+  description: Standard station head of security underwear.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/hos/boxers.rsi
-    state: icon
     
 - type: entity
-  parent: UnderwearBottomBase
-  id: qm_boxers
-  name: qm_boxers
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomBoxersQM
+  name: quartermaster's boxers
+  description: Standard station quartermaster underwear.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/qm/boxers.rsi
-    state: icon
     
 - type: entity
-  parent: UnderwearBottomBase
-  id: rd_boxers
-  name: rd_boxers
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomBoxersRD
+  name: research director's boxers
+  description: Standard research director's underwear.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/rd/boxers.rsi
-    state: icon
     
 - type: entity
-  parent: UnderwearBottomBase
-  id: cap_panties
-  name: cap_panties
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomPantiesCap
+  name: captain's panties
+  description: Standard station captain underwear.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/capitan/panties.rsi
-    state: icon
 
 - type: entity
-  parent: UnderwearBottomBase
-  id: ce_panties
-  name: ce_panties
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomPantiesCE
+  name: chief engineer's panties
+  description: Standard station chief engineer underwear.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/ce/panties.rsi
-    state: icon
     
 - type: entity
-  parent: UnderwearBottomBase
-  id: cmo_panties
-  name: cmo_panties
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomPantiesCMO
+  name: chief medical officer's panties
+  description: Standard station chief physician's underwear. For some reason they smell like chloral hydrate...
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/cmo/panties.rsi
-    state: icon
     
 - type: entity
-  parent: UnderwearBottomBase
-  id: hop_panties
-  name: hop_panties
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomPantiesHOP
+  name: head of personnel's panties
+  description: The standard underwear of the station's chief of staff.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/hop/panties.rsi
-    state: icon
 
 - type: entity
-  parent: UnderwearBottomBase
-  id: hos_panties
-  name: hos_panties
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomPantiesHOS
+  name: head of security's panties
+  description: Standard station head of security underwear.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/hos/panties.rsi
-    state: icon
     
 - type: entity
-  parent: UnderwearBottomBase
-  id: qm_panties
-  name: qm_panties
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomPantiesQM
+  name: quartermaster's panties
+  description: Standard station quartermaster underwear.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/qm/panties.rsi
-    state: icon
     
 - type: entity
-  parent: UnderwearBottomBase
-  id: rd_panties
-  name: rd_panties
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomPantiesRD
+  name: research director's panties
+  description: Standard research director's underwear.
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/rd/panties.rsi
-    state: icon
