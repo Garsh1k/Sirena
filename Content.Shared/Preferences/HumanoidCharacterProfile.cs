@@ -101,17 +101,14 @@ namespace Content.Shared.Preferences
         ///     Get the default humanoid character profile, using internal constant values.
         ///     Defaults to <see cref="SharedHumanoidAppearanceSystem.DefaultSpecies"/> for the species.
         /// </summary>
-        /// <returns></returns>
-        public static HumanoidCharacterProfile Default()
-        {
-            return new(
-                "John Doe",
-                "",
-                SharedHumanoidAppearanceSystem.DefaultSpecies,
-                18,
-                Sex.Male,
-                Gender.Male,
-               new HumanoidCharacterAppearance(),
+        public HumanoidCharacterProfile() : this(
+            "John Doe",
+            "",
+            SharedHumanoidAppearanceSystem.DefaultSpecies,
+            18,
+            Sex.Male,
+            Gender.Male,
+            new HumanoidCharacterAppearance(),
             ClothingPreference.Jumpsuit,
             BackpackPreference.Backpack,
             new Dictionary<string, JobPriority>
@@ -123,6 +120,7 @@ namespace Content.Shared.Preferences
             new List<string>())
         {
         }
+
 
         /// <summary>
         ///     Return a default character profile, based on species.
