@@ -96863,7 +96863,7 @@ entities:
     parent: 0
     type: Transform
 - uid: 5418
-  type: WeaponPistolHandmade
+  type: WeaponShotgunHandmade
   components:
   - rot: -1.5707963267948966 rad
     pos: -39.140755,78.51152
