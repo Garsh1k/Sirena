@@ -23,3 +23,6 @@
     id: CentcomPDA
     ears: ClothingHeadsetAltCentCom
     pocket1: Paper
+    underwearb: ClothingUnderwearBottomBoxersWhite # Sirena-Underwear
+  underweart: ClothingUnderwearTopBraWhite # Sirena-Underwear
+  underwearb: ClothingUnderwearBottomPantiesWhite # Sirena-Underwear

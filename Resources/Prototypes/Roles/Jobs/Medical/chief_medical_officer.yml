@@ -33,6 +33,9 @@
     id: CMOPDA
     ears: ClothingHeadsetAltMedical
     belt: ClothingBeltMedicalFilled
+    underwearb: ClothingUnderwearBottomBoxersCMO # Sirena-Underwear
+  underweart: ClothingUnderwearTopBraCMO # Sirena-Underwear
+  underwearb: ClothingUnderwearBottomPantiesCMO # Sirena-Underwear
   innerclothingskirt: ClothingUniformJumpskirtCMO
   satchel: ClothingBackpackSatchelMedicalFilled
   duffelbag: ClothingBackpackDuffelMedicalFilled
