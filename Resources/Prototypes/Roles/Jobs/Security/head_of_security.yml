@@ -27,7 +27,7 @@
   id: HoSGear
   equipment:
     jumpsuit: ClothingUniformJumpsuitHoS
-    back: ClothingBackpackSecurityFilled
+    back: ClothingBackpackHOSFilled
     shoes: ClothingShoesBootsJackSec # Corvax-Resprite
     outerClothing: ClothingOuterCoatHoSTrench
     eyes: ClothingEyesGlassesSecurity
@@ -40,5 +40,5 @@
   underweart: ClothingUnderwearTopBraHOS # Sirena-Underwear
   underwearb: ClothingUnderwearBottomPantiesHOS # Sirena-Underwear
   innerclothingskirt: ClothingUniformJumpskirtHoS
-  satchel: ClothingBackpackSatchelSecurityFilled
-  duffelbag: ClothingBackpackDuffelSecurityFilled
+  satchel: ClothingBackpackSatchelHOSFilled
+  duffelbag: ClothingBackpackDuffelHOSFilled
