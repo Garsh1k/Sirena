@@ -60,6 +60,8 @@
     safe: false
   - type: StandingState
   - type: Alerts
+  - type: TypingIndicator #Sirena: adding unused typingIndicators
+    proto: robot
   - type: Tag
     tags:
       - ShoesRequiredStepTriggerImmune

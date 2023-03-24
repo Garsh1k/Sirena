@@ -22,6 +22,8 @@
     - type: CameraRecoil
     - type: Examiner
     - type: CanHostGuardian
+    - type: TypingIndicator #Sirena: adding unused typingIndicators
+      proto: slime
     - type: Faction
       factions:
         - NanoTrasen
