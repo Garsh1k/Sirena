@@ -293,6 +293,7 @@
       Female: FemaleHuman
       Unsexed: MaleHuman
   - type: Emoting
+  - type: EmoteAnimation # Sirena-Animations
   - type: BodyEmotes
     soundsId: GeneralBodyEmotes
   - type: Grammar
