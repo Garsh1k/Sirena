@@ -194,6 +194,7 @@ namespace Content.Server.Database
             return new HumanoidCharacterProfile(
                 profile.CharacterName,
                 profile.FlavorText,
+                profile.ERPStatus,
                 profile.Species,
                 profile.Age,
                 sex,
@@ -231,6 +232,7 @@ namespace Content.Server.Database
             {
                 CharacterName = humanoid.Name,
                 FlavorText = humanoid.FlavorText,
+                ERPStatus = (int)humanoid.ERPStatus,
                 Species = humanoid.Species,
                 Age = humanoid.Age,
                 Sex = humanoid.Sex.ToString(),
