@@ -37,11 +37,6 @@
   idleState: alienroyal3
 
 - type: typingIndicator
-  id: alienroyal
-  typingState: alienroyal0
-  idleState: alienroyal3
-
-- type: typingIndicator
   id: blob
   typingState: blob0
   idleState: blob3
