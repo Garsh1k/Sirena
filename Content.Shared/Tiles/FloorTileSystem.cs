@@ -67,7 +67,7 @@ public sealed class FloorTileSystem : EntitySystem
             var results = _physics.IntersectRay(locationMap.MapId, ray, dir.Length, returnOnFirstHit: true);
             canAccessCenter = !results.Any();
         }
-        
+
         // if user can access tile center then they can place floor
         // otherwise check it isn't blocked by a wall
         if (!canAccessCenter)
