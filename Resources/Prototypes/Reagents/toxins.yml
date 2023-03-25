@@ -26,13 +26,11 @@
         conditions:
         - !type:OrganType
           type: Slime
+          shouldHave: true
         damage:
           types:
             Poison: -2
-          groups:
-            Brute: -0.35
-            Burn: -0.35
-
+            
 - type: reagent
   id: CarpoToxin
   name: reagent-name-carpotoxin
@@ -53,29 +51,24 @@
         conditions:
         - !type:OrganType
           type: Slime
-          shouldHave: false
+          shouldHave: true
         damage:
           types:
-            Poison: 4
+            Poison: -4
       - !type:HealthChange
         conditions:
         - !type:OrganType
           type: Slime
+          shouldHave: false
         damage:
           types:
-            Poison: -4
-          groups:
-            Brute: -0.35
-            Burn: -0.35
+            Poison: 4
       - !type:PopupMessage
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         type: Local
         visualType: MediumCaution
         messages: [ "generic-reagent-effect-burning-insides" ]
         probability: 0.33
+
 
 - type: reagent
   id: ChloralHydrate
@@ -102,29 +95,27 @@
         type: Add
       - !type:HealthChange
         conditions:
-        - !type:ReagentThreshold
-          reagent: ChloralHydrate
-          min: 20
         - !type:OrganType
           type: Slime
           shouldHave: false
+        - !type:ReagentThreshold
+          reagent: ChloralHydrate
+          min: 20
         damage:
           types:
             Poison: 1.5
       - !type:HealthChange
         conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: true
         - !type:ReagentThreshold
           reagent: ChloralHydrate
           min: 20
-        - !type:OrganType
-          type: Slime
         damage:
           types:
             Poison: -1.5
-          groups:
-            Brute: -0.35
-            Burn: -0.35
-
+            
 - type: reagent
   id: Mold
   name: reagent-name-mold
@@ -140,20 +131,18 @@
         conditions:
         - !type:OrganType
           type: Slime
-          shouldHave: false
+          shouldHave: true
         damage:
           types:
-            Poison: 1.0
+            Poison: -1
       - !type:HealthChange
         conditions:
         - !type:OrganType
           type: Slime
+          shouldHave: false
         damage:
           types:
-            Poison: -1.0
-          groups:
-            Brute: -0.35
-            Burn: -0.35
+            Poison: 1
       - !type:ChemCauseRandomDisease
         conditions:
         - !type:ReagentThreshold
@@ -192,56 +181,20 @@
       - !type:HealthChange
         scaleByQuantity: true
         ignoreResistances: false
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
-          groups:
+          types:
             Caustic: 0.5
-      - !type:HealthChange
-        scaleByQuantity: true
-        ignoreResistances: false
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          groups:
-            Caustic: -0.5
-            Brute: -0.15
-            Burn: -0.15
       - !type:Emote
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         emote: Scream
         probability: 0.3
   metabolisms:
     Poison:
       effects:
       - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
-          groups:
+          types:
             Caustic: 2
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          groups:
-            Caustic: -2
-            Brute: -0.35
-            Burn: -0.35
       - !type:PopupMessage
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         type: Local
         visualType: Large
         messages: [ "generic-reagent-effect-burning-insides" ]
@@ -264,56 +217,20 @@
       - !type:HealthChange
         scaleByQuantity: true
         ignoreResistances: false
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
-          groups:
+          types:
             Caustic: 0.3
-      - !type:HealthChange
-        scaleByQuantity: true
-        ignoreResistances: false
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          groups:
-            Caustic: -0.3
-            Brute: -0.15
-            Burn: -0.15
       - !type:Emote
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         emote: Scream
         probability: 0.2
   metabolisms:
     Poison:
       effects:
       - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
-          groups:
+          types:
             Caustic: 2
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          groups:
-            Caustic: -2
-            Brute: -0.35
-            Burn: -0.35
       - !type:PopupMessage
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         type: Local
         visualType: Large
         messages: [ "generic-reagent-effect-burning-insides" ]
@@ -343,57 +260,20 @@
       - !type:HealthChange
         scaleByQuantity: true
         ignoreResistances: false
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
-          groups:
+          types:
             Caustic: 0.1
-      - !type:HealthChange
-        scaleByQuantity: true
-        ignoreResistances: false
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          groups:
-            Caustic: -0.1
-            Brute: -0.15
-            Burn: -0.15
       - !type:Emote
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         emote: Scream
         probability: 0.1
   metabolisms:
     Poison:
       effects:
       - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
           types:
-            Poison: 2
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          types:
-            Poison: -2
-          groups:
-            Brute: -0.35
-            Burn: -0.35
+            Caustic: 2
       - !type:PopupMessage
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         type: Local
         visualType: Large
         messages: [ "generic-reagent-effect-burning-insides" ]
@@ -484,29 +364,28 @@
       # todo: cough, sneeze
       - !type:HealthChange
         conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: true
         - !type:ReagentThreshold
           min: 45
+        damage:
+          groups:
+            Brute: 2
+            Toxin: -2
+            Airloss: 2
+      - !type:HealthChange
+        conditions:
         - !type:OrganType
           type: Slime
           shouldHave: false
+        - !type:ReagentThreshold
+          min: 45
         damage:
           groups:
             Brute: 2
             Toxin: 2
             Airloss: 2
-      - !type:HealthChange
-        conditions:
-        - !type:ReagentThreshold
-          min: 45
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
-        damage:
-          groups:
-            Brute: 1.65
-            Toxin: -2
-            Airloss: 2
-            Burn: -0.35
       - !type:PopupMessage
         type: Local
         messages: [ "histamine-effect-light-itchiness" ]
@@ -541,7 +420,7 @@
           type: Animal # Applying damage to the mobs with lower metabolism capabilities
         damage:
           types:
-            Poison: 0.4
+            Poison: 0.4 #Lizard Problems =)
       - !type:ChemVomit
         probability: 0.04 #Scaled for time, not metabolismrate.
         conditions:
@@ -564,21 +443,19 @@
         conditions:
         - !type:OrganType
           type: Slime
-          shouldHave: false
+          shouldHave: true
         damage:
           types:
-            Poison: 6
+            Poison: -6
       - !type:HealthChange
         conditions:
         - !type:OrganType
           type: Slime
+          shouldHave: false
         damage:
           types:
-            Poison: -6
-          groups:
-            Brute: -0.35
-            Burn: -0.35
-
+            Poison: 6
+            
 - type: reagent
   id: VentCrud
   name: reagent-name-vent-crud
@@ -593,27 +470,25 @@
         conditions:
         - !type:OrganType
           type: Slime
-          shouldHave: false
+          shouldHave: true
         damage:
           types:
-            Poison: 2
+            Poison: -2
       - !type:HealthChange
         conditions:
         - !type:OrganType
           type: Slime
+          shouldHave: false
         damage:
           types:
-            Poison: -2
-          groups:
-            Brute: -0.35
-            Burn: -0.35
-      - !type:ChemCauseDisease ##Since this mostly just comes from the event you won't ingest that much
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
-        causeChance: 0.6
-        disease: VentCough
+            Poison: 2
+        - !type:ChemCauseDisease ##Since this mostly just comes from the event you won't ingest that much
+          conditions:
+          - !type:OrganType
+            type: Slime
+            shouldHave: false
+          causeChance: 0.6
+          disease: VentCough
 
 - type: reagent
   id: Corpium
@@ -692,90 +567,3 @@
         component: Pacified
         refresh: false
         type: Add
-
-# Mutation toxins. Appeareance, flavour, and physical description have had very little thought put into them, and are in fact taken
-# from other reagents.
-- type: reagent
-  id: HumanMutaToxin
-  name: reagent-name-human-muta-tox
-  desc: reagent-desc-human-muta-tox
-  physicalDesc: reagent-physical-desc-ferrous
-  flavor: metallic
-  color: "#800000"
-  metabolisms:
-    Poison:
-      effects:
-        - !type:ChemCauseDisease
-          conditions:
-          - !type:ReagentThreshold
-            min: 20
-          causeChance: 1
-          disease: HumanMutation
-
-- type: reagent
-  id: SlimePersonMutaToxin
-  name: reagent-name-slime-person-muta-tox
-  desc: reagent-desc-slime-person-muta-tox
-  physicalDesc: reagent-physical-desc-viscous
-  flavor: slimy
-  color: "#2cf274"
-  metabolisms:
-    Poison:
-      effects:
-        - !type:ChemCauseDisease
-          conditions:
-          - !type:ReagentThreshold
-            min: 20
-          causeChance: 1
-          disease: SlimePersonMutation
-
-- type: reagent
-  id: SkeletonMutaToxin
-  name: reagent-name-skeleton-muta-tox
-  desc: reagent-desc-skeleton-muta-tox
-  physicalDesc: reagent-physical-desc-opaque
-  flavor: milk
-  color: "#DFDFDF"
-  metabolisms:
-    Poison:
-      effects:
-        - !type:ChemCauseDisease
-          conditions:
-          - !type:ReagentThreshold
-            min: 20
-          causeChance: 1
-          disease: SkeletonMutation
-
-- type: reagent
-  id: ReptilianMutaToxin
-  name: reagent-name-reptilian-muta-tox
-  desc: reagent-desc-reptilian-muta-tox
-  physicalDesc: reagent-physical-desc-crystalline
-  flavor: metallic
-  color: "#364266"
-  metabolisms:
-    Poison:
-      effects:
-        - !type:ChemCauseDisease
-          conditions:
-          - !type:ReagentThreshold
-            min: 20
-          causeChance: 1
-          disease: ReptilianMutation
-
-- type: reagent
-  id: MonkeyMutaToxin
-  name: reagent-name-monkey-muta-tox
-  desc: reagent-desc-monkey-muta-tox
-  physicalDesc: reagent-physical-desc-fibrous
-  flavor: meaty
-  color: "#3B1E08"
-  metabolisms:
-    Poison:
-      effects:
-        - !type:ChemCauseDisease
-          conditions:
-          - !type:ReagentThreshold
-            min: 20
-          causeChance: 1
-          disease: MonkeyMutation

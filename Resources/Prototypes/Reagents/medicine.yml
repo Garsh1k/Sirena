@@ -18,7 +18,7 @@
   metabolisms:
     Medicine:
       effects:
-      - !type:HealthChange
+      - !type:HealthChange #For other races - Start
         conditions:
         - !type:OrganType
           type: Slime
@@ -30,15 +30,60 @@
         conditions:
         - !type:OrganType
           type: Slime
+          shouldHave: false
+        - !type:ReagentThreshold
+          min: 30
         damage:
           types:
-            Poison: 1
-    # TODO overdose: vomit, dizzy effect (drunkenness?)
+            Brute: 0.5
+      - !type:Jitter
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
+        - !type:ReagentThreshold
+          min: 30
+      - !type:PopupMessage
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
+        - !type:ReagentThreshold
+          min: 30
+        type: Local
+        visualType: Medium
+        messages: [ "generic-reagent-effect-nauseous" ]
+        probability: 0.2
+      - !type:ChemVomit
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
+        - !type:ReagentThreshold
+          min: 30
+        probability: 0.02 #For other races - End
+      - !type:HealthChange #For Slime race - Start
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: true
+        damage:
+          types:
+            Poison: 0.5 #For Slime race - End
+    Alcohol:
+      effects:
+      - !type:Drunk
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
+        - !type:ReagentThreshold
+          min: 15
   plantMetabolism:
-    - !type:PlantAdjustToxins
-      amount: -10
-    - !type:PlantAdjustHealth
-      amount: 1
+  - !type:PlantAdjustToxins
+    amount: -10
+  - !type:PlantAdjustHealth
+    amount: 1
 
 - type: reagent
   id: Diphenhydramine
@@ -110,14 +155,30 @@
             Brute: -2
       - !type:HealthChange
         conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         - !type:ReagentThreshold
           min: 30
         damage:
           types:
             Asphyxiation: 1
             Poison: 0.5
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: true
+        - !type:ReagentThreshold
+          min: 30
+        damage:
+          types:
+            Poison: -0.5
       - !type:Jitter
         conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         - !type:ReagentThreshold
           min: 30
     Alcohol:
@@ -148,11 +209,11 @@
             max: 150.0
           damage:
           # todo scale with temp like SS13
-            groups:
+            groups: 
               Airloss: -6
               Brute: -4
-              Burn: -4
-              Toxin: -4
+              Burn: -6
+              Toxin: -4 #I won't spoil it for slimes.
 
 - type: reagent
   id: Dermaline
@@ -167,8 +228,10 @@
       effects:
       - !type:HealthChange
         damage:
-          groups:
-            Burn: -3
+          types:
+            Heat: -1
+            Shock: -1
+            Cold: -1
       - !type:HealthChange
         conditions:
         - !type:ReagentThreshold
@@ -238,15 +301,42 @@
       effects:
       - !type:HealthChange
         conditions:
-        - !type:TotalDamage
-          # they gotta be in crit first
-          min: 100
+        - !type:OrganType
+          type: Slime
+          shouldHave: true
+        - !type:MobStateCondition
+          mobstate: Critical
         - !type:ReagentThreshold
           min: 0
           max: 20
+        damage:
+          types:
+            Asphyxiation: -3
+            Poison: 0.5
+          groups:
+            Brute: -0.5
+            Burn: -0.5
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: true
+        - !type:ReagentThreshold
+          min: 20
+        damage:
+          types:
+            Poison: -1
+      - !type:HealthChange
+        conditions:
+          # they gotta be in crit first 
         - !type:OrganType
           type: Slime
           shouldHave: false
+        - !type:MobStateCondition
+          mobstate: Critical
+        - !type:ReagentThreshold
+          min: 0
+          max: 20
         damage:
           types:
             Asphyxiation: -3
@@ -256,42 +346,15 @@
             Burn: -0.5
       - !type:HealthChange
         conditions:
-        - !type:TotalDamage
-          # they gotta be in crit first
-          min: 100
-        - !type:ReagentThreshold
-          min: 0
-          max: 20
-        - !type:OrganType
-          type: Slime
-        damage:
-          types:
-            Asphyxiation: -3
-            Poison: 0.5
-          groups:
-            Brute: -0.95
-            Burn: -0.95
-      - !type:HealthChange
-        conditions:
-        - !type:ReagentThreshold
-          min: 20
         - !type:OrganType
           type: Slime
           shouldHave: false
+        - !type:ReagentThreshold
+          min: 20
         damage:
           types:
             Asphyxiation: 1
             Poison: 1
-      - !type:HealthChange
-        conditions:
-        - !type:ReagentThreshold
-          min: 20
-        - !type:OrganType
-          type: Slime
-        damage:
-          types:
-            Asphyxiation: 1
-            Poison: -1
       - !type:AdjustReagent
         reagent: Lexorin
         amount: -2
@@ -397,8 +460,10 @@
       effects:
       - !type:HealthChange
         damage:
-          groups:
-            Burn: -1
+          types:
+            Heat: -0.33
+            Shock: -0.33
+            Cold: -0.33
 
 - type: reagent
   id: Leporazine
@@ -451,9 +516,6 @@
         conditions:
           - !type:ReagentThreshold
             min: 30
-          - !type:OrganType
-            type: Slime
-            shouldHave: false
         damage:
           types:
             Poison: 3
@@ -462,21 +524,6 @@
         conditions:
           - !type:ReagentThreshold
             min: 30
-          - !type:OrganType
-            type: Slime
-            shouldHave: false
-      - !type:HealthChange
-        conditions:
-          - !type:ReagentThreshold
-            min: 30
-          - !type:OrganType
-            type: Slime
-        damage:
-          types:
-            Poison: -3
-          groups:
-            Brute: -0.35
-            Burn: -0.35
       - !type:GenericStatusEffect
         key: PressureImmunity
         component: PressureImmunity
@@ -525,22 +572,20 @@
       effects:
       - !type:HealthChange
         conditions:
-          - !type:OrganType
-            type: Slime
-            shouldHave: false
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           types:
             Poison: 0.5
       - !type:HealthChange
         conditions:
-          - !type:OrganType
-            type: Slime
+        - !type:OrganType
+          type: Slime
+          shouldHave: true
         damage:
           types:
             Poison: -0.5
-          groups:
-            Brute: -0.35
-            Burn: -0.35
 
 - type: reagent
   id: PulpedBananaPeel
@@ -568,20 +613,9 @@
     Medicine:
       effects:
       - !type:HealthChange
-        conditions:
-          - !type:OrganType
-            type: Slime
-            shouldHave: false
         damage:
-          groups:
+          types:
             Caustic: -5
-      - !type:HealthChange
-        conditions:
-          - !type:OrganType
-            type: Slime
-        damage:
-          groups:
-            Caustic: 5
 
 - type: reagent
   id: Spaceacillin
@@ -612,6 +646,18 @@
     Medicine:
       effects:
       - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: true
+        damage:
+          types:
+            Poison: 4
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           types:
             Poison: -4
@@ -620,18 +666,8 @@
         - !type:ReagentThreshold
           reagent: Amatoxin
           min: 1
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         reagent: Amatoxin
         amount: -3
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          types:
-            Poison: 4
 
 - type: reagent
   id: Synaptizine
@@ -656,12 +692,10 @@
         conditions:
         - !type:OrganType
           type: Slime
+          shouldHave: true
         damage:
           types:
             Poison: -3
-          groups:
-            Brute: -0.35
-            Burn: -0.35
       - !type:GenericStatusEffect
         key: Stun
         time: 3.0
@@ -707,30 +741,35 @@
       effects:
       - !type:HealthChange
         conditions:
-        - !type:TotalDamage
-          max: 50
         - !type:OrganType
           type: Slime
           shouldHave: false
+        - !type:TotalDamage
+          max: 50
         damage:
           groups:
-            Burn: -1
             Brute: -1
           types:
             Poison: -0.5 ##Should be about what it was when it healed the toxin group
+            Heat: -0.33
+            Shock: -0.33
+            Cold: -0.33
       - !type:HealthChange
         conditions:
-        - !type:TotalDamage
-          max: 50
         - !type:OrganType
           type: Slime
+          shouldHave: false
+        - !type:TotalDamage
+          max: 50
         damage:
           groups:
-            Burn: -1.35
-            Brute: -1.35
+            Brute: -1
           types:
-            Poison: 0.5 ##Should be about what it was when it healed the toxin group
-
+            Poison: 0.5
+            Heat: -0.33
+            Shock: -0.33
+            Cold: -0.33
+            
 - type: reagent
   id: Lipozine
   name: reagent-name-lipozine
@@ -740,11 +779,10 @@
   flavor: medicine
   color: "#2690b5"
   metabolisms:
-    Medicine:
+    Food:
       effects:
-      # what the hell, this isn't satiating at all!!
       - !type:SatiateHunger
-        factor: -1
+        factor: 1.0 #Repair a broken code
 
   # Should heal quite literally everything, use in very small amounts
 - type: reagent
@@ -759,26 +797,12 @@
     Medicine:
       effects:
       - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
           groups:
             Burn: -2
             Toxin: -2
             Airloss: -2
             Brute: -2
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          groups:
-            Burn: -2.35
-            Toxin: 2
-            Airloss: -2
-            Brute: -2.35
 
 - type: reagent
   id: Ultravasculine
@@ -793,48 +817,50 @@
       effects:
       - !type:HealthChange
         conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: true
         - !type:ReagentThreshold
           min: 0
           max: 30
+        damage:
+          groups:
+            Toxin: 3
+            Brute: 0.5
+      - !type:HealthChange
+        conditions:
+        - !type:OrganType
+          type: Slime
+          shouldHave: true
+        - !type:ReagentThreshold
+          min: 30
+        damage:
+          groups:
+            Toxin: 1
+            Brute: 3
+      - !type:HealthChange
+        conditions:
         - !type:OrganType
           type: Slime
           shouldHave: false
+        - !type:ReagentThreshold
+          min: 0
+          max: 30
         damage:
           groups:
             Toxin: -3
             Brute: 0.5
       - !type:HealthChange
         conditions:
-        - !type:ReagentThreshold
-          min: 30
         - !type:OrganType
           type: Slime
           shouldHave: false
+        - !type:ReagentThreshold
+          min: 30
         damage:
           groups:
             Toxin: -1
             Brute: 3
-      - !type:HealthChange
-        conditions:
-        - !type:ReagentThreshold
-          min: 0
-          max: 30
-        - !type:OrganType
-          type: Slime
-        damage:
-          groups:
-            Toxin: 3
-            Brute: 0.15
-      - !type:HealthChange
-        conditions:
-        - !type:ReagentThreshold
-          min: 30
-        - !type:OrganType
-          type: Slime
-        damage:
-          groups:
-            Toxin: 1
-            Brute: 2.65  
       - !type:AdjustReagent
         conditions:
         - !type:ReagentThreshold
@@ -924,3 +950,43 @@
         messages: ["ethyloxyephedrine-effect-feeling-awake", "ethyloxyephedrine-effect-clear-mind"]
         type: Local
         probability: 0.1
+        
+- type: reagent
+  id: Sigynate
+  name: reagent-name-sigynate
+  group: Medicine
+  desc: reagent-desc-sigynate
+  physicalDesc: reagent-physical-desc-thick
+  flavor: sweet
+  color: "#e0a5b9"
+  metabolisms:
+    Medicine:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Caustic: -3
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentThreshold
+          min: 16
+        damage:
+          types:
+            Heat: 2
+      - !type:Jitter
+        conditions:
+        - !type:ReagentThreshold
+          min: 20
+      - !type:PopupMessage
+        conditions:
+        - !type:ReagentThreshold
+          min: 20
+        type: Local
+        visualType: Medium
+        messages: [ "generic-reagent-effect-nauseous" ]
+        probability: 0.2
+      - !type:ChemVomit
+        conditions:
+        - !type:ReagentThreshold
+          min: 30
+        probability: 0.02
