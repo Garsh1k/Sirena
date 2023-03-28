@@ -1,0 +1,6 @@
+- type: nameIdentifierGroup
+  id: MBG
+  prefix: MBG
+  fullName: true
+  minValue: 100
+  maxValue: 999

@@ -1,0 +1,29 @@
+- type: entity 
+  parent: ClothingHeadset
+  id: MediborgHeadsetModule
+  name: mediborg communication module
+  description: "This module is designed to store data from the encryption key and unit access to communication channels."
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - MediborgChip
+  - type: Sprite
+    sprite: Objects/Misc/module.rsi
+    state: harddisk
+  - type: Unremoveable
+      
+- type: entity
+  parent: EncryptionKey
+  id: MediborgChip
+  name: mediborg communication chip
+  description: "This chip contains information about the unit's MBR encryption keys."
+  components:
+  - type: EncryptionKey
+    channels:
+    - Common
+    - Medical
+    defaultChannel: Medical
+  - type: Sprite
+    sprite: Objects/Misc/stock_parts.rsi
+    state: romos1

@@ -1,0 +1,11 @@
+- type: entity
+  parent: ClothingBackpackDuffelMedical
+  id: ClothingBackpackDuffelMediborg
+  name: mediborg duffel bag
+  description: "A large mediborg duffel bag. Optimized for quick extraction of objects using manipulators, not human hands."
+  components:
+  - type: StorageFill
+    contents:
+      - id: EpinephrineChemistryBottle
+      - id: MedkitFilled
+      - id: Crowbar
