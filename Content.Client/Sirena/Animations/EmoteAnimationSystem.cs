@@ -44,8 +44,16 @@ public class EmoteAnimationSystem : SharedEmoteAnimationSystem
     {
         var animationKey = "emoteAnimationKeyId";
 
+        //TODO: Взять англ у спрайта игрока
         if (AnimationSystem.HasRunningAnimation(uid, animationKey))
             return;
+
+        var baseAngle = Angle.Zero;
+        if (EntityManager.TryGetComponent(uid, out SpriteComponent? sprite))
+        {
+            if (sprite != null)
+                baseAngle = sprite.Rotation;
+        }
 
         var animation = new Animation
         {
@@ -59,9 +67,10 @@ public class EmoteAnimationSystem : SharedEmoteAnimationSystem
                     InterpolationMode = AnimationInterpolationMode.Linear,
                     KeyFrames =
                     {
-                        new AnimationTrackProperty.KeyFrame(Angle.Zero, 0f),
-                        new AnimationTrackProperty.KeyFrame(Angle.FromDegrees(180), 0.25f),
-                        new AnimationTrackProperty.KeyFrame(Angle.FromDegrees(360), 0.25f),
+                        new AnimationTrackProperty.KeyFrame(Angle.FromDegrees(baseAngle.Degrees), 0f),
+                        new AnimationTrackProperty.KeyFrame(Angle.FromDegrees(baseAngle.Degrees + 180), 0.25f),
+                        new AnimationTrackProperty.KeyFrame(Angle.FromDegrees(baseAngle.Degrees + 360), 0.25f),
+                        new AnimationTrackProperty.KeyFrame(Angle.FromDegrees(baseAngle.Degrees), 0f),
                     }
                 }
             }
