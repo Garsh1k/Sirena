@@ -49,7 +49,7 @@
       - gold
       - gold_2
       - gold_3
-  - type: Extractable
+  - type: Extractable #Sirena: Gold and Silver Processing
     grindableSolutionName: plasma
   - type: SolutionContainerManager
     solutions:
@@ -91,7 +91,7 @@
       - silver
       - silver_2
       - silver_3
-  - type: Extractable
+  - type: Extractable #Sirena: Gold and Silver Processing
     grindableSolutionName: plasma
   - type: SolutionContainerManager
     solutions:

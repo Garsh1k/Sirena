@@ -2,7 +2,6 @@ ent-DakiSpawner = спавнер дакимакур
 
 ent-BaseDaki = дакимакура
     .desc = Большая подушка, на которой изображена девушка в неприличной позе. Она менее плоская, чем некоторые девушки станции!
-    .suffix = { "" }
 
 ent-DakiChaika = { ent-BaseDaki }
     .desc = { ent-BaseDaki.desc }

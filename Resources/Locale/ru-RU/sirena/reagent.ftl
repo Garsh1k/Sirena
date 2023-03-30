@@ -44,3 +44,9 @@ aphrodisiac-effect-17 = Разумного трясёт
 aphrodisiac-effect-18 = Половые органы разумного сильно возбуждены
 
 reagent-physical-desc-silver = серебряный
+
+reagent-name-bluespacecrystal = блюспей кристалл
+reagent-desc-bluespacecrystal = Перемолотые блюспей кристаллы
+reagent-physical-desc-bluespacecrystal = нестабильный
+
+materials-bluespacecrystal = блюспейс кристалл

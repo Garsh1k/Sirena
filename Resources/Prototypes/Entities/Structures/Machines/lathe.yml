@@ -50,6 +50,7 @@
         - Sheet
         - RawMaterial
         - Ingot
+        - Crystal #Sirena T4 add
   - type: Wires
     BoardName: "Autolathe"
     LayoutId: Autolathe
@@ -140,6 +141,7 @@
         - Sheet
         - RawMaterial
         - Ingot
+        - Crystal #Sirena T4 add
   - type: ActivatableUI
     key: enum.LatheUiKey.Key #Yes only having 1 of them here doesn't break anything
   - type: ActivatableUIRequiresPower
@@ -162,6 +164,7 @@
       - SheetGlass1
       - SheetRGlass
       - SheetPlastic
+      - BlueSpaceCrystal1 #Sirena T4 add
       - CableStack
       - CableMVStack
       - CableHVStack
@@ -188,10 +191,12 @@
       - Beaker
       - LargeBeaker
       - CryostasisBeaker
+      - BluespaceBeaker #Sirena T4 add
       - Dropper
       - Syringe
       - Implanter
       - PillCanister
+      - BlueSpacePillCanister #Sirena T4 add
       - ChemistryEmptyBottle01
       - Drone
       - Flash
@@ -210,6 +215,11 @@
       - UltraHighPowerMicroLaserStockPart
       - PicoManipulatorStockPart
       - PhasicScanningModuleStockPart
+      - QuadraticCapacitorStockPart #Sirena T4 add
+      - BluespaceMatterBinStockPart #Sirena T4 add
+      - QuadUltraMicroLaserStockPart #Sirena T4 add 
+      - FemtoManipulatorStockPart #Sirena T4 add
+      - TriphasicScanningModuleStockPart #Sirena T4 add
       - FirelockElectronics
       - DoorElectronics
       - APCElectronics
@@ -237,6 +247,14 @@
       - RPED
       - NodeScanner
       - HolofanProjector
+      - ClothingBackpackSatchelHolding #Sirena T4 add
+      - ClothingBackpackDuffelHolding #Sirena T4 add
+      - ClothingBackpackHolding #Sirena T4 add
+      - BlueSpaceOreBag #Sirena T4 add
+      - ClothingEyesHudDiagnostic #Sirena T4 add
+      - ClothingEyesHudMedical #Sirena T4 add
+      - ClothingEyesHudSecurity #Sirena T4 add
+      - ClothingEyesHudAdvanced #Sirena T4 add
 
 - type: entity
   parent: Protolathe
@@ -333,6 +351,7 @@
         - Sheet
         - RawMaterial
         - Ingot
+        - Crystal #Sirena T4 add
 
 - type: entity
   parent: Protolathe
@@ -371,6 +390,7 @@
       - Sheet
       - RawMaterial
       - Ingot
+      - Crystal #Sirena T4 add
 
 - type: entity
   parent: Protolathe
@@ -434,6 +454,7 @@
         - Sheet
         - RawMaterial
         - Ingot
+        - Crystal #Sirena T4 add
 
 - type: entity
   parent: Protolathe
@@ -475,10 +496,12 @@
       - Beaker
       - LargeBeaker
       - CryostasisBeaker
+      - BluespaceBeaker #Sirena T4 add
       - Dropper
       - Syringe
       - Implanter
       - PillCanister
+      - BlueSpacePillCanister #Sirena T4 add
       - BodyBag
       - ChemistryEmptyBottle01
       - Medkit
@@ -591,6 +614,7 @@
         - Sheet
         - RawMaterial
         - Ingot
+        - Crystal #Sirena T4 add
 
 - type: entity
   parent: Autolathe
@@ -630,3 +654,4 @@
         - SheetUranium1
         - IngotGold1
         - IngotSilver1
+        - BlueSpaceCrystal1 #Sirena T4 add
