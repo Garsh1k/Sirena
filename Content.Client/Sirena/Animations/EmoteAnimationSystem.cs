@@ -44,7 +44,6 @@ public class EmoteAnimationSystem : SharedEmoteAnimationSystem
     {
         var animationKey = "emoteAnimationKeyId";
 
-        //TODO: Взять англ у спрайта игрока
         if (AnimationSystem.HasRunningAnimation(uid, animationKey))
             return;
 
