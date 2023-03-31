@@ -1000,4 +1000,4 @@
         conditions:
         - !type:ReagentThreshold
           min: 30
-        probability: 0.02        probability: 0.02
+        probability: 0.02
