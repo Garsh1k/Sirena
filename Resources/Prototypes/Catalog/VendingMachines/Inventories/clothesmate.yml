@@ -60,8 +60,10 @@
     ClothingNeckScarfStripedBlue: 3
     ClothingNeckScarfStripedGreen: 3
     ClothingBeltStorageWaistbag: 3
-    # Sirena-Underwear-Start
+    # Sirena-Start
+    ClothingNeckChokerHeart: 2
+    ClothingNeckChokerSpike: 2
     ClothingUnderwearBottomPantiesWhite: 10
     ClothingUnderwearTopBraWhite: 10
     ClothingUnderwearBottomBoxersWhite: 10
-    # Sirena-Underwear-End
+    # Sirena-End
