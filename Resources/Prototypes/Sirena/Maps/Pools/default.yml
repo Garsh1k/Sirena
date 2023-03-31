@@ -1,0 +1,19 @@
+- type: gameMapPool
+  id: SirenaDefaultMapPool
+  maps:
+  - SirenaPacked
+  - CorvaxDelta
+  - CorvaxBox
+  - CorvaxIshimura
+  - CorvaxAvrit
+  - Bagel
+  - Cluster
+  - Kettle
+  - Marathon
+  - Omega
+  - Moose
+  - Origin
+  - Meta
+  - Barratry
+  - Aspid
+  - Fland

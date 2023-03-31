@@ -1,0 +1,43 @@
+- type: gameMap
+  id: SirenaPacked
+  mapName: 'Packed'
+  mapPath: /Maps/sirena_packed.yml
+  minPlayers: 0
+  maxPlayers: 55
+  stations:
+    Packed:
+      mapNameTemplate: '{0} Packed {1}'
+      nameGenerator:
+        !type:NanotrasenNameGenerator
+        prefixCreator: 'VG'
+      overflowJobs:
+        - Passenger
+      availableJobs:
+        CargoTechnician: [ 2, 3 ]
+        Passenger: [ -1, -1 ]
+        Bartender: [ 1, 1 ]
+        Botanist: [ 2, 2 ]
+        Chef: [ 1, 1 ]
+        Clown: [ 1, 1 ]
+        Janitor: [ 1, 1 ]
+        Mime: [ 1, 1 ]
+        Captain: [ 1, 1 ]
+        HeadOfPersonnel: [ 1, 1 ]
+        ChiefEngineer: [ 1, 1 ]
+        StationEngineer: [ 4, 6 ]
+        ChiefMedicalOfficer: [ 1, 1 ]
+        MedicalDoctor: [ 3, 4 ]
+        Chemist: [ 2, 2 ]
+        ResearchDirector: [ 1, 1 ]
+        Scientist: [ 3, 4 ]
+        HeadOfSecurity: [ 1, 1 ]
+        SecurityOfficer: [ 2, 3 ]
+        Chaplain: [ 1, 1 ]
+        Warden: [ 1, 1 ]
+        Librarian: [ 1, 1 ]
+        IAA: [ 1, 1 ]
+        Musician: [1, 1]
+        ResearchAssistant: [ 2, 2 ]
+        Reporter: [ 1, 1 ]
+        Psychologist: [ 1, 1 ]
+        SalvageSpecialist: [ 3, 3 ]
