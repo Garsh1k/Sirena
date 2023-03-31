@@ -94,7 +94,10 @@ public sealed class EntityHealthBarOverlay : Overlay
                 yOffset / EyeManager.PixelsPerMeter);
 
             // Draw the underlying bar texture
-            handle.DrawTexture(_barTexture, position);
+            if (sprite != null && !sprite.ContainerOccluded)
+                handle.DrawTexture(_barTexture, position);
+            else
+                continue;
 
             // Draw state icon
             string current_state;

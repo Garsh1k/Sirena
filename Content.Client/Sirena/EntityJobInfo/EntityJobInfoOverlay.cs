@@ -87,7 +87,8 @@ public sealed class EntityJobInfoOverlay : Overlay
                 yOffset / EyeManager.PixelsPerMeter);
 
             // Draw the underlying bar texture
-            handle.DrawTexture(_iconTexture, position);
+            if (sprite != null && !sprite.ContainerOccluded)
+                handle.DrawTexture(_iconTexture, position);
         }
 
         handle.UseShader(null);
