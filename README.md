@@ -1,8 +1,8 @@
-<p align="center"> <img alt="Space Station 14" width="880" height="300" src="https://raw.githubusercontent.com/space-wizards/asset-dump/de329a7898bb716b9d5ba9a0cd07f38e61f1ed05/github-logo.svg" /></p>
+<p align="center"> <img alt="Space Station 14" width="440" height="150" src="https://codeberg.org/DocNITE/SS14-Sirena/raw/branch/sirena-logo/Resources/Textures/Logo/logo-sirena.png" /></p>
 
 Space Station 14 это ремейк SS13, который работает на собственном движке [Robust Toolbox](https://github.com/space-wizards/RobustToolbox), написанном на C#.
 
-Это репозиторий первого русскоязычного сервера по Space Station 14, целью которого является полный перевод игры на русский язык, поддержка актуальных изменений из основного репозитория, а так же добавление собственных изменений по необходимости.
+Это репозиторий сервера Sirena. Здесь публикуются актуальные изменения и в целом разные вещи ТОЛЬКО для данного проекта.
 
 ## Ссылки
 
