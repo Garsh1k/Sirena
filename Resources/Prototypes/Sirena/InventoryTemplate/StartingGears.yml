@@ -1,4 +1,5 @@
 - type: startingGear
   id: MediborgHeadset
   equipment:
-    ears: MediborgHeadsetModule
+    eyes: MBROpticalModule
+    ears: MBRCommunicationModule

@@ -6,6 +6,7 @@
   components:
   - type: InnateTool
     tools:
+      - id: MBRChemistryDispenser
       - id: ClothingBackpackDuffelMediborg
       - id: HandheldCrewMonitor
       - id: FireExtinguisher
@@ -101,6 +102,8 @@
     prototypes: [MediborgHeadset]
   - type: NameIdentifier
     group: MBG
+  - type: Body
+    prototype: MBR
   - type: Tag
     tags:
       - DoorBumpOpener
