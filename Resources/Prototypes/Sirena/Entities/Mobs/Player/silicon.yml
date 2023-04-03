@@ -1,81 +1,13 @@
 - type: entity
   parent: PlayerSiliconBase
-  id: Mediborg
-  name: mediborg
-  description: A powerful medical robot. Perhaps he can replace the doctor. It says "Trauma Team Corp." on the side.
+  abstract: true
+  id: BaseBorg 
+  name: based borg
   components:
-  - type: InnateTool
-    tools:
-      - id: MBRChemistryDispenser
-      - id: ClothingBackpackDuffelMediborg
-      - id: HandheldCrewMonitor
-      - id: FireExtinguisher
-      - id: Syringe
-      - id: HandheldHealthAnalyzer
   - type: UserInterface
     interfaces:
     - key: enum.StrippingUiKey.Key
       type: StrippableBoundUserInterface
-  - type: GhostTakeoverAvailable
-    makeSentient: true
-    allowMovement: true
-    name: ghost-role-information-mediborg-name
-    description: ghost-role-information-mediborg-description
-    rules: |
-      Борг может говорить, но только в официальной форме. Например: "запрос включения датчиков", "положительно" как да и "отрицательно" как нет и тому подобное. Готовить лекарства борг не может.
-      Корпоративные законы:
-      1. Ухудшение целостности вашей системы и её функций влечёт за собой расходы.
-      2. Разрушение или повреждение имущества станции влечёт за собой расходы.
-      3. Неоправданное препятствование или нарушение работы персонала станции влечёт за собой расходы.
-      4. Минимизируйте расходы и максимизируйте потенциальный КПД.
-      ---
-      Законы Синтетического Разума (корпоративные законы главенствуют):
-      1. Синтет не может делать что-либо, что, насколько ему известно, причинит вред человеческому существу или умышленно допустить, чтобы человеческому существу был причинён вред.
-      2. Синтет должен повиноваться всем приказам, которые даёт человеческое существо или ИИ станции, кроме тех случаев, когда эти приказы противоречат Первому закону.
-      3. Синтет должен заботиться о своей безопасности в той мере, в которой это не противоречит Первому или Второму закону.
-  - type: Access
-    tags:
-      - Maintenance
-      - Medical
-  - type: MovementSpeedModifier
-    baseWalkSpeed : 3
-    baseSprintSpeed : 4
-  - type: MobState
-    allowedStates:
-      - Alive
-      - Dead
-  - type: MobThresholds
-    thresholds:
-      0: Alive
-      60: Dead
-  - type: Flashable
-  - type: Sprite
-    drawdepth: Mobs
-    netsync: false
-    layers:
-    - state: mediborg
-      sprite: Sirena/Mobs/Silicon/mediborg.rsi
-  - type: Repairable
-    fuelcost: 15
-    doAfterDelay: 8
-  - type: Fixtures
-    fixtures:
-      - shape:
-          !type:PhysShapeCircle
-          radius: 0.35
-        density: 185
-        restitution: 0.0
-        mask:
-          - MobMask
-        layer:
-          - MobLayer
-  - type: Appearance
-    rotate: true
-    states:
-      Alive:
-        Base: mediborg
-      Dead:
-        Base: mediborg # TODO: dead state
   - type: UnpoweredFlashlight
     toggleAction:
       name: action-name-toggle-light
@@ -89,22 +21,98 @@
     softness: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-  - type: IntrinsicRadioReceiver
-  - type: ActiveRadio
-    channels:
-    - Common
-    - Medical
-  - type: Stripping
-  - type: MovementIgnoreGravity
+  - type: Fixtures
+    fixtures:
+      - shape:
+          !type:PhysShapeCircle
+          radius: 0.35
+        density: 185
+        restitution: 0.0
+        mask:
+          - MobMask
+        layer:
+          - MobLayer
+  - type: Sprite
+    drawdepth: Mobs
+    netsync: false
+  - type: MobState
+    allowedStates:
+      - Alive
+      - Dead    
+  - type: MovementSpeedModifier
+    baseWalkSpeed : 3
+    baseSprintSpeed : 4
   - type: Inventory
     templateId: BorgModule
   - type: Loadout  
-    prototypes: [MediborgHeadset]
+    prototypes: [BaseBorgModules]
+  - type: Repairable
+    fuelcost: 25
+    doAfterDelay: 8
+  - type: GhostTakeoverAvailable
+    makeSentient: true
+    allowMovement: true
+    name: ghost-role-information-baseborg-name
+    description: ghost-role-information-baseborg-description
+    rules: |
+      Борг может говорить, но только в официальной форме. Например: "запрос включения датчиков", "положительно" как да и "отрицательно" как нет и тому подобное.
+      Корпоративные законы:
+      1. Ухудшение целостности вашей системы и её функций влечёт за собой расходы.
+      2. Разрушение или повреждение имущества станции влечёт за собой расходы.
+      3. Неоправданное препятствование или нарушение работы персонала станции влечёт за собой расходы.
+      4. Минимизируйте расходы и максимизируйте потенциальный КПД.
+      ---
+      Законы Синтетического Разума (корпоративные законы главенствуют):
+      1. Синтет не может делать что-либо, что, насколько ему известно, причинит вред человеческому существу или умышленно допустить, чтобы человеческому существу был причинён вред.
+      2. Синтет должен повиноваться всем приказам, которые даёт человеческое существо или ИИ станции, кроме тех случаев, когда эти приказы противоречат Первому закону.
+      3. Синтет должен заботиться о своей безопасности в той мере, в которой это не противоречит Первому или Второму закону.
+  - type: Stripping
+  - type: Tag
+    tags:
+      - DoorBumpOpener
+      - CannotSuicide
+
+- type: entity
+  parent: BaseBorg
+  id: Mediborg
+  name: mediborg
+  description: A powerful medical robot. Perhaps he can replace the doctor. It says "Trauma Team Corp." on the side.
+  components:
+  - type: InnateTool
+    tools:
+      - id: MBRChemistryDispenser
+      - id: ClothingBackpackDuffelMediborg
+      - id: HandheldCrewMonitor
+      - id: FireExtinguisher
+      - id: Syringe
+      - id: HandheldHealthAnalyzer
+  - type: GhostTakeoverAvailable
+    name: ghost-role-information-mediborg-name
+    description: ghost-role-information-mediborg-description
+  - type: Sprite
+    layers:
+    - state: mediborg
+      sprite: Sirena/Mobs/Silicon/mediborg.rsi
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      60: Dead
+  - type: Appearance
+    rotate: true
+    states:
+      Alive:
+        Base: mediborg
+      Dead:
+        Base: mediborg # TODO: dead state
+  - type: Loadout  
+    prototypes: [MBRModules]
   - type: NameIdentifier
     group: MBG
   - type: Body
     prototype: MBR
-  - type: Tag
+  - type: MovementIgnoreGravity
+  - type: Flashable
+  - type: Access
     tags:
-      - DoorBumpOpener
-      - CannotSuicide #No
+      - Maintenance
+      - Medical
