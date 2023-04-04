@@ -4,3 +4,10 @@
   fullName: true
   minValue: 100
   maxValue: 999
+  
+- type: nameIdentifierGroup
+  id: ANYA
+  prefix: ANYA
+  fullName: true
+  minValue: 100
+  maxValue: 999

@@ -49,3 +49,26 @@
     - Common
     - Medical
     defaultChannel: Medical
+
+- type: entity 
+  parent: BaseBorgCommunicationModule
+  id: ANYACommunicationModule
+  name: Serviceborg communication module
+  description: Does this channel exist?
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - ANYAcommunicationkey
+
+- type: entity
+  parent: BaseBorgCommunicationKey
+  id: ANYAcommunicationkey
+  name: Serviceborg communication key
+  description: "This chip contains information about the unit's SAN encryption keys."
+  components:
+  - type: EncryptionKey
+    channels:
+    - Common
+    - Service
+    defaultChannel: Service

@@ -9,3 +9,9 @@
   equipment:
     eyes: MBROpticalModule
     ears: MBRCommunicationModule
+
+- type: startingGear
+  id: ANYAModules
+  equipment:
+    eyes: BaseBorgOpticalModule
+    ears: ANYACommunicationModule

@@ -47,7 +47,6 @@
     sprite: Sirena/borgmodule.rsi
     state: MBRChemistryDispenser
     netsync: false
-    snapCardinals: true
   - type: StaticPrice
     price: 2500
 
@@ -58,3 +57,27 @@
    - DexalinPlus
    - Dermaline
    - Epinephrine
+
+- type: entity
+  id: PortableBoozeDispenser
+  name: Portable Booze Dispencer
+  description: Oh yeah, alcohol for everyone! 
+  parent: MBRChemistryDispenser
+  components:
+  - type: Sprite
+    sprite: Sirena/borgmodule.rsi
+    state: PortableBoozeDispenser
+  - type: ReagentDispenser
+    pack: BoozeDispenserInventory
+
+- type: entity
+  id: PortableSodaDispenser
+  name: Portable Soda Dispencer
+  description: Psh-Pshhhh!
+  parent: MBRChemistryDispenser
+  components:
+  - type: Sprite
+    sprite: Sirena/borgmodule.rsi
+    state: PortableSodaDispenser
+  - type: ReagentDispenser
+    pack: SodaDispenserInventory
