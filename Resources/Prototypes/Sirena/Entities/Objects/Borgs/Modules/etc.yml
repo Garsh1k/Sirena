@@ -31,6 +31,18 @@
   - type: Wires
     BoardName: "chem_dispenser"
     LayoutId: chem_dispenser
+  - type: ItemSlots
+    slots:
+      beakerSlot:
+        whitelistFailPopup: reagent-dispenser-component-cannot-put-entity-message
+        whitelist:
+          components:
+          - FitsInDispenser
+  - type: ContainerContainer
+    containers:
+      machine_board: !type:Container
+      machine_parts: !type:Container
+      beakerSlot: !type:ContainerSlot
   - type: Sprite
     sprite: Sirena/borgmodule.rsi
     state: MBRChemistryDispenser
