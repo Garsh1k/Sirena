@@ -2,6 +2,7 @@
 - type: latheRecipe
   id: BlueSpaceCrystal1
   result: BlueSpaceCrystalCut1
+  applyMaterialDiscount: false
   completetime: 1
   materials:
     BlueSpaceCrystal: 10
