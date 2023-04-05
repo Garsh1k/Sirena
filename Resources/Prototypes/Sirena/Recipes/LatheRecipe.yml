@@ -2,11 +2,17 @@
 - type: latheRecipe
   id: BlueSpaceCrystal1
   result: BlueSpaceCrystalCut1
-  applyMaterialDiscount: false
   completetime: 1
   materials:
     BlueSpaceCrystal: 10
 
+- type: latheRecipe
+  id: BlueSpaceCrystal2
+  result: BlueSpaceCrystalCut1
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    BlueSpaceCrystal: 10
 #Stock Part
 - type: latheRecipe
   id: QuadraticCapacitorStockPart
