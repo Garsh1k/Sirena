@@ -64,9 +64,16 @@ namespace Content.Server.Body.Systems
         public override void Update(float frameTime)
         {
             base.Update(frameTime);
-
-            foreach (var metab in EntityManager.EntityQuery<MetabolizerComponent>(false))
+			
+			//Sirena: reagent + start
+            int idx = 0; 
+            while(true)
             {
+                var compList = EntityManager.EntityQuery<MetabolizerComponent>(false).ToList();
+                if(idx >= compList.Count)
+                    break;
+
+                var metab = compList[idx];
                 metab.AccumulatedFrametime += frameTime;
 
                 // Only update as frequently as it should
@@ -75,6 +82,9 @@ namespace Content.Server.Body.Systems
                     metab.AccumulatedFrametime -= metab.UpdateFrequency;
                     TryMetabolize((metab).Owner, metab);
                 }
+
+                idx++;
+				//Sirena: reagent + end
             }
         }
 

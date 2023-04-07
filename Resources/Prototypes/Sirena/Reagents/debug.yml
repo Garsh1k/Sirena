@@ -1,0 +1,23 @@
+- type: reagent
+  id: PolymorphDebugReagent
+  name: reagent-name-dexalin
+  group: Medicine
+  desc: reagent-desc-dexalin
+  physicalDesc: reagent-physical-desc-opaque
+  flavor: medicine
+  color: "#0041a8"
+  metabolisms:
+    Medicine:
+      effects:
+      - !type:AdjustReagent
+        conditions:
+        - !type:SexCondition
+          sex: 0 #Enum.Sex.Male
+        reagent: PolymorphDebugReagent
+        amount: -1
+      - !type:PolymorphEffect
+        probability: 0.2 # 20% шансов что станешь обезяной
+        polymorphId: AMIVMorph
+        polymorphMessage: disease-polymorph
+        polymorphSound:
+          path: /Audio/Animals/monkey_scream.ogg
