@@ -49,6 +49,11 @@
     netsync: false
   - type: StaticPrice
     price: 2500
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - MODULE
+  - type: Unremoveable
 
 - type: reagentDispenserInventory
   id: MBRChemDispenserInventory
@@ -81,3 +86,15 @@
     state: PortableSodaDispenser
   - type: ReagentDispenser
     pack: SodaDispenserInventory
+
+- type: entity
+  parent: HandheldCrewMonitor
+  id: SensorsModuleCrewMonitor
+  components:
+  - type: WirelessNetworkConnection
+    range: 50000
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - MODULE
+  - type: Unremoveable

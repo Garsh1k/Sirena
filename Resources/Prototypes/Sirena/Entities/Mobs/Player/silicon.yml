@@ -43,7 +43,7 @@
     baseWalkSpeed : 3
     baseSprintSpeed : 4
   - type: Inventory
-    templateId: BorgModule
+    templateId: BorgModuleBase
   - type: Loadout  
     prototypes: [BaseBorgModules]
   - type: Repairable
@@ -81,12 +81,11 @@
   components:
   - type: InnateTool
     tools:
-      - id: MBRChemistryDispenser
-      - id: ClothingBackpackDuffelMediborg
-      - id: HandheldCrewMonitor
       - id: FireExtinguisher
       - id: Syringe
       - id: HandheldHealthAnalyzer
+  - type: Inventory
+    templateId: MBR
   - type: GhostTakeoverAvailable
     name: ghost-role-information-mediborg-name
     description: ghost-role-information-mediborg-description
@@ -125,11 +124,8 @@
   name: "service assistant"
   description: "Useful in cleaning dishes, talking, helping in the kitchen and literally being a walking bar"
   components:
-  - type: InnateTool
-    tools:
-      - id: ClothingBackpackDuffelServiceborg
-      - id: PortableBoozeDispenser
-      - id: PortableSodaDispenser
+  - type: Inventory
+    templateId: ANYA
   - type: MovementSpeedModifier
     baseWalkSpeed : 4
     baseSprintSpeed : 5

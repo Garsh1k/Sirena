@@ -1,17 +1,23 @@
 - type: startingGear
   id: BaseBorgModules
   equipment:
-    eyes: BaseBorgOpticalModule
-    ears: BaseBorgCommunicationModule
+    OpticalModule: BaseBorgOpticalModule
+    CommunicationModule: BaseBorgCommunicationModule
 
 - type: startingGear
   id: MBRModules
   equipment:
-    eyes: MBROpticalModule
-    ears: MBRCommunicationModule
+    StorageModule: ClothingBackpackDuffelMediborg
+    SensorsModule: SensorsModuleCrewMonitor
+    FactoryModule: MBRChemistryDispenser
+    OpticalModule: MBROpticalModule
+    CommunicationModule: MBRCommunicationModule
 
 - type: startingGear
   id: ANYAModules
   equipment:
-    eyes: BaseBorgOpticalModule
-    ears: ANYACommunicationModule
+    StorageModule: ClothingBackpackDuffelServiceborg
+    FactoryModule: PortableBoozeDispenser
+    FactoryModule2: PortableSodaDispenser
+    OpticalModule: BaseBorgOpticalModule
+    CommunicationModule: ANYACommunicationModule

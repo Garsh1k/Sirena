@@ -7,6 +7,10 @@
   - type: Sprite
     sprite: Objects/Misc/module.rsi
     state: card_mod
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - MODULE
   - type: Unremoveable
   
 - type: entity

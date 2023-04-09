@@ -4,31 +4,19 @@
   root: hand 1
   slots:
     hand 1:
-      part: LeftArmBorg
+      part: RightArmBorg
       connections:
       - hand 2
     hand 2:
-      part: LeftArmBorg
+      part: RightArmBorg
       connections:
       - hand 3
     hand 3:
-      part: LeftArmBorg
+      part: RightArmBorg
       connections:
       - hand 4
     hand 4:
       part: LeftArmBorg
-      connections:
-      - hand 5
-    hand 5:
-      part: RightArmBorg
-      connections:
-      - hand 6
-    hand 6:
-      part: RightArmBorg
-      connections:
-      - hand 7
-    hand 7:
-      part: RightArmBorg
       
 - type: body
   id: ANYA
@@ -36,20 +24,8 @@
   root: hand 1
   slots:
     hand 1:
-      part: LeftArmBorg
+      part: RightArmBorg
       connections:
       - hand 2
     hand 2:
       part: LeftArmBorg
-      connections:
-      - hand 3
-    hand 3:
-      part: LeftArmBorg
-      connections:
-      - hand 4
-    hand 4:
-      part: LeftArmBorg
-      connections:
-      - hand 5
-    hand 5:
-      part: RightArmBorg

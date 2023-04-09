@@ -10,6 +10,11 @@
       - id: MedkitFilled
       - id: Crowbar
       - id: LargeBeaker
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - MODULE
+  - type: Unremoveable
 
 - type: entity
   parent: ClothingBackpackDuffelHydroponics
@@ -23,3 +28,8 @@
       - id: DrinkGlass
       - id: DrinkGlass
       - id: DrinkGlass
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - MODULE
+  - type: Unremoveable

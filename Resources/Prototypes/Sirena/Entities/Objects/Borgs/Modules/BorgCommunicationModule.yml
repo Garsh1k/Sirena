@@ -11,6 +11,10 @@
     containers:
       key_slots:
       - BaseBorgCommunicationKey
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - EARS
   - type: Unremoveable
     
 - type: entity

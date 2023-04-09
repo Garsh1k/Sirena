@@ -90,6 +90,9 @@
       },
       {
         "name": "pda"
+      },
+      {
+        "name": "module"
       }
    ]
 }
