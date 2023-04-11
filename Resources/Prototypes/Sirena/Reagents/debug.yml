@@ -3,7 +3,7 @@
   name: reagent-name-dexalin
   group: Medicine
   desc: reagent-desc-dexalin
-  physicalDesc: reagent-physical-desc-opaque
+  physicalDesc: "Reagent for familiarization with new Conditions and Effects"
   flavor: medicine
   color: "#0041a8"
   metabolisms:
@@ -11,12 +11,16 @@
       effects:
       - !type:AdjustReagent
         conditions:
-        - !type:SexCondition
-          sex: 0 #Enum.Sex.Male
+        - !type:SexCondition #Checking for sex
+          sex: 0 #0 - Male, 1 - Female, 2 - Unsexed.
+          shouldHave: false
+        - !type:ERPStatusCondition #Checking for ERP status
+          erp: 0 #0 - NO, 1 - Half, 2 - Full.
+          shouldHave: false
         reagent: PolymorphDebugReagent
-        amount: -1
+        amount: 1
       - !type:PolymorphEffect
-        probability: 0.2 # 20% шансов что станешь обезяной
+        probability: 0.2
         polymorphId: AMIVMorph
         polymorphMessage: disease-polymorph
         polymorphSound:
