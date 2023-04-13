@@ -9407,6 +9407,8 @@ entities:
     shakeTimes: 10
     type: GravityShake
   - type: GasTileOverlay
+  - nextUpdate: 0
+    type: SpreaderGrid
 - uid: 2
   type: Grille
   components:
@@ -9660,8 +9662,6 @@ entities:
     pos: 18.5,-72.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 35
   type: WindowReinforcedDirectional
   components:
@@ -9688,8 +9688,6 @@ entities:
     pos: -51.5,-75.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 39
   type: GasPipeStraight
   components:
@@ -9845,8 +9843,6 @@ entities:
   - pos: -0.5,-1.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 60
   type: WallSolid
   components:
@@ -10058,8 +10054,6 @@ entities:
   - pos: 14.5,-72.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 92
   type: WallReinforced
   components:
@@ -10615,8 +10609,6 @@ entities:
     pos: -51.5,-79.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 172
   type: ClosetEmergencyFilledRandom
   components:
@@ -10648,8 +10640,6 @@ entities:
     pos: -51.5,-78.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 174
   type: Chair
   components:
@@ -10657,8 +10647,6 @@ entities:
     pos: -51.5,-77.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 175
   type: GasPipeBend
   components:
@@ -10962,8 +10950,6 @@ entities:
     pos: -51.5,-74.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 217
   type: ClosetEmergencyFilledRandom
   components:
@@ -11123,8 +11109,6 @@ entities:
     pos: -51.5,-73.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 238
   type: Grille
   components:
@@ -11226,8 +11210,6 @@ entities:
   - pos: -23.5,-38.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 251
   type: AirlockGlass
   components:
@@ -11957,8 +11939,6 @@ entities:
   - pos: -19.5,-55.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 337
   type: TableWood
   components:
@@ -12856,8 +12836,6 @@ entities:
   - pos: 4.5,-52.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 462
   type: PoweredSmallLight
   components:
@@ -14601,7 +14579,7 @@ entities:
     pos: 15.5,13.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -57047.77
+  - SecondsUntilStateChange: -57166.406
     state: Opening
     type: Door
   - canCollide: True
@@ -14722,8 +14700,6 @@ entities:
     pos: 27.5,-4.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 700
   type: WallSolid
   components:
@@ -15550,8 +15526,6 @@ entities:
   - pos: -5.5,-45.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 803
   type: GasPipeBend
   components:
@@ -15951,8 +15925,6 @@ entities:
     pos: 14.5,10.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 856
   type: Catwalk
   components:
@@ -16063,7 +16035,7 @@ entities:
 - uid: 870
   type: SpawnMobMcGriff
   components:
-  - pos: 8.5,19.5
+  - pos: 26.5,23.5
     parent: 1
     type: Transform
 - uid: 871
@@ -18636,8 +18608,6 @@ entities:
   - pos: -2.5,-32.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 1230
   type: WallReinforced
   components:
@@ -19084,7 +19054,7 @@ entities:
   - pos: -32.5,32.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86606.164
+  - SecondsUntilStateChange: -86724.8
     state: Opening
     type: Door
   - canCollide: True
@@ -19148,8 +19118,6 @@ entities:
     pos: -40.5,-43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 1299
   type: ComputerSurveillanceCameraMonitor
   components:
@@ -19715,8 +19683,6 @@ entities:
     pos: -6.5,3.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 1378
   type: CableMV
   components:
@@ -23512,8 +23478,6 @@ entities:
   - pos: 0.5,-1.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 1866
   type: WallSolid
   components:
@@ -24122,8 +24086,6 @@ entities:
     pos: 17.5,-65.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 1957
   type: Chair
   components:
@@ -24131,8 +24093,6 @@ entities:
     pos: 17.5,-66.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 1958
   type: ComfyChair
   components:
@@ -24140,8 +24100,6 @@ entities:
     pos: 13.5,-35.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 1959
   type: WallSolid
   components:
@@ -24733,8 +24691,6 @@ entities:
     pos: 1.5,3.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2037
   type: ChairWood
   components:
@@ -25502,8 +25458,6 @@ entities:
     pos: 14.5,13.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2135
   type: WallSolid
   components:
@@ -25613,8 +25567,6 @@ entities:
     pos: 18.5,-0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2152
   type: WallSolid
   components:
@@ -25663,8 +25615,6 @@ entities:
     pos: 14.5,12.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2158
   type: GasPipeStraight
   components:
@@ -27639,32 +27589,24 @@ entities:
   - pos: -14.5,-52.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2418
   type: Chair
   components:
   - pos: 2.5,-52.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2419
   type: Chair
   components:
   - pos: -12.5,-52.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2420
   type: Chair
   components:
   - pos: -11.5,-52.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2421
   type: Girder
   components:
@@ -27684,8 +27626,6 @@ entities:
   - pos: 5.5,-52.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2424
   type: DrinkBeer
   components:
@@ -27710,8 +27650,6 @@ entities:
   - pos: 16.5,-67.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2428
   type: CableHV
   components:
@@ -27891,7 +27829,7 @@ entities:
     pos: 15.5,11.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -57047.77
+  - SecondsUntilStateChange: -57166.406
     state: Opening
     type: Door
   - canCollide: True
@@ -29520,8 +29458,6 @@ entities:
     pos: 18.5,2.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2670
   type: WallSolid
   components:
@@ -30196,8 +30132,6 @@ entities:
   - pos: 20.5,-11.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2767
   type: Firelock
   components:
@@ -30261,8 +30195,6 @@ entities:
     pos: 25.5,-22.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2773
   type: TableReinforced
   components:
@@ -30464,8 +30396,6 @@ entities:
     pos: 13.5,-33.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 2800
   type: CableApcExtension
   components:
@@ -32724,8 +32654,6 @@ entities:
   - pos: 5.5,12.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 3081
   type: WallReinforced
   components:
@@ -32834,8 +32762,6 @@ entities:
     pos: 16.5,23.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 3096
   type: WallSolid
   components:
@@ -33074,8 +33000,6 @@ entities:
   - pos: 6.5,21.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 3133
   type: WallSolid
   components:
@@ -33585,7 +33509,7 @@ entities:
     pos: 15.5,10.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -57047.77
+  - SecondsUntilStateChange: -57166.406
     state: Opening
     type: Door
   - canCollide: True
@@ -34887,7 +34811,7 @@ entities:
   - pos: 3.5,-62.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -540469.9
+  - SecondsUntilStateChange: -540588.5
     state: Closing
     type: Door
 - uid: 3365
@@ -35282,16 +35206,12 @@ entities:
   - pos: 27.5,6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 3415
   type: Chair
   components:
   - pos: 26.5,6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 3416
   type: AirlockGlass
   components:
@@ -36759,8 +36679,6 @@ entities:
     pos: 24.5,-28.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 3613
   type: ComfyChair
   components:
@@ -36768,8 +36686,6 @@ entities:
     pos: 21.5,-28.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 3614
   type: CableApcExtension
   components:
@@ -37731,7 +37647,7 @@ entities:
     pos: -2.5,-5.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -36716.934
+  - SecondsUntilStateChange: -36835.57
     state: Opening
     type: Door
   - canCollide: True
@@ -39530,8 +39446,6 @@ entities:
     pos: 7.5,13.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 3927
   type: Chair
   components:
@@ -39539,8 +39453,6 @@ entities:
     pos: 7.5,14.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 3928
   type: DiceBag
   components:
@@ -39702,8 +39614,6 @@ entities:
   - pos: 1.5,-1.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 3954
   type: StoolBar
   components:
@@ -39713,8 +39623,6 @@ entities:
     pos: 0.5,3.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 3955
   type: StoolBar
   components:
@@ -39724,8 +39632,6 @@ entities:
     pos: 2.5,3.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 3956
   type: TableWood
   components:
@@ -40243,7 +40149,7 @@ entities:
   - pos: -0.5,-2.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -36716.934
+  - SecondsUntilStateChange: -36835.57
     state: Opening
     type: Door
   - canCollide: True
@@ -41453,16 +41359,12 @@ entities:
   - pos: -4.5,-45.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 4199
   type: Chair
   components:
   - pos: -3.5,-45.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 4200
   type: DrinkIceCreamGlass
   components:
@@ -43417,8 +43319,6 @@ entities:
     pos: 23.5,-4.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 4465
   type: WallSolid
   components:
@@ -43566,8 +43466,6 @@ entities:
     pos: 26.5,-4.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 4486
   type: DisposalPipe
   components:
@@ -43841,8 +43739,6 @@ entities:
   - pos: 22.5,6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 4527
   type: VendingMachineDetDrobe
   components:
@@ -43968,8 +43864,6 @@ entities:
   - pos: 25.5,6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 4546
   type: TableGlass
   components:
@@ -48094,7 +47988,7 @@ entities:
   - pos: 18.5,15.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -57047.77
+  - SecondsUntilStateChange: -57166.406
     state: Opening
     type: Door
   - canCollide: True
@@ -50399,7 +50293,7 @@ entities:
   - pos: 17.5,15.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -57047.77
+  - SecondsUntilStateChange: -57166.406
     state: Opening
     type: Door
   - canCollide: True
@@ -50839,8 +50733,6 @@ entities:
   - pos: 21.5,6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 5443
   type: RandomPosterContraband
   components:
@@ -55539,8 +55431,6 @@ entities:
     pos: 13.5,-31.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 6079
   type: Grille
   components:
@@ -56459,8 +56349,6 @@ entities:
     pos: -2.5,-34.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 6211
   type: PosterContrabandTools
   components:
@@ -59375,8 +59263,6 @@ entities:
   - pos: 15.5,-67.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 6617
   type: OxygenCanister
   components:
@@ -59776,8 +59662,6 @@ entities:
     pos: 22.5,-4.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 6673
   type: Grille
   components:
@@ -59936,7 +59820,7 @@ entities:
     pos: 35.5,4.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -56135.043
+  - SecondsUntilStateChange: -56253.68
     state: Opening
     type: Door
   - canCollide: True
@@ -59998,7 +59882,7 @@ entities:
     pos: 15.5,12.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -57047.77
+  - SecondsUntilStateChange: -57166.406
     state: Opening
     type: Door
   - canCollide: True
@@ -60071,8 +59955,6 @@ entities:
     pos: -40.5,-44.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 6709
   type: GasPipeBend
   components:
@@ -60591,8 +60473,6 @@ entities:
     pos: 21.5,-4.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 6773
   type: Firelock
   components:
@@ -61511,8 +61391,6 @@ entities:
     pos: 14.5,11.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 6882
   type: WallSolid
   components:
@@ -62625,7 +62503,7 @@ entities:
   - pos: 61.5,-56.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86520.43
+  - SecondsUntilStateChange: -86639.06
     state: Opening
     type: Door
   - canCollide: True
@@ -62816,8 +62694,6 @@ entities:
     pos: 65.5,-9.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 7053
   type: PoweredSmallLight
   components:
@@ -64021,7 +63897,7 @@ entities:
   - pos: 18.5,-56.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -263389.25
+  - SecondsUntilStateChange: -263507.88
     state: Closing
     type: Door
   - enabled: False
@@ -65057,8 +64933,6 @@ entities:
   - pos: 25.5,20.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 7360
   type: Poweredlight
   components:
@@ -70066,8 +69940,6 @@ entities:
     pos: 20.5,11.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8065
   type: PoweredSmallLight
   components:
@@ -70098,8 +69970,6 @@ entities:
     pos: 8.5,9.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8069
   type: CarpetOrange
   components:
@@ -70121,8 +69991,6 @@ entities:
     pos: 8.5,8.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8072
   type: CarpetOrange
   components:
@@ -70144,8 +70012,6 @@ entities:
     pos: 8.5,7.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8075
   type: CarpetBlue
   components:
@@ -70425,8 +70291,6 @@ entities:
   - pos: 20.5,13.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8119
   type: Grille
   components:
@@ -70457,8 +70321,6 @@ entities:
   - pos: -15.5,-37.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8124
   type: Bed
   components:
@@ -70509,8 +70371,6 @@ entities:
     pos: -7.5,-36.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8132
   type: Chair
   components:
@@ -70518,8 +70378,6 @@ entities:
     pos: -7.5,-37.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8133
   type: Chair
   components:
@@ -70527,8 +70385,6 @@ entities:
     pos: -7.5,-38.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8134
   type: Paper
   components:
@@ -72061,16 +71917,12 @@ entities:
   - pos: 17.5,23.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8356
   type: Chair
   components:
   - pos: 15.5,23.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8357
   type: Chair
   components:
@@ -72078,8 +71930,6 @@ entities:
     pos: 16.5,20.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8358
   type: ChairOfficeLight
   components:
@@ -74504,8 +74354,6 @@ entities:
     pos: 24.5,-29.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8704
   type: CarpetPink
   components:
@@ -74519,8 +74367,6 @@ entities:
     pos: 21.5,-29.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8706
   type: CarpetPink
   components:
@@ -75061,8 +74907,6 @@ entities:
   - pos: 35.5,19.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8793
   type: Chair
   components:
@@ -75070,8 +74914,6 @@ entities:
     pos: 35.5,17.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8794
   type: WallReinforced
   components:
@@ -76083,7 +75925,7 @@ entities:
   - pos: 60.5,21.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -465908.4
+  - SecondsUntilStateChange: -466027.03
     state: Opening
     type: Door
 - uid: 8942
@@ -76365,8 +76207,6 @@ entities:
   - pos: 61.5,24.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 8974
   type: ToiletEmpty
   components:
@@ -76375,8 +76215,6 @@ entities:
     type: Transform
   - defaultTarget: start
     type: Construction
-  - bodyType: Static
-    type: Physics
 - uid: 8975
   type: WallSolid
   components:
@@ -76831,8 +76669,6 @@ entities:
     pos: 18.5,29.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9046
   type: WallReinforced
   components:
@@ -76846,8 +76682,6 @@ entities:
     pos: 18.5,28.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9048
   type: Grille
   components:
@@ -77599,16 +77433,12 @@ entities:
   - pos: 48.5,19.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9150
   type: Chair
   components:
   - pos: 52.5,8.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9151
   type: Chair
   components:
@@ -77616,16 +77446,12 @@ entities:
     pos: 52.5,5.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9152
   type: Chair
   components:
   - pos: 51.5,8.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9153
   type: FloorDrain
   components:
@@ -77641,24 +77467,18 @@ entities:
     pos: 51.5,5.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9155
   type: Chair
   components:
   - pos: 58.5,21.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9156
   type: Chair
   components:
   - pos: 57.5,21.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9157
   type: Chair
   components:
@@ -77666,8 +77486,6 @@ entities:
     pos: 58.5,18.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9158
   type: Chair
   components:
@@ -77675,8 +77493,6 @@ entities:
     pos: 57.5,18.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9159
   type: CableMV
   components:
@@ -83006,8 +82822,6 @@ entities:
     pos: 44.5,-3.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9801
   type: TableWood
   components:
@@ -83043,8 +82857,6 @@ entities:
     pos: 42.5,-3.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 9806
   type: LampGold
   components:
@@ -84079,7 +83891,7 @@ entities:
     pos: 15.5,14.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -57047.77
+  - SecondsUntilStateChange: -57166.406
     state: Opening
     type: Door
   - canCollide: True
@@ -87559,40 +87371,30 @@ entities:
   - pos: 59.5,-10.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10433
   type: Chair
   components:
   - pos: 58.5,-10.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10434
   type: Chair
   components:
   - pos: 57.5,-10.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10435
   type: Chair
   components:
   - pos: 56.5,-10.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10436
   type: Chair
   components:
   - pos: 55.5,-10.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10437
   type: Chair
   components:
@@ -87600,8 +87402,6 @@ entities:
     pos: 55.5,-6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10438
   type: Chair
   components:
@@ -87609,8 +87409,6 @@ entities:
     pos: 56.5,-6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10439
   type: Chair
   components:
@@ -87618,8 +87416,6 @@ entities:
     pos: 57.5,-6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10440
   type: Chair
   components:
@@ -87627,8 +87423,6 @@ entities:
     pos: 58.5,-6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10441
   type: Chair
   components:
@@ -87636,8 +87430,6 @@ entities:
     pos: 59.5,-6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10442
   type: WallSolid
   components:
@@ -87750,32 +87542,24 @@ entities:
   - pos: 55.5,-14.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10459
   type: Chair
   components:
   - pos: 56.5,-14.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10460
   type: Chair
   components:
   - pos: 59.5,-14.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10461
   type: Chair
   components:
   - pos: 58.5,-14.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10462
   type: WallReinforced
   components:
@@ -88433,16 +88217,12 @@ entities:
   - pos: 61.5,-10.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10556
   type: Chair
   components:
   - pos: 60.5,-10.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 10557
   type: PoweredSmallLight
   components:
@@ -90887,7 +90667,7 @@ entities:
     type: Occluder
   - canCollide: False
     type: Physics
-  - SecondsUntilStateChange: -75992.69
+  - SecondsUntilStateChange: -76111.32
     state: Closing
     type: Door
   - airBlocked: False
@@ -91399,7 +91179,7 @@ entities:
     type: Occluder
   - canCollide: False
     type: Physics
-  - SecondsUntilStateChange: -75992.69
+  - SecondsUntilStateChange: -76111.32
     state: Closing
     type: Door
   - airBlocked: False
@@ -91864,8 +91644,6 @@ entities:
     pos: 62.5,-54.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11003
   type: CableApcExtension
   components:
@@ -95514,7 +95292,7 @@ entities:
   - pos: 62.5,-56.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86520.43
+  - SecondsUntilStateChange: -86639.06
     state: Opening
     type: Door
   - canCollide: True
@@ -95538,7 +95316,7 @@ entities:
   - pos: 63.5,-56.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86520.43
+  - SecondsUntilStateChange: -86639.06
     state: Opening
     type: Door
   - canCollide: True
@@ -96949,16 +96727,12 @@ entities:
   - pos: 44.5,-48.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11671
   type: Chair
   components:
   - pos: 46.5,-48.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11672
   type: PersonalAI
   components:
@@ -97092,8 +96866,6 @@ entities:
     pos: 28.5,-55.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11690
   type: Chair
   components:
@@ -97101,8 +96873,6 @@ entities:
     pos: 29.5,-55.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11691
   type: Chair
   components:
@@ -97110,8 +96880,6 @@ entities:
     pos: 30.5,-55.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11692
   type: Chair
   components:
@@ -97119,8 +96887,6 @@ entities:
     pos: 30.5,-54.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11693
   type: Chair
   components:
@@ -97128,8 +96894,6 @@ entities:
     pos: 29.5,-54.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11694
   type: Chair
   components:
@@ -97137,8 +96901,6 @@ entities:
     pos: 28.5,-54.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11695
   type: Chair
   components:
@@ -97146,8 +96908,6 @@ entities:
     pos: 32.5,-54.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11696
   type: Chair
   components:
@@ -97155,8 +96915,6 @@ entities:
     pos: 33.5,-54.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11697
   type: Chair
   components:
@@ -97164,8 +96922,6 @@ entities:
     pos: 34.5,-54.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11698
   type: Chair
   components:
@@ -97173,8 +96929,6 @@ entities:
     pos: 34.5,-55.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11699
   type: Chair
   components:
@@ -97182,8 +96936,6 @@ entities:
     pos: 33.5,-55.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11700
   type: Chair
   components:
@@ -97191,8 +96943,6 @@ entities:
     pos: 32.5,-55.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11701
   type: Chair
   components:
@@ -97200,8 +96950,6 @@ entities:
     pos: 32.5,-53.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11702
   type: Chair
   components:
@@ -97209,8 +96957,6 @@ entities:
     pos: 33.5,-53.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11703
   type: Chair
   components:
@@ -97218,8 +96964,6 @@ entities:
     pos: 34.5,-53.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11704
   type: Chair
   components:
@@ -97227,8 +96971,6 @@ entities:
     pos: 30.5,-53.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11705
   type: Chair
   components:
@@ -97236,8 +96978,6 @@ entities:
     pos: 29.5,-53.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11706
   type: Chair
   components:
@@ -97245,8 +96985,6 @@ entities:
     pos: 28.5,-53.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11707
   type: WindowReinforcedDirectional
   components:
@@ -97378,8 +97116,6 @@ entities:
     pos: 33.5,-51.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11727
   type: ComfyChair
   components:
@@ -97387,8 +97123,6 @@ entities:
     pos: 29.5,-51.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11728
   type: TableWood
   components:
@@ -97459,32 +97193,24 @@ entities:
     pos: 31.5,-47.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11738
   type: ComfyChair
   components:
   - pos: 32.5,-47.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11739
   type: ComfyChair
   components:
   - pos: 30.5,-47.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11740
   type: Chair
   components:
   - pos: 33.5,-48.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11741
   type: Chair
   components:
@@ -97492,8 +97218,6 @@ entities:
     pos: 29.5,-48.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 11742
   type: AirlockSecurityGlassLocked
   components:
@@ -98871,7 +98595,7 @@ entities:
   - pos: 47.5,-51.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -132770.11
+  - SecondsUntilStateChange: -132888.75
     state: Closing
     type: Door
   - enabled: False
@@ -98895,7 +98619,7 @@ entities:
   - pos: 47.5,-52.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -132770.11
+  - SecondsUntilStateChange: -132888.75
     state: Closing
     type: Door
   - enabled: False
@@ -98919,7 +98643,7 @@ entities:
   - pos: 47.5,-53.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -132770.11
+  - SecondsUntilStateChange: -132888.75
     state: Closing
     type: Door
   - enabled: False
@@ -98943,7 +98667,7 @@ entities:
   - pos: 47.5,-54.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -132770.11
+  - SecondsUntilStateChange: -132888.75
     state: Closing
     type: Door
   - enabled: False
@@ -99176,7 +98900,7 @@ entities:
   - pos: 52.5,-58.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -132757.78
+  - SecondsUntilStateChange: -132876.42
     state: Closing
     type: Door
   - enabled: False
@@ -99847,7 +99571,7 @@ entities:
   - pos: 50.5,-62.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -132760.31
+  - SecondsUntilStateChange: -132878.95
     state: Closing
     type: Door
   - enabled: False
@@ -100699,8 +100423,6 @@ entities:
     pos: 14.5,9.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 12145
   type: Intercom
   components:
@@ -100984,8 +100706,6 @@ entities:
     pos: -22.5,-9.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 12184
   type: ChairOfficeDark
   components:
@@ -101102,8 +100822,6 @@ entities:
     pos: -22.5,-10.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 12202
   type: ReinforcedWindow
   components:
@@ -101117,8 +100835,6 @@ entities:
     pos: -22.5,-13.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 12204
   type: Chair
   components:
@@ -101126,8 +100842,6 @@ entities:
     pos: -22.5,-14.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 12205
   type: WallSolid
   components:
@@ -101328,16 +101042,12 @@ entities:
   - pos: 62.5,-0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 12236
   type: ChairPilotSeat
   components:
   - pos: 59.5,-0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 12237
   type: TableWood
   components:
@@ -101357,8 +101067,6 @@ entities:
     pos: -48.5,10.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 12240
   type: TableWood
   components:
@@ -101383,8 +101091,6 @@ entities:
   - pos: 61.5,-0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 12244
   type: HandLabeler
   components:
@@ -105218,7 +104924,7 @@ entities:
     pos: 55.5,-56.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -132708.6
+  - SecondsUntilStateChange: -132827.23
     state: Closing
     type: Door
   - enabled: False
@@ -105243,7 +104949,7 @@ entities:
     pos: 54.5,-56.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -132708.6
+  - SecondsUntilStateChange: -132827.23
     state: Closing
     type: Door
   - enabled: False
@@ -108305,8 +108011,6 @@ entities:
   - pos: 25.5,-81.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 13129
   type: AtmosDeviceFanTiny
   components:
@@ -109739,64 +109443,48 @@ entities:
   - pos: 44.5,-70.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 13320
   type: Chair
   components:
   - pos: 43.5,-70.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 13321
   type: Chair
   components:
   - pos: 42.5,-70.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 13322
   type: Chair
   components:
   - pos: 41.5,-70.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 13323
   type: Chair
   components:
   - pos: 37.5,-70.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 13324
   type: Chair
   components:
   - pos: 36.5,-70.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 13325
   type: Chair
   components:
   - pos: 35.5,-70.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 13326
   type: Chair
   components:
   - pos: 34.5,-70.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 13327
   type: GasPipeStraight
   components:
@@ -111706,8 +111394,6 @@ entities:
     pos: -32.5,-5.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 13591
   type: WallSolid
   components:
@@ -113067,8 +112753,6 @@ entities:
     pos: -36.5,-16.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 13763
   type: ClothingNeckMantleCE
   components:
@@ -113671,8 +113355,6 @@ entities:
   - pos: 60.5,-0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 13840
   type: FireAlarm
   components:
@@ -116934,8 +116616,6 @@ entities:
     pos: -49.5,10.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 14291
   type: CableApcExtension
   components:
@@ -117866,8 +117546,6 @@ entities:
     pos: 23.5,16.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 14422
   type: WallReinforced
   components:
@@ -118624,7 +118302,7 @@ entities:
   - pos: 22.5,-40.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -81611.836
+  - SecondsUntilStateChange: -81730.47
     state: Opening
     type: Door
   - canCollide: True
@@ -123401,7 +123079,7 @@ entities:
   - pos: -56.5,-11.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -304517.88
+  - SecondsUntilStateChange: -304636.5
     state: Opening
     type: Door
   - enabled: True
@@ -123425,7 +123103,7 @@ entities:
   - pos: -56.5,-12.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -304517.88
+  - SecondsUntilStateChange: -304636.5
     state: Opening
     type: Door
   - enabled: True
@@ -123449,7 +123127,7 @@ entities:
   - pos: -56.5,-13.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -304517.88
+  - SecondsUntilStateChange: -304636.5
     state: Opening
     type: Door
   - enabled: True
@@ -123473,7 +123151,7 @@ entities:
   - pos: -56.5,-14.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -304517.88
+  - SecondsUntilStateChange: -304636.5
     state: Opening
     type: Door
   - enabled: True
@@ -123497,7 +123175,7 @@ entities:
   - pos: -56.5,-15.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -304517.88
+  - SecondsUntilStateChange: -304636.5
     state: Opening
     type: Door
   - enabled: True
@@ -123522,7 +123200,7 @@ entities:
     pos: -64.5,-22.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -73715.53
+  - SecondsUntilStateChange: -73834.164
     state: Opening
     type: Door
   - enabled: True
@@ -123547,7 +123225,7 @@ entities:
     pos: -65.5,-22.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -73715.53
+  - SecondsUntilStateChange: -73834.164
     state: Opening
     type: Door
   - enabled: True
@@ -123572,7 +123250,7 @@ entities:
     pos: -66.5,-22.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -73715.53
+  - SecondsUntilStateChange: -73834.164
     state: Opening
     type: Door
   - enabled: True
@@ -123597,7 +123275,7 @@ entities:
     pos: -67.5,-22.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -73715.53
+  - SecondsUntilStateChange: -73834.164
     state: Opening
     type: Door
   - enabled: True
@@ -123622,7 +123300,7 @@ entities:
     pos: -68.5,-22.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -73715.53
+  - SecondsUntilStateChange: -73834.164
     state: Opening
     type: Door
   - enabled: True
@@ -127215,7 +126893,7 @@ entities:
   - pos: -45.5,-34.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -388237.7
+  - SecondsUntilStateChange: -388356.3
     state: Closing
     type: Door
   - enabled: False
@@ -128948,7 +128626,7 @@ entities:
     pos: -40.5,-40.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -386588.03
+  - SecondsUntilStateChange: -386706.66
     state: Closing
     type: Door
   - enabled: False
@@ -128973,7 +128651,7 @@ entities:
     pos: -39.5,-40.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -386588.03
+  - SecondsUntilStateChange: -386706.66
     state: Closing
     type: Door
   - enabled: False
@@ -128998,7 +128676,7 @@ entities:
     pos: -38.5,-40.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -386588.03
+  - SecondsUntilStateChange: -386706.66
     state: Closing
     type: Door
   - enabled: False
@@ -129023,7 +128701,7 @@ entities:
     pos: -37.5,-40.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -386588.03
+  - SecondsUntilStateChange: -386706.66
     state: Closing
     type: Door
   - enabled: False
@@ -130894,8 +130572,6 @@ entities:
     pos: -54.5,-13.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 16053
   type: SheetSteel
   components:
@@ -134999,8 +134675,6 @@ entities:
     pos: -40.5,-79.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 16669
   type: StoolBar
   components:
@@ -135008,8 +134682,6 @@ entities:
     pos: -41.5,-79.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 16670
   type: StoolBar
   components:
@@ -135017,8 +134689,6 @@ entities:
     pos: -42.5,-79.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 16671
   type: StoolBar
   components:
@@ -135026,8 +134696,6 @@ entities:
     pos: -43.5,-79.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 16672
   type: StoolBar
   components:
@@ -135035,8 +134703,6 @@ entities:
     pos: -39.5,-78.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 16673
   type: StoolBar
   components:
@@ -135044,8 +134710,6 @@ entities:
     pos: -44.5,-78.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 16674
   type: WallReinforced
   components:
@@ -137445,8 +137109,6 @@ entities:
     pos: -56.5,-75.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17005
   type: Chair
   components:
@@ -137454,8 +137116,6 @@ entities:
     pos: -56.5,-76.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17006
   type: Chair
   components:
@@ -137463,8 +137123,6 @@ entities:
     pos: -56.5,-77.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17007
   type: Chair
   components:
@@ -137472,8 +137130,6 @@ entities:
     pos: -53.5,-82.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17008
   type: Chair
   components:
@@ -137481,32 +137137,24 @@ entities:
     pos: -55.5,-82.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17009
   type: Chair
   components:
   - pos: -53.5,-70.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17010
   type: Chair
   components:
   - pos: -54.5,-70.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17011
   type: Chair
   components:
   - pos: -55.5,-70.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17012
   type: Chair
   components:
@@ -137514,8 +137162,6 @@ entities:
     pos: -36.5,-81.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17013
   type: Chair
   components:
@@ -137523,8 +137169,6 @@ entities:
     pos: -36.5,-82.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17014
   type: Chair
   components:
@@ -137532,8 +137176,6 @@ entities:
     pos: -36.5,-83.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17015
   type: Chair
   components:
@@ -137541,8 +137183,6 @@ entities:
     pos: -47.5,-81.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17016
   type: Chair
   components:
@@ -137550,8 +137190,6 @@ entities:
     pos: -47.5,-82.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17017
   type: Chair
   components:
@@ -137559,8 +137197,6 @@ entities:
     pos: -47.5,-83.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17018
   type: VendingMachineSovietSoda
   components:
@@ -138807,8 +138443,6 @@ entities:
   - pos: -54.5,-58.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17169
   type: PottedPlantRandomPlastic
   components:
@@ -139665,8 +139299,6 @@ entities:
     pos: 69.5,-56.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17286
   type: RandomSpawner
   components:
@@ -140008,8 +139640,6 @@ entities:
     pos: 31.5,-28.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17329
   type: CaptainIDCard
   components:
@@ -140082,8 +139712,6 @@ entities:
     pos: 34.5,-36.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17337
   type: WallReinforced
   components:
@@ -140270,8 +139898,6 @@ entities:
   - pos: 70.5,-55.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17364
   type: WallSolid
   components:
@@ -141462,8 +141088,6 @@ entities:
     pos: -52.5,-87.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17535
   type: AirlockExternalGlassShuttleLocked
   components:
@@ -142652,8 +142276,6 @@ entities:
     pos: -57.5,-51.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17697
   type: Chair
   components:
@@ -142661,8 +142283,6 @@ entities:
     pos: -57.5,-52.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 17698
   type: Poweredlight
   components:
@@ -145163,8 +144783,6 @@ entities:
     pos: -22.5,24.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 18055
   type: Chair
   components:
@@ -145172,8 +144790,6 @@ entities:
     pos: -22.5,23.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 18056
   type: Chair
   components:
@@ -145181,8 +144797,6 @@ entities:
     pos: -22.5,22.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 18057
   type: DisposalPipe
   components:
@@ -146181,8 +145795,6 @@ entities:
     pos: -22.5,19.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 18177
   type: PowerCellRecharger
   components:
@@ -146337,7 +145949,7 @@ entities:
   - pos: -30.5,27.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86606.164
+  - SecondsUntilStateChange: -86724.8
     state: Opening
     type: Door
   - canCollide: True
@@ -146391,7 +146003,7 @@ entities:
   - pos: 29.5,9.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -56135.043
+  - SecondsUntilStateChange: -56253.68
     state: Opening
     type: Door
   - canCollide: True
@@ -146565,7 +146177,7 @@ entities:
   - pos: 34.5,9.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -56135.043
+  - SecondsUntilStateChange: -56253.68
     state: Opening
     type: Door
   - canCollide: True
@@ -146584,10 +146196,9 @@ entities:
       Toggle: []
     type: SignalReceiver
 - uid: 18222
-  type: Table
+  type: MaterialReclaimer
   components:
-  - rot: -1.5707963267948966 rad
-    pos: -39.5,18.5
+  - pos: -39.5,18.5
     parent: 1
     type: Transform
 - uid: 18223
@@ -147340,7 +146951,7 @@ entities:
   - pos: -49.5,19.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -266552.4
+  - SecondsUntilStateChange: -266671.03
     state: Closing
     type: Door
   - enabled: False
@@ -147364,7 +146975,7 @@ entities:
   - pos: -49.5,23.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -266552.4
+  - SecondsUntilStateChange: -266671.03
     state: Closing
     type: Door
   - enabled: False
@@ -147772,8 +147383,6 @@ entities:
     pos: -22.5,18.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 18317
   type: DisposalPipe
   components:
@@ -148166,8 +147775,6 @@ entities:
     pos: -0.5,34.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 18375
   type: Chair
   components:
@@ -148175,8 +147782,6 @@ entities:
     pos: -1.5,34.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 18376
   type: Chair
   components:
@@ -148184,8 +147789,6 @@ entities:
     pos: -2.5,34.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 18377
   type: TableCarpet
   components:
@@ -148867,7 +148470,7 @@ entities:
   - pos: 51.5,44.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -148913,7 +148516,7 @@ entities:
   - pos: 54.5,45.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -150276,7 +149879,7 @@ entities:
   - pos: -31.5,27.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86606.164
+  - SecondsUntilStateChange: -86724.8
     state: Opening
     type: Door
   - canCollide: True
@@ -151110,7 +150713,7 @@ entities:
     pos: 35.5,7.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -56135.043
+  - SecondsUntilStateChange: -56253.68
     state: Opening
     type: Door
   - canCollide: True
@@ -151426,7 +151029,7 @@ entities:
   - pos: -52.5,34.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -60679.543
+  - SecondsUntilStateChange: -60798.18
     state: Closing
     type: Door
   - enabled: False
@@ -151450,7 +151053,7 @@ entities:
   - pos: -52.5,30.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -60651.83
+  - SecondsUntilStateChange: -60770.465
     state: Closing
     type: Door
   - enabled: False
@@ -152018,7 +151621,7 @@ entities:
   - pos: -53.5,23.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -60720.477
+  - SecondsUntilStateChange: -60839.113
     state: Closing
     type: Door
   - enabled: False
@@ -152042,7 +151645,7 @@ entities:
   - pos: -53.5,19.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -60720.477
+  - SecondsUntilStateChange: -60839.113
     state: Closing
     type: Door
   - enabled: False
@@ -152558,7 +152161,7 @@ entities:
   - pos: -33.5,27.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86606.164
+  - SecondsUntilStateChange: -86724.8
     state: Opening
     type: Door
   - canCollide: True
@@ -161847,7 +161450,7 @@ entities:
   - pos: -49.5,13.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -46784.98
+  - SecondsUntilStateChange: -46903.617
     state: Opening
     type: Door
   - canCollide: True
@@ -161906,16 +161509,12 @@ entities:
   - pos: -48.5,7.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20162
   type: ComfyChair
   components:
   - pos: -47.5,7.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20163
   type: ComfyChair
   components:
@@ -161923,8 +161522,6 @@ entities:
     pos: -49.5,6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20164
   type: ComfyChair
   components:
@@ -161932,8 +161529,6 @@ entities:
     pos: -49.5,5.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20165
   type: ComfyChair
   components:
@@ -161941,8 +161536,6 @@ entities:
     pos: -48.5,4.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20166
   type: ComfyChair
   components:
@@ -161950,8 +161543,6 @@ entities:
     pos: -47.5,4.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20167
   type: ComfyChair
   components:
@@ -161959,8 +161550,6 @@ entities:
     pos: -46.5,6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20168
   type: ComfyChair
   components:
@@ -161968,8 +161557,6 @@ entities:
     pos: -46.5,5.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20169
   type: CarpetPurple
   components:
@@ -162800,7 +162387,7 @@ entities:
   - pos: 53.5,46.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -226968.64
+  - SecondsUntilStateChange: -227087.28
     state: Closing
     type: Door
   - enabled: False
@@ -162832,7 +162419,7 @@ entities:
   - pos: 55.5,46.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228971.03
+  - SecondsUntilStateChange: -229089.67
     state: Closing
     type: Door
   - enabled: False
@@ -162946,7 +162533,7 @@ entities:
   - pos: 50.5,47.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -163233,7 +162820,7 @@ entities:
   - pos: -48.5,13.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -46784.98
+  - SecondsUntilStateChange: -46903.617
     state: Opening
     type: Door
   - canCollide: True
@@ -165175,7 +164762,7 @@ entities:
   - pos: -31.5,32.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86606.164
+  - SecondsUntilStateChange: -86724.8
     state: Opening
     type: Door
   - canCollide: True
@@ -165216,7 +164803,7 @@ entities:
   - pos: 57.5,44.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -165260,7 +164847,7 @@ entities:
   - pos: 56.5,47.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -165291,8 +164878,6 @@ entities:
     pos: 65.5,-7.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20581
   type: WallReinforced
   components:
@@ -165371,7 +164956,7 @@ entities:
   - pos: 53.5,48.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -226968.64
+  - SecondsUntilStateChange: -227087.28
     state: Closing
     type: Door
   - enabled: False
@@ -165418,7 +165003,7 @@ entities:
   - pos: 58.5,47.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -165443,8 +165028,6 @@ entities:
     pos: 61.5,-6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20590
   type: Chair
   components:
@@ -165452,8 +165035,6 @@ entities:
     pos: 60.5,-6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20591
   type: ReinforcedWindow
   components:
@@ -165480,8 +165061,6 @@ entities:
   - pos: 31.5,-60.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20595
   type: Chair
   components:
@@ -165489,16 +165068,12 @@ entities:
     pos: 30.5,-62.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20596
   type: Chair
   components:
   - pos: 30.5,-60.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20597
   type: CableApcExtension
   components:
@@ -165575,7 +165150,7 @@ entities:
   - pos: 52.5,45.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -229206.42
+  - SecondsUntilStateChange: -229325.06
     state: Closing
     type: Door
   - enabled: False
@@ -165603,7 +165178,7 @@ entities:
   - pos: 53.5,44.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -226968.64
+  - SecondsUntilStateChange: -227087.28
     state: Closing
     type: Door
   - enabled: False
@@ -165631,7 +165206,7 @@ entities:
   - pos: 55.5,44.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -165701,7 +165276,7 @@ entities:
   - pos: 58.5,45.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -165863,7 +165438,7 @@ entities:
   - pos: 57.5,46.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -165901,7 +165476,7 @@ entities:
   - pos: 54.5,47.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -165925,7 +165500,7 @@ entities:
   - pos: 52.5,47.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -166086,8 +165661,6 @@ entities:
     pos: 65.5,-8.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20647
   type: WallReinforced
   components:
@@ -166167,7 +165740,7 @@ entities:
   - pos: 51.5,46.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -166235,7 +165808,7 @@ entities:
   - pos: 56.5,45.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -229065.12
+  - SecondsUntilStateChange: -229183.77
     state: Closing
     type: Door
   - enabled: False
@@ -167005,7 +166578,7 @@ entities:
   - pos: 50.5,45.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -228710.77
+  - SecondsUntilStateChange: -228829.4
     state: Closing
     type: Door
   - enabled: False
@@ -168235,8 +167808,6 @@ entities:
     pos: -50.5,10.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 20948
   type: CableApcExtension
   components:
@@ -168932,8 +168503,6 @@ entities:
     pos: 25.5,-4.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 21029
   type: GasPort
   components:
@@ -169053,7 +168622,7 @@ entities:
   - pos: 32.5,9.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -56135.043
+  - SecondsUntilStateChange: -56253.68
     state: Opening
     type: Door
   - canCollide: True
@@ -170183,8 +169752,6 @@ entities:
   - pos: 4.5,12.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 21173
   type: ClosetJanitorFilled
   components:
@@ -171598,8 +171165,6 @@ entities:
   - pos: 71.5,-55.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 21354
   type: ClothingHeadHelmetCosmonaut
   components:
@@ -172564,8 +172129,6 @@ entities:
     pos: 25.5,-85.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 21480
   type: WallReinforced
   components:
@@ -173982,8 +173545,6 @@ entities:
   - pos: 23.5,6.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 21612
   type: FireAlarm
   components:
@@ -177911,7 +177472,7 @@ entities:
   - pos: -33.5,32.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86606.164
+  - SecondsUntilStateChange: -86724.8
     state: Opening
     type: Door
   - canCollide: True
@@ -178031,8 +177592,6 @@ entities:
     pos: -5.5,-16.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22108
   type: TableWood
   components:
@@ -178115,8 +177674,6 @@ entities:
     pos: 30.5,-43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22120
   type: Chair
   components:
@@ -178124,8 +177681,6 @@ entities:
     pos: 29.5,-43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22121
   type: Chair
   components:
@@ -178133,8 +177688,6 @@ entities:
     pos: 28.5,-43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22122
   type: Chair
   components:
@@ -178142,8 +177695,6 @@ entities:
     pos: 18.5,-43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22123
   type: Chair
   components:
@@ -178151,8 +177702,6 @@ entities:
     pos: 17.5,-43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22124
   type: Chair
   components:
@@ -178160,8 +177709,6 @@ entities:
     pos: 16.5,-43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22125
   type: Chair
   components:
@@ -178169,8 +177716,6 @@ entities:
     pos: 44.5,-43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22126
   type: Chair
   components:
@@ -178178,8 +177723,6 @@ entities:
     pos: 43.5,-43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22127
   type: Chair
   components:
@@ -178187,8 +177730,6 @@ entities:
     pos: 42.5,-43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22128
   type: ClosetEmergencyFilledRandom
   components:
@@ -178310,8 +177851,6 @@ entities:
   - pos: 34.5,-34.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22138
   type: ClosetEmergencyFilledRandom
   components:
@@ -178342,8 +177881,6 @@ entities:
   - pos: 3.5,-40.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22140
   type: VendingMachineGames
   components:
@@ -178364,24 +177901,18 @@ entities:
   - pos: -14.5,8.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22143
   type: Chair
   components:
   - pos: -15.5,8.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22144
   type: Chair
   components:
   - pos: -16.5,8.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22145
   type: Chair
   components:
@@ -178389,8 +177920,6 @@ entities:
     pos: -40.5,-0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22146
   type: Chair
   components:
@@ -178398,8 +177927,6 @@ entities:
     pos: -39.5,-0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22147
   type: Chair
   components:
@@ -178407,8 +177934,6 @@ entities:
     pos: -38.5,-0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22148
   type: Chair
   components:
@@ -178416,8 +177941,6 @@ entities:
     pos: -36.5,-0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22149
   type: Chair
   components:
@@ -178425,8 +177948,6 @@ entities:
     pos: -35.5,-0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22150
   type: Chair
   components:
@@ -178434,8 +177955,6 @@ entities:
     pos: -34.5,-0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22151
   type: WallSolid
   components:
@@ -178925,8 +178444,6 @@ entities:
     pos: -17.5,-70.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22225
   type: Chair
   components:
@@ -178934,8 +178451,6 @@ entities:
     pos: -17.5,-71.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22226
   type: FoodMealEggplantParm
   components:
@@ -178979,8 +178494,6 @@ entities:
     pos: 31.5,-62.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22233
   type: ClothingHeadHatGreensoft
   components:
@@ -179020,8 +178533,6 @@ entities:
     pos: -18.5,-34.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22239
   type: Chair
   components:
@@ -179029,8 +178540,6 @@ entities:
     pos: -18.5,-33.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22240
   type: Chair
   components:
@@ -179038,8 +178547,6 @@ entities:
     pos: -18.5,-32.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22241
   type: Catwalk
   components:
@@ -179509,8 +179016,6 @@ entities:
     pos: -34.5,-67.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22299
   type: TableWood
   components:
@@ -179709,8 +179214,6 @@ entities:
     pos: 22.5,16.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22321
   type: Chair
   components:
@@ -179718,8 +179221,6 @@ entities:
     pos: 21.5,16.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22322
   type: ClosetEmergencyFilledRandom
   components:
@@ -180032,8 +179533,6 @@ entities:
     pos: 32.5,-18.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22354
   type: Chair
   components:
@@ -180041,8 +179540,6 @@ entities:
     pos: 31.5,-18.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22355
   type: Chair
   components:
@@ -180050,8 +179547,6 @@ entities:
     pos: 30.5,-18.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22356
   type: Chair
   components:
@@ -180059,8 +179554,6 @@ entities:
     pos: 20.5,-18.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22357
   type: Chair
   components:
@@ -180068,8 +179561,6 @@ entities:
     pos: 19.5,-18.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22358
   type: Chair
   components:
@@ -180077,8 +179568,6 @@ entities:
     pos: 18.5,-18.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22359
   type: GasPipeTJunction
   components:
@@ -180183,8 +179672,6 @@ entities:
     pos: -32.5,-7.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22373
   type: ClothingUniformJumpsuitJesterAlt
   components:
@@ -180198,8 +179685,6 @@ entities:
     pos: 18.5,1.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22375
   type: Chair
   components:
@@ -180207,8 +179692,6 @@ entities:
     pos: 18.5,0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22376
   type: DisposalBend
   components:
@@ -180347,8 +179830,6 @@ entities:
     pos: -7.5,3.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22394
   type: Grille
   components:
@@ -180364,8 +179845,6 @@ entities:
     pos: -8.5,3.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22396
   type: CableApcExtension
   components:
@@ -182134,8 +181613,6 @@ entities:
   - pos: 54.5,58.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22671
   type: GasPipeTJunction
   components:
@@ -184282,8 +183759,6 @@ entities:
     pos: 57.5,58.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22924
   type: Chair
   components:
@@ -184291,8 +183766,6 @@ entities:
     pos: 57.5,57.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22925
   type: Chair
   components:
@@ -184300,8 +183773,6 @@ entities:
     pos: 57.5,56.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22926
   type: Chair
   components:
@@ -184309,8 +183780,6 @@ entities:
     pos: 51.5,58.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22927
   type: Chair
   components:
@@ -184318,8 +183787,6 @@ entities:
     pos: 51.5,57.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22928
   type: Chair
   components:
@@ -184327,8 +183794,6 @@ entities:
     pos: 51.5,56.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22929
   type: hydroponicsTray
   components:
@@ -184696,8 +184161,6 @@ entities:
     pos: 55.5,29.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22977
   type: Chair
   components:
@@ -184705,8 +184168,6 @@ entities:
     pos: 55.5,28.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22978
   type: Chair
   components:
@@ -184714,8 +184175,6 @@ entities:
     pos: 52.5,29.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22979
   type: Chair
   components:
@@ -184723,8 +184182,6 @@ entities:
     pos: 52.5,28.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 22980
   type: d6Dice
   components:
@@ -185508,8 +184965,6 @@ entities:
   - pos: -18.5,67.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 23097
   type: AsteroidRock
   components:
@@ -185555,8 +185010,6 @@ entities:
   - pos: -16.5,67.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 23104
   type: Grille
   components:
@@ -187537,8 +186990,6 @@ entities:
     pos: 67.5,7.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 23391
   type: AsteroidRock
   components:
@@ -187630,8 +187081,6 @@ entities:
   - pos: 67.5,11.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 23404
   type: ChairWood
   components:
@@ -188050,16 +187499,12 @@ entities:
   - pos: 6.5,34.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 23466
   type: Chair
   components:
   - pos: 10.5,34.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 23467
   type: PoweredSmallLight
   components:
@@ -188226,7 +187671,7 @@ entities:
   - pos: -46.5,13.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -46784.98
+  - SecondsUntilStateChange: -46903.617
     state: Opening
     type: Door
   - canCollide: True
@@ -188256,7 +187701,7 @@ entities:
   - pos: -47.5,13.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -46784.98
+  - SecondsUntilStateChange: -46903.617
     state: Opening
     type: Door
   - canCollide: True
@@ -189748,7 +189193,7 @@ entities:
   - pos: 10.5,47.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -197959.9
+  - SecondsUntilStateChange: -198078.55
     state: Closing
     type: Door
   - enabled: False
@@ -189772,7 +189217,7 @@ entities:
   - pos: 10.5,49.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -197959.9
+  - SecondsUntilStateChange: -198078.55
     state: Closing
     type: Door
   - enabled: False
@@ -189796,7 +189241,7 @@ entities:
   - pos: 10.5,48.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -197959.9
+  - SecondsUntilStateChange: -198078.55
     state: Closing
     type: Door
   - enabled: False
@@ -190262,7 +189707,7 @@ entities:
     pos: 24.5,46.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -192947.94
+  - SecondsUntilStateChange: -193066.58
     state: Opening
     type: Door
   - enabled: True
@@ -190287,7 +189732,7 @@ entities:
     pos: 23.5,46.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -192947.94
+  - SecondsUntilStateChange: -193066.58
     state: Opening
     type: Door
   - enabled: True
@@ -190312,7 +189757,7 @@ entities:
     pos: 25.5,46.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -192947.94
+  - SecondsUntilStateChange: -193066.58
     state: Opening
     type: Door
   - enabled: True
@@ -190337,7 +189782,7 @@ entities:
     pos: 26.5,44.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -192947.94
+  - SecondsUntilStateChange: -193066.58
     state: Opening
     type: Door
   - enabled: True
@@ -190362,7 +189807,7 @@ entities:
     pos: 24.5,44.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -192947.94
+  - SecondsUntilStateChange: -193066.58
     state: Opening
     type: Door
   - enabled: True
@@ -190662,7 +190107,7 @@ entities:
     pos: 23.5,44.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -192947.94
+  - SecondsUntilStateChange: -193066.58
     state: Opening
     type: Door
   - enabled: True
@@ -190687,7 +190132,7 @@ entities:
     pos: 25.5,44.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -192947.94
+  - SecondsUntilStateChange: -193066.58
     state: Opening
     type: Door
   - enabled: True
@@ -190712,7 +190157,7 @@ entities:
     pos: 26.5,46.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -192947.94
+  - SecondsUntilStateChange: -193066.58
     state: Opening
     type: Door
   - enabled: True
@@ -190737,7 +190182,7 @@ entities:
     pos: 22.5,44.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -192947.94
+  - SecondsUntilStateChange: -193066.58
     state: Opening
     type: Door
   - enabled: True
@@ -190762,7 +190207,7 @@ entities:
     pos: 22.5,46.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -192947.94
+  - SecondsUntilStateChange: -193066.58
     state: Opening
     type: Door
   - enabled: True
@@ -193081,24 +192526,18 @@ entities:
   - pos: 44.5,33.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 24145
   type: ComfyChair
   components:
   - pos: 43.5,33.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 24146
   type: ComfyChair
   components:
   - pos: 42.5,33.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 24147
   type: PlushieSlime
   components:
@@ -194009,8 +193448,6 @@ entities:
     pos: 64.5,-0.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 24289
   type: ComfyChair
   components:
@@ -194018,8 +193455,6 @@ entities:
     pos: 64.5,-1.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 24290
   type: CigarGold
   components:
@@ -194093,8 +193528,6 @@ entities:
     pos: 44.5,28.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 24302
   type: ComfyChair
   components:
@@ -194102,8 +193535,6 @@ entities:
     pos: 45.5,28.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 24303
   type: ComfyChair
   components:
@@ -194111,8 +193542,6 @@ entities:
     pos: 46.5,28.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 24304
   type: SignDirectionalSec
   components:
@@ -197138,8 +196567,6 @@ entities:
     pos: 39.5,48.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 24736
   type: StoolBar
   components:
@@ -197147,8 +196574,6 @@ entities:
     pos: 38.5,48.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 24737
   type: StoolBar
   components:
@@ -197156,8 +196581,6 @@ entities:
     pos: 37.5,48.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 24738
   type: StoolBar
   components:
@@ -197165,8 +196588,6 @@ entities:
     pos: 36.5,48.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 24739
   type: VendingMachineBooze
   components:
@@ -199836,16 +199257,12 @@ entities:
   - pos: -1.5,43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 25076
   type: Chair
   components:
   - pos: -3.5,43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 25077
   type: Table
   components:
@@ -200565,8 +199982,6 @@ entities:
   - pos: -9.5,44.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 25177
   type: StoolBar
   components:
@@ -200575,8 +199990,6 @@ entities:
   - pos: -10.5,44.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 25178
   type: PottedPlantRandom
   components:
@@ -207517,24 +206930,18 @@ entities:
   - pos: -16.5,63.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26030
   type: Chair
   components:
   - pos: -17.5,63.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26031
   type: Chair
   components:
   - pos: -18.5,63.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26032
   type: Chair
   components:
@@ -207542,8 +206949,6 @@ entities:
     pos: -15.5,62.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26033
   type: Chair
   components:
@@ -207551,8 +206956,6 @@ entities:
     pos: -15.5,61.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26034
   type: Chair
   components:
@@ -207560,8 +206963,6 @@ entities:
     pos: -19.5,62.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26035
   type: Chair
   components:
@@ -207569,8 +206970,6 @@ entities:
     pos: -19.5,61.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26036
   type: Chair
   components:
@@ -207578,8 +206977,6 @@ entities:
     pos: -18.5,60.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26037
   type: Chair
   components:
@@ -207587,8 +206984,6 @@ entities:
     pos: -17.5,60.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26038
   type: Chair
   components:
@@ -207596,8 +206991,6 @@ entities:
     pos: -16.5,60.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26039
   type: DiceBag
   components:
@@ -207835,8 +207228,6 @@ entities:
     pos: -54.5,-48.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26073
   type: ComfyChair
   components:
@@ -207844,16 +207235,12 @@ entities:
     pos: -54.5,-49.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26074
   type: ComfyChair
   components:
   - pos: -55.5,-47.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26075
   type: ComfyChair
   components:
@@ -207861,8 +207248,6 @@ entities:
     pos: -55.5,-50.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26076
   type: Table
   components:
@@ -209319,7 +208704,7 @@ entities:
   - pos: -8.5,-91.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -176842.02
+  - SecondsUntilStateChange: -176960.66
     state: Opening
     type: Door
   - enabled: True
@@ -209347,7 +208732,7 @@ entities:
   - pos: -8.5,-92.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -176842.02
+  - SecondsUntilStateChange: -176960.66
     state: Opening
     type: Door
   - enabled: True
@@ -209375,7 +208760,7 @@ entities:
   - pos: -8.5,-93.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -176842.02
+  - SecondsUntilStateChange: -176960.66
     state: Opening
     type: Door
   - enabled: True
@@ -209432,7 +208817,7 @@ entities:
   - pos: -6.5,-91.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -176842.02
+  - SecondsUntilStateChange: -176960.66
     state: Opening
     type: Door
   - enabled: True
@@ -209460,7 +208845,7 @@ entities:
   - pos: -6.5,-90.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -176842.02
+  - SecondsUntilStateChange: -176960.66
     state: Opening
     type: Door
   - enabled: True
@@ -209494,7 +208879,7 @@ entities:
   - pos: -6.5,-92.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -176842.02
+  - SecondsUntilStateChange: -176960.66
     state: Opening
     type: Door
   - enabled: True
@@ -209522,7 +208907,7 @@ entities:
   - pos: -6.5,-93.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -176842.02
+  - SecondsUntilStateChange: -176960.66
     state: Opening
     type: Door
   - enabled: True
@@ -209550,7 +208935,7 @@ entities:
   - pos: -8.5,-90.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -176842.02
+  - SecondsUntilStateChange: -176960.66
     state: Opening
     type: Door
   - enabled: True
@@ -210267,7 +209652,7 @@ entities:
   - pos: -18.5,-96.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -175085.03
+  - SecondsUntilStateChange: -175203.67
     state: Closing
     type: Door
   - enabled: False
@@ -210291,7 +209676,7 @@ entities:
   - pos: -18.5,-98.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -175085.03
+  - SecondsUntilStateChange: -175203.67
     state: Closing
     type: Door
   - enabled: False
@@ -210315,7 +209700,7 @@ entities:
   - pos: -26.5,-96.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -175093.36
+  - SecondsUntilStateChange: -175212
     state: Closing
     type: Door
   - enabled: False
@@ -210339,7 +209724,7 @@ entities:
   - pos: -26.5,-98.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -175093.36
+  - SecondsUntilStateChange: -175212
     state: Closing
     type: Door
   - enabled: False
@@ -212957,8 +212342,6 @@ entities:
     pos: -40.5,-90.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26738
   type: Chair
   components:
@@ -212966,8 +212349,6 @@ entities:
     pos: -40.5,-89.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26739
   type: WindowReinforcedDirectional
   components:
@@ -212982,8 +212363,6 @@ entities:
     pos: -43.5,-89.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26741
   type: Chair
   components:
@@ -212991,8 +212370,6 @@ entities:
     pos: -43.5,-90.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26742
   type: ComputerFrame
   components:
@@ -213766,8 +213143,6 @@ entities:
   - pos: -42.5,-97.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26847
   type: ChairWood
   components:
@@ -213894,8 +213269,6 @@ entities:
     pos: -4.5,-98.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26862
   type: Chair
   components:
@@ -213903,8 +213276,6 @@ entities:
     pos: -4.5,-99.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26863
   type: PottedPlantRandomPlastic
   components:
@@ -214034,8 +213405,6 @@ entities:
   - pos: -30.5,-96.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26880
   type: PoweredlightSodium
   components:
@@ -214087,8 +213456,6 @@ entities:
     pos: -21.5,-97.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26886
   type: Grille
   components:
@@ -214842,8 +214209,6 @@ entities:
     pos: -23.5,-97.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 26948
   type: PaperBin10
   components:
@@ -216623,16 +215988,12 @@ entities:
   - pos: -68.5,-42.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 27220
   type: Chair
   components:
   - pos: -69.5,-42.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 27221
   type: Chair
   components:
@@ -216640,8 +216001,6 @@ entities:
     pos: -70.5,-43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 27222
   type: Chair
   components:
@@ -216649,8 +216008,6 @@ entities:
     pos: -70.5,-44.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 27223
   type: VendingMachineTankDispenserEVA
   components:
@@ -216981,8 +216338,6 @@ entities:
     pos: 62.5,-7.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 27264
   type: Chair
   components:
@@ -216990,8 +216345,6 @@ entities:
     pos: 62.5,-8.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 27265
   type: Chair
   components:
@@ -216999,8 +216352,6 @@ entities:
     pos: 62.5,-9.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 27266
   type: Railing
   components:
@@ -220327,7 +219678,7 @@ entities:
   - pos: 67.5,-39.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -130866.914
+  - SecondsUntilStateChange: -130985.55
     state: Closing
     type: Door
   - enabled: False
@@ -222268,8 +221619,6 @@ entities:
   - pos: 2.5,-40.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 27937
   type: CableApcExtension
   components:
@@ -223356,8 +222705,6 @@ entities:
   - pos: 60.5,-64.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28088
   type: Grille
   components:
@@ -223402,16 +222749,12 @@ entities:
   - pos: 64.5,-66.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28095
   type: Chair
   components:
   - pos: 64.5,-64.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28096
   type: CarpetChapel
   components:
@@ -223424,80 +222767,60 @@ entities:
   - pos: 62.5,-66.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28098
   type: Chair
   components:
   - pos: 63.5,-66.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28099
   type: Chair
   components:
   - pos: 59.5,-66.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28100
   type: Chair
   components:
   - pos: 58.5,-66.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28101
   type: Chair
   components:
   - pos: 62.5,-62.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28102
   type: Chair
   components:
   - pos: 63.5,-62.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28103
   type: Chair
   components:
   - pos: 59.5,-62.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28104
   type: Chair
   components:
   - pos: 58.5,-62.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28105
   type: Chair
   components:
   - pos: 58.5,-64.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28106
   type: Chair
   components:
   - pos: 59.5,-64.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28107
   type: WallReinforced
   components:
@@ -223516,24 +222839,18 @@ entities:
   - pos: 62.5,-64.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28110
   type: Chair
   components:
   - pos: 63.5,-64.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28111
   type: Chair
   components:
   - pos: 64.5,-62.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28112
   type: FirelockGlass
   components:
@@ -223546,8 +222863,6 @@ entities:
   - pos: 60.5,-62.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28114
   type: WallSolid
   components:
@@ -225581,8 +224896,6 @@ entities:
   - pos: 50.5,-32.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28421
   type: ClosetBombFilled
   components:
@@ -225632,8 +224945,6 @@ entities:
   - pos: 60.5,-66.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28426
   type: ToySpawner
   components:
@@ -226888,8 +226199,6 @@ entities:
     pos: 69.5,-57.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28605
   type: PosterContrabandCommunistState
   components:
@@ -227038,8 +226347,6 @@ entities:
     pos: 56.5,-67.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28629
   type: Chair
   components:
@@ -227047,8 +226354,6 @@ entities:
     pos: 54.5,-67.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28630
   type: TableReinforced
   components:
@@ -227369,7 +226674,7 @@ entities:
   - pos: 59.5,-54.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86520.43
+  - SecondsUntilStateChange: -86639.06
     state: Opening
     type: Door
   - canCollide: True
@@ -227393,7 +226698,7 @@ entities:
   - pos: 65.5,-54.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86520.43
+  - SecondsUntilStateChange: -86639.06
     state: Opening
     type: Door
   - canCollide: True
@@ -227418,7 +226723,7 @@ entities:
     pos: 66.5,-51.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86520.43
+  - SecondsUntilStateChange: -86639.06
     state: Opening
     type: Door
   - canCollide: True
@@ -227443,7 +226748,7 @@ entities:
     pos: 66.5,-52.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86520.43
+  - SecondsUntilStateChange: -86639.06
     state: Opening
     type: Door
   - canCollide: True
@@ -227468,7 +226773,7 @@ entities:
     pos: 58.5,-51.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86520.43
+  - SecondsUntilStateChange: -86639.06
     state: Opening
     type: Door
   - canCollide: True
@@ -227493,7 +226798,7 @@ entities:
     pos: 58.5,-52.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86520.43
+  - SecondsUntilStateChange: -86639.06
     state: Opening
     type: Door
   - canCollide: True
@@ -227517,7 +226822,7 @@ entities:
   - pos: 61.5,-50.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86520.43
+  - SecondsUntilStateChange: -86639.06
     state: Opening
     type: Door
   - canCollide: True
@@ -227541,7 +226846,7 @@ entities:
   - pos: 63.5,-50.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86520.43
+  - SecondsUntilStateChange: -86639.06
     state: Opening
     type: Door
   - canCollide: True
@@ -227749,7 +227054,7 @@ entities:
   - pos: -20.5,-58.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86461.234
+  - SecondsUntilStateChange: -86579.87
     state: Opening
     type: Door
   - canCollide: True
@@ -227773,7 +227078,7 @@ entities:
   - pos: -18.5,-58.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -86461.234
+  - SecondsUntilStateChange: -86579.87
     state: Opening
     type: Door
   - canCollide: True
@@ -227823,7 +227128,7 @@ entities:
   - pos: -37.5,-14.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -36674.082
+  - SecondsUntilStateChange: -36792.72
     state: Opening
     type: Door
   - canCollide: True
@@ -227848,7 +227153,7 @@ entities:
     pos: -33.5,-15.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -36674.082
+  - SecondsUntilStateChange: -36792.72
     state: Opening
     type: Door
   - canCollide: True
@@ -227873,7 +227178,7 @@ entities:
     pos: -33.5,-17.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -36674.082
+  - SecondsUntilStateChange: -36792.72
     state: Opening
     type: Door
   - canCollide: True
@@ -227897,7 +227202,7 @@ entities:
   - pos: 0.5,-2.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -36716.934
+  - SecondsUntilStateChange: -36835.57
     state: Opening
     type: Door
   - canCollide: True
@@ -227921,7 +227226,7 @@ entities:
   - pos: 1.5,-2.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -36716.934
+  - SecondsUntilStateChange: -36835.57
     state: Opening
     type: Door
   - canCollide: True
@@ -227953,7 +227258,7 @@ entities:
     pos: 7.5,9.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -25870.01
+  - SecondsUntilStateChange: -25988.646
     state: Opening
     type: Door
   - canCollide: True
@@ -227978,7 +227283,7 @@ entities:
     pos: 7.5,8.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -25870.01
+  - SecondsUntilStateChange: -25988.646
     state: Opening
     type: Door
   - canCollide: True
@@ -228003,7 +227308,7 @@ entities:
     pos: 7.5,7.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -25870.01
+  - SecondsUntilStateChange: -25988.646
     state: Opening
     type: Door
   - canCollide: True
@@ -228027,7 +227332,7 @@ entities:
   - pos: 2.5,4.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -25870.01
+  - SecondsUntilStateChange: -25988.646
     state: Opening
     type: Door
   - canCollide: True
@@ -228066,7 +227371,7 @@ entities:
   - pos: 0.5,4.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -25870.01
+  - SecondsUntilStateChange: -25988.646
     state: Opening
     type: Door
   - canCollide: True
@@ -228106,7 +227411,7 @@ entities:
   - pos: 5.5,11.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -25870.01
+  - SecondsUntilStateChange: -25988.646
     state: Opening
     type: Door
   - canCollide: True
@@ -228130,7 +227435,7 @@ entities:
   - pos: 4.5,11.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -25870.01
+  - SecondsUntilStateChange: -25988.646
     state: Opening
     type: Door
   - canCollide: True
@@ -228339,7 +227644,7 @@ entities:
   - pos: 23.5,-40.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -81611.836
+  - SecondsUntilStateChange: -81730.47
     state: Opening
     type: Door
   - canCollide: True
@@ -228363,7 +227668,7 @@ entities:
   - pos: 24.5,-40.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -81611.836
+  - SecondsUntilStateChange: -81730.47
     state: Opening
     type: Door
   - canCollide: True
@@ -228387,7 +227692,7 @@ entities:
   - pos: 25.5,-40.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -81611.836
+  - SecondsUntilStateChange: -81730.47
     state: Opening
     type: Door
   - canCollide: True
@@ -228411,7 +227716,7 @@ entities:
   - pos: 26.5,-40.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -81611.836
+  - SecondsUntilStateChange: -81730.47
     state: Opening
     type: Door
   - canCollide: True
@@ -228435,7 +227740,7 @@ entities:
   - pos: 27.5,-40.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -81611.836
+  - SecondsUntilStateChange: -81730.47
     state: Opening
     type: Door
   - canCollide: True
@@ -228459,7 +227764,7 @@ entities:
   - pos: 28.5,-40.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -81611.836
+  - SecondsUntilStateChange: -81730.47
     state: Opening
     type: Door
   - canCollide: True
@@ -229262,7 +228567,7 @@ entities:
     pos: -2.5,-4.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -36716.934
+  - SecondsUntilStateChange: -36835.57
     state: Opening
     type: Door
   - canCollide: True
@@ -229416,8 +228721,6 @@ entities:
     pos: 45.5,-43.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28877
   type: AirSensor
   components:
@@ -230056,8 +229359,6 @@ entities:
   - pos: -11.5,44.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 28968
   type: Railing
   components:
@@ -230412,7 +229713,7 @@ entities:
   - pos: 34.5,18.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -54630.633
+  - SecondsUntilStateChange: -54749.27
     state: Opening
     type: Door
   - canCollide: True
@@ -230436,7 +229737,7 @@ entities:
   - pos: 35.5,18.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -54630.633
+  - SecondsUntilStateChange: -54749.27
     state: Opening
     type: Door
   - canCollide: True
@@ -230460,7 +229761,7 @@ entities:
   - pos: 36.5,18.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -54630.633
+  - SecondsUntilStateChange: -54749.27
     state: Opening
     type: Door
   - canCollide: True
@@ -234129,8 +233430,6 @@ entities:
     pos: -28.5,-5.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 29523
   type: ToiletDirtyWater
   components:
@@ -234138,8 +233437,6 @@ entities:
     pos: -28.5,-7.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 29524
   type: Table
   components:
@@ -234941,8 +234238,6 @@ entities:
   - pos: -5.5,-14.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 29631
   type: Intercom
   components:
@@ -235290,7 +234585,7 @@ entities:
   - pos: -11.5,-11.5
     parent: 1
     type: Transform
-  - SecondsUntilStateChange: -21792.436
+  - SecondsUntilStateChange: -21911.072
     state: Closing
     type: Door
   - enabled: False
@@ -235755,8 +235050,6 @@ entities:
   - pos: -0.5,-73.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 29745
   type: MaintenanceWeaponSpawner
   components:
@@ -237737,32 +237030,24 @@ entities:
   - pos: 16.5,-79.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 29990
   type: ComfyChair
   components:
   - pos: 14.5,-79.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 29991
   type: ComfyChair
   components:
   - pos: 13.5,-79.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 29992
   type: ComfyChair
   components:
   - pos: 17.5,-79.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 29993
   type: ComfyChair
   components:
@@ -237770,8 +237055,6 @@ entities:
     pos: 11.5,-81.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 29994
   type: ComfyChair
   components:
@@ -237779,8 +237062,6 @@ entities:
     pos: 11.5,-82.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 29995
   type: ComfyChair
   components:
@@ -237788,8 +237069,6 @@ entities:
     pos: 11.5,-84.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 29996
   type: ComfyChair
   components:
@@ -237797,8 +237076,6 @@ entities:
     pos: 11.5,-85.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 29997
   type: WallReinforced
   components:
@@ -237954,8 +237231,6 @@ entities:
     pos: 14.5,-87.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 30017
   type: ComfyChair
   components:
@@ -237963,8 +237238,6 @@ entities:
     pos: 13.5,-87.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 30018
   type: ComfyChair
   components:
@@ -237972,8 +237245,6 @@ entities:
     pos: 17.5,-87.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 30019
   type: FoodDonutCaramel
   components:
@@ -237987,8 +237258,6 @@ entities:
     pos: 16.5,-87.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 30021
   type: DisposalPipe
   components:
@@ -238579,8 +237848,6 @@ entities:
     pos: 25.5,-69.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 30092
   type: Chair
   components:
@@ -238588,8 +237855,6 @@ entities:
     pos: 26.5,-69.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 30093
   type: Grille
   components:
@@ -239322,8 +238587,6 @@ entities:
   - pos: 50.5,-71.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 30189
   type: Chair
   components:
@@ -239331,8 +238594,6 @@ entities:
     pos: 50.5,-73.5
     parent: 1
     type: Transform
-  - bodyType: Static
-    type: Physics
 - uid: 30190
   type: Table
   components:
@@ -240537,6 +239798,18 @@ entities:
   type: DeskBell
   components:
   - pos: 29.278196,-39.552807
+    parent: 1
+    type: Transform
+- uid: 30336
+  type: SpawnMobShiva
+  components:
+  - pos: 4.5,19.5
+    parent: 1
+    type: Transform
+- uid: 30337
+  type: DogBed
+  components:
+  - pos: 26.5,23.5
     parent: 1
     type: Transform
 ...
