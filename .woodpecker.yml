@@ -26,5 +26,3 @@ pipeline:
     commands:
       - pip3 install --ignore-installed --user pillow jsonschema
       - python3 RobustToolbox/Schemas/validate_rsis.py Resources/
-
-branches: master
