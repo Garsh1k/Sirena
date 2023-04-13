@@ -32,6 +32,9 @@ Space Station 14 это ремейк SS13, который работает на 
 
 Обратите внимание, что некоторые ассеты лицензированы на некоммерческой основе [CC-BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) или аналогичной некоммерческой лицензией, и их необходимо удалить, если вы хотите использовать этот проект в коммерческих целях.
 
+## Проверки
+[![status-badge](https://ci.codeberg.org/api/badges/NekoDar/SS14-Sirena/status.svg)](https://ci.codeberg.org/NekoDar/SS14-Sirena)
+
 ## Feedback/обратная связь
 If you notice that any license is infringing, please report it immediately either on Neko Dar#8948 in discord, or at email hinc5173@gmail.com
 
