@@ -148,7 +148,7 @@ entities:
         tiles: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXgAAAEQAAAJEAAABRAAAA0QAAAJEAAAARAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAF4AAABEAAACRAAAAUQAAANeAAAARAAAA0QAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABeAAAARAAAAkQAAABEAAABXgAAAF4AAABEAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXgAAAF4AAABeAAAAXgAAAF4AAAAWAAAARAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAF4AAABEAAABRAAAAUQAAAJEAAAARAAAA0QAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABeAAAARAAAASgAAAAoAAAAKAAAACgAAAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXgAAAEQAAAMoAAAAKAAAACgAAAAoAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAF4AAABEAAACKAAAACgAAAAoAAAAKAAAACgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABeAAAARAAAAigAAAAoAAAAKAAAACgAAAAoAAAAXQAAAF0AAABdAAAAXQAAAF0AAABdAAAAXQAAAF0AAABdAAAAXgAAAEQAAAIoAAAAKAAAACgAAAAoAAAAKAAAAAAAAAAAAAAAXQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAF4AAABEAAADRAAAAUQAAAFEAAABRAAAAkQAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABeAAAAFgAAAhYAAAMWAAAAXgAAAE8AAABeAAAAAAAAAAAAAABdAAAAAAAAAAAAAAAAAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAAAAAAAAAAAAXQAAAAAAAAAAAAAAAAAAAF4AAABeAAAAXgAAADgAAAFeAAAAXgAAAF4AAABOAAAAXgAAAF4AAAAAAAAAAAAAAF0AAAAAAAAAAAAAAAAAAABeAAAAOAAAAF4AAABeAAAAOAAAATgAAAFeAAAAXgAAAF4AAABeAAAAAAAAAAAAAABdAAAAAAAAAAAAAAAKAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAA==
       -1,4:
         ind: -1,4
-        tiles: FgAAAjEAAAAxAAAAMQAAADEAAAAxAAAAFgAAABYAAAIWAAADXgAAAEQAAAJEAAADRAAAAl4AAABRAAABUQAAABYAAAMxAAAAMQAAADEAAAAxAAAAMQAAABYAAAAWAAAAFgAAAF4AAABEAAABRAAAAEQAAAJeAAAATwAAAF4AAAAWAAAAMQAAADEAAAAxAAAAMQAAADEAAAAWAAAAFgAAARYAAAFeAAAARAAAAEQAAANEAAADXgAAAF4AAABOAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAFgAAAF4AAABeAAAAXgAAAF4AAAAWAAAAXgAAAF4AAABeAAAATgAAABYAAAJeAAAAFgAAAhYAAAIWAAADFgAAAxYAAAEWAAADFgAAAV4AAAAWAAADFgAAARYAAANeAAAAXgAAAF4AAAAWAAADXgAAABYAAAEWAAACFgAAARYAAAAWAAABFgAAAxYAAANeAAAAFgAAARYAAAEWAAAATwAAAF4AAABeAAAAFgAAAl4AAAAWAAABFgAAAxYAAAMWAAAAFgAAARYAAAMWAAADXgAAABYAAAAWAAACFgAAAl4AAABeAAAAXgAAABYAAAJeAAAAXgAAAF4AAAAWAAACFgAAAxYAAAAWAAABFgAAA14AAAAWAAADFgAAARYAAABeAAAAMAAAAF4AAAAWAAAAFgAAABYAAAEWAAAAFgAAARYAAAEWAAACFgAAARYAAAFeAAAAXgAAAF4AAABeAAAAXgAAAF4AAAAwAAAAFgAAARYAAAIWAAABXgAAABYAAAIWAAABFgAAAhYAAAAWAAADXgAAAF4AAABeAAAAXgAAAF4AAAAwAAAAMAAAABYAAAEWAAACFgAAAl4AAAAWAAAAFgAAAxYAAAMWAAAAFgAAAV4AAABeAAAAXgAAAF4AAABeAAAAMAAAAF4AAAAWAAADFgAAARYAAANeAAAAFgAAAxYAAAMWAAAAFgAAARYAAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAFgAAAxYAAAMWAAACXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAAAEAAABBAAAAF4AAABeAAAAXgAAAF4AAAAKAAAACgAAAAoAAAAKAAAAXQAAAF4AAABeAAAAXgAAAF4AAABeAAAACgAAAAQAAAIKAAAACgAAAAoAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAF0AAABdAAAAXQAAAF0AAABdAAAAXQAAAAAAAAAEAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABdAAAAAAAAAAAAAAAAAAAAAAAAAF0AAAAAAAAACgAAAA==
+        tiles: FgAAAjEAAAAxAAAAMQAAADEAAAAxAAAAFgAAABYAAAIWAAADXgAAAEQAAAJEAAADRAAAAl4AAABRAAABUQAAABYAAAMxAAAAMQAAADEAAAAxAAAAMQAAABYAAAAWAAAAFgAAAF4AAABEAAABRAAAAEQAAAJeAAAATwAAAF4AAAAWAAAAMQAAADEAAAAxAAAAMQAAADEAAAAWAAAAFgAAARYAAAFeAAAARAAAAEQAAANEAAADXgAAAF4AAABOAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAFgAAAF4AAABeAAAAXgAAAF4AAAAWAAAAXgAAAF4AAABeAAAATgAAABYAAAJeAAAAFgAAAhYAAAIWAAADFgAAAxYAAAEWAAADFgAAAV4AAAAWAAADFgAAARYAAANeAAAAXgAAAF4AAAAWAAADXgAAABYAAAEWAAACFgAAARYAAAAWAAABFgAAAxYAAANeAAAAFgAAARYAAAEWAAAATwAAAF4AAABeAAAAFgAAAl4AAAAWAAABFgAAAxYAAAMWAAAAFgAAARYAAAMWAAADXgAAABYAAAAWAAACFgAAAl4AAABeAAAAXgAAABYAAAJeAAAAXgAAAF4AAAAWAAACFgAAAxYAAAAWAAABFgAAA14AAAAWAAADFgAAARYAAABeAAAAMAAAAF4AAAAWAAAAFgAAABYAAAEWAAAAFgAAARYAAAEWAAACFgAAARYAAAFeAAAAXgAAAF4AAABeAAAAXgAAAF4AAAAwAAAAFgAAARYAAAIWAAABXgAAABYAAAIWAAABFgAAAhYAAAAWAAADXgAAAF4AAABeAAAAXgAAAF4AAAAwAAAAMAAAABYAAAEWAAACFgAAAl4AAAAWAAAAFgAAAxYAAAMWAAAAFgAAAV4AAABeAAAAXgAAAF4AAABeAAAAMAAAAF4AAAAWAAADFgAAARYAAANeAAAAFgAAAxYAAAMWAAAAFgAAARYAAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAFgAAAxYAAAMWAAACXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAAAEAAABBAAAAF4AAABeAAAAXgAAAF4AAAAKAAAACgAAAAoAAAAKAAAAXQAAAF4AAAAAAAAAAAAAAAAAAABeAAAACgAAAAQAAAIKAAAACgAAAAoAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgAAAA==
       -2,4:
         ind: -2,4
         tiles: XgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAEQAAANEAAAAXgAAABYAAAAWAAAAFgAAARYAAAMWAAAAFgAAAl4AAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAE8AAAAWAAACFgAAAxYAAAIWAAABFgAAARYAAAJeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAABYAAAFeAAAAXgAAABYAAAMWAAACMQAAAF4AAAAxAAAAMQAAAF4AAABeAAAAXgAAAF4AAABeAAAAFgAAABYAAAIWAAAAFgAAA14AAABeAAAAFgAAAjEAAAAxAAAAMQAAADEAAABeAAAAXgAAAF4AAABeAAAAXgAAABYAAAIWAAABFgAAAxYAAAFeAAAAFgAAAhYAAAExAAAAMQAAADEAAAAxAAAAXgAAAF4AAABeAAAARwAAAF4AAAAWAAABFgAAAxYAAAAWAAAAXgAAABYAAAAWAAADMQAAADEAAABeAAAAXgAAAF4AAABeAAAAXgAAAEQAAAFeAAAAFgAAAxYAAAIWAAACFgAAAV4AAAAWAAAAFgAAAV4AAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABEAAADXgAAAF4AAABeAAAAFgAAAV4AAABeAAAAFgAAAxYAAAA6AAAAXgAAADMAAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABPAAAAFgAAABYAAAAWAAACFgAAARYAAAIWAAADOgAAAF4AAAAzAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAABYAAAEWAAABFgAAAhYAAAAWAAACFgAAAzoAAABeAAAAMwAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAABYAAAEWAAAAFgAAAxYAAAJeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAABeAAAAFgAAA14AAAAWAAAAFgAAABYAAAEWAAAABAAAAQQAAAEEAAABBAAAAgQAAAIEAAACBAAAAQQAAAIEAAABXgAAABYAAAMWAAADFgAAAxYAAAAWAAABFgAAAwQAAAJeAAAACgAAAAoAAAAKAAAACgAAAAoAAAAEAAAABAAAAV4AAABeAAAAXgAAAF4AAABeAAAAXgAAAF4AAAAKAAAACgAAAAAAAAAAAAAAAAAAAAAAAAAKAAAACgAAAAQAAAAEAAACBAAAAQQAAAAKAAAACgAAAAoAAAAKAAAAAAAAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAoAAAAKAAAACgAAAAoAAAAKAAAACgAAAAoAAAAKAAAACgAAAA==
@@ -442,7 +442,7 @@ entities:
         tiles: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABdAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABdAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAF0AAABdAAAAXQAAAF0AAABdAAAAXQAAAF0AAABdAAAAXQAAAF0AAABdAAAAXQAAAF0AAABdAAAAXQAAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
       -1,5:
         ind: -1,5
-        tiles: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABdAAAAAAAAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXQAAAAAAAAAAAAAAAAAAAAAAAABdAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAAAAAAAAAAAAXQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABdAAAAAAAAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXQAAAAAAAAAAAAAAAAAAAAAAAABdAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAAAAAAAAAAAAXQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABdAAAAAAAAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXQAAAF0AAABdAAAAXQAAAF0AAABdAAAAXQAAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+        tiles: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXQAAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
     type: MapGrid
   - type: Broadphase
   - angularDamping: 0.05
@@ -565,11 +565,6 @@ entities:
         decals:
           793: -40,78
       - node:
-          color: '#DE3A3A96'
-          id: Bot
-        decals:
-          5191: 111,-23
-      - node:
           color: '#EFB341C3'
           id: Bot
         decals:
@@ -580,6 +575,11 @@ entities:
           398: 6,13
           399: 6,12
           400: 2,13
+      - node:
+          color: '#EFB34196'
+          id: Bot
+        decals:
+          1827: 42,22
       - node:
           color: '#EFB341FF'
           id: Bot
@@ -596,13 +596,17 @@ entities:
           4887: 107,-16
           4888: 106,-16
       - node:
+          color: '#DE3A3A96'
+          id: Bot
+        decals:
+          5191: 111,-23
+      - node:
           color: '#FFFFFFFF'
           id: Bot
         decals:
           71: -20,24
           72: -22,19
           73: -4,24
-          74: -11,8
           75: -18,28
           76: -6,34
           456: -17,39
@@ -942,11 +946,6 @@ entities:
           8113: 95,44
           8228: 76,-4
       - node:
-          color: '#EFB34196'
-          id: Bot
-        decals:
-          1827: 42,22
-      - node:
           cleanable: True
           color: '#FFFFFFFF'
           id: Bot
@@ -1100,6 +1099,7 @@ entities:
         decals:
           1085: -10,63
           1120: -8,68
+          8734: 30,-25
       - node:
           color: '#334E6DC8'
           id: BrickTileDarkInnerSe
@@ -1112,17 +1112,17 @@ entities:
           554: -32,30
           1118: -12,75
       - node:
+          color: '#334E6DC8'
+          id: BrickTileDarkInnerSw
+        decals:
+          5766: 49,-6
+      - node:
           color: '#FFFFFFFF'
           id: BrickTileDarkInnerSw
         decals:
           553: -30,30
           1119: -8,75
           1811: 18,-3
-      - node:
-          color: '#334E6DC8'
-          id: BrickTileDarkInnerSw
-        decals:
-          5766: 49,-6
       - node:
           color: '#FFFFFFFF'
           id: BrickTileDarkLineE
@@ -1166,6 +1166,9 @@ entities:
           1131: -9,68
           1132: -10,68
           1133: -11,68
+          8731: 29,-25
+          8732: 28,-25
+          8733: 27,-25
       - node:
           color: '#FFFFFFFF'
           id: BrickTileDarkLineS
@@ -1203,26 +1206,42 @@ entities:
           1125: -8,72
           1126: -8,73
           1127: -8,74
-      - node:
-          color: '#EFB34196'
-          id: BrickTileSteelBox
-        decals:
-          8054: 18,-18
+          8726: 30,-20
+          8727: 30,-21
+          8728: 30,-22
+          8729: 30,-23
+          8730: 30,-24
       - node:
           color: '#DE3A3A96'
           id: BrickTileSteelBox
         decals:
           8048: 16,-18
       - node:
+          color: '#52B4E996'
+          id: BrickTileSteelBox
+        decals:
+          8049: 15,-18
+      - node:
           color: '#D381C996'
           id: BrickTileSteelBox
         decals:
           8050: 17,-18
       - node:
-          color: '#52B4E996'
+          color: '#EFB34196'
           id: BrickTileSteelBox
         decals:
-          8049: 15,-18
+          8054: 18,-18
+      - node:
+          color: '#D381C996'
+          id: BrickTileSteelCornerNe
+        decals:
+          4694: 45,-33
+      - node:
+          color: '#9FED5896'
+          id: BrickTileSteelCornerNe
+        decals:
+          385: 6,13
+          4054: 25,45
       - node:
           color: '#DE3A3A96'
           id: BrickTileSteelCornerNe
@@ -1234,36 +1253,10 @@ entities:
           1554: 31,14
           5784: 21,19
       - node:
-          color: '#D381C996'
-          id: BrickTileSteelCornerNe
-        decals:
-          4694: 45,-33
-      - node:
           color: '#334E6DC8'
           id: BrickTileSteelCornerNe
         decals:
           5763: 48,-7
-      - node:
-          color: '#9FED5896'
-          id: BrickTileSteelCornerNe
-        decals:
-          385: 6,13
-          4054: 25,45
-      - node:
-          color: '#D381C996'
-          id: BrickTileSteelCornerNw
-        decals:
-          4698: 41,-33
-      - node:
-          color: '#DE3A3A96'
-          id: BrickTileSteelCornerNw
-        decals:
-          1511: 36,3
-          1512: 33,3
-          1513: 30,3
-          1514: 27,3
-          1555: 27,14
-          5785: 17,19
       - node:
           color: '#9FED5896'
           id: BrickTileSteelCornerNw
@@ -1275,10 +1268,41 @@ entities:
         decals:
           8642: 66,12
       - node:
+          color: '#DE3A3A96'
+          id: BrickTileSteelCornerNw
+        decals:
+          1511: 36,3
+          1512: 33,3
+          1513: 30,3
+          1514: 27,3
+          1555: 27,14
+          5785: 17,19
+      - node:
           color: '#334E6DC8'
           id: BrickTileSteelCornerNw
         decals:
           5762: 49,-7
+      - node:
+          color: '#D381C996'
+          id: BrickTileSteelCornerNw
+        decals:
+          4698: 41,-33
+      - node:
+          color: '#D381C996'
+          id: BrickTileSteelCornerSe
+        decals:
+          4809: 30,-27
+          4810: 29,-28
+      - node:
+          color: '#DE3A3A96'
+          id: BrickTileSteelCornerSe
+        decals:
+          1515: 39,1
+          1516: 34,1
+          1517: 31,1
+          1518: 28,1
+          1557: 31,9
+          5786: 21,17
       - node:
           color: '#334E6DC8'
           id: BrickTileSteelCornerSe
@@ -1291,21 +1315,10 @@ entities:
           386: 6,12
           4056: 25,43
       - node:
-          color: '#DE3A3A96'
-          id: BrickTileSteelCornerSe
+          color: '#FFFFFFFF'
+          id: BrickTileSteelCornerSw
         decals:
-          1515: 39,1
-          1516: 34,1
-          1517: 31,1
-          1518: 28,1
-          1557: 31,9
-          5786: 21,17
-      - node:
-          color: '#D381C996'
-          id: BrickTileSteelCornerSe
-        decals:
-          4809: 30,-27
-          4810: 29,-28
+          8637: 66,7
       - node:
           color: '#D381C996'
           id: BrickTileSteelCornerSw
@@ -1323,26 +1336,21 @@ entities:
           1556: 27,9
           5787: 17,17
       - node:
-          color: '#FFFFFFFF'
-          id: BrickTileSteelCornerSw
-        decals:
-          8637: 66,7
-      - node:
           color: '#334E6DC8'
           id: BrickTileSteelCornerSw
         decals:
           5764: 49,-6
+      - node:
+          color: '#FFFFFFFF'
+          id: BrickTileSteelInnerNe
+        decals:
+          943: -38,52
       - node:
           color: '#D381C996'
           id: BrickTileSteelInnerNe
         decals:
           3755: 50,-21
           7087: 34,-52
-      - node:
-          color: '#FFFFFFFF'
-          id: BrickTileSteelInnerNe
-        decals:
-          943: -38,52
       - node:
           color: '#D381C996'
           id: BrickTileSteelInnerNw
@@ -1354,6 +1362,11 @@ entities:
           id: BrickTileSteelInnerNw
         decals:
           942: -32,52
+      - node:
+          color: '#9FED5896'
+          id: BrickTileSteelInnerSe
+        decals:
+          387: 5,12
       - node:
           color: '#FFFFFFFF'
           id: BrickTileSteelInnerSe
@@ -1368,11 +1381,6 @@ entities:
           4811: 29,-27
           7085: 34,-46
       - node:
-          color: '#9FED5896'
-          id: BrickTileSteelInnerSe
-        decals:
-          387: 5,12
-      - node:
           color: '#D381C996'
           id: BrickTileSteelInnerSw
         decals:
@@ -1385,26 +1393,11 @@ entities:
           940: -32,58
           7540: 61,38
       - node:
-          color: '#9FED5896'
+          color: '#52B4E996'
           id: BrickTileSteelLineE
         decals:
-          378: 5,8
-          379: 5,9
-          380: 5,11
-          4055: 25,44
-      - node:
-          color: '#FFFFFFFF'
-          id: BrickTileSteelLineE
-        decals:
-          944: -38,53
-          945: -38,54
-          946: -38,55
-          947: -38,56
-          948: -38,57
-          3966: 19,57
-          3967: 19,59
-          3968: 19,60
-          4164: 3,44
+          4162: 3,43
+          4163: 3,45
       - node:
           color: '#D381C996'
           id: BrickTileSteelLineE
@@ -1426,11 +1419,18 @@ entities:
           7050: 34,-48
           7051: 34,-47
       - node:
-          color: '#52B4E996'
+          color: '#FFFFFFFF'
           id: BrickTileSteelLineE
         decals:
-          4162: 3,43
-          4163: 3,45
+          944: -38,53
+          945: -38,54
+          946: -38,55
+          947: -38,56
+          948: -38,57
+          3966: 19,57
+          3967: 19,59
+          3968: 19,60
+          4164: 3,44
       - node:
           color: '#DE3A3A96'
           id: BrickTileSteelLineE
@@ -1445,27 +1445,35 @@ entities:
           1567: 31,13
       - node:
           color: '#9FED5896'
+          id: BrickTileSteelLineE
+        decals:
+          378: 5,8
+          379: 5,9
+          380: 5,11
+          4055: 25,44
+      - node:
+          color: '#9FED5896'
           id: BrickTileSteelLineN
         decals:
           383: 4,13
           384: 5,13
       - node:
-          color: '#0000004D'
+          color: '#D381C996'
           id: BrickTileSteelLineN
         decals:
-          5167: 56,8
-          5168: 55,8
-          5169: 54,8
-      - node:
-          color: '#DE3A3A96'
-          id: BrickTileSteelLineN
-        decals:
-          1523: 38,3
-          1534: 37,3
-          1558: 30,14
-          5792: 20,19
-          5793: 19,19
-          5794: 18,19
+          3737: 51,-21
+          3738: 52,-21
+          3739: 53,-21
+          3740: 54,-21
+          3741: 55,-21
+          4695: 44,-33
+          4696: 43,-33
+          4697: 42,-33
+          7074: 39,-52
+          7075: 38,-52
+          7076: 37,-52
+          7077: 36,-52
+          7078: 35,-52
       - node:
           color: '#FFFFFFFF'
           id: BrickTileSteelLineN
@@ -1486,22 +1494,22 @@ entities:
           8648: 72,12
           8649: 73,12
       - node:
-          color: '#D381C996'
+          color: '#0000004D'
           id: BrickTileSteelLineN
         decals:
-          3737: 51,-21
-          3738: 52,-21
-          3739: 53,-21
-          3740: 54,-21
-          3741: 55,-21
-          4695: 44,-33
-          4696: 43,-33
-          4697: 42,-33
-          7074: 39,-52
-          7075: 38,-52
-          7076: 37,-52
-          7077: 36,-52
-          7078: 35,-52
+          5167: 56,8
+          5168: 55,8
+          5169: 54,8
+      - node:
+          color: '#DE3A3A96'
+          id: BrickTileSteelLineN
+        decals:
+          1523: 38,3
+          1534: 37,3
+          1558: 30,14
+          5792: 20,19
+          5793: 19,19
+          5794: 18,19
       - node:
           color: '#D381C996'
           id: BrickTileSteelLineS
@@ -1553,6 +1561,19 @@ entities:
           5790: 19,17
           5791: 18,17
       - node:
+          color: '#FFFFFFFF'
+          id: BrickTileSteelLineW
+        decals:
+          954: -32,57
+          955: -32,56
+          956: -32,55
+          957: -32,54
+          958: -32,53
+          8638: 66,8
+          8639: 66,9
+          8640: 66,10
+          8641: 66,11
+      - node:
           color: '#D381C996'
           id: BrickTileSteelLineW
         decals:
@@ -1571,13 +1592,6 @@ entities:
           7055: 40,-48
           7056: 40,-47
       - node:
-          color: '#52B4E996'
-          id: BrickTileSteelLineW
-        decals:
-          4159: 3,43
-          4160: 3,44
-          4161: 3,45
-      - node:
           color: '#9FED5896'
           id: BrickTileSteelLineW
         decals:
@@ -1585,6 +1599,13 @@ entities:
           376: 2,9
           377: 2,10
           381: 2,11
+      - node:
+          color: '#52B4E996'
+          id: BrickTileSteelLineW
+        decals:
+          4159: 3,43
+          4160: 3,44
+          4161: 3,45
       - node:
           color: '#DE3A3A96'
           id: BrickTileSteelLineW
@@ -1598,54 +1619,15 @@ entities:
           1563: 27,13
           5788: 17,18
       - node:
-          color: '#FFFFFFFF'
-          id: BrickTileSteelLineW
-        decals:
-          954: -32,57
-          955: -32,56
-          956: -32,55
-          957: -32,54
-          958: -32,53
-          8638: 66,8
-          8639: 66,9
-          8640: 66,10
-          8641: 66,11
-      - node:
           color: '#79150096'
           id: BrickTileWhiteBox
         decals:
           1680: 33,25
       - node:
-          color: '#EFD54196'
-          id: BrickTileWhiteCornerNe
-        decals:
-          5683: 69,-9
-      - node:
           color: '#DE3A3A44'
           id: BrickTileWhiteCornerNe
         decals:
           1657: 39,10
-      - node:
-          color: '#D381C996'
-          id: BrickTileWhiteCornerNe
-        decals:
-          3342: 48,-15
-          3347: 44,-14
-          3388: 53,-23
-          3568: 58,-33
-          7033: 39,-47
-      - node:
-          color: '#EFB34196'
-          id: BrickTileWhiteCornerNe
-        decals:
-          3022: -34,-40
-          3023: -30,-44
-          7785: 104,-16
-      - node:
-          color: '#FF669896'
-          id: BrickTileWhiteCornerNe
-        decals:
-          3722: 55,-16
       - node:
           color: '#DE3A3A96'
           id: BrickTileWhiteCornerNe
@@ -1663,6 +1645,11 @@ entities:
           4199: 27,55
           5050: 73,-9
       - node:
+          color: '#A4610696'
+          id: BrickTileWhiteCornerNe
+        decals:
+          2517: 21,-30
+      - node:
           color: '#52B4E996'
           id: BrickTileWhiteCornerNe
         decals:
@@ -1674,11 +1661,6 @@ entities:
           4310: 19,64
           4344: 8,68
       - node:
-          color: '#A4610696'
-          id: BrickTileWhiteCornerNe
-        decals:
-          2517: 21,-30
-      - node:
           color: '#9FED5896'
           id: BrickTileWhiteCornerNe
         decals:
@@ -1689,45 +1671,31 @@ entities:
         decals:
           362: -10,2
       - node:
-          color: '#DE3A3A44'
-          id: BrickTileWhiteCornerNw
+          color: '#FF669896'
+          id: BrickTileWhiteCornerNe
         decals:
-          1656: 38,10
-      - node:
-          color: '#EFD54196'
-          id: BrickTileWhiteCornerNw
-        decals:
-          5681: 63,-9
-      - node:
-          color: '#52B4E996'
-          id: BrickTileWhiteCornerNw
-        decals:
-          3865: 10,41
-          3931: 10,45
-          4084: 22,50
-          4121: 9,51
-          4207: 6,56
-          4238: -2,64
-          4295: 3,63
-          4309: 17,64
-          4345: 4,68
-          4346: 7,68
-      - node:
-          color: '#9FED5896'
-          id: BrickTileWhiteCornerNw
-        decals:
-          4500: 32,46
-      - node:
-          color: '#334E6DC8'
-          id: BrickTileWhiteCornerNw
-        decals:
-          363: -12,2
+          3722: 55,-16
       - node:
           color: '#EFB34196'
-          id: BrickTileWhiteCornerNw
+          id: BrickTileWhiteCornerNe
         decals:
-          3021: -37,-40
-          7786: 103,-16
+          3022: -34,-40
+          3023: -30,-44
+          7785: 104,-16
+      - node:
+          color: '#EFD54196'
+          id: BrickTileWhiteCornerNe
+        decals:
+          5683: 69,-9
+      - node:
+          color: '#D381C996'
+          id: BrickTileWhiteCornerNe
+        decals:
+          3342: 48,-15
+          3347: 44,-14
+          3388: 53,-23
+          3568: 58,-33
+          7033: 39,-47
       - node:
           color: '#D381C996'
           id: BrickTileWhiteCornerNw
@@ -1738,11 +1706,21 @@ entities:
           3646: 55,-28
           7034: 35,-47
       - node:
-          color: '#A4610696'
+          color: '#EFB34196'
           id: BrickTileWhiteCornerNw
         decals:
-          2516: 12,-30
-          2540: 18,-25
+          3021: -37,-40
+          7786: 103,-16
+      - node:
+          color: '#9FED5896'
+          id: BrickTileWhiteCornerNw
+        decals:
+          4500: 32,46
+      - node:
+          color: '#334E6DC8'
+          id: BrickTileWhiteCornerNw
+        decals:
+          363: -12,2
       - node:
           color: '#DE3A3A96'
           id: BrickTileWhiteCornerNw
@@ -1761,26 +1739,46 @@ entities:
           4200: 26,55
           5051: 71,-9
       - node:
+          color: '#52B4E996'
+          id: BrickTileWhiteCornerNw
+        decals:
+          3865: 10,41
+          3931: 10,45
+          4084: 22,50
+          4121: 9,51
+          4207: 6,56
+          4238: -2,64
+          4295: 3,63
+          4309: 17,64
+          4345: 4,68
+          4346: 7,68
+      - node:
           color: '#FF669896'
           id: BrickTileWhiteCornerNw
         decals:
           3721: 51,-16
       - node:
           color: '#A4610696'
-          id: BrickTileWhiteCornerSe
+          id: BrickTileWhiteCornerNw
         decals:
-          2515: 21,-33
-          2535: 21,-28
+          2516: 12,-30
+          2540: 18,-25
+      - node:
+          color: '#EFD54196'
+          id: BrickTileWhiteCornerNw
+        decals:
+          5681: 63,-9
       - node:
           color: '#DE3A3A44'
-          id: BrickTileWhiteCornerSe
+          id: BrickTileWhiteCornerNw
         decals:
-          1655: 39,9
+          1656: 38,10
       - node:
-          color: '#9FED5896'
+          color: '#EFB34196'
           id: BrickTileWhiteCornerSe
         decals:
-          4503: 36,42
+          3024: -30,-45
+          7787: 104,-19
       - node:
           color: '#D381C996'
           id: BrickTileWhiteCornerSe
@@ -1792,15 +1790,32 @@ entities:
           3667: 39,-40
           7032: 39,-51
       - node:
-          color: '#52B4E996'
+          color: '#9FED5896'
           id: BrickTileWhiteCornerSe
         decals:
-          3863: 15,36
-          4039: 7,43
-          4119: 14,47
-          4218: 7,52
-          4241: 0,60
-          4347: 8,65
+          4503: 36,42
+      - node:
+          color: '#FF669896'
+          id: BrickTileWhiteCornerSe
+        decals:
+          3723: 55,-20
+      - node:
+          color: '#DE3A3A44'
+          id: BrickTileWhiteCornerSe
+        decals:
+          1655: 39,9
+      - node:
+          color: '#334E6DC8'
+          id: BrickTileWhiteCornerSe
+        decals:
+          361: -10,-2
+          7157: 30,-11
+          8070: 98,-55
+      - node:
+          color: '#EFD54196'
+          id: BrickTileWhiteCornerSe
+        decals:
+          5682: 69,-13
       - node:
           color: '#DE3A3A96'
           id: BrickTileWhiteCornerSe
@@ -1817,38 +1832,21 @@ entities:
           4203: 27,53
           5052: 73,-11
       - node:
-          color: '#334E6DC8'
+          color: '#52B4E996'
           id: BrickTileWhiteCornerSe
         decals:
-          361: -10,-2
-          7157: 30,-11
-          8070: 98,-55
+          3863: 15,36
+          4039: 7,43
+          4119: 14,47
+          4218: 7,52
+          4241: 0,60
+          4347: 8,65
       - node:
-          color: '#EFB34196'
+          color: '#A4610696'
           id: BrickTileWhiteCornerSe
         decals:
-          3024: -30,-45
-          7787: 104,-19
-      - node:
-          color: '#FF669896'
-          id: BrickTileWhiteCornerSe
-        decals:
-          3723: 55,-20
-      - node:
-          color: '#EFD54196'
-          id: BrickTileWhiteCornerSe
-        decals:
-          5682: 69,-13
-      - node:
-          color: '#FF669896'
-          id: BrickTileWhiteCornerSw
-        decals:
-          3720: 51,-20
-      - node:
-          color: '#DE3A3A44'
-          id: BrickTileWhiteCornerSw
-        decals:
-          1658: 38,9
+          2515: 21,-33
+          2535: 21,-28
       - node:
           color: '#DE3A3A96'
           id: BrickTileWhiteCornerSw
@@ -1866,15 +1864,32 @@ entities:
           4202: 26,53
           5049: 71,-11
       - node:
-          color: '#A4610696'
+          color: '#334E6DC8'
           id: BrickTileWhiteCornerSw
         decals:
-          2518: 12,-33
+          364: -12,-2
+          8071: 96,-55
+      - node:
+          color: '#EFD54196'
+          id: BrickTileWhiteCornerSw
+        decals:
+          5684: 63,-13
+      - node:
+          color: '#EFB34196'
+          id: BrickTileWhiteCornerSw
+        decals:
+          3025: -37,-45
+          7788: 103,-19
       - node:
           color: '#9FED5896'
           id: BrickTileWhiteCornerSw
         decals:
           4502: 32,42
+      - node:
+          color: '#DE3A3A44'
+          id: BrickTileWhiteCornerSw
+        decals:
+          1658: 38,9
       - node:
           color: '#D381C996'
           id: BrickTileWhiteCornerSw
@@ -1896,42 +1911,25 @@ entities:
           4243: -2,60
           4349: 4,66
       - node:
-          color: '#EFD54196'
+          color: '#A4610696'
           id: BrickTileWhiteCornerSw
         decals:
-          5684: 63,-13
+          2518: 12,-33
       - node:
-          color: '#EFB34196'
+          color: '#FF669896'
           id: BrickTileWhiteCornerSw
         decals:
-          3025: -37,-45
-          7788: 103,-19
-      - node:
-          color: '#334E6DC8'
-          id: BrickTileWhiteCornerSw
-        decals:
-          364: -12,-2
-          8071: 96,-55
-      - node:
-          color: '#334E6DC8'
-          id: BrickTileWhiteEndS
-        decals:
-          7163: 27,-13
+          3720: 51,-20
       - node:
           color: '#52B4E996'
           id: BrickTileWhiteEndS
         decals:
           4348: 5,65
       - node:
-          color: '#FF81C996'
-          id: BrickTileWhiteInnerNe
+          color: '#334E6DC8'
+          id: BrickTileWhiteEndS
         decals:
-          7072: 35,-51
-      - node:
-          color: '#9FED580F'
-          id: BrickTileWhiteInnerNe
-        decals:
-          6239: 64,28
+          7163: 27,-13
       - node:
           color: '#D381C996'
           id: BrickTileWhiteInnerNe
@@ -1941,10 +1939,10 @@ entities:
           3656: 57,-33
           4150: 9,48
       - node:
-          color: '#EFB34196'
+          color: '#FF81C996'
           id: BrickTileWhiteInnerNe
         decals:
-          3034: -34,-44
+          7072: 35,-51
       - node:
           color: '#52B4E996'
           id: BrickTileWhiteInnerNe
@@ -1952,10 +1950,20 @@ entities:
           3866: 12,38
           3953: 19,45
       - node:
-          color: '#DE3A3A96'
+          color: '#EFB34196'
+          id: BrickTileWhiteInnerNe
+        decals:
+          3034: -34,-44
+      - node:
+          color: '#9FED580F'
+          id: BrickTileWhiteInnerNe
+        decals:
+          6239: 64,28
+      - node:
+          color: '#FF81C996'
           id: BrickTileWhiteInnerNw
         decals:
-          1979: 15,14
+          7071: 39,-51
       - node:
           color: '#A4610696'
           id: BrickTileWhiteInnerNw
@@ -1969,16 +1977,6 @@ entities:
           4308: 17,63
           4356: 7,67
       - node:
-          color: '#334E6DC8'
-          id: BrickTileWhiteInnerNw
-        decals:
-          6229: 64,31
-      - node:
-          color: '#FF81C996'
-          id: BrickTileWhiteInnerNw
-        decals:
-          7071: 39,-51
-      - node:
           color: '#D381C996'
           id: BrickTileWhiteInnerNw
         decals:
@@ -1988,29 +1986,15 @@ entities:
           3650: 56,-31
           4151: 15,48
       - node:
-          color: '#D381C996'
-          id: BrickTileWhiteInnerSe
+          color: '#DE3A3A96'
+          id: BrickTileWhiteInnerNw
         decals:
-          3395: 49,-28
-          3404: 39,-28
-          3657: 57,-31
-          4153: 9,51
+          1979: 15,14
       - node:
           color: '#334E6DC8'
-          id: BrickTileWhiteInnerSe
+          id: BrickTileWhiteInnerNw
         decals:
-          7156: 29,-11
-          7164: 27,-12
-      - node:
-          color: '#FFFFFFFF'
-          id: BrickTileWhiteInnerSe
-        decals:
-          8657: 66,12
-      - node:
-          color: '#9FED580F'
-          id: BrickTileWhiteInnerSe
-        decals:
-          6240: 64,32
+          6229: 64,31
       - node:
           color: '#FF81C996'
           id: BrickTileWhiteInnerSe
@@ -2023,10 +2007,55 @@ entities:
           4217: 7,53
           4355: 5,66
       - node:
+          color: '#FFFFFFFF'
+          id: BrickTileWhiteInnerSe
+        decals:
+          8657: 66,12
+      - node:
+          color: '#334E6DC8'
+          id: BrickTileWhiteInnerSe
+        decals:
+          7156: 29,-11
+          7164: 27,-12
+      - node:
+          color: '#D381C996'
+          id: BrickTileWhiteInnerSe
+        decals:
+          3395: 49,-28
+          3404: 39,-28
+          3657: 57,-31
+          4153: 9,51
+      - node:
+          color: '#9FED580F'
+          id: BrickTileWhiteInnerSe
+        decals:
+          6240: 64,32
+      - node:
+          color: '#DE3A3A96'
+          id: BrickTileWhiteInnerSw
+        decals:
+          1975: 15,12
+      - node:
           color: '#79150096'
           id: BrickTileWhiteInnerSw
         decals:
           6224: 64,29
+      - node:
+          color: '#334E6DC8'
+          id: BrickTileWhiteInnerSw
+        decals:
+          7161: 29,-12
+      - node:
+          color: '#FF81C996'
+          id: BrickTileWhiteInnerSw
+        decals:
+          7069: 39,-47
+      - node:
+          color: '#52B4E996'
+          id: BrickTileWhiteInnerSw
+        decals:
+          4313: 17,61
+          4350: 5,66
       - node:
           color: '#D381C996'
           id: BrickTileWhiteInnerSw
@@ -2035,43 +2064,48 @@ entities:
           3648: 56,-29
           4152: 15,51
       - node:
-          color: '#334E6DC8'
-          id: BrickTileWhiteInnerSw
+          color: '#A4610696'
+          id: BrickTileWhiteLineE
         decals:
-          7161: 29,-12
+          2533: 21,-32
+          2534: 21,-31
+          2536: 21,-27
+          2537: 21,-26
+          8052: 50,-19
       - node:
           color: '#52B4E996'
-          id: BrickTileWhiteInnerSw
-        decals:
-          4313: 17,61
-          4350: 5,66
-      - node:
-          color: '#DE3A3A96'
-          id: BrickTileWhiteInnerSw
-        decals:
-          1975: 15,12
-      - node:
-          color: '#FF81C996'
-          id: BrickTileWhiteInnerSw
-        decals:
-          7069: 39,-47
-      - node:
-          color: '#EFB34196'
           id: BrickTileWhiteLineE
         decals:
-          3035: -34,-43
-          3036: -34,-42
-          3037: -34,-41
-          7789: 104,-18
+          3869: 12,39
+          3870: 12,40
+          3972: 19,56
+          3973: 19,55
+          3974: 19,53
+          3975: 19,52
+          3976: 19,51
+          3977: 19,50
+          3978: 19,49
+          3979: 19,48
+          3980: 19,47
+          3981: 19,46
+          4076: 24,46
+          4081: 24,47
+          4082: 24,48
+          4083: 24,49
+          4158: 15,50
+          4240: 0,62
+          4311: 19,63
+          4312: 19,61
+          4352: 8,66
+          4353: 8,67
       - node:
-          color: '#0000004D'
+          color: '#FFFFFFFF'
           id: BrickTileWhiteLineE
         decals:
-          5877: 102,-21
-          5878: 102,-20
-          5879: 95,-22
-          5880: 95,-21
-          5881: 95,-20
+          8658: 66,11
+          8659: 66,10
+          8660: 66,9
+          8661: 66,8
       - node:
           color: '#D381C996'
           id: BrickTileWhiteLineE
@@ -2114,31 +2148,27 @@ entities:
           7043: 39,-49
           7044: 39,-48
       - node:
-          color: '#52B4E996'
+          color: '#9FED5896'
           id: BrickTileWhiteLineE
         decals:
-          3869: 12,39
-          3870: 12,40
-          3972: 19,56
-          3973: 19,55
-          3974: 19,53
-          3975: 19,52
-          3976: 19,51
-          3977: 19,50
-          3978: 19,49
-          3979: 19,48
-          3980: 19,47
-          3981: 19,46
-          4076: 24,46
-          4081: 24,47
-          4082: 24,48
-          4083: 24,49
-          4158: 15,50
-          4240: 0,62
-          4311: 19,63
-          4312: 19,61
-          4352: 8,66
-          4353: 8,67
+          4507: 36,43
+          4508: 36,44
+          4509: 36,45
+      - node:
+          color: '#EFB34196'
+          id: BrickTileWhiteLineE
+        decals:
+          3035: -34,-43
+          3036: -34,-42
+          3037: -34,-41
+          7789: 104,-18
+      - node:
+          color: '#9FED580F'
+          id: BrickTileWhiteLineE
+        decals:
+          6235: 64,29
+          6236: 64,31
+          6241: 64,30
       - node:
           color: '#334E6DC8'
           id: BrickTileWhiteLineE
@@ -2164,56 +2194,12 @@ entities:
           8128: 58,59
           8129: 58,60
       - node:
-          color: '#FFFFFFFF'
-          id: BrickTileWhiteLineE
-        decals:
-          8658: 66,11
-          8659: 66,10
-          8660: 66,9
-          8661: 66,8
-      - node:
           color: '#FF81C996'
           id: BrickTileWhiteLineE
         decals:
           7057: 35,-50
           7058: 35,-49
           7059: 35,-48
-      - node:
-          color: '#9FED5896'
-          id: BrickTileWhiteLineE
-        decals:
-          4507: 36,43
-          4508: 36,44
-          4509: 36,45
-      - node:
-          color: '#FF669896'
-          id: BrickTileWhiteLineE
-        decals:
-          3727: 55,-19
-          3728: 55,-18
-          3729: 55,-17
-      - node:
-          color: '#9FED580F'
-          id: BrickTileWhiteLineE
-        decals:
-          6235: 64,29
-          6236: 64,31
-          6241: 64,30
-      - node:
-          color: '#A4610696'
-          id: BrickTileWhiteLineE
-        decals:
-          2533: 21,-32
-          2534: 21,-31
-          2536: 21,-27
-          2537: 21,-26
-          8052: 50,-19
-      - node:
-          color: '#D4D4D453'
-          id: BrickTileWhiteLineE
-        decals:
-          6483: 79,44
-          6484: 79,45
       - node:
           color: '#DE3A3A96'
           id: BrickTileWhiteLineE
@@ -2273,28 +2259,39 @@ entities:
           5694: 69,-12
           5695: 69,-11
       - node:
-          color: '#EFD54196'
+          color: '#FF669896'
+          id: BrickTileWhiteLineE
+        decals:
+          3727: 55,-19
+          3728: 55,-18
+          3729: 55,-17
+      - node:
+          color: '#0000004D'
+          id: BrickTileWhiteLineE
+        decals:
+          5877: 102,-21
+          5878: 102,-20
+          5879: 95,-22
+          5880: 95,-21
+          5881: 95,-20
+      - node:
+          color: '#D4D4D453'
+          id: BrickTileWhiteLineE
+        decals:
+          6483: 79,44
+          6484: 79,45
+      - node:
+          color: '#00000076'
           id: BrickTileWhiteLineN
         decals:
-          5689: 64,-9
-          5690: 65,-9
-          5691: 66,-9
-          5692: 67,-9
-          5693: 68,-9
+          5471: 73,-4
+          5472: 72,-4
+          5473: 71,-4
       - node:
           color: '#9FED5896'
           id: BrickTileWhiteLineN
         decals:
           4510: 34,46
-      - node:
-          color: '#334E6DC8'
-          id: BrickTileWhiteLineN
-        decals:
-          2103: -12,-4
-          2104: -10,-4
-          2105: -9,-4
-          6227: 62,31
-          6228: 63,31
       - node:
           color: '#A4610696'
           id: BrickTileWhiteLineN
@@ -2307,23 +2304,14 @@ entities:
           2539: 19,-25
           8045: 21,7
       - node:
-          color: '#FFFFFFFF'
+          color: '#EFD54196'
           id: BrickTileWhiteLineN
         decals:
-          8662: 67,7
-          8663: 68,7
-          8664: 69,7
-          8665: 70,7
-          8666: 71,7
-          8667: 72,7
-          8668: 73,7
-      - node:
-          color: '#00000076'
-          id: BrickTileWhiteLineN
-        decals:
-          5471: 73,-4
-          5472: 72,-4
-          5473: 71,-4
+          5689: 64,-9
+          5690: 65,-9
+          5691: 66,-9
+          5692: 67,-9
+          5693: 68,-9
       - node:
           color: '#D4D4D496'
           id: BrickTileWhiteLineN
@@ -2335,12 +2323,32 @@ entities:
           5153: 55,2
           5154: 56,2
       - node:
+          color: '#334E6DC8'
+          id: BrickTileWhiteLineN
+        decals:
+          2103: -12,-4
+          2104: -10,-4
+          2105: -9,-4
+          6227: 62,31
+          6228: 63,31
+      - node:
           color: '#FF669896'
           id: BrickTileWhiteLineN
         decals:
           3730: 54,-16
           3731: 53,-16
           3732: 52,-16
+      - node:
+          color: '#FFFFFFFF'
+          id: BrickTileWhiteLineN
+        decals:
+          8662: 67,7
+          8663: 68,7
+          8664: 69,7
+          8665: 70,7
+          8666: 71,7
+          8667: 72,7
+          8668: 73,7
       - node:
           color: '#D381C996'
           id: BrickTileWhiteLineN
@@ -2373,50 +2381,6 @@ entities:
           7036: 37,-47
           7037: 36,-47
           7038: 38,-47
-      - node:
-          color: '#9FED580F'
-          id: BrickTileWhiteLineN
-        decals:
-          6233: 66,28
-          6234: 65,28
-      - node:
-          color: '#DE3A3A96'
-          id: BrickTileWhiteLineN
-        decals:
-          669: -38,40
-          670: -37,40
-          1476: 37,7
-          1477: 36,7
-          1478: 34,7
-          1479: 33,7
-          1480: 32,7
-          1481: 31,7
-          1482: 29,7
-          1483: 27,7
-          1484: 26,7
-          1485: 20,7
-          1681: 28,26
-          1682: 31,26
-          1858: 43,11
-          1859: 44,11
-          1860: 46,11
-          1861: 49,11
-          1862: 48,11
-          1981: 16,15
-          1982: 17,15
-          1983: 18,15
-          1984: 19,15
-          1985: 20,15
-          4194: 23,55
-          4195: 22,55
-          5054: 72,-9
-      - node:
-          color: '#FF81C996'
-          id: BrickTileWhiteLineN
-        decals:
-          7063: 38,-51
-          7064: 37,-51
-          7065: 36,-51
       - node:
           color: '#52B4E996'
           id: BrickTileWhiteLineN
@@ -2466,6 +2430,12 @@ entities:
           4307: 18,64
           4357: 6,67
       - node:
+          color: '#9FED580F'
+          id: BrickTileWhiteLineN
+        decals:
+          6233: 66,28
+          6234: 65,28
+      - node:
           color: '#EFB34196'
           id: BrickTileWhiteLineN
         decals:
@@ -2474,39 +2444,43 @@ entities:
           3038: -35,-40
           3039: -36,-40
       - node:
-          color: '#9FED5896'
-          id: BrickTileWhiteLineS
+          color: '#FF81C996'
+          id: BrickTileWhiteLineN
         decals:
-          4504: 35,42
-          4505: 34,42
-          4506: 33,42
-          7736: 123,-8
-          7737: 124,-8
-          7738: 125,-8
+          7063: 38,-51
+          7064: 37,-51
+          7065: 36,-51
       - node:
-          color: '#EFDF4141'
-          id: BrickTileWhiteLineS
+          color: '#DE3A3A96'
+          id: BrickTileWhiteLineN
         decals:
-          5824: 91,5
-          5825: 90,5
-          5826: 89,5
-          5827: 88,5
-          5828: 87,5
-          5829: 86,5
-          5830: 83,5
-          5831: 84,5
-          5832: 85,5
-      - node:
-          color: '#FFFFFFFF'
-          id: BrickTileWhiteLineS
-        decals:
-          8650: 73,12
-          8651: 72,12
-          8652: 71,12
-          8653: 70,12
-          8654: 69,12
-          8655: 67,12
-          8656: 68,12
+          669: -38,40
+          670: -37,40
+          1476: 37,7
+          1477: 36,7
+          1478: 34,7
+          1479: 33,7
+          1480: 32,7
+          1481: 31,7
+          1482: 29,7
+          1483: 27,7
+          1484: 26,7
+          1485: 20,7
+          1681: 28,26
+          1682: 31,26
+          1858: 43,11
+          1859: 44,11
+          1860: 46,11
+          1861: 49,11
+          1862: 48,11
+          1981: 16,15
+          1982: 17,15
+          1983: 18,15
+          1984: 19,15
+          1985: 20,15
+          4194: 23,55
+          4195: 22,55
+          5054: 72,-9
       - node:
           color: '#A4610696'
           id: BrickTileWhiteLineS
@@ -2518,17 +2492,6 @@ entities:
           2530: 18,-33
           2531: 19,-33
           2532: 20,-33
-      - node:
-          color: '#EFB34196'
-          id: BrickTileWhiteLineS
-        decals:
-          3026: -36,-45
-          3027: -35,-45
-          3028: -34,-45
-          3029: -33,-45
-          3030: -32,-45
-          3031: -31,-45
-          8055: 18,-17
       - node:
           color: '#52B4E996'
           id: BrickTileWhiteLineS
@@ -2576,6 +2539,63 @@ entities:
           4358: 6,66
           8044: 15,-17
       - node:
+          color: '#9FED5896'
+          id: BrickTileWhiteLineS
+        decals:
+          4504: 35,42
+          4505: 34,42
+          4506: 33,42
+          7736: 123,-8
+          7737: 124,-8
+          7738: 125,-8
+      - node:
+          color: '#79150096'
+          id: BrickTileWhiteLineS
+        decals:
+          6222: 62,29
+          6223: 63,29
+      - node:
+          color: '#6F6F73D0'
+          id: BrickTileWhiteLineS
+        decals:
+          542: -18,-4
+          543: -19,-4
+      - node:
+          color: '#EFB34196'
+          id: BrickTileWhiteLineS
+        decals:
+          3026: -36,-45
+          3027: -35,-45
+          3028: -34,-45
+          3029: -33,-45
+          3030: -32,-45
+          3031: -31,-45
+          8055: 18,-17
+      - node:
+          color: '#FFFFFFFF'
+          id: BrickTileWhiteLineS
+        decals:
+          8650: 73,12
+          8651: 72,12
+          8652: 71,12
+          8653: 70,12
+          8654: 69,12
+          8655: 67,12
+          8656: 68,12
+      - node:
+          color: '#EFDF4141'
+          id: BrickTileWhiteLineS
+        decals:
+          5824: 91,5
+          5825: 90,5
+          5826: 89,5
+          5827: 88,5
+          5828: 87,5
+          5829: 86,5
+          5830: 83,5
+          5831: 84,5
+          5832: 85,5
+      - node:
           color: '#D381C996'
           id: BrickTileWhiteLineS
         decals:
@@ -2614,28 +2634,24 @@ entities:
           7041: 36,-51
           8051: 17,-17
       - node:
-          color: '#9FED580F'
+          color: '#FF81C996'
           id: BrickTileWhiteLineS
         decals:
-          6237: 65,32
-          6238: 66,32
+          7066: 36,-47
+          7067: 37,-47
+          7068: 38,-47
       - node:
-          color: '#D4D4D496'
+          color: '#EFD54196'
           id: BrickTileWhiteLineS
         decals:
-          5164: 56,8
-          5165: 55,8
-          5166: 54,8
-          5468: 73,-4
-          5469: 72,-4
-          5470: 71,-4
-      - node:
-          color: '#00000079'
-          id: BrickTileWhiteLineS
-        decals:
-          5158: 56,2
-          5159: 55,2
-          5160: 54,2
+          5677: 58,-13
+          5678: 59,-13
+          5679: 61,-13
+          5680: 60,-13
+          5685: 67,-13
+          5686: 66,-13
+          5687: 65,-13
+          5688: 64,-13
       - node:
           color: '#DE3A3A96'
           id: BrickTileWhiteLineS
@@ -2677,38 +2693,6 @@ entities:
         decals:
           1922: 50,7
       - node:
-          color: '#FF669896'
-          id: BrickTileWhiteLineS
-        decals:
-          3724: 54,-20
-          3725: 53,-20
-          3726: 52,-20
-      - node:
-          color: '#FF81C996'
-          id: BrickTileWhiteLineS
-        decals:
-          7066: 36,-47
-          7067: 37,-47
-          7068: 38,-47
-      - node:
-          color: '#6F6F73D0'
-          id: BrickTileWhiteLineS
-        decals:
-          542: -18,-4
-          543: -19,-4
-      - node:
-          color: '#EFD54196'
-          id: BrickTileWhiteLineS
-        decals:
-          5677: 58,-13
-          5678: 59,-13
-          5679: 61,-13
-          5680: 60,-13
-          5685: 67,-13
-          5686: 66,-13
-          5687: 65,-13
-          5688: 64,-13
-      - node:
           color: '#334E6DC8'
           id: BrickTileWhiteLineS
         decals:
@@ -2716,18 +2700,42 @@ entities:
           7162: 28,-12
           8072: 97,-55
       - node:
-          color: '#79150096'
+          color: '#D4D4D496'
           id: BrickTileWhiteLineS
         decals:
-          6222: 62,29
-          6223: 63,29
+          5164: 56,8
+          5165: 55,8
+          5166: 54,8
+          5468: 73,-4
+          5469: 72,-4
+          5470: 71,-4
       - node:
-          color: '#A4610696'
+          color: '#9FED580F'
+          id: BrickTileWhiteLineS
+        decals:
+          6237: 65,32
+          6238: 66,32
+      - node:
+          color: '#00000079'
+          id: BrickTileWhiteLineS
+        decals:
+          5158: 56,2
+          5159: 55,2
+          5160: 54,2
+      - node:
+          color: '#FF669896'
+          id: BrickTileWhiteLineS
+        decals:
+          3724: 54,-20
+          3725: 53,-20
+          3726: 52,-20
+      - node:
+          color: '#79150096'
           id: BrickTileWhiteLineW
         decals:
-          2519: 12,-32
-          2520: 12,-31
-          2541: 18,-26
+          6225: 64,28
+          6226: 64,26
+          6246: 64,27
       - node:
           color: '#334E6DC8'
           id: BrickTileWhiteLineW
@@ -2746,65 +2754,6 @@ entities:
           8068: 96,-53
           8069: 96,-52
       - node:
-          color: '#D381C996'
-          id: BrickTileWhiteLineW
-        decals:
-          3329: 36,-17
-          3349: 40,-15
-          3380: 45,-23
-          3405: 47,-29
-          3406: 37,-29
-          3421: 37,-28
-          3422: 37,-27
-          3432: 50,-25
-          3433: 50,-24
-          3554: 47,-34
-          3555: 47,-33
-          3556: 47,-32
-          3557: 47,-31
-          3558: 47,-30
-          3585: 56,-41
-          3586: 56,-40
-          3587: 56,-39
-          3588: 56,-38
-          3589: 56,-37
-          3590: 56,-36
-          3591: 56,-35
-          3643: 57,-27
-          3649: 56,-30
-          3669: 37,-38
-          3670: 37,-37
-          3671: 37,-36
-          3672: 37,-34
-          3673: 37,-33
-          3674: 37,-32
-          3675: 37,-30
-          4144: 15,49
-          4157: 15,50
-          7045: 35,-49
-          7046: 35,-48
-          7073: 35,-50
-      - node:
-          color: '#FF669896'
-          id: BrickTileWhiteLineW
-        decals:
-          3717: 51,-19
-          3718: 51,-18
-          3719: 51,-17
-      - node:
-          color: '#EFB34196'
-          id: BrickTileWhiteLineW
-        decals:
-          3019: -37,-44
-          3020: -37,-42
-          7790: 103,-18
-      - node:
-          color: '#0000006F'
-          id: BrickTileWhiteLineW
-        decals:
-          6487: 79,44
-          6488: 79,45
-      - node:
           color: '#D4D4D496'
           id: BrickTileWhiteLineW
         decals:
@@ -2813,6 +2762,31 @@ entities:
           5869: 95,-20
           5870: 102,-21
           5871: 102,-20
+      - node:
+          color: '#9FED5896'
+          id: BrickTileWhiteLineW
+        decals:
+          4511: 32,44
+      - node:
+          color: '#0000006F'
+          id: BrickTileWhiteLineW
+        decals:
+          6487: 79,44
+          6488: 79,45
+      - node:
+          color: '#EFB34196'
+          id: BrickTileWhiteLineW
+        decals:
+          3019: -37,-44
+          3020: -37,-42
+          7790: 103,-18
+      - node:
+          color: '#FF81C996'
+          id: BrickTileWhiteLineW
+        decals:
+          7060: 39,-50
+          7061: 39,-49
+          7062: 39,-48
       - node:
           color: '#52B4E996'
           id: BrickTileWhiteLineW
@@ -2845,24 +2819,12 @@ entities:
           4330: 2,62
           4354: 4,67
       - node:
-          color: '#9FED5896'
+          color: '#FF669896'
           id: BrickTileWhiteLineW
         decals:
-          4511: 32,44
-      - node:
-          color: '#79150096'
-          id: BrickTileWhiteLineW
-        decals:
-          6225: 64,28
-          6226: 64,26
-          6246: 64,27
-      - node:
-          color: '#FF81C996'
-          id: BrickTileWhiteLineW
-        decals:
-          7060: 39,-50
-          7061: 39,-49
-          7062: 39,-48
+          3717: 51,-19
+          3718: 51,-18
+          3719: 51,-17
       - node:
           color: '#DE3A3A96'
           id: BrickTileWhiteLineW
@@ -2902,6 +2864,52 @@ entities:
           2576: 11,-11
           3509: 41,-23
           3510: 41,-22
+      - node:
+          color: '#A4610696'
+          id: BrickTileWhiteLineW
+        decals:
+          2519: 12,-32
+          2520: 12,-31
+          2541: 18,-26
+      - node:
+          color: '#D381C996'
+          id: BrickTileWhiteLineW
+        decals:
+          3329: 36,-17
+          3349: 40,-15
+          3380: 45,-23
+          3405: 47,-29
+          3406: 37,-29
+          3421: 37,-28
+          3422: 37,-27
+          3432: 50,-25
+          3433: 50,-24
+          3554: 47,-34
+          3555: 47,-33
+          3556: 47,-32
+          3557: 47,-31
+          3558: 47,-30
+          3585: 56,-41
+          3586: 56,-40
+          3587: 56,-39
+          3588: 56,-38
+          3589: 56,-37
+          3590: 56,-36
+          3591: 56,-35
+          3643: 57,-27
+          3649: 56,-30
+          3669: 37,-38
+          3670: 37,-37
+          3671: 37,-36
+          3672: 37,-34
+          3673: 37,-33
+          3674: 37,-32
+          3675: 37,-30
+          4144: 15,49
+          4157: 15,50
+          7045: 35,-49
+          7046: 35,-48
+          7073: 35,-50
       - node:
           color: '#FFFFFFFF'
           id: Busha1
@@ -3107,13 +3115,6 @@ entities:
         decals:
           1936: 40.922775,4.006436
       - node:
-          color: '#FFFFFFFF'
-          id: Bushm2
-        decals:
-          2001: 17.487259,11.980481
-          5184: 56.978905,5.4696355
-          6561: 90.963936,41.97285
-      - node:
           angle: -1.5707963267948966 rad
           color: '#FFFFFFFF'
           id: Bushm2
@@ -3121,46 +3122,18 @@ entities:
           739: -30.99804,32.97062
       - node:
           color: '#FFFFFFFF'
+          id: Bushm2
+        decals:
+          2001: 17.487259,11.980481
+          5184: 56.978905,5.4696355
+          6561: 90.963936,41.97285
+      - node:
+          color: '#FFFFFFFF'
           id: Bushn1
         decals:
           6559: 92.088936,42.050976
           6560: 85.91706,42.019726
           6609: 68.94312,49.02918
-      - node:
-          cleanable: True
-          color: '#FFFFFFFF'
-          id: Caution
-        decals:
-          1139: -5,77
-      - node:
-          color: '#FFFFFF3B'
-          id: CheckerNESW
-        decals:
-          4379: 17,66
-          4380: 17,67
-          4381: 17,68
-          4382: 18,68
-          4383: 18,67
-          4384: 18,66
-          4385: 19,66
-          4386: 19,67
-          4387: 19,68
-      - node:
-          color: '#D4D4D40F'
-          id: CheckerNESW
-        decals:
-          4986: 65,-18
-          4987: 64,-18
-          4988: 63,-18
-          4989: 63,-17
-          4990: 64,-17
-          4991: 65,-17
-          4992: 65,-16
-          4993: 64,-16
-          4994: 63,-16
-          4995: 63,-15
-          4996: 64,-15
-          4997: 65,-15
       - node:
           color: '#D381C996'
           id: CheckerNESW
@@ -3171,65 +3144,6 @@ entities:
           4743: 34,-34
           4744: 34,-35
           4745: 34,-36
-      - node:
-          color: '#52B4E996'
-          id: CheckerNESW
-        decals:
-          1836: 48,27
-          1837: 49,27
-          1838: 50,27
-          1839: 50,28
-          1840: 50,29
-          1841: 51,29
-          1842: 51,28
-          1843: 51,27
-          3896: 14,40
-          3897: 14,41
-          3898: 15,41
-          3899: 15,40
-          3900: 16,40
-          3901: 16,41
-          3902: 17,41
-          3903: 18,41
-          3904: 18,40
-          3905: 17,40
-          3906: 11,42
-          3907: 12,42
-          3908: 14,42
-      - node:
-          color: '#52B4E947'
-          id: CheckerNESW
-        decals:
-          4418: 23,57
-          4419: 22,57
-          4420: 21,57
-          4421: 21,58
-          4422: 22,58
-          4423: 23,58
-          4424: 23,59
-          4425: 22,59
-          4426: 21,59
-          4427: 22,60
-          4428: 23,60
-      - node:
-          color: '#334E6DC8'
-          id: CheckerNESW
-        decals:
-          6102: 58,5
-          6103: 58,6
-          6104: 59,6
-          6105: 59,5
-          6106: 60,5
-          6107: 60,6
-          8114: 59,49
-          8115: 60,49
-          8116: 61,49
-          8117: 61,50
-          8118: 60,50
-          8119: 59,50
-          8120: 59,51
-          8121: 60,51
-          8122: 61,51
       - node:
           color: '#52B4E94A'
           id: CheckerNESW
@@ -3295,6 +3209,94 @@ entities:
           6160: -33,22
           6161: -33,23
           6162: -34,24
+      - node:
+          color: '#334E6DC8'
+          id: CheckerNESW
+        decals:
+          6102: 58,5
+          6103: 58,6
+          6104: 59,6
+          6105: 59,5
+          6106: 60,5
+          6107: 60,6
+          8114: 59,49
+          8115: 60,49
+          8116: 61,49
+          8117: 61,50
+          8118: 60,50
+          8119: 59,50
+          8120: 59,51
+          8121: 60,51
+          8122: 61,51
+      - node:
+          color: '#52B4E996'
+          id: CheckerNESW
+        decals:
+          1836: 48,27
+          1837: 49,27
+          1838: 50,27
+          1839: 50,28
+          1840: 50,29
+          1841: 51,29
+          1842: 51,28
+          1843: 51,27
+          3896: 14,40
+          3897: 14,41
+          3898: 15,41
+          3899: 15,40
+          3900: 16,40
+          3901: 16,41
+          3902: 17,41
+          3903: 18,41
+          3904: 18,40
+          3905: 17,40
+          3906: 11,42
+          3907: 12,42
+          3908: 14,42
+      - node:
+          color: '#D4D4D40F'
+          id: CheckerNESW
+        decals:
+          4986: 65,-18
+          4987: 64,-18
+          4988: 63,-18
+          4989: 63,-17
+          4990: 64,-17
+          4991: 65,-17
+          4992: 65,-16
+          4993: 64,-16
+          4994: 63,-16
+          4995: 63,-15
+          4996: 64,-15
+          4997: 65,-15
+      - node:
+          color: '#FFFFFF3B'
+          id: CheckerNESW
+        decals:
+          4379: 17,66
+          4380: 17,67
+          4381: 17,68
+          4382: 18,68
+          4383: 18,67
+          4384: 18,66
+          4385: 19,66
+          4386: 19,67
+          4387: 19,68
+      - node:
+          color: '#52B4E947'
+          id: CheckerNESW
+        decals:
+          4418: 23,57
+          4419: 22,57
+          4420: 21,57
+          4421: 21,58
+          4422: 22,58
+          4423: 23,58
+          4424: 23,59
+          4425: 22,59
+          4426: 21,59
+          4427: 22,60
+          4428: 23,60
       - node:
           color: '#FFCF7C57'
           id: CheckerNESW
@@ -3400,19 +3402,6 @@ entities:
           49: -9,26
           50: -9,25
       - node:
-          color: '#D4D4D412'
-          id: CheckerNESW
-        decals:
-          2174: 4,-18
-          2175: 5,-18
-          2176: 6,-18
-          2177: 8,-18
-          2178: 8,-17
-          2179: 7,-17
-          2180: 6,-17
-          2181: 5,-17
-          2182: 4,-17
-      - node:
           color: '#D4D4D428'
           id: CheckerNESW
         decals:
@@ -3480,6 +3469,19 @@ entities:
           5541: 76,-13
           5542: 77,-13
       - node:
+          color: '#D4D4D412'
+          id: CheckerNESW
+        decals:
+          2174: 4,-18
+          2175: 5,-18
+          2176: 6,-18
+          2177: 8,-18
+          2178: 8,-17
+          2179: 7,-17
+          2180: 6,-17
+          2181: 5,-17
+          2182: 4,-17
+      - node:
           color: '#EFCF4179'
           id: CheckerNESW
         decals:
@@ -3489,41 +3491,6 @@ entities:
           6908: -12,-30
           6909: -11,-28
           6910: -8,-28
-      - node:
-          color: '#DE3A3A96'
-          id: CheckerNESW
-        decals:
-          1601: 41,5
-          1602: 41,6
-          1603: 41,7
-          1604: 42,7
-          1605: 42,5
-          1606: 42,6
-          1607: 43,5
-          1608: 43,6
-          1609: 43,7
-          1610: 50,3
-          1611: 51,3
-          1612: 51,4
-          1613: 50,4
-          1614: 49,4
-          1615: 49,5
-          1616: 50,5
-          1617: 51,5
-          1618: 51,7
-          1619: 51,6
-          1620: 50,6
-          1621: 49,6
-          2027: 21,1
-          2028: 21,2
-          2029: 21,3
-          2030: 20,3
-          2031: 20,2
-          2032: 20,1
-          2033: 19,1
-          2034: 19,2
-          2035: 19,3
-          2712: 20,-12
       - node:
           color: '#EFD54169'
           id: CheckerNESW
@@ -3540,6 +3507,42 @@ entities:
           5251: 83,-11
           5252: 84,-11
           5253: 85,-11
+      - node:
+          color: '#7915009E'
+          id: CheckerNESW
+        decals:
+          285: -13,32
+          286: -13,32
+          287: -13,33
+          288: -13,33
+          289: -14,33
+          290: -14,33
+          291: -14,32
+          292: -14,32
+          293: -15,32
+          294: -15,32
+          295: -15,33
+          296: -15,33
+          297: -15,34
+          298: -15,34
+          299: -15,35
+          300: -15,35
+          301: -16,35
+          302: -16,35
+          303: -17,35
+          304: -17,35
+          305: -17,34
+          306: -17,34
+          307: -16,34
+          308: -16,34
+          309: -16,33
+          310: -16,33
+          311: -17,33
+          312: -17,33
+          313: -17,32
+          314: -17,32
+          315: -16,32
+          316: -16,32
       - node:
           color: '#9FED5896'
           id: CheckerNESW
@@ -3681,6 +3684,41 @@ entities:
           8520: 95,19
           8521: 95,20
       - node:
+          color: '#DE3A3A96'
+          id: CheckerNESW
+        decals:
+          1601: 41,5
+          1602: 41,6
+          1603: 41,7
+          1604: 42,7
+          1605: 42,5
+          1606: 42,6
+          1607: 43,5
+          1608: 43,6
+          1609: 43,7
+          1610: 50,3
+          1611: 51,3
+          1612: 51,4
+          1613: 50,4
+          1614: 49,4
+          1615: 49,5
+          1616: 50,5
+          1617: 51,5
+          1618: 51,7
+          1619: 51,6
+          1620: 50,6
+          1621: 49,6
+          2027: 21,1
+          2028: 21,2
+          2029: 21,3
+          2030: 20,3
+          2031: 20,2
+          2032: 20,1
+          2033: 19,1
+          2034: 19,2
+          2035: 19,3
+          2712: 20,-12
+      - node:
           color: '#EFD8416C'
           id: CheckerNESW
         decals:
@@ -3716,42 +3754,6 @@ entities:
           70: -17,26
           5671: 61,1
           5672: 59,2
-      - node:
-          color: '#7915009E'
-          id: CheckerNESW
-        decals:
-          285: -13,32
-          286: -13,32
-          287: -13,33
-          288: -13,33
-          289: -14,33
-          290: -14,33
-          291: -14,32
-          292: -14,32
-          293: -15,32
-          294: -15,32
-          295: -15,33
-          296: -15,33
-          297: -15,34
-          298: -15,34
-          299: -15,35
-          300: -15,35
-          301: -16,35
-          302: -16,35
-          303: -17,35
-          304: -17,35
-          305: -17,34
-          306: -17,34
-          307: -16,34
-          308: -16,34
-          309: -16,33
-          310: -16,33
-          311: -17,33
-          312: -17,33
-          313: -17,32
-          314: -17,32
-          315: -16,32
-          316: -16,32
       - node:
           color: '#C3922553'
           id: CheckerNESW
@@ -3808,56 +3810,6 @@ entities:
           5444: 76,-1
           5445: 77,-1
       - node:
-          color: '#52B4E996'
-          id: CheckerNWSE
-        decals:
-          4445: 27,45
-          4446: 27,46
-          4447: 28,46
-          4448: 28,45
-          4449: 29,45
-          4450: 30,45
-          4451: 30,46
-          4452: 29,46
-          4471: 29,40
-          4472: 28,40
-          4473: 28,41
-          4474: 29,41
-          4475: 29,42
-          4476: 29,43
-          4477: 30,43
-          4478: 28,43
-          4479: 28,42
-          4480: 27,43
-          8558: 67,9
-          8559: 68,11
-          8560: 68,10
-          8561: 68,9
-          8562: 69,9
-          8563: 69,10
-          8564: 69,11
-          8565: 70,11
-          8566: 70,10
-          8567: 70,9
-          8568: 71,9
-          8569: 71,10
-          8570: 71,11
-          8571: 72,11
-          8572: 72,10
-          8573: 72,9
-          8574: 73,9
-          8575: 73,10
-          8576: 73,11
-          8577: 67,8
-          8578: 68,8
-          8579: 69,8
-          8580: 70,8
-          8581: 71,8
-          8582: 72,8
-          8583: 73,8
-          8586: 67,11
-          8587: 67,10
-      - node:
           color: '#9FED5837'
           id: CheckerNWSE
         decals:
@@ -3892,21 +3844,6 @@ entities:
           2824: -20,-20
           8227: 76,-4
       - node:
-          color: '#334E6DC8'
-          id: CheckerNWSE
-        decals:
-          4407: 21,57
-          4408: 21,58
-          4409: 21,59
-          4410: 22,57
-          4411: 22,58
-          4412: 22,59
-          4413: 22,60
-          4414: 23,57
-          4415: 23,58
-          4416: 23,59
-          4417: 23,60
-      - node:
           color: '#FFEB41A1'
           id: CheckerNWSE
         decals:
@@ -3921,6 +3858,21 @@ entities:
           3690: 53,-42
           3691: 53,-43
           3692: 53,-44
+      - node:
+          color: '#334E6DC8'
+          id: CheckerNWSE
+        decals:
+          4407: 21,57
+          4408: 21,58
+          4409: 21,59
+          4410: 22,57
+          4411: 22,58
+          4412: 22,59
+          4413: 22,60
+          4414: 23,57
+          4415: 23,58
+          4416: 23,59
+          4417: 23,60
       - node:
           color: '#EFD84160'
           id: CheckerNWSE
@@ -4043,6 +3995,79 @@ entities:
           3842: 18,36
           3843: 18,37
       - node:
+          color: '#EFC54144'
+          id: CheckerNWSE
+        decals:
+          6108: 60,5
+          6109: 60,6
+          6110: 59,6
+          6111: 59,5
+          6112: 58,5
+          6113: 58,6
+      - node:
+          color: '#52B4E996'
+          id: CheckerNWSE
+        decals:
+          4445: 27,45
+          4446: 27,46
+          4447: 28,46
+          4448: 28,45
+          4449: 29,45
+          4450: 30,45
+          4451: 30,46
+          4452: 29,46
+          4471: 29,40
+          4472: 28,40
+          4473: 28,41
+          4474: 29,41
+          4475: 29,42
+          4476: 29,43
+          4477: 30,43
+          4478: 28,43
+          4479: 28,42
+          4480: 27,43
+          8558: 67,9
+          8559: 68,11
+          8560: 68,10
+          8561: 68,9
+          8562: 69,9
+          8563: 69,10
+          8564: 69,11
+          8565: 70,11
+          8566: 70,10
+          8567: 70,9
+          8568: 71,9
+          8569: 71,10
+          8570: 71,11
+          8571: 72,11
+          8572: 72,10
+          8573: 72,9
+          8574: 73,9
+          8575: 73,10
+          8576: 73,11
+          8577: 67,8
+          8578: 68,8
+          8579: 69,8
+          8580: 70,8
+          8581: 71,8
+          8582: 72,8
+          8583: 73,8
+          8586: 67,11
+          8587: 67,10
+      - node:
+          color: '#A4610641'
+          id: CheckerNWSE
+        decals:
+          2215: 8,-18
+          2216: 6,-18
+          2217: 5,-18
+          2218: 4,-18
+          2219: 4,-17
+          2220: 5,-17
+          2221: 6,-17
+          2222: 7,-17
+          2223: 8,-17
+      - node:
           color: '#9FED5896'
           id: CheckerNWSE
         decals:
@@ -4060,29 +4085,6 @@ entities:
           4497: 36,48
           4498: 35,47
           4499: 33,47
-      - node:
-          color: '#EFC54144'
-          id: CheckerNWSE
-        decals:
-          6108: 60,5
-          6109: 60,6
-          6110: 59,6
-          6111: 59,5
-          6112: 58,5
-          6113: 58,6
-      - node:
-          color: '#A4610641'
-          id: CheckerNWSE
-        decals:
-          2215: 8,-18
-          2216: 6,-18
-          2217: 5,-18
-          2218: 4,-18
-          2219: 4,-17
-          2220: 5,-17
-          2221: 6,-17
-          2222: 7,-17
-          2223: 8,-17
       - node:
           color: '#DE3A3A96'
           id: CheckerNWSE
@@ -4400,6 +4402,7 @@ entities:
           8010: 120,-2
           8037: 22,-23
           8257: 22,7
+          8725: -11,8
       - node:
           color: '#EFB341FF'
           id: Delivery
@@ -5845,14 +5848,6 @@ entities:
           6599: 69.02125,48.96222
           7676: 90.679,-54.631718
       - node:
-          color: '#79150028'
-          id: FullTileOverlayGreyscale
-        decals:
-          6242: 66,27
-          6243: 65,27
-          6244: 65,26
-          6245: 66,26
-      - node:
           color: '#79150096'
           id: FullTileOverlayGreyscale
         decals:
@@ -5924,6 +5919,13 @@ entities:
           7975: 99,6
           7992: 96,6
       - node:
+          color: '#52B4E95A'
+          id: FullTileOverlayGreyscale
+        decals:
+          4235: -3,61
+          4236: -3,62
+          4237: -3,63
+      - node:
           color: '#D4D4D409'
           id: FullTileOverlayGreyscale
         decals:
@@ -5988,12 +5990,41 @@ entities:
           6362: 82,28
           6363: 82,27
       - node:
-          color: '#52B4E95A'
+          color: '#79150028'
           id: FullTileOverlayGreyscale
         decals:
-          4235: -3,61
-          4236: -3,62
-          4237: -3,63
+          6242: 66,27
+          6243: 65,27
+          6244: 65,26
+          6245: 66,26
+      - node:
+          color: '#EFB34196'
+          id: FullTileOverlayGreyscale
+        decals:
+          513: -18,-12
+          514: -18,-11
+          515: -18,-10
+          516: -19,-9
+          517: -19,-10
+          518: -19,-11
+          519: -19,-12
+          520: -20,-12
+          521: -20,-10
+          522: -20,-9
+          523: -20,-11
+          1143: 2,24
+          1144: 2,25
+          1145: 2,26
+          1146: 2,27
+          1147: 2,30
+          1148: 3,30
+          1149: 4,30
+          1150: 6,30
+          1151: 2,21
+          1152: 3,21
+          1153: 4,21
+          1154: 5,21
+          1155: 6,21
       - node:
           color: '#D4D4D428'
           id: FullTileOverlayGreyscale
@@ -6048,34 +6079,6 @@ entities:
           4075: 21,48
           4250: 1,61
           4251: 1,63
-      - node:
-          color: '#EFB34196'
-          id: FullTileOverlayGreyscale
-        decals:
-          513: -18,-12
-          514: -18,-11
-          515: -18,-10
-          516: -19,-9
-          517: -19,-10
-          518: -19,-11
-          519: -19,-12
-          520: -20,-12
-          521: -20,-10
-          522: -20,-9
-          523: -20,-11
-          1143: 2,24
-          1144: 2,25
-          1145: 2,26
-          1146: 2,27
-          1147: 2,30
-          1148: 3,30
-          1149: 4,30
-          1150: 6,30
-          1151: 2,21
-          1152: 3,21
-          1153: 4,21
-          1154: 5,21
-          1155: 6,21
       - node:
           color: '#334E6D31'
           id: FullTileOverlayGreyscale
@@ -7007,11 +7010,91 @@ entities:
           7644: 94.18035,-53.580254
           7645: 93.2116,-54.392754
       - node:
+          color: '#EFD5411F'
+          id: HalfTileOverlayGreyscale
+        decals:
+          6627: 70,48
+          6628: 69,48
+          6629: 68,48
+      - node:
           color: '#EFD84147'
           id: HalfTileOverlayGreyscale
         decals:
           5844: 100,-16
           5845: 99,-16
+      - node:
+          color: '#9FED5896'
+          id: HalfTileOverlayGreyscale
+        decals:
+          186: -13,35
+          187: -11,35
+          188: -10,35
+          189: -8,35
+          190: -7,35
+          191: -10,40
+          192: -11,40
+          193: -13,40
+      - node:
+          color: '#52B4E944'
+          id: HalfTileOverlayGreyscale
+        decals:
+          6630: 70,51
+          6631: 69,51
+          6632: 68,51
+      - node:
+          color: '#334E6D41'
+          id: HalfTileOverlayGreyscale
+        decals:
+          6716: 55,41
+          6717: 54,41
+      - node:
+          color: '#D4D4D415'
+          id: HalfTileOverlayGreyscale
+        decals:
+          5266: 85,-14
+          5267: 84,-14
+          5268: 83,-14
+          5269: 82,-14
+          7302: 48,36
+          7303: 49,36
+          7304: 50,36
+          7305: 51,36
+      - node:
+          color: '#D4D4D409'
+          id: HalfTileOverlayGreyscale
+        decals:
+          1106: -11,75
+          1107: -10,75
+          1108: -9,75
+      - node:
+          color: '#D4D4D45A'
+          id: HalfTileOverlayGreyscale
+        decals:
+          536: -19,-4
+          537: -18,-4
+      - node:
+          color: '#D4D4D40F'
+          id: HalfTileOverlayGreyscale
+        decals:
+          700: -30,36
+          701: -31,36
+          702: -32,36
+          703: -33,36
+          704: -34,36
+          705: -35,36
+          706: -36,36
+          707: -36,32
+          708: -35,32
+          709: -34,32
+          710: -33,32
+          711: -32,32
+          712: -30,32
+          740: -31,32
+          5993: 91,36
+          5994: 92,36
+          5995: 96,36
+          5996: 97,36
+          5997: 98,36
       - node:
           color: '#A4610641'
           id: HalfTileOverlayGreyscale
@@ -7024,24 +7107,33 @@ entities:
           6697: 82,57
           6698: 83,57
       - node:
+          color: '#0000007C'
+          id: HalfTileOverlayGreyscale
+        decals:
+          5462: 73,-4
+          5463: 72,-4
+          5464: 71,-4
+      - node:
+          color: '#52B4E996'
+          id: HalfTileOverlayGreyscale
+        decals:
+          2696: 20,-11
+          2697: 19,-11
+          2698: 18,-11
+          2699: 17,-11
+          2700: 16,-11
+          8220: 7,50
+          8221: 6,50
+          8222: 5,50
+          8223: 4,50
+          8224: 3,50
+          8225: 2,50
+      - node:
           color: '#D381C92E'
           id: HalfTileOverlayGreyscale
         decals:
           6695: 76,57
           6696: 77,57
-      - node:
-          color: '#EFD5411F'
-          id: HalfTileOverlayGreyscale
-        decals:
-          6627: 70,48
-          6628: 69,48
-          6629: 68,48
-      - node:
-          color: '#334E6D41'
-          id: HalfTileOverlayGreyscale
-        decals:
-          6716: 55,41
-          6717: 54,41
       - node:
           color: '#FFCF7C25'
           id: HalfTileOverlayGreyscale
@@ -7057,12 +7149,46 @@ entities:
           2482: -3,-8
           2483: -4,-8
       - node:
-          color: '#D4D4D409'
+          color: '#DE3A3A96'
           id: HalfTileOverlayGreyscale
         decals:
-          1106: -11,75
-          1107: -10,75
-          1108: -9,75
+          507: -9,-9
+          508: -10,-9
+          509: -11,-9
+          1952: 45,3
+          1953: 44,3
+          1954: 43,3
+          1955: 42,3
+          1987: 18,11
+          1988: 17,11
+          2714: 17,-13
+          2715: 18,-13
+          2716: 19,-13
+      - node:
+          color: '#D381C94D'
+          id: HalfTileOverlayGreyscale
+        decals:
+          7104: 50,-54
+          7105: 49,-54
+          7106: 45,-54
+          7107: 44,-54
+      - node:
+          color: '#79150096'
+          id: HalfTileOverlayGreyscale
+        decals:
+          5669: 60,2
+          6644: 68,54
+          6645: 69,54
+          6646: 70,54
+      - node:
+          color: '#EFB34196'
+          id: HalfTileOverlayGreyscale
+        decals:
+          1160: 3,29
+          1161: 5,29
+          1162: 4,29
+          7742: 125,-2
+          7743: 123,-2
       - node:
           color: '#D4D4D428'
           id: HalfTileOverlayGreyscale
@@ -7096,96 +7222,6 @@ entities:
           2690: 20,-15
           2691: 21,-15
       - node:
-          color: '#DE3A3A96'
-          id: HalfTileOverlayGreyscale
-        decals:
-          507: -9,-9
-          508: -10,-9
-          509: -11,-9
-          1952: 45,3
-          1953: 44,3
-          1954: 43,3
-          1955: 42,3
-          1987: 18,11
-          1988: 17,11
-          2714: 17,-13
-          2715: 18,-13
-          2716: 19,-13
-      - node:
-          color: '#52B4E996'
-          id: HalfTileOverlayGreyscale
-        decals:
-          2696: 20,-11
-          2697: 19,-11
-          2698: 18,-11
-          2699: 17,-11
-          2700: 16,-11
-          8220: 7,50
-          8221: 6,50
-          8222: 5,50
-          8223: 4,50
-          8224: 3,50
-          8225: 2,50
-      - node:
-          color: '#D4D4D40F'
-          id: HalfTileOverlayGreyscale
-        decals:
-          700: -30,36
-          701: -31,36
-          702: -32,36
-          703: -33,36
-          704: -34,36
-          705: -35,36
-          706: -36,36
-          707: -36,32
-          708: -35,32
-          709: -34,32
-          710: -33,32
-          711: -32,32
-          712: -30,32
-          740: -31,32
-          5993: 91,36
-          5994: 92,36
-          5995: 96,36
-          5996: 97,36
-          5997: 98,36
-      - node:
-          color: '#9FED5896'
-          id: HalfTileOverlayGreyscale
-        decals:
-          186: -13,35
-          187: -11,35
-          188: -10,35
-          189: -8,35
-          190: -7,35
-          191: -10,40
-          192: -11,40
-          193: -13,40
-      - node:
-          color: '#52B4E944'
-          id: HalfTileOverlayGreyscale
-        decals:
-          6630: 70,51
-          6631: 69,51
-          6632: 68,51
-      - node:
-          color: '#79150096'
-          id: HalfTileOverlayGreyscale
-        decals:
-          5669: 60,2
-          6644: 68,54
-          6645: 69,54
-          6646: 70,54
-      - node:
-          color: '#EFB34196'
-          id: HalfTileOverlayGreyscale
-        decals:
-          1160: 3,29
-          1161: 5,29
-          1162: 4,29
-          7742: 125,-2
-          7743: 123,-2
-      - node:
           color: '#D4D4D45D'
           id: HalfTileOverlayGreyscale
         decals:
@@ -7193,43 +7229,39 @@ entities:
           5150: 55,2
           5151: 54,2
       - node:
-          color: '#0000007C'
-          id: HalfTileOverlayGreyscale
-        decals:
-          5462: 73,-4
-          5463: 72,-4
-          5464: 71,-4
-      - node:
-          color: '#D381C94D'
-          id: HalfTileOverlayGreyscale
-        decals:
-          7104: 50,-54
-          7105: 49,-54
-          7106: 45,-54
-          7107: 44,-54
-      - node:
-          color: '#D4D4D45A'
-          id: HalfTileOverlayGreyscale
-        decals:
-          536: -19,-4
-          537: -18,-4
-      - node:
-          color: '#D4D4D415'
-          id: HalfTileOverlayGreyscale
-        decals:
-          5266: 85,-14
-          5267: 84,-14
-          5268: 83,-14
-          5269: 82,-14
-          7302: 48,36
-          7303: 49,36
-          7304: 50,36
-          7305: 51,36
-      - node:
           color: '#4A4C4D92'
           id: HalfTileOverlayGreyscale180
         decals:
           1920: 50,7
+      - node:
+          color: '#79150096'
+          id: HalfTileOverlayGreyscale180
+        decals:
+          5670: 60,1
+          6647: 70,53
+          6648: 69,53
+          6649: 68,53
+      - node:
+          color: '#D4D4D447'
+          id: HalfTileOverlayGreyscale180
+        decals:
+          5161: 54,8
+          5162: 55,8
+          5163: 56,8
+      - node:
+          color: '#D4D4D43E'
+          id: HalfTileOverlayGreyscale180
+        decals:
+          5155: 56,2
+          5156: 55,2
+          5157: 54,2
+      - node:
+          color: '#D4D4D434'
+          id: HalfTileOverlayGreyscale180
+        decals:
+          5465: 73,-4
+          5466: 72,-4
+          5467: 71,-4
       - node:
           color: '#9FED5896'
           id: HalfTileOverlayGreyscale180
@@ -7240,6 +7272,12 @@ entities:
           197: -11,39
           198: -13,39
       - node:
+          color: '#EFD24150'
+          id: HalfTileOverlayGreyscale180
+        decals:
+          7172: 37,-7
+          7173: 36,-9
+      - node:
           color: '#EFCF414A'
           id: HalfTileOverlayGreyscale180
         decals:
@@ -7247,64 +7285,10 @@ entities:
           5335: 86,-8
           5336: 85,-8
       - node:
-          color: '#D4D4D43E'
+          color: '#A4610696'
           id: HalfTileOverlayGreyscale180
         decals:
-          5155: 56,2
-          5156: 55,2
-          5157: 54,2
-      - node:
-          color: '#D4D4D447'
-          id: HalfTileOverlayGreyscale180
-        decals:
-          5161: 54,8
-          5162: 55,8
-          5163: 56,8
-      - node:
-          color: '#D4D4D434'
-          id: HalfTileOverlayGreyscale180
-        decals:
-          5465: 73,-4
-          5466: 72,-4
-          5467: 71,-4
-      - node:
-          color: '#79150096'
-          id: HalfTileOverlayGreyscale180
-        decals:
-          5670: 60,1
-          6647: 70,53
-          6648: 69,53
-          6649: 68,53
-      - node:
-          color: '#52B4E944'
-          id: HalfTileOverlayGreyscale180
-        decals:
-          6633: 70,50
-          6634: 69,50
-          6635: 68,50
-      - node:
-          color: '#EFD84147'
-          id: HalfTileOverlayGreyscale180
-        decals:
-          5841: 100,-18
-          5842: 99,-18
-          5843: 98,-18
-      - node:
-          color: '#EFD5411F'
-          id: HalfTileOverlayGreyscale180
-        decals:
-          6624: 70,47
-          6625: 69,47
-          6626: 68,47
-      - node:
-          color: '#A4610641'
-          id: HalfTileOverlayGreyscale180
-        decals:
-          2229: 4,-10
-          2230: 5,-10
-          2231: 6,-10
-          2232: 7,-10
-          2233: 8,-10
+          8038: 5,47
       - node:
           color: '#EFB34196'
           id: HalfTileOverlayGreyscale180
@@ -7356,6 +7340,11 @@ entities:
           8041: 4,47
           8042: 2,47
       - node:
+          color: '#9FED5860'
+          id: HalfTileOverlayGreyscale180
+        decals:
+          7274: 113,18
+      - node:
           color: '#DE3A3A96'
           id: HalfTileOverlayGreyscale180
         decals:
@@ -7368,23 +7357,12 @@ entities:
           1989: 17,13
           1990: 18,13
       - node:
-          color: '#9FED5860'
+          color: '#EFD84147'
           id: HalfTileOverlayGreyscale180
         decals:
-          7274: 113,18
-      - node:
-          color: '#52B4E996'
-          id: HalfTileOverlayGreyscale180
-        decals:
-          2701: 20,-14
-          2702: 19,-14
-          2703: 18,-14
-          2704: 17,-14
-          2705: 16,-14
-          8216: 6,47
-          8217: 7,47
-          8218: 4,47
-          8219: 2,47
+          5841: 100,-18
+          5842: 99,-18
+          5843: 98,-18
       - node:
           color: '#D381C94D'
           id: HalfTileOverlayGreyscale180
@@ -7396,11 +7374,13 @@ entities:
           7112: 45,-55
           7113: 44,-55
       - node:
-          color: '#EFD24150'
+          color: '#D4D4D415'
           id: HalfTileOverlayGreyscale180
         decals:
-          7172: 37,-7
-          7173: 36,-9
+          7298: 51,40
+          7299: 50,40
+          7300: 49,40
+          7301: 48,40
       - node:
           color: '#D4D4D40F'
           id: HalfTileOverlayGreyscale180
@@ -7425,6 +7405,29 @@ entities:
           5991: 92,35
           5992: 91,35
       - node:
+          color: '#52B4E944'
+          id: HalfTileOverlayGreyscale180
+        decals:
+          6633: 70,50
+          6634: 69,50
+          6635: 68,50
+      - node:
+          color: '#EFD5411F'
+          id: HalfTileOverlayGreyscale180
+        decals:
+          6624: 70,47
+          6625: 69,47
+          6626: 68,47
+      - node:
+          color: '#A4610641'
+          id: HalfTileOverlayGreyscale180
+        decals:
+          2229: 4,-10
+          2230: 5,-10
+          2231: 6,-10
+          2232: 7,-10
+          2233: 8,-10
+      - node:
           color: '#D4D4D409'
           id: HalfTileOverlayGreyscale180
         decals:
@@ -7432,36 +7435,48 @@ entities:
           1110: -10,68
           1111: -11,68
       - node:
-          color: '#A4610696'
+          color: '#52B4E996'
           id: HalfTileOverlayGreyscale180
         decals:
-          8038: 5,47
+          2701: 20,-14
+          2702: 19,-14
+          2703: 18,-14
+          2704: 17,-14
+          2705: 16,-14
+          8216: 6,47
+          8217: 7,47
+          8218: 4,47
+          8219: 2,47
       - node:
           color: '#D4D4D415'
-          id: HalfTileOverlayGreyscale180
-        decals:
-          7298: 51,40
-          7299: 50,40
-          7300: 49,40
-          7301: 48,40
-      - node:
-          color: '#D4D4D40F'
           id: HalfTileOverlayGreyscale270
         decals:
-          5998: 85,32
+          5273: 86,-13
+          5274: 86,-12
+          5275: 86,-11
+          7295: 52,37
+          7296: 52,38
+          7297: 52,39
       - node:
-          color: '#52B4E996'
+          color: '#646464A1'
           id: HalfTileOverlayGreyscale270
         decals:
-          2708: 15,-13
-          2709: 15,-12
+          4772: 35,-26
+          4773: 35,-27
       - node:
-          color: '#EFD84147'
+          color: '#9FED5860'
           id: HalfTileOverlayGreyscale270
         decals:
-          5846: 97,-17
-          5847: 97,-16
-          5848: 97,-15
+          7273: 112,19
+      - node:
+          color: '#334E6DC8'
+          id: HalfTileOverlayGreyscale270
+        decals:
+          368: -9,-2
+          369: -9,-1
+          370: -9,0
+          371: -9,1
+          372: -9,2
       - node:
           color: '#D4D4D428'
           id: HalfTileOverlayGreyscale270
@@ -7487,71 +7502,18 @@ entities:
           2336: 15,-23
           8036: 15,-22
       - node:
-          color: '#EFB34196'
+          color: '#52B4E996'
           id: HalfTileOverlayGreyscale270
         decals:
-          1156: 3,24
-          1157: 3,25
-          1158: 3,26
-          1159: 3,27
-          1174: 7,25
-          1175: 7,26
-          7744: 122,-3
-          7745: 122,-5
+          2708: 15,-13
+          2709: 15,-12
       - node:
-          color: '#334E6DC8'
+          color: '#D381C94D'
           id: HalfTileOverlayGreyscale270
         decals:
-          368: -9,-2
-          369: -9,-1
-          370: -9,0
-          371: -9,1
-          372: -9,2
-      - node:
-          color: '#DE3A3A96'
-          id: HalfTileOverlayGreyscale270
-        decals:
-          1992: 19,12
-      - node:
-          color: '#00000057'
-          id: HalfTileOverlayGreyscale270
-        decals:
-          6485: 79,44
-          6486: 79,45
-      - node:
-          color: '#DE3A3A44'
-          id: HalfTileOverlayGreyscale270
-        decals:
-          1650: 50,14
-          1651: 47,14
-          1652: 44,14
-          1653: 41,14
-      - node:
-          color: '#646464A1'
-          id: HalfTileOverlayGreyscale270
-        decals:
-          4772: 35,-26
-          4773: 35,-27
-      - node:
-          color: '#D4D4D415'
-          id: HalfTileOverlayGreyscale270
-        decals:
-          5273: 86,-13
-          5274: 86,-12
-          5275: 86,-11
-          7295: 52,37
-          7296: 52,38
-          7297: 52,39
-      - node:
-          color: '#D4D4D409'
-          id: HalfTileOverlayGreyscale270
-        decals:
-          1100: -12,69
-          1101: -12,70
-          1102: -12,71
-          1103: -12,72
-          1104: -12,73
-          1105: -12,74
+          7101: 46,-53
+          7102: 46,-52
+          7103: 46,-51
       - node:
           color: '#D4D4D40B'
           id: HalfTileOverlayGreyscale270
@@ -7574,17 +7536,84 @@ entities:
           206: -6,37
           207: -6,38
       - node:
-          color: '#9FED5860'
+          color: '#D4D4D40F'
           id: HalfTileOverlayGreyscale270
         decals:
-          7273: 112,19
+          5998: 85,32
+      - node:
+          color: '#EFB34196'
+          id: HalfTileOverlayGreyscale270
+        decals:
+          1156: 3,24
+          1157: 3,25
+          1158: 3,26
+          1159: 3,27
+          1174: 7,25
+          1175: 7,26
+          7744: 122,-3
+          7745: 122,-5
+      - node:
+          color: '#00000057'
+          id: HalfTileOverlayGreyscale270
+        decals:
+          6485: 79,44
+          6486: 79,45
+      - node:
+          color: '#D4D4D409'
+          id: HalfTileOverlayGreyscale270
+        decals:
+          1100: -12,69
+          1101: -12,70
+          1102: -12,71
+          1103: -12,72
+          1104: -12,73
+          1105: -12,74
+      - node:
+          color: '#DE3A3A44'
+          id: HalfTileOverlayGreyscale270
+        decals:
+          1650: 50,14
+          1651: 47,14
+          1652: 44,14
+          1653: 41,14
+      - node:
+          color: '#EFD84147'
+          id: HalfTileOverlayGreyscale270
+        decals:
+          5846: 97,-17
+          5847: 97,-16
+          5848: 97,-15
+      - node:
+          color: '#DE3A3A96'
+          id: HalfTileOverlayGreyscale270
+        decals:
+          1992: 19,12
+      - node:
+          color: '#EFD84147'
+          id: HalfTileOverlayGreyscale90
+        decals:
+          5849: 98,-15
+      - node:
+          color: '#DE3A3A96'
+          id: HalfTileOverlayGreyscale90
+        decals:
+          1956: 46,2
+          1991: 16,12
       - node:
           color: '#D381C94D'
-          id: HalfTileOverlayGreyscale270
+          id: HalfTileOverlayGreyscale90
         decals:
-          7101: 46,-53
-          7102: 46,-52
-          7103: 46,-51
+          7100: 48,-51
+      - node:
+          color: '#D4D4D409'
+          id: HalfTileOverlayGreyscale90
+        decals:
+          1094: -8,69
+          1095: -8,70
+          1096: -8,71
+          1097: -8,72
+          1098: -8,73
+          1099: -8,74
       - node:
           color: '#D4D4D415'
           id: HalfTileOverlayGreyscale90
@@ -7595,6 +7624,18 @@ entities:
           7292: 47,37
           7293: 47,38
           7294: 47,39
+      - node:
+          color: '#D4D4D453'
+          id: HalfTileOverlayGreyscale90
+        decals:
+          6481: 79,44
+          6482: 79,45
+      - node:
+          color: '#646464A1'
+          id: HalfTileOverlayGreyscale90
+        decals:
+          4774: 33,-26
+          4775: 33,-27
       - node:
           color: '#D381C996'
           id: HalfTileOverlayGreyscale90
@@ -7625,18 +7666,6 @@ entities:
           2331: 5,-23
           2332: 5,-22
       - node:
-          color: '#646464A1'
-          id: HalfTileOverlayGreyscale90
-        decals:
-          4774: 33,-26
-          4775: 33,-27
-      - node:
-          color: '#52B4E996'
-          id: HalfTileOverlayGreyscale90
-        decals:
-          2706: 21,-13
-          2707: 21,-12
-      - node:
           color: '#0000004D'
           id: HalfTileOverlayGreyscale90
         decals:
@@ -7645,6 +7674,12 @@ entities:
           5874: 95,-20
           5875: 102,-21
           5876: 102,-20
+      - node:
+          color: '#52B4E996'
+          id: HalfTileOverlayGreyscale90
+        decals:
+          2706: 21,-13
+          2707: 21,-12
       - node:
           color: '#EFB34196'
           id: HalfTileOverlayGreyscale90
@@ -7655,23 +7690,6 @@ entities:
           1171: 6,28
           7741: 126,-3
       - node:
-          color: '#D4D4D453'
-          id: HalfTileOverlayGreyscale90
-        decals:
-          6481: 79,44
-          6482: 79,45
-      - node:
-          color: '#9FED5896'
-          id: HalfTileOverlayGreyscale90
-        decals:
-          7726: 110,18
-          7727: 110,20
-      - node:
-          color: '#D381C94D'
-          id: HalfTileOverlayGreyscale90
-        decals:
-          7100: 48,-51
-      - node:
           color: '#DE3A3A44'
           id: HalfTileOverlayGreyscale90
         decals:
@@ -7680,32 +7698,18 @@ entities:
           1648: 45,14
           1649: 42,14
       - node:
-          color: '#D4D4D409'
+          color: '#9FED5896'
           id: HalfTileOverlayGreyscale90
         decals:
-          1094: -8,69
-          1095: -8,70
-          1096: -8,71
-          1097: -8,72
-          1098: -8,73
-          1099: -8,74
+          7726: 110,18
+          7727: 110,20
       - node:
-          color: '#DE3A3A96'
-          id: HalfTileOverlayGreyscale90
-        decals:
-          1956: 46,2
-          1991: 16,12
-      - node:
-          color: '#EFD84147'
-          id: HalfTileOverlayGreyscale90
-        decals:
-          5849: 98,-15
-      - node:
-          angle: 3.141592653589793 rad
           color: '#FFFFFFFF'
           id: LoadingArea
         decals:
-          2466: 13,-28
+          2456: 10,-33
+          2717: 18,-10
+          3516: 52,-30
       - node:
           angle: -1.5707963267948966 rad
           color: '#FFFFFFFF'
@@ -7724,6 +7728,12 @@ entities:
           5017: 69,-19
           6718: 56,42
       - node:
+          angle: 3.141592653589793 rad
+          color: '#FFFFFFFF'
+          id: LoadingArea
+        decals:
+          2466: 13,-28
+      - node:
           angle: -3.141592653589793 rad
           color: '#FFFFFFFF'
           id: LoadingArea
@@ -7731,13 +7741,6 @@ entities:
           2274: 7,-14
           2457: 5,-31
           6719: 65,41
-      - node:
-          color: '#FFFFFFFF'
-          id: LoadingArea
-        decals:
-          2456: 10,-33
-          2717: 18,-10
-          3516: 52,-30
       - node:
           color: '#52B4E93B'
           id: MiniTileCheckerBOverlay
@@ -7785,37 +7788,6 @@ entities:
         decals:
           8131: 53.9764,59.069416
       - node:
-          color: '#000000A4'
-          id: QuarterTileOverlayGreyscale
-        decals:
-          4967: 63,-22
-          4968: 63,-21
-          4969: 63,-20
-          4970: 63,-19
-          4971: 64,-19
-          4972: 65,-19
-          4973: 67,-19
-          4974: 68,-19
-          4975: 69,-19
-      - node:
-          color: '#79150096'
-          id: QuarterTileOverlayGreyscale
-        decals:
-          659: -31,40
-          660: -32,40
-          661: -33,40
-          662: -34,40
-      - node:
-          color: '#DE3A3A47'
-          id: QuarterTileOverlayGreyscale
-        decals:
-          7420: 54,24
-          7421: 54,23
-          7422: 54,22
-          7423: 54,20
-          7424: 54,21
-          7425: 54,19
-      - node:
           color: '#334E6D76'
           id: QuarterTileOverlayGreyscale
         decals:
@@ -7825,6 +7797,35 @@ entities:
           7411: 69,40
           7412: 70,40
           7413: 71,40
+      - node:
+          color: '#A4610696'
+          id: QuarterTileOverlayGreyscale
+        decals:
+          2741: 23,-9
+          2742: 23,-10
+          2743: 23,-11
+          2744: 23,-12
+          2745: 23,-13
+          2746: 23,-14
+          2747: 23,-15
+          2748: 23,-16
+          4521: 11,-15
+          4522: 11,-16
+          4523: 11,-17
+          4524: 11,-18
+      - node:
+          color: '#D4D4D409'
+          id: QuarterTileOverlayGreyscale
+        decals:
+          1060: -17,58
+          1061: -17,59
+          1062: -17,60
+          1063: -17,61
+          1064: -17,62
+          1065: -17,63
+          1066: -17,64
+          1067: -17,65
+          1068: -17,66
       - node:
           color: '#334E6D44'
           id: QuarterTileOverlayGreyscale
@@ -7845,77 +7846,153 @@ entities:
           7528: 89,56
           7529: 90,56
       - node:
-          color: '#D4D4D409'
-          id: QuarterTileOverlayGreyscale
-        decals:
-          1060: -17,58
-          1061: -17,59
-          1062: -17,60
-          1063: -17,61
-          1064: -17,62
-          1065: -17,63
-          1066: -17,64
-          1067: -17,65
-          1068: -17,66
-      - node:
-          color: '#A4610696'
-          id: QuarterTileOverlayGreyscale
-        decals:
-          2741: 23,-9
-          2742: 23,-10
-          2743: 23,-11
-          2744: 23,-12
-          2745: 23,-13
-          2746: 23,-14
-          2747: 23,-15
-          2748: 23,-16
-          4521: 11,-15
-          4522: 11,-16
-          4523: 11,-17
-          4524: 11,-18
-      - node:
           color: '#DE3A3A96'
           id: QuarterTileOverlayGreyscale
         decals:
           1995: 19,11
       - node:
-          color: '#D381C94D'
+          color: '#000000A4'
           id: QuarterTileOverlayGreyscale
         decals:
-          7114: 46,-54
+          4967: 63,-22
+          4968: 63,-21
+          4969: 63,-20
+          4970: 63,-19
+          4971: 64,-19
+          4972: 65,-19
+          4973: 67,-19
+          4974: 68,-19
+          4975: 69,-19
       - node:
-          color: '#EFD84144'
+          color: '#52B4E996'
           id: QuarterTileOverlayGreyscale
         decals:
-          7328: 22,34
-          7329: 23,34
-          7330: 24,34
-          7331: 25,34
+          3082: -41,-25
+          3083: -36,-23
+          3115: -24,-17
+          3116: -24,-18
+          3117: -24,-19
+          3118: -24,-20
+          3119: -24,-21
+          3120: -24,-22
+          3121: -24,-23
+          3122: -24,-24
+          3123: -24,-25
+          4389: 13,65
+          4390: 14,65
+          4391: 12,65
+          4392: 15,66
+          4393: 15,67
+          8673: -35,-23
+          8674: -36,-24
+          8675: -36,-25
+          8676: -37,-25
+          8677: -38,-25
+          8678: -39,-25
+          8679: -40,-25
+          8701: -36,-9
+          8702: -36,-8
+          8703: -39,-7
+          8704: -39,-6
+          8705: -39,-5
       - node:
-          color: '#EFB34196'
+          color: '#79150096'
           id: QuarterTileOverlayGreyscale
         decals:
-          1011: -15,72
-          1012: -15,73
-          1016: -15,74
-          7793: 91,-20
-          7794: 92,-20
-          7795: 93,-20
-          7796: 94,-20
-          7797: 98,-20
-          7798: 99,-20
-          7799: 100,-20
-          7800: 101,-20
-          7801: 105,-20
-          7802: 106,-20
-          7803: 107,-20
-          7804: 108,-20
-          7805: 109,-20
-          7806: 111,-20
-          7807: 112,-20
-          7808: 113,-20
-          7809: 114,-20
-          7810: 115,-20
+          659: -31,40
+          660: -32,40
+          661: -33,40
+          662: -34,40
+      - node:
+          color: '#EFC84196'
+          id: QuarterTileOverlayGreyscale
+        decals:
+          5474: 83,-22
+          5475: 83,-20
+          5476: 83,-19
+          5477: 84,-19
+          5478: 85,-19
+          5479: 86,-19
+          5480: 87,-19
+          5496: 71,-15
+          5497: 71,-14
+          5498: 71,-13
+          5499: 72,-13
+          5500: 73,-13
+          5501: 74,-13
+          5502: 75,-13
+          5503: 75,-12
+          5504: 75,-11
+          5505: 75,-10
+          5506: 75,-9
+          5507: 76,-9
+          5508: 77,-9
+          5516: 78,-9
+      - node:
+          color: '#9FED5896'
+          id: QuarterTileOverlayGreyscale
+        decals:
+          208: -8,40
+      - node:
+          color: '#334E6DC8'
+          id: QuarterTileOverlayGreyscale
+        decals:
+          2096: -7,-4
+          2097: -7,-3
+          2098: -7,-2
+          2099: -7,-1
+          2100: -7,0
+          2101: -7,1
+          2102: -7,2
+          2107: -7,-5
+          2108: -9,-5
+          2109: -10,-5
+          2110: -11,-5
+          2111: -12,-5
+          2112: -13,-5
+          2113: -14,-5
+          2114: -15,-5
+          5585: 53,-10
+          5586: 52,-10
+          5587: 51,-10
+          5599: 48,-10
+          7140: 27,-5
+      - node:
+          color: '#A4610641'
+          id: QuarterTileOverlayGreyscale
+        decals:
+          2207: 4,-19
+          2208: 5,-19
+          2209: 6,-19
+          2210: 7,-19
+          2211: 8,-19
+          2212: 9,-19
+          2213: 9,-18
+          2214: 9,-17
+      - node:
+          color: '#EFD24150'
+          id: QuarterTileOverlayGreyscale
+        decals:
+          7175: 35,-7
+          7176: 35,-6
+      - node:
+          color: '#EFD5415D'
+          id: QuarterTileOverlayGreyscale
+        decals:
+          5451: 67,-24
+          5452: 67,-25
+          5453: 67,-26
+          5454: 67,-27
+      - node:
+          color: '#DE3A3A47'
+          id: QuarterTileOverlayGreyscale
+        decals:
+          7420: 54,24
+          7421: 54,23
+          7422: 54,22
+          7423: 54,20
+          7424: 54,21
+          7425: 54,19
       - node:
           color: '#D4D4D496'
           id: QuarterTileOverlayGreyscale
@@ -7953,24 +8030,64 @@ entities:
           3151: -24,-9
           3152: -24,-8
       - node:
-          color: '#EFD5415D'
+          color: '#EFD84144'
           id: QuarterTileOverlayGreyscale
         decals:
-          5451: 67,-24
-          5452: 67,-25
-          5453: 67,-26
-          5454: 67,-27
+          7328: 22,34
+          7329: 23,34
+          7330: 24,34
+          7331: 25,34
       - node:
-          color: '#EFD24150'
+          color: '#52B4E941'
           id: QuarterTileOverlayGreyscale
         decals:
-          7175: 35,-7
-          7176: 35,-6
+          5107: 11,34
+          5108: 10,34
+          5109: 9,34
+          5110: 8,34
+          5111: 7,34
+          5112: 6,34
+          5113: 5,34
+          5114: 4,34
+          5115: 3,34
+          5116: 2,34
       - node:
-          color: '#D4D4D415'
+          color: '#EFCF414A'
           id: QuarterTileOverlayGreyscale
         decals:
-          5276: 86,-14
+          5331: 93,-3
+          5332: 93,-4
+          5333: 93,-5
+      - node:
+          color: '#D381C94D'
+          id: QuarterTileOverlayGreyscale
+        decals:
+          7114: 46,-54
+      - node:
+          color: '#D381C996'
+          id: QuarterTileOverlayGreyscale
+        decals:
+          3383: 52,-26
+          3384: 52,-25
+          3385: 52,-24
+          4552: 27,-49
+          4553: 27,-48
+          4554: 27,-47
+          4555: 28,-47
+          4556: 29,-47
+          4557: 30,-47
+          4558: 31,-47
+          4559: 32,-47
+          4647: 30,-56
+          4648: 29,-56
+          4649: 28,-56
+          4650: 27,-56
+          4651: 26,-56
+          4652: 25,-56
+          4653: 24,-56
+          4654: 23,-56
+          4655: 23,-57
+          4656: 23,-58
       - node:
           color: '#D4D4D428'
           id: QuarterTileOverlayGreyscale
@@ -8175,158 +8292,35 @@ entities:
           8605: 72,15
           8606: 73,15
       - node:
-          color: '#9FED5896'
+          color: '#D4D4D415'
           id: QuarterTileOverlayGreyscale
         decals:
-          208: -8,40
+          5276: 86,-14
       - node:
-          color: '#52B4E996'
+          color: '#EFB34196'
           id: QuarterTileOverlayGreyscale
         decals:
-          3082: -41,-25
-          3083: -36,-23
-          3115: -24,-17
-          3116: -24,-18
-          3117: -24,-19
-          3118: -24,-20
-          3119: -24,-21
-          3120: -24,-22
-          3121: -24,-23
-          3122: -24,-24
-          3123: -24,-25
-          4389: 13,65
-          4390: 14,65
-          4391: 12,65
-          4392: 15,66
-          4393: 15,67
-          8673: -35,-23
-          8674: -36,-24
-          8675: -36,-25
-          8676: -37,-25
-          8677: -38,-25
-          8678: -39,-25
-          8679: -40,-25
-          8701: -36,-9
-          8702: -36,-8
-          8703: -39,-7
-          8704: -39,-6
-          8705: -39,-5
-      - node:
-          color: '#52B4E941'
-          id: QuarterTileOverlayGreyscale
-        decals:
-          5107: 11,34
-          5108: 10,34
-          5109: 9,34
-          5110: 8,34
-          5111: 7,34
-          5112: 6,34
-          5113: 5,34
-          5114: 4,34
-          5115: 3,34
-          5116: 2,34
-      - node:
-          color: '#D381C996'
-          id: QuarterTileOverlayGreyscale
-        decals:
-          3383: 52,-26
-          3384: 52,-25
-          3385: 52,-24
-          4552: 27,-49
-          4553: 27,-48
-          4554: 27,-47
-          4555: 28,-47
-          4556: 29,-47
-          4557: 30,-47
-          4558: 31,-47
-          4559: 32,-47
-          4647: 30,-56
-          4648: 29,-56
-          4649: 28,-56
-          4650: 27,-56
-          4651: 26,-56
-          4652: 25,-56
-          4653: 24,-56
-          4654: 23,-56
-          4655: 23,-57
-          4656: 23,-58
-      - node:
-          color: '#A4610641'
-          id: QuarterTileOverlayGreyscale
-        decals:
-          2207: 4,-19
-          2208: 5,-19
-          2209: 6,-19
-          2210: 7,-19
-          2211: 8,-19
-          2212: 9,-19
-          2213: 9,-18
-          2214: 9,-17
-      - node:
-          color: '#EFCF414A'
-          id: QuarterTileOverlayGreyscale
-        decals:
-          5331: 93,-3
-          5332: 93,-4
-          5333: 93,-5
-      - node:
-          color: '#EFC84196'
-          id: QuarterTileOverlayGreyscale
-        decals:
-          5474: 83,-22
-          5475: 83,-20
-          5476: 83,-19
-          5477: 84,-19
-          5478: 85,-19
-          5479: 86,-19
-          5480: 87,-19
-          5496: 71,-15
-          5497: 71,-14
-          5498: 71,-13
-          5499: 72,-13
-          5500: 73,-13
-          5501: 74,-13
-          5502: 75,-13
-          5503: 75,-12
-          5504: 75,-11
-          5505: 75,-10
-          5506: 75,-9
-          5507: 76,-9
-          5508: 77,-9
-          5516: 78,-9
-      - node:
-          color: '#334E6DC8'
-          id: QuarterTileOverlayGreyscale
-        decals:
-          2096: -7,-4
-          2097: -7,-3
-          2098: -7,-2
-          2099: -7,-1
-          2100: -7,0
-          2101: -7,1
-          2102: -7,2
-          2107: -7,-5
-          2108: -9,-5
-          2109: -10,-5
-          2110: -11,-5
-          2111: -12,-5
-          2112: -13,-5
-          2113: -14,-5
-          2114: -15,-5
-          5585: 53,-10
-          5586: 52,-10
-          5587: 51,-10
-          5599: 48,-10
-          7140: 27,-5
-      - node:
-          color: '#334E6DC8'
-          id: QuarterTileOverlayGreyscale180
-        decals:
-          5594: 44,-3
-          5595: 45,-3
-          5596: 46,-3
-          5597: 49,-3
-          8063: 98,-51
+          1011: -15,72
+          1012: -15,73
+          1016: -15,74
+          7793: 91,-20
+          7794: 92,-20
+          7795: 93,-20
+          7796: 94,-20
+          7797: 98,-20
+          7798: 99,-20
+          7799: 100,-20
+          7800: 101,-20
+          7801: 105,-20
+          7802: 106,-20
+          7803: 107,-20
+          7804: 108,-20
+          7805: 109,-20
+          7806: 111,-20
+          7807: 112,-20
+          7808: 113,-20
+          7809: 114,-20
+          7810: 115,-20
       - node:
           color: '#000000A4'
           id: QuarterTileOverlayGreyscale180
@@ -8341,6 +8335,15 @@ entities:
           4983: 65,-22
           4984: 64,-22
           4985: 63,-22
+      - node:
+          color: '#334E6DC8'
+          id: QuarterTileOverlayGreyscale180
+        decals:
+          5594: 44,-3
+          5595: 45,-3
+          5596: 46,-3
+          5597: 49,-3
+          8063: 98,-51
       - node:
           color: '#EFCF414A'
           id: QuarterTileOverlayGreyscale180
@@ -11534,6 +11537,7 @@ entities:
           2023: 39,24
           5770: 48,-6
           7146: 27,-7
+          8719: -14,8
       - node:
           color: '#FFFFFFFF'
           id: WoodTrimThinCornerSe
@@ -11574,6 +11578,7 @@ entities:
           6174: 86,12
           6760: 65,54
           6782: 64,44
+          8724: -11,8
       - node:
           color: '#FFFFFFFF'
           id: WoodTrimThinInnerSe
@@ -11597,6 +11602,7 @@ entities:
           6501: 80,46
           6762: 65,60
           6784: 64,48
+          8722: -11,10
       - node:
           color: '#FFFFFFFF'
           id: WoodTrimThinLineE
@@ -11708,6 +11714,8 @@ entities:
           6780: 59,44
           7150: 29,-7
           7151: 28,-7
+          8720: -13,8
+          8721: -12,8
       - node:
           color: '#FFFFFFFF'
           id: WoodTrimThinLineS
@@ -11790,6 +11798,10 @@ entities:
           6775: 63,48
           7148: 28,-9
           7149: 29,-9
+          8714: -15,10
+          8715: -14,10
+          8716: -13,10
+          8717: -12,10
       - node:
           color: '#FFFFFFFF'
           id: WoodTrimThinLineW
@@ -11838,6 +11850,7 @@ entities:
           6766: 64,46
           6767: 64,47
           7152: 27,-8
+          8718: -11,9
       - node:
           cleanable: True
           color: '#FFFFFFFF'
@@ -15777,6 +15790,8 @@ entities:
     type: GridAtmosphere
   - type: GasTileOverlay
   - type: RadiationGridResistance
+  - nextUpdate: 0
+    type: SpreaderGrid
 - uid: 1
   components:
   - type: MetaData
@@ -17043,7 +17058,8 @@ entities:
   - pos: -3.5,22.5
     parent: 0
     type: Transform
-  - bodyType: Static
+  - canCollide: False
+    bodyType: Static
     type: Physics
 - uid: 209
   type: TableCarpet
@@ -24594,26 +24610,20 @@ entities:
     parent: 0
     type: Transform
 - uid: 1146
-  type: VendingMachineCoffee
+  type: RandomVendingSnacks
   components:
-  - flags: SessionSpecific
-    type: MetaData
   - pos: -13.5,12.5
     parent: 0
     type: Transform
 - uid: 1147
-  type: VendingMachineDiscount
+  type: RandomVending
   components:
-  - flags: SessionSpecific
-    type: MetaData
   - pos: -14.5,12.5
     parent: 0
     type: Transform
 - uid: 1148
-  type: VendingMachineSnack
+  type: RandomVendingDrinks
   components:
-  - flags: SessionSpecific
-    type: MetaData
   - pos: -10.5,12.5
     parent: 0
     type: Transform
@@ -55882,9 +55892,9 @@ entities:
     parent: 0
     type: Transform
 - uid: 5465
-  type: AirlockExternalGlassLocked
+  type: AirlockExternalGlass
   components:
-  - pos: -4.5,76.5
+  - pos: -4.5,72.5
     parent: 0
     type: Transform
 - uid: 5466
@@ -65826,33 +65836,70 @@ entities:
     parent: 0
     type: Transform
 - uid: 6764
-  type: AirlockExternalGlassLocked
+  type: AtmosDeviceFanTiny
   components:
-  - pos: -4.5,72.5
+  - pos: -4.5,76.5
     parent: 0
     type: Transform
 - uid: 6765
-  type: Catwalk
+  type: SignEscapePods
   components:
-  - pos: -5.5,77.5
+  - pos: -6.5,67.5
     parent: 0
     type: Transform
 - uid: 6766
-  type: Catwalk
+  type: MaterialReclaimer
   components:
-  - pos: -3.5,77.5
+  - pos: 125.5,-1.5
     parent: 0
     type: Transform
 - uid: 6767
-  type: Railing
+  type: AirlockExternalGlassShuttleEscape
   components:
-  - pos: -5.5,77.5
+  - rot: 3.141592653589793 rad
+    pos: -4.5,76.5
     parent: 0
     type: Transform
+  - fixtures:
+    - shape: !type:PolygonShape
+        radius: 0.01
+        vertices:
+        - 0.49,-0.49
+        - 0.49,0.49
+        - -0.49,0.49
+        - -0.49,-0.49
+      mask:
+      - Impassable
+      - MidImpassable
+      - HighImpassable
+      - LowImpassable
+      - InteractImpassable
+      layer:
+      - MidImpassable
+      - HighImpassable
+      - BulletImpassable
+      - InteractImpassable
+      - Opaque
+      density: 100
+      hard: True
+      restitution: 0
+      friction: 0.4
+      id: null
+    - shape: !type:PhysShapeCircle
+        radius: 0.2
+        position: 0,-0.5
+      mask: []
+      layer: []
+      density: 1
+      hard: False
+      restitution: 0
+      friction: 0.4
+      id: docking
+    type: Fixtures
 - uid: 6768
-  type: Railing
+  type: VehicleKeyATV
   components:
-  - pos: -3.5,77.5
+  - pos: -38.508892,10.513957
     parent: 0
     type: Transform
 - uid: 6769
@@ -116428,7 +116475,8 @@ entities:
   - pos: 4.5,-14.5
     parent: 0
     type: Transform
-  - bodyType: Static
+  - canCollide: False
+    bodyType: Static
     type: Physics
 - uid: 13312
   type: DeskBell
@@ -116436,8 +116484,63 @@ entities:
   - pos: -2.5,34.5
     parent: 0
     type: Transform
-  - bodyType: Static
+  - canCollide: False
+    bodyType: Static
     type: Physics
+- uid: 13313
+  type: AtmosFixBlockerMarker
+  components:
+  - pos: -39.5,-22.5
+    parent: 0
+    type: Transform
+- uid: 13314
+  type: MaterialReclaimer
+  components:
+  - pos: 15.5,-27.5
+    parent: 0
+    type: Transform
+- uid: 13315
+  type: SpawnMobShiva
+  components:
+  - pos: 38.5,17.5
+    parent: 0
+    type: Transform
+- uid: 13316
+  type: AtmosFixBlockerMarker
+  components:
+  - pos: -39.5,-21.5
+    parent: 0
+    type: Transform
+- uid: 13317
+  type: AtmosFixBlockerMarker
+  components:
+  - pos: -39.5,-20.5
+    parent: 0
+    type: Transform
+- uid: 13318
+  type: AtmosFixBlockerMarker
+  components:
+  - pos: -39.5,-10.5
+    parent: 0
+    type: Transform
+- uid: 13319
+  type: AtmosFixBlockerMarker
+  components:
+  - pos: -39.5,-9.5
+    parent: 0
+    type: Transform
+- uid: 13320
+  type: AtmosFixBlockerMarker
+  components:
+  - pos: -39.5,-8.5
+    parent: 0
+    type: Transform
+- uid: 13321
+  type: SpawnVehicleATV
+  components:
+  - pos: -37.5,10.5
+    parent: 0
+    type: Transform
 - uid: 13399
   type: APCBasic
   components:
@@ -254426,12 +254529,6 @@ entities:
   type: CableApcExtension
   components:
   - pos: -24.5,22.5
-    parent: 0
-    type: Transform
-- uid: 32076
-  type: VehicleKeySkeletonMotorcycle
-  components:
-  - pos: -38.580223,10.456278
     parent: 0
     type: Transform
 - uid: 32077
