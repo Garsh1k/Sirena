@@ -36,6 +36,6 @@ Space Station 14 это ремейк SS13, который работает на 
 [![status-badge](https://ci.codeberg.org/api/badges/NekoDar/SS14-Sirena/status.svg)](https://ci.codeberg.org/NekoDar/SS14-Sirena)
 
 ## Feedback/обратная связь
-If you notice that any license is infringing, please report it immediately either on Neko Dar#8948 in discord, or at email hinc5173@gmail.com
+If you notice that any license is infringing, please report it immediately either on Neko Dar#8948 in discord, or at email sirena.server@mail.ru
 
-Если вы заметили, что какая либо лицензия нарушает права, просьба немедленно сообщить об этом или в дискорд Neko Dar#8948, или на почту hinc5173@gmail.com
+Если вы заметили, что какая либо лицензия нарушает права, просьба немедленно сообщить об этом или в дискорд Neko Dar#8948, или на почту sirena.server@mail.ru
