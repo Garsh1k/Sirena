@@ -176,3 +176,45 @@
       - Bar
       - Theatre
       - Janitor
+     
+- type: entity
+  parent: BaseBorg
+  id: SyndiMediborg
+  name: syndicate mediborg
+  description: A reverse-engineered syndicate borg. Perhaps he can replace the doctor. It says "Gorlex Marauders" on the side.
+  components:
+  - type: InnateTool
+    tools:
+      - id: FireExtinguisher
+      - id: SyndiMediborgHypo
+      - id: HandheldHealthAnalyzer
+  - type: Inventory
+    templateId: SMBR
+  - type: GhostTakeoverAvailable
+    name: ghost-role-information-syndimediborg-name
+    description: ghost-role-information-syndimediborg-description
+  - type: Sprite
+    layers:
+    - state: synd_medical
+      sprite: Sirena/Mobs/Silicon/syndie_mediborg.rsi
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      80: Dead
+  - type: Appearance
+    rotate: true
+    states:
+      Alive:
+        Base: synd_medical
+      Dead:
+        Base: synd_medical # TODO: dead state
+  - type: Loadout  
+    prototypes: [SMBRModules]
+  - type: NameIdentifier
+    group: SMBG
+  - type: Body
+    prototype: SMBR
+  - type: MovementIgnoreGravity
+  - type: Flashable
+  - type: TypingIndicator
+    proto: syndibot

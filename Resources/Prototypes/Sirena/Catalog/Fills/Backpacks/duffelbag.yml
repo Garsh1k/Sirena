@@ -33,3 +33,23 @@
     slots:
     - MODULE
   - type: Unremoveable
+
+- type: entity
+  parent: ClothingBackpackDuffelSyndicateMedical
+  id: ClothingBackpackDuffelSyndicateMediborg
+  name: "syndicate mediborg duffel bag"
+  description: "A large syndicate mediborg duffel bag. Optimized for quick extraction of objects using manipulators, not human hands."
+  components:
+  - type: StorageFill
+    contents:
+      - id: OmnizineChemistryBottle
+      - id: EphedrineChemistryBottle
+      - id: MedkitCombatFilled
+      - id: Crowbar
+      - id: LargeBeaker
+      - id: LargeBeaker
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - MODULE
+  - type: Unremoveable

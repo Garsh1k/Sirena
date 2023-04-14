@@ -21,3 +21,11 @@
     FactoryModule2: PortableSodaDispenser
     OpticalModule: BaseBorgOpticalModule
     CommunicationModule: ANYACommunicationModule
+    
+- type: startingGear
+  id: SMBRModules
+  equipment:
+    StorageModule: ClothingBackpackDuffelSyndicateMediborg
+    FactoryModule: MBRChemistryDispenser
+    OpticalModule: MBROpticalModule
+    CommunicationModule: SMBRCommunicationModule

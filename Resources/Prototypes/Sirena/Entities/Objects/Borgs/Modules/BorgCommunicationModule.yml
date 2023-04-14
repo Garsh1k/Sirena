@@ -76,3 +76,25 @@
     - Common
     - Service
     defaultChannel: Service
+
+- type: entity 
+  parent: BaseBorgCommunicationModule
+  id: SMBRCommunicationModule
+  name: "Syndicate MBR communication module"
+  description: "This module is designed to store data from the encryption key and unit access to communication channels."
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - SMBRCommunicationKey
+
+- type: entity
+  parent: BaseBorgCommunicationKey
+  id: SMBRCommunicationKey
+  name: "Syndicate MBR communication кey"
+  description: "This chip contains information about the syndicate encryption keys."
+  components:
+  - type: EncryptionKey
+    channels:
+    - Syndicate
+    defaultChannel: Syndicate
