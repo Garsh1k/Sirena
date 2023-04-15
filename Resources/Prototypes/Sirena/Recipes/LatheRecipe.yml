@@ -13,6 +13,7 @@
   completetime: 1
   materials:
     BlueSpaceCrystal: 10
+
 #Stock Part
 - type: latheRecipe
   id: QuadraticCapacitorStockPart
