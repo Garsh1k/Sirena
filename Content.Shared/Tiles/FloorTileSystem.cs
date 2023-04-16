@@ -117,12 +117,18 @@ public sealed class FloorTileSystem : EntitySystem
             }
             else if (HasBaseTurf(currentTileDefinition, ContentTileDefinition.SpaceID))
             {
+                if (!_stackSystem.Use(uid, 1, stack))
+                    continue;
+
+                args.Handled = true;
+                if (_netManager.IsClient)
+                    return;
+
                 mapGrid = _mapManager.CreateGrid(locationMap.MapId);
                 var gridXform = Transform(mapGrid.Owner);
                 _transform.SetWorldPosition(gridXform, locationMap.Position);
                 location = new EntityCoordinates(mapGrid.Owner, Vector2.Zero);
                 PlaceAt(args.User, mapGrid, location, _tileDefinitionManager[component.OutputTiles[0]].TileId, component.PlaceTileSound, mapGrid.TileSize / 2f);
-                args.Handled = true;
                 return;
             }
         }
