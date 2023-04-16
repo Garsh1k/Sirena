@@ -44,10 +44,10 @@ ent-ANYACommunicationModule =  модуль коммуникации ANYA
 
 ent-ANYAcommunicationkey = ключ коммуникации ANYA
     .desc = Чип, содержащий информацию о ключах шифрования юнита ANYA.
-	
+
 ent-PortableBoozeDispenser = портативный раздатчик алкоголя
     .desc = О, да! Алкоголь для всех!
-	
+
 ent-PortableSodaDispenser = портативный раздатчик безалкоголя
     .desc = Пш-Пшшшшш!
 
