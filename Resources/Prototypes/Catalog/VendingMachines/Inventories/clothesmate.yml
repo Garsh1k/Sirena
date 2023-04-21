@@ -50,10 +50,8 @@
     ClothingHeadHatRedsoft: 2
     ClothingHeadHatPurplesoft: 2
     ClothingHeadHatCorpsoft: 2
-    ClothingHeadHatBowlerHat: 2
-    ClothingHeadHatBunny: 2
-    ClothingHeadHatCake: 2
     ClothingOuterWinterCoat: 3
+    ClothingOuterCoatBomber: 3
     ClothingHeadFishCap: 2
     ClothingHeadRastaHat: 2
     ClothingNeckScarfStripedRed: 3
@@ -63,7 +61,8 @@
     # Sirena-Start
     ClothingNeckChokerHeart: 2
     ClothingNeckChokerSpike: 2
-    ClothingUnderwearBottomPantiesWhite: 10
-    ClothingUnderwearTopBraWhite: 10
-    ClothingUnderwearBottomBoxersWhite: 10
+    ClothingUnderwearBottomPantiesWhite: 5
+    ClothingUnderwearTopBraWhite: 5
+    ClothingUnderwearBottomBoxersWhite: 5
     # Sirena-End
+
