@@ -1,6 +1,6 @@
 pipeline:
   build-test-debug:
-    image: bitnami/dotnet-sdk
+    image: fractus17/dotnet-pythonnet
     commands:
       - dotnet restore
       # Build project
@@ -11,7 +11,7 @@ pipeline:
       - DOTNET_gcServer=1
       - dotnet test --no-build --configuration DebugOpt Content.IntegrationTests/Content.IntegrationTests.csproj -- NUnit.ConsoleOut=0
   build-test-release:
-    image: bitnami/dotnet-sdk
+    image: fractus17/dotnet-pythonnet
     commands:
       - dotnet restore
       # Build Project
