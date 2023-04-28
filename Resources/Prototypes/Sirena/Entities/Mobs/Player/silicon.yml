@@ -44,13 +44,14 @@
     baseSprintSpeed : 4
   - type: Inventory
     templateId: BorgModuleBase
+  - type: InventorySlots
   - type: Loadout  
     prototypes: [BaseBorgModules]
   - type: Repairable
     fuelcost: 25
     doAfterDelay: 8
   - type: GhostTakeoverAvailable
-    makeSentient: true
+    makeSentient: false
     allowMovement: true
     name: ghost-role-information-baseborg-name
     description: ghost-role-information-baseborg-description
