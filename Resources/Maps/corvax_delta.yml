@@ -14807,7 +14807,6 @@ entities:
     - 34013
     - 20096
     - 27362
-    - invalid
     type: DeviceList
 - uid: 148
   type: Poweredlight
@@ -29430,7 +29429,6 @@ entities:
     - 21225
     - 10885
     - 21202
-    - invalid
     type: DeviceList
 - uid: 1688
   type: Catwalk
@@ -29678,7 +29676,6 @@ entities:
     parent: 0
     type: Transform
   - devices:
-    - invalid
     - 21417
     - 21443
     - 21481
@@ -45834,7 +45831,6 @@ entities:
     - 27522
     - 34431
     - 25472
-    - invalid
     - 16297
     - 16322
     - 24702
@@ -52522,7 +52518,6 @@ entities:
   - devices:
     - 15377
     - 10890
-    - invalid
     type: DeviceList
 - uid: 4211
   type: GasPipeStraight
@@ -74861,7 +74856,6 @@ entities:
     - 2441
     - 2973
     - 1240
-    - invalid
     type: DeviceList
 - uid: 6603
   type: GasPipeBend
@@ -88769,7 +88763,6 @@ entities:
     - 1238
     - 2438
     - 2971
-    - invalid
     type: DeviceList
 - uid: 8040
   type: Grille
@@ -91534,7 +91527,6 @@ entities:
     - 14112
     - 33093
     - 33724
-    - invalid
     type: DeviceList
 - uid: 8357
   type: Catwalk
@@ -93463,7 +93455,6 @@ entities:
     - 16000
     - 16421
     - 16328
-    - invalid
     type: DeviceList
 - uid: 8585
   type: GasPipeTJunction
@@ -96768,7 +96759,6 @@ entities:
     - 14128
     - 30100
     - 30174
-    - invalid
     type: DeviceList
 - uid: 8930
   type: CableApcExtension
@@ -116113,7 +116103,6 @@ entities:
     - 35325
     - 1995
     - 3367
-    - invalid
     type: DeviceList
 - uid: 11587
   type: LedLightTube
@@ -123270,9 +123259,7 @@ entities:
     pos: -66.5,19.5
     parent: 0
     type: Transform
-  - devices:
-    - invalid
-    type: DeviceList
+  - type: DeviceList
 - uid: 12581
   type: CableApcExtension
   components:
@@ -125488,7 +125475,6 @@ entities:
   - devices:
     - 15183
     - 14864
-    - invalid
     - 32131
     - 29571
     - 13465
@@ -134017,7 +134003,6 @@ entities:
     - 21202
     - 7086
     - 5692
-    - invalid
     type: DeviceList
 - uid: 14106
   type: CableApcExtension
@@ -148870,9 +148855,7 @@ entities:
   - pos: 15.526369,54.552376
     parent: 0
     type: Transform
-  - devices:
-      51bacb9: invalid
-    type: NetworkConfigurator
+  - type: NetworkConfigurator
   - canCollide: False
     type: Physics
 - uid: 16155
@@ -161365,7 +161348,7 @@ entities:
   - enabled: True
     type: AmbientSound
 - uid: 17921
-  type: AirlockExternalGlassShuttleEscape
+  type: AirlockGlassShuttle
   components:
   - rot: 3.141592653589793 rad
     pos: -29.5,99.5
@@ -164234,7 +164217,7 @@ entities:
     parent: 0
     type: Transform
 - uid: 18310
-  type: AirlockExternalGlassShuttleEscape
+  type: AirlockGlassShuttle
   components:
   - rot: 3.141592653589793 rad
     pos: -11.5,99.5
@@ -182238,7 +182221,7 @@ entities:
     parent: 0
     type: Transform
 - uid: 20723
-  type: AirlockExternalGlassShuttleEscape
+  type: AirlockGlassShuttle
   components:
   - rot: 1.5707963267948966 rad
     pos: 93.5,2.5
@@ -281925,7 +281908,6 @@ entities:
     - 35325
     - 1995
     - 3367
-    - invalid
     type: DeviceList
 - uid: 34515
   type: SpawnPointLatejoin
