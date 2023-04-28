@@ -36,9 +36,9 @@ public class EmoteAnimationSystem : SharedEmoteAnimationSystem
         component.FlipAction = actionFlip;
         component.JumpAction = actionJump;
         component.TurnAction = actionTurn;
-        _action.AddAction(uid, actionFlip, null);
-        _action.AddAction(uid, actionJump, null);
-        _action.AddAction(uid, actionTurn, null);
+        //_action.AddAction(uid, actionFlip, null);
+        //_action.AddAction(uid, actionJump, null);
+        //_action.AddAction(uid, actionTurn, null);
         // shity-dirty-fucking code. There is need to refactor in future, if you wanna add more animations - Doc
     }
 
