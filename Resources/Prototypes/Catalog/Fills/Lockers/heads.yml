@@ -60,17 +60,16 @@
       - id: ClothingNeckCloakCapFormal
       - id: ClothingUniformJumpsuitCapFormal
       - id: ClothingUniformJumpskirtCapFormalDress
-      - id: ClothingNeckBronzeheart
-      - id: ClothingNeckGoldmedal
       - id: RubberStampCaptain
       - id: WeaponAntiqueLaser
       - id: JetpackCaptainFilled
+      - id: MedalCase
       # Sirena-Underwear-Start
       - id: ClothingUnderwearBottomBoxersCap
       - id: ClothingUnderwearBottomPantiesCap
       - id: ClothingUnderwearTopBraCap
       # Sirena-Underwear-End
-      
+
 - type: entity
   id: LockerHeadOfPersonnelFilled
   suffix: Filled
@@ -99,6 +98,8 @@
       - id: RubberStampHop
       - id: BoxEncryptionKeyPassenger
       - id: BoxEncryptionKeyService
+      - id: ClothingBackpackIan
+        prob: 0.5
       # Sirena-Underwear-Start
       - id: ClothingUnderwearBottomBoxersHOP
       - id: ClothingUnderwearBottomPantiesHOP
@@ -224,9 +225,9 @@
       - id: ClothingUniformJumpskirtHoSParadeMale
         prob: 0.1
       - id: ClothingOuterHardsuitSecurityRed
-      - id: ClothingMaskGasSecurity
-      - id: ClothingShoeSlippersDuck
-        prob: 0.2
+      - id: ClothingMaskGasSwat
+#      - id: ClothingShoeSlippersDuck # Corvax-Resprite: Need more space for style
+#        prob: 0.2
       - id: DrinkVacuumFlask
         prob: 0.8
       - id: ClothingBeltSecurityFilled

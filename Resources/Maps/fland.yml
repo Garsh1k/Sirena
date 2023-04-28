@@ -20909,7 +20909,6 @@ entities:
   - devices:
     - 665
     - 629
-    - invalid
     - 653
     - 652
     - 530
@@ -21344,7 +21343,6 @@ entities:
   - devices:
     - 665
     - 629
-    - invalid
     - 653
     - 652
     type: DeviceList
@@ -62368,7 +62366,6 @@ entities:
     parent: 0
     type: Transform
   - devices:
-    - invalid
     - 6272
     - 6271
     - 5723
@@ -62444,7 +62441,6 @@ entities:
     parent: 0
     type: Transform
   - devices:
-    - invalid
     - 6272
     - 6271
     - 6292
@@ -85841,6 +85837,18 @@ entities:
     pos: 28.5,4.5
     parent: 0
     type: Transform
+  - inputs:
+      Open:
+      - port: Timer
+        uid: 10576
+      Close:
+      - port: Start
+        uid: 10576
+      Toggle: []
+      AutoClose:
+      - port: Timer
+        uid: 10576
+    type: SignalReceiver
 - uid: 9334
   type: WindoorSecurityLocked
   components:
@@ -85850,6 +85858,18 @@ entities:
     pos: 31.5,4.5
     parent: 0
     type: Transform
+  - inputs:
+      Open:
+      - port: Timer
+        uid: 10583
+      Close:
+      - port: Start
+        uid: 10583
+      Toggle: []
+      AutoClose:
+      - port: Timer
+        uid: 10583
+    type: SignalReceiver
 - uid: 9335
   type: WindoorSecurityLocked
   components:
@@ -85859,6 +85879,18 @@ entities:
     pos: 34.5,4.5
     parent: 0
     type: Transform
+  - inputs:
+      Open:
+      - port: Timer
+        uid: 10586
+      Close:
+      - port: Start
+        uid: 10586
+      Toggle: []
+      AutoClose:
+      - port: Timer
+        uid: 10586
+    type: SignalReceiver
 - uid: 9336
   type: WindoorSecurityLocked
   components:
@@ -85868,6 +85900,18 @@ entities:
     pos: 37.5,4.5
     parent: 0
     type: Transform
+  - inputs:
+      Open:
+      - port: Timer
+        uid: 10578
+      Close:
+      - port: Start
+        uid: 10578
+      Toggle: []
+      AutoClose:
+      - port: Timer
+        uid: 10578
+    type: SignalReceiver
 - uid: 9337
   type: WardrobePrisonFilled
   components:
@@ -95555,12 +95599,21 @@ entities:
     parent: 0
     type: Transform
 - uid: 10576
-  type: SignRedFour
+  type: BrigTimer
   components:
-  - rot: 1.5707963267948966 rad
-    pos: 35.5,4.5
+  - pos: 26.5,4.5
     parent: 0
     type: Transform
+  - outputs:
+      Start:
+      - port: Close
+        uid: 9333
+      Timer:
+      - port: AutoClose
+        uid: 9333
+      - port: Open
+        uid: 9333
+    type: SignalTransmitter
 - uid: 10577
   type: SignHead
   components:
@@ -95569,12 +95622,21 @@ entities:
     parent: 0
     type: Transform
 - uid: 10578
-  type: SignRedOne
+  type: BrigTimer
   components:
-  - rot: 1.5707963267948966 rad
-    pos: 26.5,4.5
+  - pos: 35.5,4.5
     parent: 0
     type: Transform
+  - outputs:
+      Start:
+      - port: Close
+        uid: 9336
+      Timer:
+      - port: AutoClose
+        uid: 9336
+      - port: Open
+        uid: 9336
+    type: SignalTransmitter
 - uid: 10579
   type: SignRedOne
   components:
@@ -95604,12 +95666,21 @@ entities:
     parent: 0
     type: Transform
 - uid: 10583
-  type: SignRedThree
+  type: BrigTimer
   components:
-  - rot: 1.5707963267948966 rad
-    pos: 32.5,4.5
+  - pos: 29.5,4.5
     parent: 0
     type: Transform
+  - outputs:
+      Start:
+      - port: Close
+        uid: 9334
+      Timer:
+      - port: AutoClose
+        uid: 9334
+      - port: Open
+        uid: 9334
+    type: SignalTransmitter
 - uid: 10584
   type: SignRedThree
   components:
@@ -95625,12 +95696,21 @@ entities:
     parent: 0
     type: Transform
 - uid: 10586
-  type: SignRedTwo
+  type: BrigTimer
   components:
-  - rot: 1.5707963267948966 rad
-    pos: 29.5,4.5
+  - pos: 32.5,4.5
     parent: 0
     type: Transform
+  - outputs:
+      Start:
+      - port: Close
+        uid: 9335
+      Timer:
+      - port: AutoClose
+        uid: 9335
+      - port: Open
+        uid: 9335
+    type: SignalTransmitter
 - uid: 10587
   type: SignalButton
   components:
@@ -95733,7 +95813,7 @@ entities:
     parent: 0
     type: Transform
 - uid: 10597
-  type: TableReinforced
+  type: GunSafePistolMk58
   components:
   - pos: 20.5,15.5
     parent: 0
@@ -96461,7 +96541,7 @@ entities:
 - uid: 10694
   type: BoxZiptie
   components:
-  - pos: 20.071735,15.606628
+  - pos: 18.829138,15.606031
     parent: 0
     type: Transform
 - uid: 10695
@@ -102472,7 +102552,6 @@ entities:
     - 10091
     - 10092
     - 11485
-    - invalid
     type: DeviceList
 - uid: 11474
   type: FireAlarm
@@ -116529,6 +116608,44 @@ entities:
   - pos: 43.5,2.5
     parent: 0
     type: Transform
+- uid: 13323
+  type: WindoorChemistryLocked
+  components:
+  - rot: -1.5707963267948966 rad
+    pos: 16.5,37.5
+    parent: 0
+    type: Transform
+- uid: 13324
+  type: SignRedOne
+  components:
+  - pos: 26.5,3.5
+    parent: 0
+    type: Transform
+- uid: 13325
+  type: SignRedTwo
+  components:
+  - pos: 29.5,3.5
+    parent: 0
+    type: Transform
+- uid: 13326
+  type: SignRedThree
+  components:
+  - pos: 32.5,3.5
+    parent: 0
+    type: Transform
+- uid: 13327
+  type: SignRedFour
+  components:
+  - pos: 35.5,3.5
+    parent: 0
+    type: Transform
+- uid: 13328
+  type: WindoorChemistryLocked
+  components:
+  - rot: 1.5707963267948966 rad
+    pos: 16.5,37.5
+    parent: 0
+    type: Transform
 - uid: 13399
   type: APCBasic
   components:
@@ -126121,7 +126238,6 @@ entities:
     - 14604
     - 14448
     - 14299
-    - invalid
     - 14295
     type: DeviceList
 - uid: 14597
@@ -149607,7 +149723,6 @@ entities:
     - 17579
     - 17611
     - 17610
-    - invalid
     - 17577
     - 17576
     - 17575
@@ -149632,7 +149747,6 @@ entities:
     - 17579
     - 17611
     - 17610
-    - invalid
     - 17577
     - 17576
     - 17575
@@ -149799,7 +149913,6 @@ entities:
     - 17575
     - 17576
     - 17577
-    - invalid
     - 17596
     - 17389
     - 17387
@@ -149819,7 +149932,6 @@ entities:
     - 17575
     - 17576
     - 17577
-    - invalid
     - 17596
     type: DeviceList
 - uid: 17781
@@ -154181,13 +154293,6 @@ entities:
   type: WindoorChemistryLocked
   components:
   - pos: 21.5,42.5
-    parent: 0
-    type: Transform
-- uid: 18459
-  type: WindoorChemistryLocked
-  components:
-  - rot: -1.5707963267948966 rad
-    pos: 16.5,37.5
     parent: 0
     type: Transform
 - uid: 18460
@@ -208964,7 +209069,6 @@ entities:
     - 25498
     - 25458
     - 25459
-    - invalid
     - 25877
     type: DeviceList
 - uid: 25926
@@ -217182,6 +217286,62 @@ entities:
     pos: 128.5,-3.5
     parent: 0
     type: Transform
+  - fixtures:
+    - shape: !type:PolygonShape
+        radius: 0.01
+        vertices:
+        - -0.55,-0.55
+        - 0.55,-0.55
+        - 0.55,0.55
+        - -0.55,0.55
+      mask: []
+      layer:
+      - Impassable
+      - MidImpassable
+      - LowImpassable
+      density: 1
+      hard: False
+      restitution: 0
+      friction: 0.4
+      id: conveyor
+    - shape: !type:PolygonShape
+        radius: 0.01
+        vertices:
+        - 0.15,-0.15
+        - 0.15,0.15
+        - -0.15,0.15
+        - -0.15,-0.15
+      mask: []
+      layer:
+      - MidImpassable
+      - HighImpassable
+      - LowImpassable
+      - BulletImpassable
+      - InteractImpassable
+      - Opaque
+      density: 1
+      hard: False
+      restitution: 0
+      friction: 0.4
+      id: brrt
+    - shape: !type:PolygonShape
+        radius: 0.01
+        vertices:
+        - 0.49,-0.49
+        - 0.49,0.49
+        - -0.49,0.49
+        - -0.49,-0.49
+      mask:
+      - Impassable
+      layer:
+      - BulletImpassable
+      - Opaque
+      density: 1
+      hard: True
+      restitution: 0
+      friction: 0.4
+      id: collision
+    type: Fixtures
   - inputs:
       Reverse:
       - port: Right
@@ -230445,7 +230605,6 @@ entities:
     - 21397
     - 21398
     - 28802
-    - invalid
     - 28830
     - 28831
     - 29280
