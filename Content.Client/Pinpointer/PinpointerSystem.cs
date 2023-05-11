@@ -1,46 +1,78 @@
 using Content.Shared.Pinpointer;
+using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
+using Robust.Shared.GameStates;
 
-namespace Content.Client.Pinpointer;
-
-public sealed class PinpointerSystem : SharedPinpointerSystem
+namespace Content.Client.Pinpointer
 {
-    [Dependency] private readonly IEyeManager _eyeManager = default!;
-    [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
-
-    public override void Update(float frameTime)
+    public sealed class PinpointerSystem : SharedPinpointerSystem
     {
-        base.Update(frameTime);
+        [Dependency] private readonly IEyeManager _eyeManager = default!;
+        [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
 
-        // we want to show pinpointers arrow direction relative
-        // to players eye rotation (like it was in SS13)
-
-        // because eye can change it rotation anytime
-        // we need to update this arrow in a update loop
-        var query = EntityQueryEnumerator<PinpointerComponent, AppearanceComponent>();
-        while (query.MoveNext(out var uid, out var pinpointer, out var appearance))
+        public override void Initialize()
         {
-            UpdateAppearance(uid, pinpointer, appearance);
-            UpdateArrowAngle(uid, pinpointer, appearance);
+            base.Initialize();
+            SubscribeLocalEvent<PinpointerComponent, ComponentHandleState>(HandleCompState);
         }
-    }
 
-    private void UpdateAppearance(EntityUid uid, PinpointerComponent pinpointer, AppearanceComponent appearance)
-    {
-        _appearance.SetData(uid, PinpointerVisuals.IsActive, pinpointer.IsActive, appearance);
-        _appearance.SetData(uid, PinpointerVisuals.TargetDistance, pinpointer.DistanceToTarget, appearance);
-    }
+        public override void FrameUpdate(float frameTime)
+        {
+            base.FrameUpdate(frameTime);
 
-    /// <summary>
-    ///     Transform pinpointer arrow from world space to eye space
-    ///     And send it to the appearance component
-    /// </summary>
-    private void UpdateArrowAngle(EntityUid uid, PinpointerComponent pinpointer, AppearanceComponent appearance)
-    {
-        if (!pinpointer.HasTarget)
-            return;
-        var eye = _eyeManager.CurrentEye;
-        var angle = pinpointer.ArrowAngle + eye.Rotation;
-        _appearance.SetData(uid, PinpointerVisuals.ArrowAngle, angle, appearance);
+            // we want to show pinpointers arrow direction relative
+            // to players eye rotation (like it was in SS13)
+
+            // because eye can change it rotation anytime
+            // we need to update this arrow in a update loop
+            foreach (var pinpointer in EntityQuery<PinpointerComponent>())
+            {
+                UpdateAppearance(pinpointer.Owner, pinpointer);
+                UpdateEyeDir(pinpointer.Owner, pinpointer);
+            }
+        }
+
+        private void HandleCompState(EntityUid uid, PinpointerComponent pinpointer, ref ComponentHandleState args)
+        {
+            if (args.Current is not PinpointerComponentState state)
+                return;
+
+            pinpointer.IsActive = state.IsActive;
+            pinpointer.ArrowAngle = state.ArrowAngle;
+            pinpointer.DistanceToTarget = state.DistanceToTarget;
+        }
+
+        private void UpdateAppearance(EntityUid uid, PinpointerComponent? pinpointer = null,
+            AppearanceComponent? appearance = null)
+        {
+            if (!Resolve(uid, ref pinpointer, ref appearance))
+                return;
+
+            _appearance.SetData(uid, PinpointerVisuals.IsActive, pinpointer.IsActive, appearance);
+            _appearance.SetData(uid, PinpointerVisuals.TargetDistance, pinpointer.DistanceToTarget, appearance);
+        }
+
+        private void UpdateArrowAngle(EntityUid uid, Angle angle, PinpointerComponent? pinpointer = null,
+            AppearanceComponent? appearance = null)
+        {
+            if (!Resolve(uid, ref pinpointer, ref appearance))
+                return;
+
+            _appearance.SetData(uid, PinpointerVisuals.ArrowAngle, angle, appearance);
+        }
+
+        /// <summary>
+        ///     Transform pinpointer arrow from world space to eye space
+        ///     And send it to the appearance component
+        /// </summary>
+        private void UpdateEyeDir(EntityUid uid, PinpointerComponent? pinpointer = null)
+        {
+            if (!Resolve(uid, ref pinpointer) || !pinpointer.HasTarget)
+                return;
+
+            var eye = _eyeManager.CurrentEye;
+            var angle = pinpointer.ArrowAngle + eye.Rotation;
+            UpdateArrowAngle(uid, angle, pinpointer);
+        }
     }
 }
