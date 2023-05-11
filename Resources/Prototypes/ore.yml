@@ -37,6 +37,12 @@
   minOreYield: 1
   maxOreYield: 3
 
+- type: ore
+  id: OreBananium
+  oreEntity: BananiumOre1
+  minOreYield: 1
+  maxOreYield: 2
+
 #Sirena T4 add - Start
 - type: ore 
   id: OreBSCrystal
@@ -55,3 +61,4 @@
     OreSilver: 1
     OreUranium: 1
     OreBSCrystal: 2 #Sirena T4 add
+    OreBananium: 0.5

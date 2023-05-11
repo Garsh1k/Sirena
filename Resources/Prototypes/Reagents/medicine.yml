@@ -29,65 +29,38 @@
   metabolisms:
     Medicine:
       effects:
-      - !type:HealthChange #For other races - Start
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
+      - !type:HealthChange
         damage:
           types:
             Poison: -1
       - !type:HealthChange
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         - !type:ReagentThreshold
-          min: 30
+          min: 20
         damage:
           types:
-            Brute: 0.5
+            Brute: 2
       - !type:Jitter
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         - !type:ReagentThreshold
-          min: 30
+          min: 20
       - !type:PopupMessage
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         - !type:ReagentThreshold
-          min: 30
+          min: 20
         type: Local
         visualType: Medium
         messages: [ "generic-reagent-effect-nauseous" ]
         probability: 0.2
       - !type:ChemVomit
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         - !type:ReagentThreshold
-          min: 30
-        probability: 0.02 #For other races - End
-      - !type:HealthChange #For Slime race - Start
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: true
-        damage:
-          types:
-            Poison: 0.5 #For Slime race - End
+          min: 20
+        probability: 0.02
     Alcohol:
       effects:
       - !type:Drunk
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         - !type:ReagentThreshold
           min: 15
   plantMetabolism:
@@ -114,6 +87,10 @@
         key: Jitter
         time: 3.0
         type: Remove
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: -3
 
 - type: reagent
   id: Ethylredoxrazine
@@ -130,6 +107,10 @@
         key: Drunk
         time: 2.0
         type: Remove
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: -0.5        
 
 - type: reagent
   id: Arithrazine
@@ -166,32 +147,22 @@
             Brute: -2
       - !type:HealthChange
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         - !type:ReagentThreshold
-          min: 30
+          min: 15
         damage:
           types:
             Asphyxiation: 1
-            Poison: 0.5
-      - !type:HealthChange
+            Poison: 3
+            Brute: 1
+      - !type:ChemVomit
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: true
         - !type:ReagentThreshold
           min: 30
-        damage:
-          types:
-            Poison: -0.5
+        probability: 0.02           
       - !type:Jitter
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         - !type:ReagentThreshold
-          min: 30
+          min: 15
     Alcohol:
       effects:
       - !type:Drunk
@@ -220,11 +191,11 @@
             max: 150.0
           damage:
           # todo scale with temp like SS13
-            groups: 
+            groups:
               Airloss: -6
               Brute: -4
               Burn: -6
-              Toxin: -4 #I won't spoil it for slimes.
+              Toxin: -4
 
 - type: reagent
   id: Dermaline
@@ -246,16 +217,17 @@
       - !type:HealthChange
         conditions:
         - !type:ReagentThreshold
-          min: 30
+          min: 10
         damage:
           types:
             Asphyxiation: 1
+            Cold: 2
         groups:
             Brute: 0.5
       - !type:Jitter
         conditions:
         - !type:ReagentThreshold
-          min: 30
+          min: 10
 
 - type: reagent
   id: Dexalin
@@ -273,7 +245,15 @@
           types:
             Asphyxiation: -1
             Bloodloss: -0.5
-
+      - !type:HealthChange
+        conditions:
+          - !type:ReagentThreshold
+            min: 20
+        damage:
+          types:
+            Asphyxiation: 3
+            Cold: 1
+            
 - type: reagent
   id: DexalinPlus
   name: reagent-name-dexalin-plus
@@ -297,7 +277,15 @@
           min: 1
         reagent: Lexorin
         amount: -3
-
+      - !type:HealthChange
+        conditions:
+          - !type:ReagentThreshold
+            min: 25
+        damage:
+          types:
+            Asphyxiation: 5
+            Cold: 3
+            
 # this ones a doozy
 - type: reagent
   id: Epinephrine
@@ -312,37 +300,7 @@
       effects:
       - !type:HealthChange
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: true
-        - !type:MobStateCondition
-          mobstate: Critical
-        - !type:ReagentThreshold
-          min: 0
-          max: 20
-        damage:
-          types:
-            Asphyxiation: -3
-            Poison: 0.5
-          groups:
-            Brute: -0.5
-            Burn: -0.5
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: true
-        - !type:ReagentThreshold
-          min: 20
-        damage:
-          types:
-            Poison: -1
-      - !type:HealthChange
-        conditions:
-          # they gotta be in crit first 
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
+          # they gotta be in crit first
         - !type:MobStateCondition
           mobstate: Critical
         - !type:ReagentThreshold
@@ -357,9 +315,6 @@
             Burn: -0.5
       - !type:HealthChange
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         - !type:ReagentThreshold
           min: 20
         damage:
@@ -416,7 +371,7 @@
           min: 30
         damage:
           types:
-           Heat: 0.5
+           Heat: 2
       - !type:Jitter
         conditions:
         - !type:ReagentThreshold
@@ -449,9 +404,9 @@
       effects:
       - !type:HealthChange
         conditions:
-        - !type:TotalDamage
           # they gotta be in crit first
-          min: 100
+        - !type:MobStateCondition
+          mobstate: Critical
         damage:
           types:
             Asphyxiation: -5
@@ -582,21 +537,9 @@
     Medicine:
       effects:
       - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
           types:
             Poison: 0.5
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: true
-        damage:
-          types:
-            Poison: -0.5
 
 - type: reagent
   id: PulpedBananaPeel
@@ -639,7 +582,6 @@
   metabolisms:
     Medicine:
       effects:
-      - !type:ChemCureDisease
       - !type:HealthChange
         damage:
           types:
@@ -657,18 +599,6 @@
     Medicine:
       effects:
       - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: true
-        damage:
-          types:
-            Poison: 4
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
           types:
             Poison: -4
@@ -692,21 +622,9 @@
     Poison:
       effects:
       - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
           types:
             Poison: 3
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: true
-        damage:
-          types:
-            Poison: -3
       - !type:GenericStatusEffect
         key: Stun
         time: 3.0
@@ -756,9 +674,6 @@
       effects:
       - !type:HealthChange
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         - !type:TotalDamage
           max: 50
         damage:
@@ -769,22 +684,7 @@
             Heat: -0.33
             Shock: -0.33
             Cold: -0.33
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
-        - !type:TotalDamage
-          max: 50
-        damage:
-          groups:
-            Brute: -1
-          types:
-            Poison: 0.5
-            Heat: -0.33
-            Shock: -0.33
-            Cold: -0.33
-            
+
 - type: reagent
   id: Lipozine
   name: reagent-name-lipozine
@@ -794,10 +694,11 @@
   flavor: medicine
   color: "#2690b5"
   metabolisms:
-    Food:
+    Medicine:
       effects:
+      # what the hell, this isn't satiating at all!!
       - !type:SatiateHunger
-        factor: 1.0 #Repair a broken code
+        factor: -1
 
   # Should heal quite literally everything, use in very small amounts
 - type: reagent
@@ -832,32 +733,6 @@
       effects:
       - !type:HealthChange
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: true
-        - !type:ReagentThreshold
-          min: 0
-          max: 30
-        damage:
-          groups:
-            Toxin: 3
-            Brute: 0.5
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: true
-        - !type:ReagentThreshold
-          min: 30
-        damage:
-          groups:
-            Toxin: 1
-            Brute: 3
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         - !type:ReagentThreshold
           min: 0
           max: 30
@@ -867,9 +742,6 @@
             Brute: 0.5
       - !type:HealthChange
         conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         - !type:ReagentThreshold
           min: 30
         damage:
@@ -965,7 +837,7 @@
         messages: ["ethyloxyephedrine-effect-feeling-awake", "ethyloxyephedrine-effect-clear-mind"]
         type: Local
         probability: 0.1
-        
+
 - type: reagent
   id: Sigynate
   name: reagent-name-sigynate

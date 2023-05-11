@@ -9,6 +9,7 @@ namespace Content.Server.Pinpointer;
 public sealed class PinpointerSystem : SharedPinpointerSystem
 {
     [Dependency] private readonly SharedTransformSystem _transform = default!;
+    [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
 
     public override void Initialize()
     {
@@ -21,6 +22,25 @@ public sealed class PinpointerSystem : SharedPinpointerSystem
     {
         TogglePinpointer(uid, component);
         LocateTarget(uid, component);
+    }
+
+    public bool TogglePinpointer(EntityUid uid, PinpointerComponent? pinpointer = null)
+    {
+        if (!Resolve(uid, ref pinpointer))
+            return false;
+
+        var isActive = !pinpointer.IsActive;
+        SetActive(uid, isActive, pinpointer);
+        UpdateAppearance(uid, pinpointer);
+        return isActive;
+    }
+
+    private void UpdateAppearance(EntityUid uid, PinpointerComponent pinpointer, AppearanceComponent? appearance = null)
+    {
+        if (!Resolve(uid, ref appearance))
+            return;
+        _appearance.SetData(uid, PinpointerVisuals.IsActive, pinpointer.IsActive, appearance);
+        _appearance.SetData(uid, PinpointerVisuals.TargetDistance, pinpointer.DistanceToTarget, appearance);
     }
 
     private void OnLocateTarget(ref FTLCompletedEvent ev)
@@ -130,17 +150,20 @@ public sealed class PinpointerSystem : SharedPinpointerSystem
         }
 
         var dirVec = CalculateDirection(uid, target.Value);
+        var oldDist = pinpointer.DistanceToTarget;
         if (dirVec != null)
         {
             var angle = dirVec.Value.ToWorldAngle();
             TrySetArrowAngle(uid, angle, pinpointer);
-            var dist = CalculateDistance(uid, dirVec.Value, pinpointer);
+            var dist = CalculateDistance(dirVec.Value, pinpointer);
             SetDistance(uid, dist, pinpointer);
         }
         else
         {
             SetDistance(uid, Distance.Unknown, pinpointer);
         }
+        if (oldDist != pinpointer.DistanceToTarget)
+            UpdateAppearance(uid, pinpointer);
     }
 
     /// <summary>
@@ -162,11 +185,11 @@ public sealed class PinpointerSystem : SharedPinpointerSystem
             return null;
 
         // get world direction vector
-        var dir = (_transform.GetWorldPosition(trg, xformQuery) - _transform.GetWorldPosition(pin, xformQuery));
+        var dir = _transform.GetWorldPosition(trg, xformQuery) - _transform.GetWorldPosition(pin, xformQuery);
         return dir;
     }
 
-    private Distance CalculateDistance(EntityUid uid, Vector2 vec, PinpointerComponent pinpointer)
+    private static Distance CalculateDistance(Vector2 vec, PinpointerComponent pinpointer)
     {
         var dist = vec.Length;
         if (dist <= pinpointer.ReachedDistance)

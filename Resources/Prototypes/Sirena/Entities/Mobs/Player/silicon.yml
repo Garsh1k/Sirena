@@ -23,7 +23,8 @@
     autoRot: true
   - type: Fixtures
     fixtures:
-      - shape:
+      body:
+        shape:
           !type:PhysShapeCircle
           radius: 0.35
         density: 185
