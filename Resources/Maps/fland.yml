@@ -27622,7 +27622,7 @@ entities:
     - pos: -23.5,33.5
       parent: 13329
       type: Transform
-- proto: BaseBigBox
+- proto: BigBox
   entities:
   - uid: 11622
     components:

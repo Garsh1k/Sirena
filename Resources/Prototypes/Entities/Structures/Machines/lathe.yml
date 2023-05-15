@@ -414,6 +414,9 @@
       - RawMaterial
       - Ingot
       - Crystal #Sirena T4 add
+  - type: GuideHelp
+    guides:
+    - Robotics
 
 - type: entity
   parent: Protolathe
