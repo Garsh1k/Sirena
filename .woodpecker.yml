@@ -26,15 +26,3 @@ pipeline:
     commands:
       - pip3 install --ignore-installed --user pillow jsonschema
       - python3 RobustToolbox/Schemas/validate_rsis.py Resources/
-  package-server-build:
-    image: python:latest
-    commands:
-      - py Tools/package_server_build.py --hybrid-acz
-  release-to-codeberg:
-    image: alpine/git
-    secrets: [codeberg_token]
-    commands:
-      - apk update && apk add curl jq
-      - export RELEASE_VERSION=$(cat version.txt)
-      - export UPLOAD_URL=$(curl -s -H "Authorization: token $CODEBERG_TOKEN" -X POST https://codeberg.org/api/v1/repos/Sirena/SS14-Sirena/releases -d `{ "tag_name": "`"$RELEASE_VERSION"`","name": "Release `"$RELEASE_VERSION"`","draft": false,"prerelease": false }` | jq -r .upload_url)
-      - find . -name `*.tar.gz` -o -name `*.zip` | while read file; do curl -s -H "Authorization: token $CODEBERG_TOKEN" -X POST --upload-file "$file" -H "Content-Type: application/octet-stream" -H "Accept: application/vnd.github+json" "${UPLOAD_URL%"{*}"}/${file##*/}"; done
