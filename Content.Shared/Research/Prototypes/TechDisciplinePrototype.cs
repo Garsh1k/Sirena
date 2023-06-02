@@ -1,4 +1,4 @@
-﻿using Robust.Shared.Prototypes;
+    using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 
 namespace Content.Shared.Research.Prototypes;
@@ -44,5 +44,5 @@ public sealed class TechDisciplinePrototype : IPrototype
     /// Purchasing this tier of technology causes a server to become "locked" to this discipline.
     /// </summary>
     [DataField("lockoutTier")]
-    public readonly int LockoutTier = 3;
+    public readonly int LockoutTier = 5; //Sirena lockoutTier off
 }

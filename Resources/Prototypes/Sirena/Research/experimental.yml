@@ -1,0 +1,18 @@
+﻿# Tier 4
+- type: technology
+  id: BlueSpaceParts
+  name: technologies-bluespace
+  description: technologies-bluespace-description
+  icon:
+    sprite: Objects/Misc/stock_parts.rsi
+    state: quadratic_capacitor
+  discipline: Experimental
+  tier: 4
+  cost: 50000
+  recipeUnlocks:
+  - QuadraticCapacitorStockPart
+  - BluespaceMatterBinStockPart
+  - FemtoManipulatorStockPart
+  technologyPrerequisites:
+  - SuperParts
+  - PowerCellSuper
