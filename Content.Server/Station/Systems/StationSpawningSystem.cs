@@ -73,7 +73,7 @@ public sealed class StationSpawningSystem : EntitySystem
         var ev = new PlayerSpawningEvent(job, profile, station);
         RaiseLocalEvent(ev);
 
-        DebugTools.Assert(ev.SpawnResult is {Valid: true} or null);
+        DebugTools.Assert(ev.SpawnResult is { Valid: true } or null);
 
         return ev.SpawnResult;
     }
