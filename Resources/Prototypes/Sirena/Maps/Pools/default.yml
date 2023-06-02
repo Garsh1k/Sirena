@@ -1,7 +1,7 @@
 - type: gameMapPool
   id: SirenaDefaultMapPool
   maps:
-  - SirenaPacked
+  #- SirenaPacked
   - CorvaxDelta
   - CorvaxBox
   - CorvaxIshimura
