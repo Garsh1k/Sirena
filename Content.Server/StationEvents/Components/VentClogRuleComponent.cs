@@ -15,7 +15,7 @@ public sealed class VentClogRuleComponent : Component
     [DataField("safeishVentChemicals", customTypeSerializer: typeof(PrototypeIdListSerializer<ReagentPrototype>))]
     public readonly IReadOnlyList<string> SafeishVentChemicals = new[]
     {
-        "Water", "Blood", "Slime", "SpaceDrugs", "SpaceCleaner", "Nutriment", "Sugar", "SpaceLube", "Ephedrine", "Ale", "Beer", "Aphrodisiac_sirena"
+        "Water", "Blood", "Slime", "SpaceDrugs", "SpaceCleaner", "Nutriment", "Sugar", "SpaceLube", "Ephedrine", "Ale", "Beer", "SpaceGlue", "Aphrodisiac_sirena"
     };
 
     /// <summary>
@@ -46,7 +46,10 @@ public sealed class VentClogRuleComponent : Component
     /// Reagents that gets the weak numbers used instead of regular ones.
     /// </summary>
     [DataField("weakReagents", customTypeSerializer: typeof(PrototypeIdListSerializer<ReagentPrototype>))]
-    public IReadOnlyList<string> WeakReagents = new[] { "SpaceLube", "Aphrodisiac_sirena" };
+    public IReadOnlyList<string> WeakReagents = new[]
+    {
+        "SpaceLube", "SpaceGlue", "Aphrodisiac_sirena"
+    };
 
     /// <summary>
     /// Quantity of weak reagents to put in the foam.

@@ -52,6 +52,7 @@
         - RawMaterial
         - Ingot
         - Crystal #Sirena T4 add
+  - type: WiresPanel
   - type: Wires
     BoardName: "Autolathe"
     LayoutId: Autolathe
@@ -77,12 +78,38 @@
       - Multitool
       - NetworkConfigurator
       - AirlockPainter
+      - FlashlightLantern
       - CableStack
+      - CableMVStack
+      - CableHVStack
       - HandheldGPSBasic
       - TRayScanner
       - GasAnalyzer
       - UtilityBelt
       - Pickaxe
+      - AppraisalTool
+      - SheetRGlass
+      - Beaker
+      - Syringe
+      - LightTube
+      - LightBulb
+      - Bucket
+      - SprayBottle
+      - PowerCellSmall
+      - MicroManipulatorStockPart
+      - MatterBinStockPart
+      - CapacitorStockPart
+      - ConveyorBeltAssembly
+      - IntercomElectronics
+      - FirelockElectronics
+      - DoorElectronics
+      - AirAlarmElectronics
+      - StationMapElectronics
+      - FireAlarmElectronics
+      - MailingUnitElectronics
+      - APCElectronics
+      - SMESMachineCircuitboard
+      - SubstationMachineCircuitboard
   - type: StaticPrice
     price: 800
 
@@ -134,6 +161,7 @@
         acts: ["Destruction"]
   - type: Machine
     board: ProtolatheMachineCircuitboard
+  - type: WiresPanel
   - type: Wires
     BoardName: "Protolathe"
     LayoutId: Protolathe
@@ -173,18 +201,10 @@
       - CableHVStack
       - PowerDrill
       - MiningDrill
-      - ConveyorBeltAssembly
-      - AppraisalTool
       - AnomalyScanner
       - AnomalyLocator
       - RCD
       - RCDAmmo
-      - HydroponicsToolScythe
-      - HydroponicsToolHatchet
-      - Clippers
-      - MiniHoe
-      - Shovel
-      - Spade
       - HandheldCrewMonitor
       - Scalpel
       - Retractor
@@ -203,10 +223,6 @@
       - BlueSpacePillCanister #Sirena T4 add
       - ChemistryEmptyBottle01
       - Drone
-      - Flash
-      - MicroManipulatorStockPart
-      - MatterBinStockPart
-      - CapacitorStockPart
       - AdvancedCapacitorStockPart
       - AdvancedMatterBinStockPart
       - NanoManipulatorStockPart
@@ -214,10 +230,8 @@
       - SuperMatterBinStockPart
       - PicoManipulatorStockPart
       - QuadraticCapacitorStockPart #Sirena T4 add
-      - BluespaceMatterBinStockPart #Sirena T4 add
-      - QuadUltraMicroLaserStockPart #Sirena T4 add 
+      - BluespaceMatterBinStockPart #Sirena T4 add 
       - FemtoManipulatorStockPart #Sirena T4 add
-      - TriphasicScanningModuleStockPart #Sirena T4 add
       - FirelockElectronics
       - DoorElectronics
       - APCElectronics
@@ -226,24 +240,21 @@
       - IntercomElectronics
       - MailingUnitElectronics
       - SignalTimerElectronics
-      - Bucket
       - MopItem
+      - Holoprojector
+      - Mousetrap
+      - LightReplacer
+      - TrashBag
       - AdvMopItem
       - WeaponSprayNozzle
       - ClothingBackpackWaterTank
-      - SprayBottle
       - MegaSprayBottle
-      - FireExtinguisher
-      - KitchenKnife
-      - ButchCleaver
-      - FlashlightLantern
       - TimerTrigger
       - ChemicalPayload
       - FlashPayload
       - Signaller
       - SignalTrigger
       - VoiceTrigger
-      - PowerCellSmall
       - PowerCellMedium
       - PowerCellHigh
       - WeaponPistolCHIMP
@@ -264,6 +275,12 @@
       - ClothingEyesHudSecurity #Sirena T4 add
       - ClothingEyesHudAdvanced #Sirena T4 add
       - Vape
+      - WeaponForceGun
+      - WeaponTetherGun
+      - WeaponGrapplingGun
+      - ClothingBackpackHolding
+      - WelderIndustrialAdvanced
+      - JawsOfLife
 
 - type: entity
   parent: Protolathe
@@ -289,16 +306,7 @@
     idleState: icon
     runningState: building
     dynamicRecipes:
-      - FirelockElectronics
-      - DoorElectronics
-      - APCElectronics
-      - AirAlarmElectronics
-      - FireAlarmElectronics
-      - MailingUnitElectronics
-      - IntercomElectronics
       - SignalTimerElectronics
-      - SMESMachineCircuitboard
-      - SubstationMachineCircuitboard
       - ThermomachineFreezerMachineCircuitBoard
       - PortableScrubberMachineCircuitBoard
       - CloningPodMachineCircuitboard
@@ -335,6 +343,7 @@
       - StasisBedMachineCircuitboard
       - MaterialReclaimerMachineCircuitboard
       - OreProcessorMachineCircuitboard
+      - CargoTelepadMachineCircuitboard
       - RipleyCentralElectronics
       - RipleyPeripheralsElectronics
       - HonkerCentralElectronics
@@ -512,21 +521,10 @@
       - ClothingHandsGlovesLatex
       - ClothingMaskSterile
       - DiseaseSwab
-      - Scalpel
-      - Retractor
-      - Cautery
-      - Drill
-      - Saw
-      - Hemostat
       - Beaker
-      - LargeBeaker
-      - CryostasisBeaker
-      - BluespaceBeaker #Sirena T4 add
-      - Dropper
       - Syringe
       - Implanter
       - PillCanister
-      - BlueSpacePillCanister #Sirena T4 add
       - BodyBag
       - ChemistryEmptyBottle01
       - Medkit
@@ -540,6 +538,17 @@
     dynamicRecipes:
       - HandheldCrewMonitor
       - ClothingHandsGlovesNitrile
+      - CryostasisBeaker
+      - LargeBeaker
+      - Dropper
+      - Scalpel
+      - Retractor
+      - Cautery
+      - Drill
+      - Saw
+      - Hemostat
+      - BluespaceBeaker #Sirena T4 add
+      - BlueSpacePillCanister #Sirena T4 add
   - type: Machine
     board: MedicalTechFabCircuitboard
 

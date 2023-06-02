@@ -13,6 +13,8 @@ uplink-edagger-name = Энергокинжал
 uplink-edagger-desc = Небольшой энергитический кинжал, удобно замаскированный под ручку.
 uplink-fire-axe-flaming-name = { ent-FireAxeFlaming }
 uplink-fire-axe-flaming-desc = Классическое оружие, оснащенное передовой атмос-технологией, позволяющей ему поджигать цели.
+uplink-gloves-north-star-name = Перчатки Полярной звезды
+uplink-gloves-north-star-desc = Пара перчаток, которые значительно сокращают время между ударами, позволяя избивать людей до смерти шквалом ударов.
 # Explosives
 uplink-explosive-grenade-name = { ent-ExGrenade }
 uplink-explosive-grenade-desc = { ent-ExGrenade.desc }
@@ -152,7 +154,7 @@ uplink-stimpack-desc = Легендарный химический коктей�
 uplink-stimkit-name = Набор стимпаков
 uplink-stimkit-desc = Аптечка, содержащая 6 микро-стимпаков, каждый из которых содержит минутную дозу стимулятора.
 uplink-experimental-stimpack-name = Экспериментальный стимпак
-uplink-experimental-stimpack-desc = Усиленный прототип стимпака, снятый с рынка из-за крайне тяжелых побочных эффектов. Основными же эффектами являются практически полная невосприимчивость к оглушающему оружию, ускоренная регенерация ран, огромную скорость передвижения, но при этом химикат будет постоянно отравлять вас, пока находится в вашей крови.
+uplink-experimental-stimpack-desc = Очень нестабильный и токсичный стимпак, используйте на свой страх и риск. Основными эффектами являются практически полная невосприимчивость к оглушающему оружию, ускоренная регенерация ран, огромная скорость передвижения, но при этом химикат будет постоянно отравлять вас, пока находится в вашей крови.
 uplink-syndicate-segway-crate-name = { ent-VehicleSyndicateSegway }
 uplink-syndicate-segway-crate-desc = { ent-VehicleSyndicateSegway.desc }
 # Pointless
@@ -176,3 +178,7 @@ uplink-operative-skirt-name = { ent-ClothingUniformJumpskirtOperative }
 uplink-operative-skirt-desc = Юбка-комбинезон из отборной ткани, выдаваемая нашим ядерным оперативницам, гарантирует, что вы будете выделяться, и не имеет никаких других преимуществ, кроме крутого внешнего вида.
 uplink-balloon-name = { ent-BalloonSyn }
 uplink-balloon-desc = { ent-BalloonSyn.desc }
+uplink-scarf-syndie-red-name = Красный полосатый шарф Синдиката
+uplink-scarf-syndie-red-desc = Стильный красный полосатый шарф Синдиката. Идеальный зимний аксессуар для тех, у кого обостренное чувство моды, и тех, кто просто в настроении что-нибудь украсть.
+uplink-scarf-syndie-green-name = Зелёный полосатый шарф Синдиката
+uplink-scarf-syndie-green-desc = Стильный зелёный полосатый шарф Синдиката. Идеальный зимний аксессуар для тех, у кого обостренное чувство моды, и тех, кто просто в настроении что-нибудь украсть.
