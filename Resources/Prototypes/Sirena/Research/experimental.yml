@@ -2,7 +2,6 @@
 - type: technology
   id: BlueSpaceParts
   name: technologies-bluespace
-  description: technologies-bluespace-description
   icon:
     sprite: Objects/Misc/stock_parts.rsi
     state: quadratic_capacitor
@@ -15,4 +14,3 @@
   - FemtoManipulatorStockPart
   technologyPrerequisites:
   - SuperParts
-  - PowerCellSuper

@@ -1,4 +1,4 @@
-﻿# Tier 2
+﻿# Tier 3
 - type: technology
   id: HUD
   name: technologies-hud
@@ -6,7 +6,7 @@
     sprite: Clothing/Eyes/Hud/diag.rsi
     state: icon
   discipline: Industrial
-  tier: 2
+  tier: 3
   cost: 7000
   recipeUnlocks:
   - ClothingEyesHudDiagnostic
@@ -15,7 +15,6 @@
   - ClothingEyesHudAdvanced
   technologyPrerequisites:
   - CompactPower
-  - Biological
 
 # Tier 4
 - type: technology

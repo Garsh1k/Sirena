@@ -2,7 +2,6 @@
 - type: technology
   id: BlueSpaceСhemistry
   name: technologies-cheam
-  description: technologies-cheam-description
   icon:
     sprite: Objects/Specific/Chemistry/beaker_bluespace.rsi
     state: beakerbluespace
