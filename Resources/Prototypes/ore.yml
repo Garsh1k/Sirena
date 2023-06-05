@@ -46,7 +46,7 @@
 #Sirena T4 add - Start
 - type: ore 
   id: OreBSCrystal
-  oreEntity: BSCrystalOre1
+  oreEntity: BlueSpaceCrystalOre1
   minOreYield: 1
   maxOreYield: 1
 #Sirena T4 add - End
