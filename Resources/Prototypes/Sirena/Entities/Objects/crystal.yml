@@ -12,11 +12,9 @@
     sprite: Sirena/T4/BluespaceCrystal.rsi
     state: bluespace_crystal_ore
   - type: Material
-    materials:
+  - type: PhysicalComposition
+    materialComposition:
       BlueSpaceCrystal: 10
-  - type: Tag
-    tags:
-      - Ore
 
 - type: entity
   parent: BlueSpaceCrystalOre
@@ -35,7 +33,8 @@
   suffix: Full
   components:
   - type: Material
-    materials:
+  - type: PhysicalComposition
+    materialComposition:
       BlueSpaceCrystal: 10
   - type: Stack
     stackType: BlueSpaceCrystalCut
@@ -52,9 +51,6 @@
         reagents:
         - ReagentId: BlueSpaceCrystal
           Quantity: 10
-  - type: Tag
-    tags:
-      - Crystal
 
 - type: entity
   parent: BlueSpaceCrystalCut
