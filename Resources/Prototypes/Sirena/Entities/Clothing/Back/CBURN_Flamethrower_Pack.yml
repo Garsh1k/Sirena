@@ -1,0 +1,57 @@
+- type: entity
+  parent: Clothing
+  id: CBURNFlamethrowerPack
+  name: CBURN flamethrower pack
+  description: Roomy knapsack with fuel cylinder for flamethrower. The best products of the NT&SKFC collaboration.
+  components:
+  - type: Tag
+    tags: 
+    - FlamethrowerBackTank
+  - type: Sprite
+    sprite: Sirena/Clothing/Back/Backpacks/flamethrowertank.rsi
+    state: icon
+  - type: Item
+    size: 9999
+  - type: Clothing
+    slots: BACK
+    sprite: Sirena/Clothing/Back/Backpacks/flamethrowertank.rsi
+  - type: SolutionAmmoProvider
+    solutionId: tank
+    proto: BulletFireShot
+  - type: SolutionContainerManager
+    solutions:
+      tank:
+        maxVol: 1000
+        reagents:
+         - ReagentId: ChlorineTrifluoride
+           Quantity: 100
+         - ReagentId: Napalm
+           Quantity: 900
+  - type: SolutionTransfer
+    transferAmount: 50
+    maxTransferAmount: 100
+    minTransferAmount: 10
+    canChangeTransferAmount: true
+  - type: UserInterface
+    interfaces:
+    - key: enum.TransferAmountUiKey.Key
+      type: TransferAmountBoundUserInterface
+    - key: enum.StorageUiKey.Key
+      type: StorageBoundUserInterface
+  - type: Storage
+    capacity: 250
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+  - type: SolutionRegeneration
+    solution: tank
+    generated:
+      reagents:
+      - ReagentId: ChlorineTrifluoride
+        Quantity: 0.1
+      - ReagentId: Napalm
+        Quantity: 0.9
+  - type: ExaminableSolution
+    solution: tank
+    
