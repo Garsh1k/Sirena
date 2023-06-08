@@ -192,7 +192,11 @@
       - id: RubberStampCE
       - id: ClothingHeadsetAltEngineering
       - id: BoxEncryptionKeyEngineering
-
+      # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersCE
+      - id: ClothingUnderwearBottomPantiesCE
+      - id: ClothingUnderwearTopBraCE
+      # Sirena-Underwear-End
 - type: entity
   id: LockerChiefMedicalOfficerFilledHardsuit
   suffix: Filled, Hardsuit
@@ -253,7 +257,12 @@
       - id: MedicalTechFabCircuitboard
       - id: MaterialBiomass
         amount: 3
-      - id: BoxEncryptionKeyMedical
+      - id: BoxEncryptionKeyMedical     
+       # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersCMO
+      - id: ClothingUnderwearBottomPantiesCMO
+      - id: ClothingUnderwearTopBraCMO
+      # Sirena-Underwear-End
 
 - type: entity
   id: LockerResearchDirectorFilledHardsuit
@@ -305,6 +314,12 @@
       - id: ClothingHeadsetAltScience
       - id: BoxEncryptionKeyScience
       - id: BoxEncryptionKeyRobo
+      # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersRD
+      - id: ClothingUnderwearBottomPantiesRD
+      - id: ClothingUnderwearTopBraRD
+      - id: AnomalyPinpointer
+      # Sirena-Underwear-End
 
 - type: entity
   id: LockerHeadOfSecurityFilledHardsuit
@@ -403,3 +418,8 @@
       - id: SecurityTechFabCircuitboard
       - id: BoxEncryptionKeySecurity
       - id: HoloprojectorSecurity
+      # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersHOS
+      - id: ClothingUnderwearBottomPantiesHOS
+      - id: ClothingUnderwearTopBraHOS
+      # Sirena-Underwear-End
