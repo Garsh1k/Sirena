@@ -43,7 +43,8 @@ job-name-ertmedic = медик ОБР
 job-name-ertjanitor = уборщик ОБР
 job-name-boxer = боксёр
 job-name-zookeeper = зоотехник
-job-name-cburn = РХБЗЗ ## Sirena add
+## Sirena add
+job-name-cburn = РХБЗЗ 
 # Role timers - Make these alphabetical or I cut you
 JobAtmosphericTechnician = атмосферный техник
 JobBartender = бармен
