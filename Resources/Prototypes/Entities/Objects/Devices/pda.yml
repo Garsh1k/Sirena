@@ -645,7 +645,7 @@
 - type: entity
   parent: BasePDA
   id: ERTLeaderPDA
-  name: ERT PDA
+  name: ERT Leader PDA
   description: Red for firepower.
   components:
   - type: PDA
@@ -781,3 +781,44 @@
         - Write
   - type: Unremoveable
 
+# ERT&NT&CBURN Sirena Add
+
+- type: entity
+  parent: ERTLeaderPDA
+  id: ERTEngineerPDA
+  name: ERT Engineer PDA
+  description: Red for firepower.
+  components:
+  - type: PDA
+    id: ERTEngineerIDCard
+    state: pda-ert
+
+- type: entity
+  parent: ERTLeaderPDA
+  id: ERTMedicalPDA
+  name: ERT Medical PDA
+  description: Red for firepower.
+  components:
+  - type: PDA
+    id: ERTMedicalIDCard
+    state: pda-ert
+
+- type: entity
+  parent: ERTLeaderPDA
+  id: ERTSecurityPDA
+  name: ERT Security PDA
+  description: Red for firepower.
+  components:
+  - type: PDA
+    id: ERTSecurityIDCard
+    state: pda-ert
+
+- type: entity
+  parent: ERTLeaderPDA
+  id: ERTJanitorPDA
+  name: ERT Janitor PDA
+  description: Red for firepower.
+  components:
+  - type: PDA
+    id: ERTJanitorIDCard
+    state: pda-ert

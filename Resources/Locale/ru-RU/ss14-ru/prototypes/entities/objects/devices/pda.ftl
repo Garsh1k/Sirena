@@ -72,8 +72,18 @@ ent-ClearPDA = прозрачный КПК
     .desc = На 99,44% из прозрачного пластика.
 ent-SyndiPDA = КПК синдиката
     .desc = Окей, пора стать продуктивным членом... о, круто, я плохой парень, пора убивать людей!
-ent-ERTLeaderPDA = КПК ОБР
+## Sirena fix locale start
+ent-ERTLeaderPDA = КПК лидера ОБР 
     .desc = Красный значит мощный.
+ent-ERTEngineerPDA = КПК инженера ОБР
+    .desc = { ent-ERTLeaderPDA.desc }
+ent-ERTMedicalPDA = КПК медика ОБР
+    .desc = { ent-ERTLeaderPDA.desc }
+ent-ERTSecurityPDA = КПК СБ ОБР
+    .desc = { ent-ERTLeaderPDA.desc }
+ent-ERTJanitorPDA = КПК уборщика ОБР
+    .desc = { ent-ERTLeaderPDA.desc }
+## Sirena fix locale end
 ent-CBURNPDA = КПК РХБЗЗ
     .desc = Пахнет гнилой плотью.
 ent-PsychologistPDA = КПК психолога

@@ -55,3 +55,18 @@
   - type: ExaminableSolution
     solution: tank
     
+- type: entity
+  noSpawn: True
+  parent: CBURNFlamethrowerPack
+  id: CBURNFlamethrowerPackfilld
+  components:
+  - type: StorageFill
+    contents:
+    - id: CBURNFlamethrower
+    - id: WeaponShotgunBulldog
+    - id: BoxMagazineShotgunIncendiary
+      amount: 2
+    - id: MedkitCombatFilled
+    - id: MedkitAdvancedFilled
+    - id: PillRomerol
+      amount: 5

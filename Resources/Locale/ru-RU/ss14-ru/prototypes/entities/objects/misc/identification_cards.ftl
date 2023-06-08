@@ -64,9 +64,18 @@ ent-HoSIDCard = ID карта главы службы безопасности
     .desc = { ent-IDCardStandard.desc }
 ent-BrigmedicIDCard = ID карта бригмедика
     .desc = { ent-IDCardStandard.desc }
+## Sirena locale fix start
 ent-CentcomIDCard = ID карта старшего офицера
     .desc = { ent-IDCardStandard.desc }
-ent-ERTLeaderIDCard = ID карта ОБР
+ent-ERTLeaderIDCard = ID карта лидера ОБР
+    .desc = { ent-CentcomIDCard.desc }
+ent-ERTEngineerIDCard = ID карта инженера ОБР
+    .desc = { ent-CentcomIDCard.desc }
+ent-ERTMedicalIDCard = ID карта медика ОБР
+    .desc = { ent-CentcomIDCard.desc }
+ent-ERTSecurityIDCard = ID карта СБ ОБР
+    .desc = { ent-CentcomIDCard.desc }
+ent-ERTJanitorIDCard = ID карта уборщика ОБР
     .desc = { ent-CentcomIDCard.desc }
 ent-CentcomIDCardSyndie = ID карта представителя Центком
     .desc = { ent-IDCardStandard.desc }
@@ -74,6 +83,7 @@ ent-MusicianIDCard = ID карта музыканта
     .desc = { ent-IDCardStandard.desc }
 ent-CentcomIDCardDeathsquad = ID карта эскадрона смерти
     .desc = { ent-CentcomIDCard.desc }
+## Sirena locale fix start
 ent-AgentIDCard = { ent-PassengerIDCard }
     .suffix = Агентская
     .desc = { ent-PassengerIDCard.desc }

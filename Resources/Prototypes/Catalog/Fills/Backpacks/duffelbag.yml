@@ -13,21 +13,21 @@
       - id: Retractor
       - id: Scalpel
 
-- type: entity
-  id: ClothingBackpackDuffelCBURN
-  parent: ClothingBackpackDuffel
-  name: CBURN duffel bag
-  description: A duffel bag containing a variety of biological containment equipment.
-  components:
-  - type: StorageFill
-    contents:
-      - id: WeaponShotgunDoubleBarreled
-      - id: BoxShotgunIncendiary
-        amount: 2
-      - id: GrenadeFlashBang
-        amount: 2
-      - id: PillRomerol
-        amount: 5
+# - type: entity # Sirena SBURN reworck
+  # id: ClothingBackpackDuffelCBURN
+  # parent: ClothingBackpackDuffel
+  # name: CBURN duffel bag
+  # description: A duffel bag containing a variety of biological containment equipment.
+  # components:
+  # - type: StorageFill
+    # contents:
+      # - id: WeaponShotgunDoubleBarreled
+      # - id: BoxShotgunIncendiary
+        # amount: 2
+      # - id: GrenadeFlashBang
+        # amount: 2
+      # - id: PillRomerol
+        # amount: 5
 
 - type: entity
   parent: ClothingBackpackDuffelSyndicateMedicalBundle
