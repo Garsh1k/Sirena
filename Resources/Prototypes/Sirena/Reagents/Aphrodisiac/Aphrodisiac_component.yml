@@ -37,6 +37,7 @@
       - !type:SatiateThirst
         factor: 2.5
     Medicine:
+      effects:
       - !type:PopupMessage #Male
         type: Local
         conditions:
