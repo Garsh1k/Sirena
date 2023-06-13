@@ -1,0 +1,18 @@
+- type: entity
+  noSpawn: True
+  parent: ClothingBackpackHolding
+  id: ClothingBackpackHoldingDeadsquad
+  name: "bag of holding"
+  description: "A backpack that opens into a localized pocket of bluespace."
+  components:
+  - type: StorageFill
+    contents:
+    - id: WeaponPulseRifle
+    - id: WeaponRevolverMateba
+    - id: MedkitToxinFilled
+    - id: MedkitCombatFilled
+    - id: Hypospray
+    - id: OmnizineChemistryBottle
+      amount: 3
+    - id: SpeedLoaderMagnum
+      amount: 2

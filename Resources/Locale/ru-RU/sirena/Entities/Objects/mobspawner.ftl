@@ -32,3 +32,5 @@ ent-SpawnerSyndicateAgent_sirena = Агент Синдиката спавнер
     .desc = { ent-MarkerBase.desc }
 ent-SpawnerNukeOp_sirena = ядерный оперативник спавнер
     .desc = { ent-MarkerBase.desc }
+ent-SpawnPointDeathSquad = Эскадрон Смерти
+    .desc = { ent-SpawnPointJobBase.desc }

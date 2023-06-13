@@ -165,3 +165,16 @@
   - type: ConditionalSpawner
     prototypes:
       - RandomHumanoidSpawnerNukeOp      
+      
+- type: entity
+  id: SpawnPointDeathSquad
+  parent: SpawnPointJobBase
+  name: Deathsquad
+  components:
+  - type: SpawnPoint
+    job_id: Deadsquad
+  - type: Sprite
+    sprite: Sirena/Mobs/Icons/deathsquad.rsi
+    layers:
+      - state: green
+      - state: icon

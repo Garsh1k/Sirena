@@ -54,8 +54,8 @@
 - type: startingGear
   id: DeathSquadGear
   equipment:
+    back: ClothingBackpackHoldingDeadsquad
     jumpsuit: ClothingUniformJumpsuitDeathSquad
-    back: ClothingBackpackDuffelSyndicateAmmo
     mask: ClothingMaskBreath
     eyes: ClothingEyesGlassesSecurity
     ears: ClothingHeadsetAltCentCom
@@ -70,8 +70,8 @@
   underweart: ClothingUnderwearTopBraWhite # Sirena-Underwear
   underwearb: ClothingUnderwearBottomPantiesWhite # Sirena-Underwear
   innerclothingskirt: ClothingUniformJumpskirtColorBlack
-  satchel: ClothingBackpackDuffelSyndicateAmmo
-  duffelbag: ClothingBackpackDuffelSyndicateAmmo
+  satchel: ClothingBackpackHoldingDeadsquad
+  duffelbag: ClothingBackpackHoldingDeadsquad
 
 # Syndicate Operative Outfit - Poverty
 - type: startingGear
