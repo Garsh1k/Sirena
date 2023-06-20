@@ -9,7 +9,7 @@
       time: 7200
   icon: "ShaftMiner"
   startingGear: SalvageSpecialistGear
-  supervisors: job-supervisors-hop-qm
+  supervisors: job-supervisors-qm # Corvax-JobSupervisors
   access:
   - Cargo
   - Salvage
