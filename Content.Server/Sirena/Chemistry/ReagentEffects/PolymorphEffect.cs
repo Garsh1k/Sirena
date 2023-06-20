@@ -36,6 +36,6 @@ public sealed class PolymorphEffect : ReagentEffect
     }
     protected override string? ReagentEffectGuidebookText(IPrototypeManager prototype, IEntitySystemManager entSys)
         => Loc.GetString("reagent-effect-guidebook-create-polymorph-reaction-effect",
-            ("chance", Probability),
-            ("entname", IoCManager.Resolve<IPrototypeManager>().Index<EntityPrototype>(PolymorphId).Name));
+            ("chance", Probability));
+            //("entname", IoCManager.Resolve<IPrototypeManager>().Index<EntityPrototype>(PolymorphId).Name)); //TODO: починить
 }

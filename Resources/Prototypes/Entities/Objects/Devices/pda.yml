@@ -794,7 +794,7 @@
   name: ERT Engineer PDA
   description: Red for firepower.
   components:
-  - type: PDA
+  - type: Pda
     id: ERTEngineerIDCard
     state: pda-ert
 
@@ -804,7 +804,7 @@
   name: ERT Medical PDA
   description: Red for firepower.
   components:
-  - type: PDA
+  - type: Pda
     id: ERTMedicalIDCard
     state: pda-ert
 
@@ -814,7 +814,7 @@
   name: ERT Security PDA
   description: Red for firepower.
   components:
-  - type: PDA
+  - type: Pda
     id: ERTSecurityIDCard
     state: pda-ert
 
@@ -824,6 +824,6 @@
   name: ERT Janitor PDA
   description: Red for firepower.
   components:
-  - type: PDA
+  - type: Pda
     id: ERTJanitorIDCard
     state: pda-ert
