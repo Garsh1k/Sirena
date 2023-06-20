@@ -1,6 +1,9 @@
+using Content.Server.Mind;
 using Content.Shared.Chemistry.Reagent;
 using Content.Shared.Humanoid;
 using Content.Shared.IdentityManagement;
+using Robust.Shared.Prototypes;
+using YamlDotNet.Core.Tokens;
 
 namespace Content.Server.Sirena.Chemistry.ReagentEffectsCondition;
 
@@ -19,5 +22,9 @@ public sealed class SexCondition : ReagentEffectCondition
             return ShouldHave;
         else
             return !ShouldHave;
+    }
+    public override string GuidebookExplanation(IPrototypeManager prototype)
+    {
+        return Loc.GetString("reagent-effect-condition-guidebook-sex", ("sex", Sex), ("shouldHave", ShouldHave));
     }
 }
