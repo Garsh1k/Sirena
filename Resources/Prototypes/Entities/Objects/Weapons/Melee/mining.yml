@@ -74,6 +74,13 @@
         Slash: 6.5
   - type: Item
     size: 10
+  - type: Tool
+    qualities:
+      - Prying # Окей теперь эта вещица не настолько плоха. / Okay, now this thing isn't that bad.
+    speed: 0.75
+    useSound:
+      path: /Audio/Items/crowbar.ogg
+  - type: TilePrying     
 
 # Like a crusher... but better
 - type: entity

@@ -147,7 +147,6 @@
     - Nitrogen
     - Oxygen
     - Phosphorus
-    - Potassium
     - Radium
     - Silicon
     - Sodium
@@ -417,6 +416,12 @@
       maxAmount: 3
     - id: UraniumOre1
       prob: 0.3
+      maxAmount: 3
+    - id: BlueSpaceCrystalOre1
+      prob: 0.1
+      maxAmount: 3
+    - id: BananiumOre1
+      prob: 0.2
       maxAmount: 3
 
 - type: artifactEffect
