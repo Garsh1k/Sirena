@@ -1,6 +1,5 @@
 ent-BaseLathe = lathe
-
-  .desc = { ent-['BaseMachinePowered', 'ConstructibleMachine'].desc }
+  .desc = [ ent-['BaseMachinePowered', 'ConstructibleMachine'].desc ]
 ent-Autolathe = автолат
     .desc = Он производит изделия из металла и стекла.
 ent-Protolathe = протолат

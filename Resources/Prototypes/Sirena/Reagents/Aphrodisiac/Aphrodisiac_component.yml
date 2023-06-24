@@ -23,8 +23,8 @@
 # Мякоть
 - type: reagent
   id: Aphrofruct_juice
-  name: reagent-name-аphrofructjuice
-  desc: reagent-desc-аphrofructjuice
+  name: reagent-name-aphrofructjuice
+  desc: reagent-desc-aphrofructjuice
   physicalDesc: reagent-physical-desc-aphrodisiacjuice
   color: "#FF83F0"
   metabolisms:
