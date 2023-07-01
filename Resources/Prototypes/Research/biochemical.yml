@@ -101,6 +101,20 @@
 
 # Tier 3
 
+# - type: technology
+  # id: BluespaceChemistry
+  # name: research-technology-bluespace-chemistry
+  # icon:
+    # sprite: Objects/Specific/Chemistry/beaker_bluespace.rsi
+    # state: beakerbluespace
+  # discipline: Biochemical
+  # tier: 3
+  # cost: 10000
+  # recipeUnlocks:
+  # - BluespaceBeaker
+  # - SyringeBluespace
+
+# look into revisiting this later once medical isn't a hellhole ## Sirena:Блять, вы сами понимаете что делаете хуйню, так нахуяяяя????
 - type: technology
   id: Cloning
   name: research-technology-cloning

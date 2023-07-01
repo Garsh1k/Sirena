@@ -5,6 +5,7 @@ using Content.Shared.Polymorph;
 using Content.Shared.Popups;
 using Robust.Shared.Audio;
 using Robust.Shared.Player;
+using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.Sirena.Chemistry.ReagentEffects;
@@ -33,4 +34,8 @@ public sealed class PolymorphEffect : ReagentEffect
         if (PolymorphMessage != null && polyUid != null)
             EntitySystem.Get<SharedPopupSystem>().PopupEntity(Loc.GetString(PolymorphMessage), polyUid.Value, polyUid.Value, PopupType.Large);
     }
+    protected override string? ReagentEffectGuidebookText(IPrototypeManager prototype, IEntitySystemManager entSys)
+        => Loc.GetString("reagent-effect-guidebook-create-polymorph-reaction-effect",
+            ("chance", Probability));
+            //("entname", IoCManager.Resolve<IPrototypeManager>().Index<EntityPrototype>(PolymorphId).Name)); //TODO: починить
 }

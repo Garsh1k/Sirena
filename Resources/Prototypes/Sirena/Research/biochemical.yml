@@ -11,6 +11,7 @@
   recipeUnlocks:
   - BluespaceBeaker
   - BlueSpacePillCanister
+  - SyringeBluespace
   technologyPrerequisites:
   - BlueSpaceParts
   - Chemistry

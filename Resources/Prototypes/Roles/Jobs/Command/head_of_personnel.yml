@@ -7,7 +7,6 @@
     - !type:DepartmentTimeRequirement
       department: Civilian
       time: 14400
-  weight: 20
   startingGear: HoPGear
   icon: "HeadOfPersonnel"
   requireAdminNotify: true

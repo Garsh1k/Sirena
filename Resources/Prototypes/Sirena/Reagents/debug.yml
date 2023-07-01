@@ -21,7 +21,7 @@
         amount: 1
       - !type:PolymorphEffect
         probability: 0.2
-        polymorphId: AMIVMorph
+        polymorphId: Mouse
         polymorphMessage: disease-polymorph
         polymorphSound:
           path: /Audio/Animals/monkey_scream.ogg
