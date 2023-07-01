@@ -110759,7 +110759,7 @@ entities:
     - pos: 87.41285,-22.220448
       parent: 13307
       type: Transform
-- proto: DrinkBeer
+- proto: DrinkBeerBottleFull
   entities:
   - uid: 14869
     components:

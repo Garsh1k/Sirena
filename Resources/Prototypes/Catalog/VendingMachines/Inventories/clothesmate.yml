@@ -65,4 +65,6 @@
     ClothingUnderwearTopBraWhite: 5
     ClothingUnderwearBottomBoxersWhite: 5
     # Sirena-End
-
+  contrabandInventory:
+    ClothingUniformJumpsuitTacticool: 1
+    ClothingUniformJumpskirtTacticool: 1
