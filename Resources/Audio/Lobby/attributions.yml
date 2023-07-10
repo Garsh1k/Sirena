@@ -78,3 +78,9 @@
   license: "CC-BY-NC-SA-3.0"
   copyright: "every light is blinking at once by Alexander Divine."
   source: "https://soundcloud.com/alexanderdivine/every-light-is-blinking-at-once"
+
+- files: ["s3m.pod.ogg"]
+  license: "Custom"
+  copyright: "Point of Departure by Necros. The original S3M module contains no licensing information, and is at best licensed with the Mod Archive Distribution license (https://modarchive.org/index.php?terms-upload). Converted from S3M to WAV using FastTracker 2, then to OGG."
+  source: "https://modarchive.org/module.php?55696"
+  # Unfortunately, I can't track the original author down.
