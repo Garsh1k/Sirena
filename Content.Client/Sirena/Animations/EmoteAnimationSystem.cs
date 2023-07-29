@@ -99,7 +99,7 @@ public class EmoteAnimationSystem : SharedEmoteAnimationSystem
                     KeyFrames =
                     {
                         new AnimationTrackProperty.KeyFrame(Vector2.Zero, 0f),
-                        new AnimationTrackProperty.KeyFrame(new Vector2(0, 0.4), 0.20f),
+                        new AnimationTrackProperty.KeyFrame(new Vector2(0, 0.4f), 0.20f),
                         new AnimationTrackProperty.KeyFrame(Vector2.Zero, 0.2f),
                     }
                 }
