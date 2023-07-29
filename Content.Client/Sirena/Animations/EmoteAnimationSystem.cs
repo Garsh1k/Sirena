@@ -5,6 +5,7 @@ using Robust.Shared.GameStates;
 using Robust.Client.GameObjects;
 using static Content.Shared.Sirena.Animations.EmoteAnimationComponent;
 using Content.Shared.Interaction;
+using System.Numerics;
 
 namespace Content.Client.Sirena.Animations;
 
@@ -87,7 +88,7 @@ public class EmoteAnimationSystem : SharedEmoteAnimationSystem
 
         var animation = new Animation
         {
-            Length = TimeSpan.FromMilliseconds(250),
+            Length = TimeSpan.FromMilliseconds(400),
             AnimationTracks =
             {
                 new AnimationTrackComponentProperty
@@ -98,8 +99,8 @@ public class EmoteAnimationSystem : SharedEmoteAnimationSystem
                     KeyFrames =
                     {
                         new AnimationTrackProperty.KeyFrame(Vector2.Zero, 0f),
-                        new AnimationTrackProperty.KeyFrame(new Vector2(0, 1), 0.125f),
-                        new AnimationTrackProperty.KeyFrame(Vector2.Zero, 0.125f),
+                        new AnimationTrackProperty.KeyFrame(new Vector2(0, 0.4f), 0.20f),
+                        new AnimationTrackProperty.KeyFrame(Vector2.Zero, 0.2f),
                     }
                 }
             }
@@ -117,7 +118,7 @@ public class EmoteAnimationSystem : SharedEmoteAnimationSystem
 
         var animation = new Animation
         {
-            Length = TimeSpan.FromMilliseconds(600),  // Пока пусть на 0.6 секунд. В идеале бы до 0.9 на 3 поворота
+            Length = TimeSpan.FromMilliseconds(900),
             AnimationTracks =
             {
                 new AnimationTrackComponentProperty
@@ -136,6 +137,10 @@ public class EmoteAnimationSystem : SharedEmoteAnimationSystem
                         new AnimationTrackProperty.KeyFrame(Angle.FromDegrees(180), 0.075f),
                         new AnimationTrackProperty.KeyFrame(Angle.FromDegrees(270), 0.075f),
                         new AnimationTrackProperty.KeyFrame(Angle.Zero, 0.075f),
+                        new AnimationTrackProperty.KeyFrame(Angle.FromDegrees(90), 0.075f),
+                        new AnimationTrackProperty.KeyFrame(Angle.FromDegrees(180), 0.075f),
+                        new AnimationTrackProperty.KeyFrame(Angle.FromDegrees(270), 0.075f),
+                        new AnimationTrackProperty.KeyFrame(Angle.Zero, 0.075f)
                     }
                 }
             }

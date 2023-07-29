@@ -23,6 +23,6 @@
     - type: CanHostGuardian
     - type: TypingIndicator #Sirena: adding unused typingIndicators
       proto: slime
-    - type: Faction
+    - type: NpcFactionMember
       factions:
         - NanoTrasen

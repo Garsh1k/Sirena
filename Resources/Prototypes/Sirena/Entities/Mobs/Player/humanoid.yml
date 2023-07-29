@@ -22,7 +22,7 @@
       description: ghost-role-information-deadsquad-description
     - type: GhostTakeoverAvailable
     - type: Loadout
-      prototypes: [ DeadsquadGear ]
+      prototypes: [ DeathSquadGear ]
     - type: RandomMetadata
       nameSegments:
       - NamesFirstDeadsquadSirena # Sirena-Localization

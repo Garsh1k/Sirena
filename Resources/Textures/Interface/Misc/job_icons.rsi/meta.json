@@ -154,8 +154,20 @@
         {
             "name": "Zookeeper"
         },
-		{
-			"name": "CBURN"
-		}
+        {
+            "name": "CBURN"
+        },
+        {
+            "name": "SeniorEngineer"
+        },
+        {
+            "name": "SeniorResearcher"
+        },
+        {
+            "name": "SeniorPhysician"
+        },
+        {
+            "name": "SeniorOfficer"
+        }
     ]
 }

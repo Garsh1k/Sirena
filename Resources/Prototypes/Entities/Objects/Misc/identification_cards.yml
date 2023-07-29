@@ -421,39 +421,10 @@
     - state: default
     - state: idbrigmedic
 
-# - type: entity
-  # parent: IDCardStandard
-  # id: CentcomIDCard
-  # name: command officer ID card
-  # components:
-  # - type: Sprite
-    # layers:
-    # - state: gold
-    # - state: idcentcom
-  # - type: Item
-    # heldPrefix: gold
-  # - type: IdCard
-    # jobTitle: Central Commander
-  # - type: Access
-    # groups:
-    # - AllAccess
-
-# - type: entity
-  # parent: CentcomIDCard
-  # id: ERTLeaderIDCard
-  # name: ERT ID card
-  # components:
-  # - type: Sprite
-    # layers:
-    # - state: gold
-    # - state: ert_commander # we have the sprites but don't need individual ID entities for now.
-  # - type: Item
-    # heldPrefix: gold
-
 - type: entity
   parent: IDCardStandard
-  id: CentcomIDCardSyndie
-  name: Centcom ID card
+  id: CentcomIDCard
+  name: command officer ID card
   components:
   - type: Sprite
     layers:
@@ -461,8 +432,29 @@
     - state: idcentcom
   - type: Item
     heldPrefix: blue
-  - type: PresetIdCard
-    job: CentralCommandOfficial
+  - type: IdCard
+    jobTitle: Central Commander
+  - type: Access
+    groups:
+    - AllAccess
+
+- type: entity
+  parent: IDCardStandard
+  id: CentcomIDCardSyndie
+  name: command officer ID card
+  suffix: Fake
+  components:
+  - type: Sprite
+    layers:
+    - state: centcom
+    - state: idcentcom
+  - type: Item
+    heldPrefix: blue
+  - type: IdCard
+    jobTitle: Central Commander
+  - type: Access
+    tags:
+    - Maintenance
 
 - type: entity
   parent: IDCardStandard
@@ -476,18 +468,18 @@
     - type: PresetIdCard
       job: Musician
 
-# - type: entity
-  # parent: CentcomIDCard
-  # id: CentcomIDCardDeathsquad
-  # name: Deathsquad ID card
-  # components:
-  # - type: Sprite
-    # layers:
-    # - state: centcom
-  # - type: Item
-    # heldPrefix: blue
-  # - type: IdCard
-    # jobTitle: Centcom Agent
+- type: entity
+  parent: CentcomIDCard
+  id: CentcomIDCardDeathsquad
+  name: deathsquad ID card
+  components:
+  - type: Sprite
+    layers:
+    - state: centcom
+  - type: Item
+    heldPrefix: blue
+  - type: IdCard
+    jobTitle: Centcom Agent
 
 - type: entity
   parent: PassengerIDCard
@@ -518,7 +510,7 @@
 - type: entity
   parent: IDCardStandard
   id: SyndicateIDCard
-  name: Syndicate ID card
+  name: syndicate ID card
   components:
   - type: Sprite
     layers:
@@ -608,34 +600,55 @@
     jobTitle: Cluwne
   - type: Unremoveable
 
-# ERT&NT&CBURN Sirena Add
+- type: entity
+  parent: IDCardStandard
+  id: SeniorEngineerIDCard
+  name: senior engineer ID card
+  components:
+  - type: Sprite
+    layers:
+    - state: default
+    - state: idseniorengineer
+  - type: PresetIdCard
+    job: SeniorEngineer
 
 - type: entity
   parent: IDCardStandard
-  id: CentcomIDCard
-  name: command officer ID card
+  id: SeniorResearcherIDCard
+  name: senior researcher ID card
   components:
   - type: Sprite
     layers:
-    - state: centcom
-    - state: idcentcom
-  - type: Access
-    groups:
-    - AllAccess
+    - state: default
+    - state: idseniorresearcher
+  - type: PresetIdCard
+    job: SeniorResearcher
 
 - type: entity
-  parent: CentcomIDCard
-  id: CentcomIDCardDeathsquad
-  name: Deathsquad ID card
+  parent: IDCardStandard
+  id: SeniorPhysicianIDCard
+  name: senior physician ID card
   components:
   - type: Sprite
     layers:
-    - state: centcom
-    - state: idcentcom
-  - type: Item
-    heldPrefix: blue
-  - type: IdCard
-    jobTitle: Centcom Agent
+    - state: default
+    - state: idseniorphysician
+  - type: PresetIdCard
+    job: SeniorPhysician
+
+- type: entity
+  parent: IDCardStandard
+  id: SeniorOfficerIDCard
+  name: senior officer ID card
+  components:
+  - type: Sprite
+    layers:
+    - state: default
+    - state: idseniorofficer
+  - type: PresetIdCard
+    job: SeniorOfficer
+
+# ERT&NT&CBURN Sirena Add
 
 - type: entity
   parent: CentcomIDCard

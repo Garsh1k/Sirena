@@ -9,6 +9,7 @@ using Robust.Shared.Utility;
 using Content.Shared.Access.Components;
 using Content.Shared.Roles;
 using System.Diagnostics.CodeAnalysis;
+using System.Numerics;
 
 namespace Content.Client.Sirena.EntityJobInfo;
 
@@ -102,13 +103,13 @@ public sealed class EntityJobInfoOverlay : Overlay
             // PDA
             if (_entManager.TryGetComponent(idUid, out PdaComponent? pda) && pda.ContainedId is not null)
             {
-                if (TryMatchJobTitleToIcon(pda.ContainedId.JobTitle, out string? icon))
+                if (_entManager.TryGetComponent(pda.ContainedId, out IdCardComponent? pdaCard) && TryMatchJobTitleToIcon(pdaCard.JobTitle, out string? icon))
                     return icon;
             }
             // ID Card
-            if (_entManager.TryGetComponent(idUid, out IdCardComponent? id))
+            if (_entManager.TryGetComponent(idUid, out IdCardComponent? card))
             {
-                if (TryMatchJobTitleToIcon(id.JobTitle, out string? icon))
+                if (TryMatchJobTitleToIcon(card.JobTitle, out string? icon))
                     return icon;
             }
         }
