@@ -15265,7 +15265,7 @@ entities:
             0: 65535
           21,11:
             0: 63487
-            1: 2048
+            4: 2048
           22,8:
             0: 65535
           22,9:
@@ -15825,8 +15825,7 @@ entities:
       type: GridAtmosphere
     - type: GasTileOverlay
     - type: RadiationGridResistance
-    - nextUpdate: 0
-      type: SpreaderGrid
+    - type: SpreaderGrid
     - type: GridPathfinding
 - proto: AcousticGuitarInstrument
   entities:
@@ -18079,11 +18078,6 @@ entities:
     - pos: 24.5,42.5
       parent: 13329
       type: Transform
-  - uid: 18474
-    components:
-    - pos: 26.5,37.5
-      parent: 13329
-      type: Transform
 - proto: AirlockChiefEngineerLocked
   entities:
   - uid: 25493
@@ -19481,11 +19475,6 @@ entities:
     - pos: 117.5,-20.5
       parent: 13329
       type: Transform
-  - uid: 25466
-    components:
-    - pos: 67.5,-6.5
-      parent: 13329
-      type: Transform
   - uid: 25467
     components:
     - pos: 83.5,2.5
@@ -19675,6 +19664,11 @@ entities:
   - uid: 6382
     components:
     - pos: -22.5,65.5
+      parent: 13329
+      type: Transform
+  - uid: 6642
+    components:
+    - pos: 67.5,-6.5
       parent: 13329
       type: Transform
   - uid: 6785
@@ -20004,6 +19998,11 @@ entities:
       type: Transform
 - proto: AirlockMedicalGlassLocked
   entities:
+  - uid: 6641
+    components:
+    - pos: 26.5,37.5
+      parent: 13329
+      type: Transform
   - uid: 18557
     components:
     - pos: 11.5,42.5
@@ -21030,7 +21029,7 @@ entities:
       pos: 5.5,84.5
       parent: 13329
       type: Transform
-- proto: AMEController
+- proto: AmeController
   entities:
   - uid: 23456
     components:
@@ -28362,193 +28361,129 @@ entities:
     - pos: 22.5,10.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 8645
-      type: SignalReceiver
+    - links:
+      - 8645
+      type: DeviceLinkSink
   - uid: 8642
     components:
     - pos: 22.5,11.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 8645
-      type: SignalReceiver
+    - links:
+      - 8645
+      type: DeviceLinkSink
   - uid: 11541
     components:
     - pos: 1.5,-34.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 11543
-      type: SignalReceiver
+    - links:
+      - 11543
+      type: DeviceLinkSink
   - uid: 11542
     components:
     - pos: 1.5,-38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 11543
-      type: SignalReceiver
+    - links:
+      - 11543
+      type: DeviceLinkSink
   - uid: 15301
     components:
     - pos: 60.5,-31.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 15398
-      type: SignalReceiver
+    - links:
+      - 15398
+      type: DeviceLinkSink
   - uid: 15302
     components:
     - pos: 61.5,-31.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 15398
-      type: SignalReceiver
+    - links:
+      - 15398
+      type: DeviceLinkSink
   - uid: 15303
     components:
     - pos: 62.5,-31.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 15398
-      type: SignalReceiver
+    - links:
+      - 15398
+      type: DeviceLinkSink
   - uid: 20428
     components:
     - pos: 99.5,-25.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 20586
-      type: SignalReceiver
+    - links:
+      - 20586
+      type: DeviceLinkSink
   - uid: 20471
     components:
     - pos: 99.5,-26.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 20586
-      type: SignalReceiver
+    - links:
+      - 20586
+      type: DeviceLinkSink
   - uid: 20588
     components:
     - pos: 94.5,-26.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 20585
-      type: SignalReceiver
+    - links:
+      - 20585
+      type: DeviceLinkSink
   - uid: 20589
     components:
     - pos: 99.5,-27.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 20586
-      type: SignalReceiver
+    - links:
+      - 20586
+      type: DeviceLinkSink
   - uid: 25540
     components:
     - pos: 92.5,-13.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 25543
-      type: SignalReceiver
+    - links:
+      - 25543
+      type: DeviceLinkSink
   - uid: 25541
     components:
     - pos: 93.5,-13.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 25543
-      type: SignalReceiver
+    - links:
+      - 25543
+      type: DeviceLinkSink
   - uid: 25542
     components:
     - pos: 94.5,-13.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 25543
-      type: SignalReceiver
+    - links:
+      - 25543
+      type: DeviceLinkSink
   - uid: 26442
     components:
     - pos: 108.5,-36.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 26443
-      type: SignalReceiver
+    - links:
+      - 26443
+      type: DeviceLinkSink
   - uid: 34659
     components:
     - pos: 129.5,-3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 32424
-      type: SignalReceiver
+    - links:
+      - 32424
+      type: DeviceLinkSink
 - proto: BlastDoorOpen
   entities:
   - uid: 1975
@@ -28556,133 +28491,89 @@ entities:
     - pos: -10.5,-2.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1976
-      type: SignalReceiver
+    - links:
+      - 1976
+      type: DeviceLinkSink
   - uid: 9400
     components:
     - pos: 52.5,20.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9399
-      type: SignalReceiver
+    - links:
+      - 9399
+      type: DeviceLinkSink
   - uid: 9401
     components:
     - pos: 52.5,21.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9399
-      type: SignalReceiver
+    - links:
+      - 9399
+      type: DeviceLinkSink
   - uid: 9403
     components:
     - pos: 52.5,22.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9399
-      type: SignalReceiver
+    - links:
+      - 9399
+      type: DeviceLinkSink
   - uid: 9404
     components:
     - pos: 52.5,23.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9399
-      type: SignalReceiver
+    - links:
+      - 9399
+      type: DeviceLinkSink
   - uid: 9405
     components:
     - pos: 52.5,24.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9399
-      type: SignalReceiver
+    - links:
+      - 9399
+      type: DeviceLinkSink
   - uid: 14605
     components:
     - pos: 45.5,-19.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 14608
-      type: SignalReceiver
+    - links:
+      - 14608
+      type: DeviceLinkSink
   - uid: 14606
     components:
     - pos: 46.5,-19.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 14608
-      type: SignalReceiver
+    - links:
+      - 14608
+      type: DeviceLinkSink
   - uid: 14607
     components:
     - pos: 47.5,-19.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 14608
-      type: SignalReceiver
+    - links:
+      - 14608
+      type: DeviceLinkSink
   - uid: 24021
     components:
     - pos: 64.5,-13.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 24020
-      type: SignalReceiver
+    - links:
+      - 24020
+      type: DeviceLinkSink
   - uid: 24022
     components:
     - pos: 63.5,-13.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 24020
-      type: SignalReceiver
+    - links:
+      - 24020
+      type: DeviceLinkSink
   - uid: 29875
     components:
     - pos: 97.5,53.5
@@ -28703,109 +28594,73 @@ entities:
     - pos: 71.5,43.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 31488
-      type: SignalReceiver
+    - links:
+      - 31488
+      type: DeviceLinkSink
   - uid: 31485
     components:
     - pos: 72.5,43.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 31488
-      type: SignalReceiver
+    - links:
+      - 31488
+      type: DeviceLinkSink
   - uid: 31486
     components:
     - pos: 73.5,43.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 31488
-      type: SignalReceiver
+    - links:
+      - 31488
+      type: DeviceLinkSink
   - uid: 31487
     components:
     - pos: 74.5,43.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 31488
-      type: SignalReceiver
+    - links:
+      - 31488
+      type: DeviceLinkSink
   - uid: 32358
     components:
     - pos: 26.5,-9.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 32351
-      type: SignalReceiver
+    - links:
+      - 32351
+      type: DeviceLinkSink
   - uid: 32359
     components:
     - pos: 26.5,-5.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 32351
-      type: SignalReceiver
+    - links:
+      - 32351
+      type: DeviceLinkSink
   - uid: 32360
     components:
     - pos: 27.5,-14.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 32351
-      type: SignalReceiver
+    - links:
+      - 32351
+      type: DeviceLinkSink
   - uid: 32361
     components:
     - pos: 28.5,-3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 32351
-      type: SignalReceiver
+    - links:
+      - 32351
+      type: DeviceLinkSink
   - uid: 32362
     components:
     - pos: 29.5,-14.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 32351
-      type: SignalReceiver
+    - links:
+      - 32351
+      type: DeviceLinkSink
 - proto: BlockGameArcade
   entities:
   - uid: 1076
@@ -29507,14 +29362,14 @@ entities:
     - pos: 3.542757,-12.43592
       parent: 13329
       type: Transform
+  - uid: 18803
+    components:
+    - pos: 75.59073,-9.579284
+      parent: 13329
+      type: Transform
   - uid: 26254
     components:
     - pos: 84.57733,-11.181693
-      parent: 13329
-      type: Transform
-  - uid: 26564
-    components:
-    - pos: 77.38629,-11.050114
       parent: 13329
       type: Transform
   - uid: 27818
@@ -29787,61 +29642,45 @@ entities:
     - pos: 26.5,4.5
       parent: 13329
       type: Transform
-    - outputs:
-        Start:
-        - port: Close
-          uid: 9333
-        Timer:
-        - port: AutoClose
-          uid: 9333
-        - port: Open
-          uid: 9333
-      type: SignalTransmitter
+    - linkedPorts:
+        9333:
+        - Start: Close
+        - Timer: AutoClose
+        - Timer: Open
+      type: DeviceLinkSource
   - uid: 10578
     components:
     - pos: 35.5,4.5
       parent: 13329
       type: Transform
-    - outputs:
-        Start:
-        - port: Close
-          uid: 9336
-        Timer:
-        - port: AutoClose
-          uid: 9336
-        - port: Open
-          uid: 9336
-      type: SignalTransmitter
+    - linkedPorts:
+        9336:
+        - Start: Close
+        - Timer: AutoClose
+        - Timer: Open
+      type: DeviceLinkSource
   - uid: 10583
     components:
     - pos: 29.5,4.5
       parent: 13329
       type: Transform
-    - outputs:
-        Start:
-        - port: Close
-          uid: 9334
-        Timer:
-        - port: AutoClose
-          uid: 9334
-        - port: Open
-          uid: 9334
-      type: SignalTransmitter
+    - linkedPorts:
+        9334:
+        - Start: Close
+        - Timer: AutoClose
+        - Timer: Open
+      type: DeviceLinkSource
   - uid: 10586
     components:
     - pos: 32.5,4.5
       parent: 13329
       type: Transform
-    - outputs:
-        Start:
-        - port: Close
-          uid: 9335
-        Timer:
-        - port: AutoClose
-          uid: 9335
-        - port: Open
-          uid: 9335
-      type: SignalTransmitter
+    - linkedPorts:
+        9335:
+        - Start: Close
+        - Timer: AutoClose
+        - Timer: Open
+      type: DeviceLinkSource
 - proto: BrokenBottle
   entities:
   - uid: 18218
@@ -94788,42 +94627,6 @@ entities:
       pos: 40.5,-7.5
       parent: 13329
       type: Transform
-  - uid: 26504
-    components:
-    - rot: 1.5707963267948966 rad
-      pos: 75.5,-11.5
-      parent: 13329
-      type: Transform
-  - uid: 26505
-    components:
-    - rot: -1.5707963267948966 rad
-      pos: 78.5,-9.5
-      parent: 13329
-      type: Transform
-  - uid: 26506
-    components:
-    - rot: -1.5707963267948966 rad
-      pos: 78.5,-10.5
-      parent: 13329
-      type: Transform
-  - uid: 26507
-    components:
-    - rot: 1.5707963267948966 rad
-      pos: 75.5,-10.5
-      parent: 13329
-      type: Transform
-  - uid: 26508
-    components:
-    - rot: 1.5707963267948966 rad
-      pos: 75.5,-9.5
-      parent: 13329
-      type: Transform
-  - uid: 26509
-    components:
-    - rot: -1.5707963267948966 rad
-      pos: 78.5,-11.5
-      parent: 13329
-      type: Transform
   - uid: 29383
     components:
     - rot: 1.5707963267948966 rad
@@ -95422,6 +95225,11 @@ entities:
       pos: 31.5,21.5
       parent: 13329
       type: Transform
+  - uid: 10163
+    components:
+    - pos: 76.5,-9.5
+      parent: 13329
+      type: Transform
   - uid: 10171
     components:
     - rot: -1.5707963267948966 rad
@@ -95488,6 +95296,18 @@ entities:
   - uid: 15518
     components:
     - pos: 50.5,-20.5
+      parent: 13329
+      type: Transform
+  - uid: 18605
+    components:
+    - rot: -1.5707963267948966 rad
+      pos: 76.5,-10.5
+      parent: 13329
+      type: Transform
+  - uid: 18755
+    components:
+    - rot: 3.141592653589793 rad
+      pos: 76.5,-11.5
       parent: 13329
       type: Transform
   - uid: 18811
@@ -100147,6 +99967,13 @@ entities:
     - pos: -35.455948,-39.408646
       parent: 13329
       type: Transform
+- proto: ClothingBeltUtilityEngineering
+  entities:
+  - uid: 18480
+    components:
+    - pos: 75.48135,-11.298034
+      parent: 13329
+      type: Transform
 - proto: ClothingEyesBlindfold
   entities:
   - uid: 34069
@@ -100171,18 +99998,6 @@ entities:
   - uid: 15546
     components:
     - pos: 56.473743,-16.515564
-      parent: 13329
-      type: Transform
-- proto: ClothingEyesGlassesBeer
-  entities:
-  - uid: 31731
-    components:
-    - pos: 17.531033,5.1811686
-      parent: 13329
-      type: Transform
-  - uid: 35437
-    components:
-    - pos: 67.49108,13.573626
       parent: 13329
       type: Transform
 - proto: ClothingEyesGlassesGarGiga
@@ -100267,16 +100082,28 @@ entities:
     - pos: 70.57259,-26.498547
       parent: 13329
       type: Transform
-- proto: ClothingEyesHudDiagnostic
+- proto: ClothingEyesHudBeer
   entities:
-  - uid: 34226
+  - uid: 31731
     components:
-    - pos: 76.599434,-10.249322
+    - pos: 17.531033,5.1811686
       parent: 13329
       type: Transform
-  - uid: 34227
+  - uid: 35437
     components:
-    - pos: 76.67756,-10.374322
+    - pos: 67.49108,13.573626
+      parent: 13329
+      type: Transform
+- proto: ClothingEyesHudDiagnostic
+  entities:
+  - uid: 18535
+    components:
+    - pos: 76.46573,-8.423034
+      parent: 13329
+      type: Transform
+  - uid: 18565
+    components:
+    - pos: 76.23135,-8.282409
       parent: 13329
       type: Transform
 - proto: ClothingEyesHudMedical
@@ -100558,13 +100385,6 @@ entities:
   - uid: 29082
     components:
     - pos: 60.558964,5.5990562
-      parent: 13329
-      type: Transform
-- proto: ClothingHeadHatBeretEngineering
-  entities:
-  - uid: 34228
-    components:
-    - pos: 77.581795,-9.247614
       parent: 13329
       type: Transform
 - proto: ClothingHeadHatBunny
@@ -101258,6 +101078,23 @@ entities:
     - pos: 37.78265,58.574413
       parent: 13329
       type: Transform
+- proto: ClothingOuterArmorBasic
+  entities:
+  - uid: 16653
+    components:
+    - pos: 19.353907,13.4972
+      parent: 13329
+      type: Transform
+  - uid: 16654
+    components:
+    - pos: 19.353907,13.4972
+      parent: 13329
+      type: Transform
+  - uid: 16655
+    components:
+    - pos: 19.353907,13.4972
+      parent: 13329
+      type: Transform
 - proto: ClothingOuterArmorBulletproof
   entities:
   - uid: 10663
@@ -101344,6 +101181,17 @@ entities:
     - pos: 78.48971,19.483404
       parent: 13329
       type: Transform
+- proto: ClothingOuterHardsuitBasic
+  entities:
+  - uid: 16651
+    components:
+    - flags: InContainer
+      type: MetaData
+    - parent: 30732
+      type: Transform
+    - canCollide: False
+      type: Physics
+    - type: InsideEntityStorage
 - proto: ClothingOuterHardsuitEVA
   entities:
   - uid: 5416
@@ -102291,11 +102139,6 @@ entities:
       pos: 58.5,-31.5
       parent: 13329
       type: Transform
-    - outputs:
-        ArtifactAnalyzerSender:
-        - port: ArtifactAnalyzerReceiver
-          uid: 15396
-      type: SignalTransmitter
   - uid: 15486
     components:
     - rot: 3.141592653589793 rad
@@ -102358,8 +102201,6 @@ entities:
     - pos: 9.5,-15.5
       parent: 13329
       type: Transform
-    - nextPrintTime: 72.4042044
-      type: CargoBountyConsole
 - proto: ComputerCargoOrders
   entities:
   - uid: 11747
@@ -103128,708 +102969,372 @@ entities:
     - pos: 7.5,-15.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11497
-        Forward:
-        - port: Left
-          uid: 11497
-        Off:
-        - port: Middle
-          uid: 11497
-      type: SignalReceiver
+    - links:
+      - 11497
+      type: DeviceLinkSink
   - uid: 11496
     components:
     - pos: 7.5,-14.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11497
-        Forward:
-        - port: Left
-          uid: 11497
-        Off:
-        - port: Middle
-          uid: 11497
-      type: SignalReceiver
+    - links:
+      - 11497
+      type: DeviceLinkSink
   - uid: 11518
     components:
     - rot: -1.5707963267948966 rad
       pos: 10.5,-38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11519
     components:
     - rot: -1.5707963267948966 rad
       pos: 9.5,-38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11520
     components:
     - rot: -1.5707963267948966 rad
       pos: 8.5,-38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11521
     components:
     - rot: -1.5707963267948966 rad
       pos: 7.5,-38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11522
     components:
     - rot: -1.5707963267948966 rad
       pos: 6.5,-38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11523
     components:
     - rot: -1.5707963267948966 rad
       pos: 5.5,-38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11524
     components:
     - rot: -1.5707963267948966 rad
       pos: 4.5,-38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11525
     components:
     - rot: -1.5707963267948966 rad
       pos: 3.5,-38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11526
     components:
     - rot: -1.5707963267948966 rad
       pos: 2.5,-38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11527
     components:
     - rot: -1.5707963267948966 rad
       pos: 1.5,-38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11528
     components:
     - pos: 10.5,-37.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11529
     components:
     - pos: 10.5,-36.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11530
     components:
     - pos: 10.5,-35.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11531
     components:
     - pos: 10.5,-34.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11532
     components:
     - pos: 10.5,-33.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11550
-        Forward:
-        - port: Left
-          uid: 11550
-        Off:
-        - port: Middle
-          uid: 11550
-      type: SignalReceiver
+    - links:
+      - 11550
+      type: DeviceLinkSink
   - uid: 11533
     components:
     - rot: 1.5707963267948966 rad
       pos: 1.5,-34.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11551
-        Forward:
-        - port: Left
-          uid: 11551
-        Off:
-        - port: Middle
-          uid: 11551
-      type: SignalReceiver
+    - links:
+      - 11551
+      type: DeviceLinkSink
   - uid: 11534
     components:
     - rot: 1.5707963267948966 rad
       pos: 2.5,-34.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11551
-        Forward:
-        - port: Left
-          uid: 11551
-        Off:
-        - port: Middle
-          uid: 11551
-      type: SignalReceiver
+    - links:
+      - 11551
+      type: DeviceLinkSink
   - uid: 11535
     components:
     - rot: 1.5707963267948966 rad
       pos: 3.5,-34.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11551
-        Forward:
-        - port: Left
-          uid: 11551
-        Off:
-        - port: Middle
-          uid: 11551
-      type: SignalReceiver
+    - links:
+      - 11551
+      type: DeviceLinkSink
   - uid: 11536
     components:
     - rot: 1.5707963267948966 rad
       pos: 4.5,-34.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11551
-        Forward:
-        - port: Left
-          uid: 11551
-        Off:
-        - port: Middle
-          uid: 11551
-      type: SignalReceiver
+    - links:
+      - 11551
+      type: DeviceLinkSink
   - uid: 11537
     components:
     - rot: 3.141592653589793 rad
       pos: 5.5,-34.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11551
-        Forward:
-        - port: Left
-          uid: 11551
-        Off:
-        - port: Middle
-          uid: 11551
-      type: SignalReceiver
+    - links:
+      - 11551
+      type: DeviceLinkSink
   - uid: 11538
     components:
     - rot: 3.141592653589793 rad
       pos: 5.5,-33.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11551
-        Forward:
-        - port: Left
-          uid: 11551
-        Off:
-        - port: Middle
-          uid: 11551
-      type: SignalReceiver
+    - links:
+      - 11551
+      type: DeviceLinkSink
   - uid: 11539
     components:
     - rot: 3.141592653589793 rad
       pos: 5.5,-32.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11551
-        Forward:
-        - port: Left
-          uid: 11551
-        Off:
-        - port: Middle
-          uid: 11551
-      type: SignalReceiver
+    - links:
+      - 11551
+      type: DeviceLinkSink
   - uid: 11540
     components:
     - rot: 3.141592653589793 rad
       pos: 5.5,-31.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11551
-        Forward:
-        - port: Left
-          uid: 11551
-        Off:
-        - port: Middle
-          uid: 11551
-      type: SignalReceiver
+    - links:
+      - 11551
+      type: DeviceLinkSink
   - uid: 11827
     components:
     - rot: -1.5707963267948966 rad
       pos: 22.5,-8.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11835
-        Forward:
-        - port: Left
-          uid: 11835
-        Off:
-        - port: Middle
-          uid: 11835
-      type: SignalReceiver
+    - links:
+      - 11835
+      type: DeviceLinkSink
   - uid: 11828
     components:
     - rot: -1.5707963267948966 rad
       pos: 21.5,-8.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11835
-        Forward:
-        - port: Left
-          uid: 11835
-        Off:
-        - port: Middle
-          uid: 11835
-      type: SignalReceiver
+    - links:
+      - 11835
+      type: DeviceLinkSink
   - uid: 11829
     components:
     - rot: -1.5707963267948966 rad
       pos: 20.5,-8.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11835
-        Forward:
-        - port: Left
-          uid: 11835
-        Off:
-        - port: Middle
-          uid: 11835
-      type: SignalReceiver
+    - links:
+      - 11835
+      type: DeviceLinkSink
   - uid: 11830
     components:
     - rot: -1.5707963267948966 rad
       pos: 19.5,-8.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 11835
-        Forward:
-        - port: Left
-          uid: 11835
-        Off:
-        - port: Middle
-          uid: 11835
-      type: SignalReceiver
+    - links:
+      - 11835
+      type: DeviceLinkSink
   - uid: 27053
     components:
     - rot: 1.5707963267948966 rad
       pos: 130.5,-3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
   - uid: 27054
     components:
     - rot: 1.5707963267948966 rad
       pos: 129.5,-3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
   - uid: 27055
     components:
     - rot: 1.5707963267948966 rad
       pos: 125.5,-8.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
   - uid: 27056
     components:
     - rot: 1.5707963267948966 rad
       pos: 124.5,-8.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
   - uid: 27057
     components:
     - rot: 1.5707963267948966 rad
       pos: 123.5,-8.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
   - uid: 27058
     components:
     - rot: 3.141592653589793 rad
       pos: 126.5,-8.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
   - uid: 27059
     components:
     - rot: 3.141592653589793 rad
       pos: 126.5,-7.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
   - uid: 27060
     components:
     - rot: 3.141592653589793 rad
       pos: 126.5,-6.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
   - uid: 27061
     components:
     - rot: 3.141592653589793 rad
       pos: 126.5,-5.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
   - uid: 27062
     components:
     - rot: 3.141592653589793 rad
       pos: 126.5,-4.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
   - uid: 27063
     components:
     - rot: 1.5707963267948966 rad
       pos: 126.5,-3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
   - uid: 27064
     components:
     - rot: 1.5707963267948966 rad
       pos: 127.5,-3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
   - uid: 34655
     components:
     - rot: 1.5707963267948966 rad
       pos: 131.5,-3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27080
-        Forward:
-        - port: Left
-          uid: 27080
-        Off:
-        - port: Middle
-          uid: 27080
-      type: SignalReceiver
+    - links:
+      - 27080
+      type: DeviceLinkSink
 - proto: CrateAirlockKit
   entities:
   - uid: 13122
@@ -103855,6 +103360,28 @@ entities:
         - 0
         - 0
       type: EntityStorage
+- proto: CrateCoffin
+  entities:
+  - uid: 6643
+    components:
+    - pos: -13.5,69.5
+      parent: 13329
+      type: Transform
+  - uid: 16660
+    components:
+    - pos: -13.5,70.5
+      parent: 13329
+      type: Transform
+  - uid: 17330
+    components:
+    - pos: -13.5,68.5
+      parent: 13329
+      type: Transform
+  - uid: 17541
+    components:
+    - pos: -9.5,73.5
+      parent: 13329
+      type: Transform
 - proto: CrateEmergencyO2Kit
   entities:
   - uid: 31739
@@ -105017,6 +104544,17 @@ entities:
     - pos: 84.367096,14.589357
       parent: 13329
       type: Transform
+- proto: CrayonRainbow
+  entities:
+  - uid: 16650
+    components:
+    - flags: InContainer
+      type: MetaData
+    - parent: 30732
+      type: Transform
+    - canCollide: False
+      type: Physics
+    - type: InsideEntityStorage
 - proto: Crematorium
   entities:
   - uid: 6625
@@ -105081,8 +104619,6 @@ entities:
     - pos: 30.455694,-46.39517
       parent: 13329
       type: Transform
-    - nextAttack: 13973.983491
-      type: MeleeWeapon
   - uid: 20082
     components:
     - pos: 62.451862,-42.416447
@@ -105140,6 +104676,18 @@ entities:
   - uid: 17619
     components:
     - pos: 29.5,51.5
+      parent: 13329
+      type: Transform
+- proto: CryoxadoneBeakerSmall
+  entities:
+  - uid: 18465
+    components:
+    - pos: 27.746037,48.831844
+      parent: 13329
+      type: Transform
+  - uid: 18474
+    components:
+    - pos: 27.667912,48.69122
       parent: 13329
       type: Transform
 - proto: CrystalSubspaceStockPart
@@ -115320,25 +114868,11 @@ entities:
     - pos: 76.51208,10.037497
       parent: 13329
       type: Transform
-- proto: DrinkMug
-  entities:
-  - uid: 26565
-    components:
-    - pos: 76.93317,-9.509
-      parent: 13329
-      type: Transform
 - proto: DrinkMugBlue
   entities:
   - uid: 18894
     components:
     - pos: 12.583618,68.310875
-      parent: 13329
-      type: Transform
-- proto: DrinkMugDog
-  entities:
-  - uid: 26567
-    components:
-    - pos: 77.37067,-10.415103
       parent: 13329
       type: Transform
 - proto: DrinkMugHeart
@@ -115355,11 +114889,6 @@ entities:
       type: Transform
 - proto: DrinkMugMetal
   entities:
-  - uid: 26566
-    components:
-    - pos: 76.677574,-9.710828
-      parent: 13329
-      type: Transform
   - uid: 31471
     components:
     - pos: 68.35971,44.462242
@@ -116676,6 +116205,11 @@ entities:
   - uid: 11843
     components:
     - pos: 21.5,-12.5
+      parent: 13329
+      type: Transform
+  - uid: 18797
+    components:
+    - pos: 75.5,-12.5
       parent: 13329
       type: Transform
   - uid: 19162
@@ -121456,22 +120990,16 @@ entities:
     - pos: -12.641854,22.481508
       parent: 13329
       type: Transform
-    - nextSound: 101.5948546
-      type: EmitSoundOnCollide
   - uid: 16625
     components:
     - pos: -12.641854,22.481508
       parent: 13329
       type: Transform
-    - nextSound: 101.8160562
-      type: EmitSoundOnCollide
   - uid: 16626
     components:
     - pos: -12.641854,22.481508
       parent: 13329
       type: Transform
-    - nextSound: 102.0502686
-      type: EmitSoundOnCollide
 - proto: GalaxythistleSeeds
   entities:
   - uid: 1788
@@ -170449,7 +169977,47 @@ entities:
     - pos: 10.353264,25.591267
       parent: 13329
       type: Transform
-- proto: Intercom
+- proto: IntercomAll
+  entities:
+  - uid: 35380
+    components:
+    - pos: 124.5,50.5
+      parent: 13329
+      type: Transform
+- proto: IntercomCommand
+  entities:
+  - uid: 9640
+    components:
+    - pos: 29.5,-7.5
+      parent: 13329
+      type: Transform
+  - uid: 27873
+    components:
+    - pos: 92.5,34.5
+      parent: 13329
+      type: Transform
+  - uid: 30725
+    components:
+    - pos: 83.5,52.5
+      parent: 13329
+      type: Transform
+  - uid: 30782
+    components:
+    - rot: 3.141592653589793 rad
+      pos: 88.5,45.5
+      parent: 13329
+      type: Transform
+  - uid: 31525
+    components:
+    - pos: 62.5,58.5
+      parent: 13329
+      type: Transform
+  - uid: 31628
+    components:
+    - pos: 62.5,51.5
+      parent: 13329
+      type: Transform
+- proto: IntercomCommon
   entities:
   - uid: 1106
     components:
@@ -170517,48 +170085,13 @@ entities:
     - pos: 63.5,28.5
       parent: 13329
       type: Transform
-- proto: IntercomAll
-  entities:
-  - uid: 35380
-    components:
-    - pos: 124.5,50.5
-      parent: 13329
-      type: Transform
-- proto: IntercomCommand
-  entities:
-  - uid: 9640
-    components:
-    - pos: 29.5,-7.5
-      parent: 13329
-      type: Transform
-  - uid: 27873
-    components:
-    - pos: 92.5,34.5
-      parent: 13329
-      type: Transform
-  - uid: 30725
-    components:
-    - pos: 83.5,52.5
-      parent: 13329
-      type: Transform
-  - uid: 30782
-    components:
-    - rot: 3.141592653589793 rad
-      pos: 88.5,45.5
-      parent: 13329
-      type: Transform
-  - uid: 31525
-    components:
-    - pos: 62.5,58.5
-      parent: 13329
-      type: Transform
-  - uid: 31628
-    components:
-    - pos: 62.5,51.5
-      parent: 13329
-      type: Transform
 - proto: IntercomMedical
   entities:
+  - uid: 18476
+    components:
+    - pos: 13.5,42.5
+      parent: 13329
+      type: Transform
   - uid: 18711
     components:
     - pos: 7.5,60.5
@@ -170832,32 +170365,21 @@ entities:
     - pos: -12.360604,22.497133
       parent: 13329
       type: Transform
-    - nextSound: 104.6166449
-      type: EmitSoundOnCollide
   - uid: 16628
     components:
     - pos: -12.360604,22.497133
       parent: 13329
       type: Transform
-    - nextSound: 104.8818856
-      type: EmitSoundOnCollide
   - uid: 16629
     components:
     - pos: -12.360604,22.497133
       parent: 13329
       type: Transform
-    - nextSound: 105.1831611
-      type: EmitSoundOnCollide
 - proto: Lamp
   entities:
   - uid: 6569
     components:
     - pos: -26.46547,56.93831
-      parent: 13329
-      type: Transform
-  - uid: 10163
-    components:
-    - pos: 16.51569,21.87028
       parent: 13329
       type: Transform
   - uid: 10495
@@ -171091,6 +170613,13 @@ entities:
     - pos: 123.55489,3.5750852
       parent: 13329
       type: Transform
+- proto: LampInterrogator
+  entities:
+  - uid: 18604
+    components:
+    - pos: 16.491692,21.953949
+      parent: 13329
+      type: Transform
 - proto: lantern
   entities:
   - uid: 6634
@@ -171184,9 +170713,9 @@ entities:
     - pos: 2.4595866,8.876804
       parent: 13329
       type: Transform
-  - uid: 26568
+  - uid: 18479
     components:
-    - pos: 76.54254,-11.196353
+    - pos: 75.46573,-10.173034
       parent: 13329
       type: Transform
   - uid: 26691
@@ -172435,8 +171964,8 @@ entities:
         immutable: False
         temperature: 293.1495
         moles:
-        - 3.0981817
-        - 11.655066
+        - 1.8541656
+        - 6.9751945
         - 0
         - 0
         - 0
@@ -172453,9 +171982,12 @@ entities:
           showEnts: False
           occludes: True
           ents:
-          - 30733
+          - 16651
+          - 16652
+          - 16650
           - 30734
           - 30735
+          - 30733
         paper_label: !type:ContainerSlot
           showEnts: False
           occludes: True
@@ -173439,11 +172971,6 @@ entities:
     - pos: 61.5,-30.5
       parent: 13329
       type: Transform
-    - inputs:
-        ArtifactAnalyzerReceiver:
-        - port: ArtifactAnalyzerSender
-          uid: 15397
-      type: SignalReceiver
 - proto: MachineFrame
   entities:
   - uid: 13346
@@ -174249,6 +173776,11 @@ entities:
     - pos: 52.5,27.5
       parent: 13329
       type: Transform
+  - uid: 19148
+    components:
+    - pos: 9.5,65.5
+      parent: 13329
+      type: Transform
   - uid: 28917
     components:
     - pos: 63.5,14.5
@@ -174377,78 +173909,6 @@ entities:
     components:
     - rot: 1.5707963267948966 rad
       pos: -22.5,70.5
-      parent: 13329
-      type: Transform
-    - air:
-        volume: 200
-        immutable: False
-        temperature: 293.1495
-        moles:
-        - 3.0981817
-        - 11.655066
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-      type: EntityStorage
-  - uid: 6641
-    components:
-    - rot: 1.5707963267948966 rad
-      pos: -13.5,70.5
-      parent: 13329
-      type: Transform
-    - air:
-        volume: 200
-        immutable: False
-        temperature: 293.1495
-        moles:
-        - 3.0981817
-        - 11.655066
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-      type: EntityStorage
-  - uid: 6642
-    components:
-    - rot: 1.5707963267948966 rad
-      pos: -13.5,69.5
-      parent: 13329
-      type: Transform
-    - air:
-        volume: 200
-        immutable: False
-        temperature: 293.1495
-        moles:
-        - 3.0981817
-        - 11.655066
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-      type: EntityStorage
-  - uid: 6643
-    components:
-    - rot: 1.5707963267948966 rad
-      pos: -13.5,68.5
       parent: 13329
       type: Transform
     - air:
@@ -176457,6 +175917,13 @@ entities:
     - pos: -11.5,51.5
       parent: 13329
       type: Transform
+- proto: PaintingSadClown
+  entities:
+  - uid: 16658
+    components:
+    - pos: -14.5,11.5
+      parent: 13329
+      type: Transform
 - proto: PaintingSkeletonBoof
   entities:
   - uid: 35213
@@ -176670,6 +176137,11 @@ entities:
   - uid: 18563
     components:
     - pos: 13.5,40.5
+      parent: 13329
+      type: Transform
+  - uid: 18564
+    components:
+    - pos: 75.5,-8.5
       parent: 13329
       type: Transform
   - uid: 18634
@@ -176931,11 +176403,6 @@ entities:
   - uid: 13065
     components:
     - pos: -41.511772,-51.484776
-      parent: 13329
-      type: Transform
-  - uid: 26572
-    components:
-    - pos: 77.57379,-10.878239
       parent: 13329
       type: Transform
   - uid: 29479
@@ -177303,6 +176770,11 @@ entities:
       type: Transform
 - proto: PlushieLizard
   entities:
+  - uid: 18477
+    components:
+    - pos: 76.471954,53.52606
+      parent: 13329
+      type: Transform
   - uid: 18555
     components:
     - pos: 15.544871,39.57073
@@ -177583,11 +177055,25 @@ entities:
     - pos: 33.5,26.5
       parent: 13329
       type: Transform
+- proto: PosterLegitAnatomyPoster
+  entities:
+  - uid: 16657
+    components:
+    - pos: 12.5,54.5
+      parent: 13329
+      type: Transform
 - proto: PosterLegitBlessThisSpess
   entities:
   - uid: 35334
     components:
     - pos: 122.5,-0.5
+      parent: 13329
+      type: Transform
+- proto: PosterLegitCarpMount
+  entities:
+  - uid: 16656
+    components:
+    - pos: 12.5,-28.5
       parent: 13329
       type: Transform
 - proto: PosterLegitCleanliness
@@ -177663,6 +177149,13 @@ entities:
   - uid: 31591
     components:
     - pos: 63.5,49.5
+      parent: 13329
+      type: Transform
+- proto: PosterLegitMime
+  entities:
+  - uid: 16659
+    components:
+    - pos: -10.5,11.5
       parent: 13329
       type: Transform
 - proto: PosterLegitNanotrasenLogo
@@ -185212,6 +184705,24 @@ entities:
       pos: 44.5,-41.5
       parent: 13329
       type: Transform
+  - uid: 17625
+    components:
+    - rot: -1.5707963267948966 rad
+      pos: -41.5,36.5
+      parent: 13329
+      type: Transform
+  - uid: 18287
+    components:
+    - rot: -1.5707963267948966 rad
+      pos: -41.5,37.5
+      parent: 13329
+      type: Transform
+  - uid: 18459
+    components:
+    - rot: -1.5707963267948966 rad
+      pos: -41.5,38.5
+      parent: 13329
+      type: Transform
   - uid: 19797
     components:
     - rot: -1.5707963267948966 rad
@@ -187309,17 +186820,9 @@ entities:
       pos: 128.5,-3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Reverse:
-        - port: Right
-          uid: 27081
-        Forward:
-        - port: Left
-          uid: 27081
-        Off:
-        - port: Middle
-          uid: 27081
-      type: SignalReceiver
+    - links:
+      - 27081
+      type: DeviceLinkSink
 - proto: ReinforcedPlasmaWindow
   entities:
   - uid: 5633
@@ -191643,13 +191146,12 @@ entities:
     - pos: 29.673782,9.548224
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 8641
-        - port: Toggle
-          uid: 8642
-      type: SignalTransmitter
+    - linkedPorts:
+        8641:
+        - Pressed: Toggle
+        8642:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 9399
     components:
     - name: Perma Window Blast Doors
@@ -191657,19 +191159,18 @@ entities:
     - pos: 31.745594,9.565589
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 9405
-        - port: Toggle
-          uid: 9404
-        - port: Toggle
-          uid: 9403
-        - port: Toggle
-          uid: 9401
-        - port: Toggle
-          uid: 9400
-      type: SignalTransmitter
+    - linkedPorts:
+        9405:
+        - Pressed: Toggle
+        9404:
+        - Pressed: Toggle
+        9403:
+        - Pressed: Toggle
+        9401:
+        - Pressed: Toggle
+        9400:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 9406
     components:
     - name: Cell Window Shutters
@@ -191677,29 +191178,6 @@ entities:
     - pos: 31.410873,9.561931
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 9389
-        - port: Toggle
-          uid: 9390
-        - port: Toggle
-          uid: 9391
-        - port: Toggle
-          uid: 9392
-        - port: Toggle
-          uid: 9393
-        - port: Toggle
-          uid: 9394
-        - port: Toggle
-          uid: 9395
-        - port: Toggle
-          uid: 9396
-        - port: Toggle
-          uid: 9397
-        - port: Toggle
-          uid: 9398
-      type: SignalTransmitter
   - uid: 11854
     components:
     - name: Mailroom Garage Door Opener
@@ -191707,13 +191185,6 @@ entities:
     - pos: 21.53215,-13.842299
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 9596
-        - port: Toggle
-          uid: 9595
-      type: SignalTransmitter
   - uid: 31585
     components:
     - pos: 81.384796,57.5874
@@ -192142,113 +191613,71 @@ entities:
     - pos: 3.5,7.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1494
-      type: SignalReceiver
+    - links:
+      - 1494
+      type: DeviceLinkSink
   - uid: 1493
     components:
     - pos: 4.5,7.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1494
-      type: SignalReceiver
+    - links:
+      - 1494
+      type: DeviceLinkSink
   - uid: 9595
     components:
     - rot: 1.5707963267948966 rad
       pos: 22.5,-17.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 11854
-      type: SignalReceiver
   - uid: 9596
     components:
     - rot: 1.5707963267948966 rad
       pos: 22.5,-16.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 11854
-      type: SignalReceiver
   - uid: 9774
     components:
     - pos: -1.5,-8.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9777
-      type: SignalReceiver
+    - links:
+      - 9777
+      type: DeviceLinkSink
   - uid: 9775
     components:
     - pos: -0.5,-8.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9777
-      type: SignalReceiver
+    - links:
+      - 9777
+      type: DeviceLinkSink
   - uid: 9776
     components:
     - pos: 0.5,-8.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9777
-      type: SignalReceiver
+    - links:
+      - 9777
+      type: DeviceLinkSink
   - uid: 15304
     components:
     - rot: -1.5707963267948966 rad
       pos: 26.5,-20.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 15306
-      type: SignalReceiver
+    - links:
+      - 15306
+      type: DeviceLinkSink
   - uid: 15305
     components:
     - rot: -1.5707963267948966 rad
       pos: 26.5,-19.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 15306
-      type: SignalReceiver
+    - links:
+      - 15306
+      type: DeviceLinkSink
 - proto: ShuttersNormalOpen
   entities:
   - uid: 921
@@ -192256,805 +191685,515 @@ entities:
     - pos: -18.5,23.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 940
-      type: SignalReceiver
+    - links:
+      - 940
+      type: DeviceLinkSink
   - uid: 922
     components:
     - pos: -17.5,23.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 940
-      type: SignalReceiver
+    - links:
+      - 940
+      type: DeviceLinkSink
   - uid: 923
     components:
     - pos: -16.5,23.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 940
-      type: SignalReceiver
+    - links:
+      - 940
+      type: DeviceLinkSink
   - uid: 924
     components:
     - pos: -15.5,23.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 940
-      type: SignalReceiver
+    - links:
+      - 940
+      type: DeviceLinkSink
   - uid: 925
     components:
     - pos: -14.5,23.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 940
-      type: SignalReceiver
+    - links:
+      - 940
+      type: DeviceLinkSink
   - uid: 926
     components:
     - pos: -13.5,23.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 940
-      type: SignalReceiver
+    - links:
+      - 940
+      type: DeviceLinkSink
   - uid: 927
     components:
     - pos: -8.5,16.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1073
-      type: SignalReceiver
+    - links:
+      - 1073
+      type: DeviceLinkSink
   - uid: 928
     components:
     - pos: -4.5,16.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1073
-      type: SignalReceiver
+    - links:
+      - 1073
+      type: DeviceLinkSink
   - uid: 929
     components:
     - rot: 1.5707963267948966 rad
       pos: -3.5,18.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 939
-      type: SignalReceiver
+    - links:
+      - 939
+      type: DeviceLinkSink
   - uid: 930
     components:
     - rot: 1.5707963267948966 rad
       pos: -3.5,19.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 939
-      type: SignalReceiver
+    - links:
+      - 939
+      type: DeviceLinkSink
   - uid: 931
     components:
     - rot: 1.5707963267948966 rad
       pos: -3.5,20.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 939
-      type: SignalReceiver
+    - links:
+      - 939
+      type: DeviceLinkSink
   - uid: 932
     components:
     - rot: 1.5707963267948966 rad
       pos: -3.5,21.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 939
-      type: SignalReceiver
+    - links:
+      - 939
+      type: DeviceLinkSink
   - uid: 933
     components:
     - rot: 1.5707963267948966 rad
       pos: -3.5,22.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 939
-      type: SignalReceiver
+    - links:
+      - 939
+      type: DeviceLinkSink
   - uid: 934
     components:
     - rot: -1.5707963267948966 rad
       pos: -9.5,18.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 938
-      type: SignalReceiver
+    - links:
+      - 938
+      type: DeviceLinkSink
   - uid: 935
     components:
     - rot: -1.5707963267948966 rad
       pos: -9.5,19.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 938
-      type: SignalReceiver
+    - links:
+      - 938
+      type: DeviceLinkSink
   - uid: 936
     components:
     - rot: -1.5707963267948966 rad
       pos: -9.5,20.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 938
-      type: SignalReceiver
+    - links:
+      - 938
+      type: DeviceLinkSink
   - uid: 937
     components:
     - rot: -1.5707963267948966 rad
       pos: -9.5,21.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 938
-      type: SignalReceiver
+    - links:
+      - 938
+      type: DeviceLinkSink
   - uid: 1072
     components:
     - pos: -11.5,23.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1073
-      type: SignalReceiver
+    - links:
+      - 1073
+      type: DeviceLinkSink
   - uid: 1311
     components:
     - pos: -2.5,34.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1317
-      type: SignalReceiver
+    - links:
+      - 1317
+      type: DeviceLinkSink
   - uid: 1312
     components:
     - pos: -2.5,35.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1317
-      type: SignalReceiver
+    - links:
+      - 1317
+      type: DeviceLinkSink
   - uid: 1313
     components:
     - pos: -2.5,36.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1317
-      type: SignalReceiver
+    - links:
+      - 1317
+      type: DeviceLinkSink
   - uid: 1314
     components:
     - pos: -2.5,39.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1317
-      type: SignalReceiver
+    - links:
+      - 1317
+      type: DeviceLinkSink
   - uid: 1315
     components:
     - pos: -8.5,43.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1317
-      type: SignalReceiver
+    - links:
+      - 1317
+      type: DeviceLinkSink
   - uid: 1316
     components:
     - pos: -11.5,43.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1317
-      type: SignalReceiver
+    - links:
+      - 1317
+      type: DeviceLinkSink
   - uid: 1432
     components:
     - pos: -12.5,25.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 1431
-      type: SignalReceiver
+    - links:
+      - 1431
+      type: DeviceLinkSink
   - uid: 4518
     components:
     - rot: -1.5707963267948966 rad
       pos: -26.5,38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 4523
-      type: SignalReceiver
+    - links:
+      - 4523
+      type: DeviceLinkSink
   - uid: 4519
     components:
     - rot: -1.5707963267948966 rad
       pos: -26.5,39.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 4523
-      type: SignalReceiver
+    - links:
+      - 4523
+      type: DeviceLinkSink
   - uid: 4520
     components:
     - rot: -1.5707963267948966 rad
       pos: -26.5,40.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 4523
-      type: SignalReceiver
+    - links:
+      - 4523
+      type: DeviceLinkSink
   - uid: 4521
     components:
     - pos: -22.5,43.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 4523
-      type: SignalReceiver
+    - links:
+      - 4523
+      type: DeviceLinkSink
   - uid: 4522
     components:
     - pos: -21.5,43.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 4523
-      type: SignalReceiver
+    - links:
+      - 4523
+      type: DeviceLinkSink
   - uid: 4748
     components:
     - rot: -1.5707963267948966 rad
       pos: -25.5,30.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 4751
-      type: SignalReceiver
+    - links:
+      - 4751
+      type: DeviceLinkSink
   - uid: 4749
     components:
     - rot: -1.5707963267948966 rad
       pos: -25.5,31.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 4751
-      type: SignalReceiver
+    - links:
+      - 4751
+      type: DeviceLinkSink
   - uid: 4750
     components:
     - rot: -1.5707963267948966 rad
       pos: -25.5,32.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 4751
-      type: SignalReceiver
+    - links:
+      - 4751
+      type: DeviceLinkSink
   - uid: 9389
     components:
     - pos: 27.5,0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9406
-      type: SignalReceiver
   - uid: 9390
     components:
     - pos: 28.5,0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9406
-      type: SignalReceiver
   - uid: 9391
     components:
     - pos: 30.5,0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9406
-      type: SignalReceiver
   - uid: 9392
     components:
     - pos: 31.5,0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9406
-      type: SignalReceiver
   - uid: 9393
     components:
     - pos: 33.5,0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9406
-      type: SignalReceiver
   - uid: 9394
     components:
     - pos: 34.5,0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9406
-      type: SignalReceiver
   - uid: 9395
     components:
     - pos: 36.5,0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9406
-      type: SignalReceiver
   - uid: 9396
     components:
     - pos: 37.5,0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9406
-      type: SignalReceiver
   - uid: 9397
     components:
     - pos: 38.5,0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9406
-      type: SignalReceiver
   - uid: 9398
     components:
     - pos: 39.5,0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 9406
-      type: SignalReceiver
   - uid: 10588
     components:
     - pos: 42.5,16.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 10587
-      type: SignalReceiver
+    - links:
+      - 10587
+      type: DeviceLinkSink
   - uid: 10589
     components:
     - pos: 45.5,16.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 10587
-      type: SignalReceiver
+    - links:
+      - 10587
+      type: DeviceLinkSink
   - uid: 10590
     components:
     - pos: 47.5,16.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 10587
-      type: SignalReceiver
+    - links:
+      - 10587
+      type: DeviceLinkSink
   - uid: 10591
     components:
     - pos: 50.5,16.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 10587
-      type: SignalReceiver
+    - links:
+      - 10587
+      type: DeviceLinkSink
   - uid: 10879
     components:
     - rot: -1.5707963267948966 rad
       pos: 7.5,-1.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 10877
-      type: SignalReceiver
+    - links:
+      - 10877
+      type: DeviceLinkSink
   - uid: 10880
     components:
     - rot: -1.5707963267948966 rad
       pos: 7.5,-0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 10877
-      type: SignalReceiver
+    - links:
+      - 10877
+      type: DeviceLinkSink
   - uid: 10881
     components:
     - rot: -1.5707963267948966 rad
       pos: 7.5,0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 10877
-      type: SignalReceiver
+    - links:
+      - 10877
+      type: DeviceLinkSink
   - uid: 10882
     components:
     - rot: -1.5707963267948966 rad
       pos: 7.5,2.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 10878
-      type: SignalReceiver
+    - links:
+      - 10878
+      type: DeviceLinkSink
   - uid: 10883
     components:
     - rot: -1.5707963267948966 rad
       pos: 7.5,3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 10878
-      type: SignalReceiver
+    - links:
+      - 10878
+      type: DeviceLinkSink
   - uid: 10884
     components:
     - rot: -1.5707963267948966 rad
       pos: 7.5,4.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 10878
-      type: SignalReceiver
+    - links:
+      - 10878
+      type: DeviceLinkSink
   - uid: 18460
     components:
     - pos: 18.5,35.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 18464
-      type: SignalReceiver
+    - links:
+      - 18464
+      type: DeviceLinkSink
   - uid: 18461
     components:
     - pos: 20.5,35.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 18464
-      type: SignalReceiver
+    - links:
+      - 18464
+      type: DeviceLinkSink
   - uid: 18462
     components:
     - pos: 22.5,35.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 18464
-      type: SignalReceiver
+    - links:
+      - 18464
+      type: DeviceLinkSink
   - uid: 18463
     components:
     - pos: 24.5,35.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 18464
-      type: SignalReceiver
+    - links:
+      - 18464
+      type: DeviceLinkSink
   - uid: 18498
     components:
     - pos: 20.5,42.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 18464
-      type: SignalReceiver
+    - links:
+      - 18464
+      type: DeviceLinkSink
   - uid: 18499
     components:
     - pos: 21.5,42.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 18464
-      type: SignalReceiver
+    - links:
+      - 18464
+      type: DeviceLinkSink
   - uid: 18500
     components:
     - pos: 22.5,42.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 18464
-      type: SignalReceiver
+    - links:
+      - 18464
+      type: DeviceLinkSink
   - uid: 18501
     components:
     - pos: 24.5,42.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 18464
-      type: SignalReceiver
+    - links:
+      - 18464
+      type: DeviceLinkSink
   - uid: 18502
     components:
     - pos: 25.5,42.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 18464
-      type: SignalReceiver
+    - links:
+      - 18464
+      type: DeviceLinkSink
   - uid: 18503
     components:
     - rot: -1.5707963267948966 rad
       pos: 16.5,36.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 18464
-      type: SignalReceiver
+    - links:
+      - 18464
+      type: DeviceLinkSink
   - uid: 18504
     components:
     - rot: -1.5707963267948966 rad
       pos: 16.5,37.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 18464
-      type: SignalReceiver
+    - links:
+      - 18464
+      type: DeviceLinkSink
   - uid: 18505
     components:
     - rot: -1.5707963267948966 rad
       pos: 16.5,38.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 18464
-      type: SignalReceiver
+    - links:
+      - 18464
+      type: DeviceLinkSink
   - uid: 18758
     components:
     - rot: -1.5707963267948966 rad
@@ -193087,25 +192226,17 @@ entities:
     - pos: 65.5,41.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 31552
-      type: SignalReceiver
+    - links:
+      - 31552
+      type: DeviceLinkSink
   - uid: 31551
     components:
     - pos: 56.5,42.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 31552
-      type: SignalReceiver
+    - links:
+      - 31552
+      type: DeviceLinkSink
 - proto: ShuttersRadiationOpen
   entities:
   - uid: 25901
@@ -193113,234 +192244,158 @@ entities:
     - pos: 94.5,-9.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 25903
-      type: SignalReceiver
+    - links:
+      - 25903
+      type: DeviceLinkSink
   - uid: 25902
     components:
     - pos: 94.5,-1.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 25904
-      type: SignalReceiver
+    - links:
+      - 25904
+      type: DeviceLinkSink
   - uid: 34676
     components:
     - rot: 1.5707963267948966 rad
       pos: 117.5,-7.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34695
-      type: SignalReceiver
+    - links:
+      - 34695
+      type: DeviceLinkSink
   - uid: 34677
     components:
     - rot: 1.5707963267948966 rad
       pos: 117.5,-6.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34695
-      type: SignalReceiver
+    - links:
+      - 34695
+      type: DeviceLinkSink
   - uid: 34678
     components:
     - rot: 1.5707963267948966 rad
       pos: 117.5,-5.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34695
-      type: SignalReceiver
+    - links:
+      - 34695
+      type: DeviceLinkSink
   - uid: 34679
     components:
     - rot: 1.5707963267948966 rad
       pos: 117.5,-4.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34695
-      type: SignalReceiver
+    - links:
+      - 34695
+      type: DeviceLinkSink
   - uid: 34680
     components:
     - rot: 1.5707963267948966 rad
       pos: 117.5,-3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34695
-      type: SignalReceiver
+    - links:
+      - 34695
+      type: DeviceLinkSink
   - uid: 34681
     components:
     - pos: 110.5,3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34692
-      type: SignalReceiver
+    - links:
+      - 34692
+      type: DeviceLinkSink
   - uid: 34682
     components:
     - pos: 109.5,3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34692
-      type: SignalReceiver
+    - links:
+      - 34692
+      type: DeviceLinkSink
   - uid: 34683
     components:
     - pos: 108.5,3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34692
-      type: SignalReceiver
+    - links:
+      - 34692
+      type: DeviceLinkSink
   - uid: 34684
     components:
     - pos: 107.5,3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34692
-      type: SignalReceiver
+    - links:
+      - 34692
+      type: DeviceLinkSink
   - uid: 34685
     components:
     - pos: 106.5,3.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34692
-      type: SignalReceiver
+    - links:
+      - 34692
+      type: DeviceLinkSink
   - uid: 34686
     components:
     - pos: 110.5,-14.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34691
-      type: SignalReceiver
+    - links:
+      - 34691
+      type: DeviceLinkSink
   - uid: 34687
     components:
     - pos: 109.5,-14.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34691
-      type: SignalReceiver
+    - links:
+      - 34691
+      type: DeviceLinkSink
   - uid: 34688
     components:
     - pos: 108.5,-14.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34691
-      type: SignalReceiver
+    - links:
+      - 34691
+      type: DeviceLinkSink
   - uid: 34689
     components:
     - pos: 107.5,-14.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34691
-      type: SignalReceiver
+    - links:
+      - 34691
+      type: DeviceLinkSink
   - uid: 34690
     components:
     - pos: 106.5,-14.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 34691
-      type: SignalReceiver
+    - links:
+      - 34691
+      type: DeviceLinkSink
   - uid: 35310
     components:
     - pos: 96.5,-0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 35312
-      type: SignalReceiver
+    - links:
+      - 35312
+      type: DeviceLinkSink
   - uid: 35311
     components:
     - pos: 99.5,-0.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open: []
-        Close: []
-        Toggle:
-        - port: Pressed
-          uid: 35312
-      type: SignalReceiver
+    - links:
+      - 35312
+      type: DeviceLinkSink
 - proto: ShuttleConsoleCircuitboard
   entities:
   - uid: 13064
@@ -193362,17 +192417,16 @@ entities:
     - pos: -7.5,25.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 934
-        - port: Toggle
-          uid: 935
-        - port: Toggle
-          uid: 936
-        - port: Toggle
-          uid: 937
-      type: SignalTransmitter
+    - linkedPorts:
+        934:
+        - Pressed: Toggle
+        935:
+        - Pressed: Toggle
+        936:
+        - Pressed: Toggle
+        937:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 939
     components:
     - name: Hallway Windows
@@ -193380,19 +192434,18 @@ entities:
     - pos: -5.5,25.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 933
-        - port: Toggle
-          uid: 932
-        - port: Toggle
-          uid: 931
-        - port: Toggle
-          uid: 930
-        - port: Toggle
-          uid: 929
-      type: SignalTransmitter
+    - linkedPorts:
+        933:
+        - Pressed: Toggle
+        932:
+        - Pressed: Toggle
+        931:
+        - Pressed: Toggle
+        930:
+        - Pressed: Toggle
+        929:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 940
     components:
     - name: Shutters
@@ -193400,21 +192453,20 @@ entities:
     - pos: -18.5,27.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 921
-        - port: Toggle
-          uid: 922
-        - port: Toggle
-          uid: 923
-        - port: Toggle
-          uid: 924
-        - port: Toggle
-          uid: 925
-        - port: Toggle
-          uid: 926
-      type: SignalTransmitter
+    - linkedPorts:
+        921:
+        - Pressed: Toggle
+        922:
+        - Pressed: Toggle
+        923:
+        - Pressed: Toggle
+        924:
+        - Pressed: Toggle
+        925:
+        - Pressed: Toggle
+        926:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 1073
     components:
     - name: Window shutters
@@ -193422,15 +192474,14 @@ entities:
     - pos: -11.5,27.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 1072
-        - port: Toggle
-          uid: 927
-        - port: Toggle
-          uid: 928
-      type: SignalTransmitter
+    - linkedPorts:
+        1072:
+        - Pressed: Toggle
+        927:
+        - Pressed: Toggle
+        928:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 1317
     components:
     - name: Window Shutters
@@ -193438,21 +192489,20 @@ entities:
     - pos: -7.5,37.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 1316
-        - port: Toggle
-          uid: 1315
-        - port: Toggle
-          uid: 1314
-        - port: Toggle
-          uid: 1313
-        - port: Toggle
-          uid: 1312
-        - port: Toggle
-          uid: 1311
-      type: SignalTransmitter
+    - linkedPorts:
+        1316:
+        - Pressed: Toggle
+        1315:
+        - Pressed: Toggle
+        1314:
+        - Pressed: Toggle
+        1313:
+        - Pressed: Toggle
+        1312:
+        - Pressed: Toggle
+        1311:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 1431
     components:
     - name: Bar-Kitchen Button
@@ -193460,79 +192510,73 @@ entities:
     - pos: -12.5,26.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 1432
-      type: SignalTransmitter
+    - linkedPorts:
+        1432:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 1494
     components:
     - pos: 6.5,11.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 1493
-        - port: Toggle
-          uid: 1492
-      type: SignalTransmitter
+    - linkedPorts:
+        1493:
+        - Pressed: Toggle
+        1492:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 1976
     components:
     - pos: -8.5,3.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 1975
-      type: SignalTransmitter
+    - linkedPorts:
+        1975:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 4523
     components:
     - pos: -25.5,36.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 4518
-        - port: Toggle
-          uid: 4519
-        - port: Toggle
-          uid: 4520
-        - port: Toggle
-          uid: 4521
-        - port: Toggle
-          uid: 4522
-      type: SignalTransmitter
+    - linkedPorts:
+        4518:
+        - Pressed: Toggle
+        4519:
+        - Pressed: Toggle
+        4520:
+        - Pressed: Toggle
+        4521:
+        - Pressed: Toggle
+        4522:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 4751
     components:
     - pos: -22.5,29.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 4748
-        - port: Toggle
-          uid: 4749
-        - port: Toggle
-          uid: 4750
-      type: SignalTransmitter
+    - linkedPorts:
+        4748:
+        - Pressed: Toggle
+        4749:
+        - Pressed: Toggle
+        4750:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 9777
     components:
     - pos: 1.5,-14.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 9774
-        - port: Toggle
-          uid: 9775
-        - port: Toggle
-          uid: 9776
-      type: SignalTransmitter
+    - linkedPorts:
+        9774:
+        - Pressed: Toggle
+        9775:
+        - Pressed: Toggle
+        9776:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 10587
     components:
     - name: Room Shutters
@@ -193540,266 +192584,247 @@ entities:
     - pos: 46.5,12.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 10588
-        - port: Toggle
-          uid: 10589
-        - port: Toggle
-          uid: 10590
-        - port: Toggle
-          uid: 10591
-      type: SignalTransmitter
+    - linkedPorts:
+        10588:
+        - Pressed: Toggle
+        10589:
+        - Pressed: Toggle
+        10590:
+        - Pressed: Toggle
+        10591:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 10877
     components:
     - pos: 12.5,-1.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 10879
-        - port: Toggle
-          uid: 10880
-        - port: Toggle
-          uid: 10881
-      type: SignalTransmitter
+    - linkedPorts:
+        10879:
+        - Pressed: Toggle
+        10880:
+        - Pressed: Toggle
+        10881:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 10878
     components:
     - pos: 12.5,4.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 10884
-        - port: Toggle
-          uid: 10883
-        - port: Toggle
-          uid: 10882
-      type: SignalTransmitter
+    - linkedPorts:
+        10884:
+        - Pressed: Toggle
+        10883:
+        - Pressed: Toggle
+        10882:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 11543
     components:
     - pos: 4.5,-36.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 11541
-        - port: Toggle
-          uid: 11542
-      type: SignalTransmitter
+    - linkedPorts:
+        11541:
+        - Pressed: Toggle
+        11542:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 14608
     components:
     - rot: 1.5707963267948966 rad
       pos: 49.5,-19.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 14607
-        - port: Toggle
-          uid: 14606
-        - port: Toggle
-          uid: 14605
-      type: SignalTransmitter
+    - linkedPorts:
+        14607:
+        - Pressed: Toggle
+        14606:
+        - Pressed: Toggle
+        14605:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 15306
     components:
     - pos: 31.5,-21.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 15304
-        - port: Toggle
-          uid: 15305
-      type: SignalTransmitter
+    - linkedPorts:
+        15304:
+        - Pressed: Toggle
+        15305:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 15398
     components:
     - pos: 59.5,-28.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 15301
-        - port: Toggle
-          uid: 15302
-        - port: Toggle
-          uid: 15303
-      type: SignalTransmitter
+    - linkedPorts:
+        15301:
+        - Pressed: Toggle
+        15302:
+        - Pressed: Toggle
+        15303:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 18464
     components:
     - pos: 26.5,38.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 18463
-        - port: Toggle
-          uid: 18462
-        - port: Toggle
-          uid: 18461
-        - port: Toggle
-          uid: 18460
-        - port: Toggle
-          uid: 18502
-        - port: Toggle
-          uid: 18501
-        - port: Toggle
-          uid: 18500
-        - port: Toggle
-          uid: 18499
-        - port: Toggle
-          uid: 18498
-        - port: Toggle
-          uid: 18503
-        - port: Toggle
-          uid: 18504
-        - port: Toggle
-          uid: 18505
-      type: SignalTransmitter
+    - linkedPorts:
+        18463:
+        - Pressed: Toggle
+        18462:
+        - Pressed: Toggle
+        18461:
+        - Pressed: Toggle
+        18460:
+        - Pressed: Toggle
+        18502:
+        - Pressed: Toggle
+        18501:
+        - Pressed: Toggle
+        18500:
+        - Pressed: Toggle
+        18499:
+        - Pressed: Toggle
+        18498:
+        - Pressed: Toggle
+        18503:
+        - Pressed: Toggle
+        18504:
+        - Pressed: Toggle
+        18505:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 20585
     components:
     - pos: 94.5,-28.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 20588
-      type: SignalTransmitter
+    - linkedPorts:
+        20588:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 20586
     components:
     - pos: 99.5,-28.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 20589
-        - port: Toggle
-          uid: 20471
-        - port: Toggle
-          uid: 20428
-      type: SignalTransmitter
+    - linkedPorts:
+        20589:
+        - Pressed: Toggle
+        20471:
+        - Pressed: Toggle
+        20428:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 24020
     components:
     - pos: 62.5,-16.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 24022
-        - port: Toggle
-          uid: 24021
-      type: SignalTransmitter
+    - linkedPorts:
+        24022:
+        - Pressed: Toggle
+        24021:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 25543
     components:
     - pos: 91.5,-13.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 25540
-        - port: Toggle
-          uid: 25541
-        - port: Toggle
-          uid: 25542
-      type: SignalTransmitter
+    - linkedPorts:
+        25540:
+        - Pressed: Toggle
+        25541:
+        - Pressed: Toggle
+        25542:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 25903
     components:
     - pos: 92.5,-8.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 25901
-      type: SignalTransmitter
+    - linkedPorts:
+        25901:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 25904
     components:
     - pos: 92.5,-2.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 25902
-      type: SignalTransmitter
+    - linkedPorts:
+        25902:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 26443
     components:
     - pos: 104.5,-34.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 26442
-      type: SignalTransmitter
+    - linkedPorts:
+        26442:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 31488
     components:
     - pos: 70.5,44.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 31484
-        - port: Toggle
-          uid: 31485
-        - port: Toggle
-          uid: 31486
-        - port: Toggle
-          uid: 31487
-      type: SignalTransmitter
+    - linkedPorts:
+        31484:
+        - Pressed: Toggle
+        31485:
+        - Pressed: Toggle
+        31486:
+        - Pressed: Toggle
+        31487:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 31552
     components:
     - pos: 62.5,49.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 31551
-        - port: Toggle
-          uid: 31550
-      type: SignalTransmitter
+    - linkedPorts:
+        31551:
+        - Pressed: Toggle
+        31550:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 32351
     components:
     - pos: 30.5,-11.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 32360
-        - port: Toggle
-          uid: 32358
-        - port: Toggle
-          uid: 32359
-        - port: Toggle
-          uid: 32361
-        - port: Toggle
-          uid: 32362
-      type: SignalTransmitter
+    - linkedPorts:
+        32360:
+        - Pressed: Toggle
+        32358:
+        - Pressed: Toggle
+        32359:
+        - Pressed: Toggle
+        32361:
+        - Pressed: Toggle
+        32362:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 32424
     components:
     - pos: 127.5,-5.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 34659
-      type: SignalTransmitter
+    - linkedPorts:
+        34659:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 34691
     components:
     - name: South Window Shutters
@@ -193807,19 +192832,18 @@ entities:
     - pos: 105.5,-15.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 34690
-        - port: Toggle
-          uid: 34689
-        - port: Toggle
-          uid: 34688
-        - port: Toggle
-          uid: 34687
-        - port: Toggle
-          uid: 34686
-      type: SignalTransmitter
+    - linkedPorts:
+        34690:
+        - Pressed: Toggle
+        34689:
+        - Pressed: Toggle
+        34688:
+        - Pressed: Toggle
+        34687:
+        - Pressed: Toggle
+        34686:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 34692
     components:
     - name: North Window Shutters
@@ -193827,19 +192851,18 @@ entities:
     - pos: 99.5,2.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 34685
-        - port: Toggle
-          uid: 34684
-        - port: Toggle
-          uid: 34683
-        - port: Toggle
-          uid: 34682
-        - port: Toggle
-          uid: 34681
-      type: SignalTransmitter
+    - linkedPorts:
+        34685:
+        - Pressed: Toggle
+        34684:
+        - Pressed: Toggle
+        34683:
+        - Pressed: Toggle
+        34682:
+        - Pressed: Toggle
+        34681:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 34695
     components:
     - name: East Rad Shutters
@@ -193847,19 +192870,18 @@ entities:
     - pos: 117.5,-2.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 34680
-        - port: Toggle
-          uid: 34679
-        - port: Toggle
-          uid: 34678
-        - port: Toggle
-          uid: 34677
-        - port: Toggle
-          uid: 34676
-      type: SignalTransmitter
+    - linkedPorts:
+        34680:
+        - Pressed: Toggle
+        34679:
+        - Pressed: Toggle
+        34678:
+        - Pressed: Toggle
+        34677:
+        - Pressed: Toggle
+        34676:
+        - Pressed: Toggle
+      type: DeviceLinkSource
   - uid: 35312
     components:
     - name: Airlock Shutters
@@ -193867,13 +192889,12 @@ entities:
     - pos: 96.5,2.5
       parent: 13329
       type: Transform
-    - outputs:
-        Pressed:
-        - port: Toggle
-          uid: 35310
-        - port: Toggle
-          uid: 35311
-      type: SignalTransmitter
+    - linkedPorts:
+        35310:
+        - Pressed: Toggle
+        35311:
+        - Pressed: Toggle
+      type: DeviceLinkSource
 - proto: SignAnomaly
   entities:
   - uid: 20083
@@ -198172,6 +197193,17 @@ entities:
     - pos: 29.221989,-29.186216
       parent: 13329
       type: Transform
+- proto: SpaceCash1000
+  entities:
+  - uid: 16652
+    components:
+    - flags: InContainer
+      type: MetaData
+    - parent: 30732
+      type: Transform
+    - canCollide: False
+      type: Physics
+    - type: InsideEntityStorage
 - proto: SpaceMedipen
   entities:
   - uid: 29294
@@ -198248,9 +197280,9 @@ entities:
       type: Transform
 - proto: SpawnMobBandito
   entities:
-  - uid: 19940
+  - uid: 18629
     components:
-    - pos: 55.5,-19.5
+    - pos: 50.5,-39.5
       parent: 13329
       type: Transform
 - proto: SpawnMobBearSalvage
@@ -198764,6 +197796,16 @@ entities:
     - pos: 5.5,67.5
       parent: 13329
       type: Transform
+  - uid: 19144
+    components:
+    - pos: 5.5,68.5
+      parent: 13329
+      type: Transform
+  - uid: 19145
+    components:
+    - pos: 7.5,65.5
+      parent: 13329
+      type: Transform
 - proto: SpawnPointMime
   entities:
   - uid: 1661
@@ -198919,6 +197961,34 @@ entities:
   - uid: 10772
     components:
     - pos: 35.5,13.5
+      parent: 13329
+      type: Transform
+- proto: SpawnPointSeniorEngineer
+  entities:
+  - uid: 19142
+    components:
+    - pos: 72.5,-2.5
+      parent: 13329
+      type: Transform
+- proto: SpawnPointSeniorOfficer
+  entities:
+  - uid: 19141
+    components:
+    - pos: 35.5,9.5
+      parent: 13329
+      type: Transform
+- proto: SpawnPointSeniorPhysician
+  entities:
+  - uid: 19143
+    components:
+    - pos: 7.5,68.5
+      parent: 13329
+      type: Transform
+- proto: SpawnPointSeniorResearcher
+  entities:
+  - uid: 18924
+    components:
+    - pos: 28.5,-49.5
       parent: 13329
       type: Transform
 - proto: SpawnPointServiceWorker
@@ -205638,6 +204708,31 @@ entities:
     - pos: 13.5,41.5
       parent: 13329
       type: Transform
+  - uid: 18478
+    components:
+    - pos: 75.5,-10.5
+      parent: 13329
+      type: Transform
+  - uid: 18610
+    components:
+    - pos: 76.5,-8.5
+      parent: 13329
+      type: Transform
+  - uid: 18787
+    components:
+    - pos: 75.5,-9.5
+      parent: 13329
+      type: Transform
+  - uid: 18794
+    components:
+    - pos: 75.5,-8.5
+      parent: 13329
+      type: Transform
+  - uid: 18804
+    components:
+    - pos: 75.5,-11.5
+      parent: 13329
+      type: Transform
   - uid: 18886
     components:
     - pos: 12.5,68.5
@@ -205722,36 +204817,6 @@ entities:
     components:
     - rot: 1.5707963267948966 rad
       pos: 86.5,-15.5
-      parent: 13329
-      type: Transform
-  - uid: 26510
-    components:
-    - pos: 76.5,-10.5
-      parent: 13329
-      type: Transform
-  - uid: 26511
-    components:
-    - pos: 76.5,-11.5
-      parent: 13329
-      type: Transform
-  - uid: 26512
-    components:
-    - pos: 77.5,-11.5
-      parent: 13329
-      type: Transform
-  - uid: 26513
-    components:
-    - pos: 77.5,-9.5
-      parent: 13329
-      type: Transform
-  - uid: 26514
-    components:
-    - pos: 77.5,-10.5
-      parent: 13329
-      type: Transform
-  - uid: 26515
-    components:
-    - pos: 76.5,-9.5
       parent: 13329
       type: Transform
   - uid: 29011
@@ -207080,7 +206145,7 @@ entities:
     - pos: 115.47477,35.418278
       parent: 13329
       type: Transform
-- proto: ToyAssistant
+- proto: ToyFigurinePassenger
   entities:
   - uid: 6985
     components:
@@ -207203,319 +206268,215 @@ entities:
     - pos: 6.5,-15.5
       parent: 13329
       type: Transform
-    - outputs:
-        Left:
-        - port: Forward
-          uid: 11495
-        - port: Forward
-          uid: 11496
-        Right:
-        - port: Reverse
-          uid: 11495
-        - port: Reverse
-          uid: 11496
-        Middle:
-        - port: Off
-          uid: 11495
-        - port: Off
-          uid: 11496
-      type: SignalTransmitter
+    - linkedPorts:
+        11495:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11496:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+      type: DeviceLinkSource
   - uid: 11550
     components:
     - pos: 9.5,-37.5
       parent: 13329
       type: Transform
-    - outputs:
-        Left:
-        - port: Forward
-          uid: 11532
-        - port: Forward
-          uid: 11531
-        - port: Forward
-          uid: 11530
-        - port: Forward
-          uid: 11529
-        - port: Forward
-          uid: 11528
-        - port: Forward
-          uid: 11518
-        - port: Forward
-          uid: 11519
-        - port: Forward
-          uid: 11520
-        - port: Forward
-          uid: 11521
-        - port: Forward
-          uid: 11522
-        - port: Forward
-          uid: 11523
-        - port: Forward
-          uid: 11524
-        - port: Forward
-          uid: 11525
-        - port: Forward
-          uid: 11526
-        - port: Forward
-          uid: 11527
-        Right:
-        - port: Reverse
-          uid: 11532
-        - port: Reverse
-          uid: 11531
-        - port: Reverse
-          uid: 11530
-        - port: Reverse
-          uid: 11529
-        - port: Reverse
-          uid: 11528
-        - port: Reverse
-          uid: 11518
-        - port: Reverse
-          uid: 11519
-        - port: Reverse
-          uid: 11520
-        - port: Reverse
-          uid: 11521
-        - port: Reverse
-          uid: 11522
-        - port: Reverse
-          uid: 11523
-        - port: Reverse
-          uid: 11524
-        - port: Reverse
-          uid: 11525
-        - port: Reverse
-          uid: 11526
-        - port: Reverse
-          uid: 11527
-        Middle:
-        - port: Off
-          uid: 11532
-        - port: Off
-          uid: 11531
-        - port: Off
-          uid: 11530
-        - port: Off
-          uid: 11529
-        - port: Off
-          uid: 11528
-        - port: Off
-          uid: 11518
-        - port: Off
-          uid: 11519
-        - port: Off
-          uid: 11520
-        - port: Off
-          uid: 11521
-        - port: Off
-          uid: 11522
-        - port: Off
-          uid: 11523
-        - port: Off
-          uid: 11524
-        - port: Off
-          uid: 11525
-        - port: Off
-          uid: 11526
-        - port: Off
-          uid: 11527
-      type: SignalTransmitter
+    - linkedPorts:
+        11532:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11531:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11530:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11529:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11528:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11518:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11519:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11520:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11521:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11522:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11523:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11524:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11525:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11526:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11527:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+      type: DeviceLinkSource
   - uid: 11551
     components:
     - pos: 6.5,-34.5
       parent: 13329
       type: Transform
-    - outputs:
-        Left:
-        - port: Forward
-          uid: 11533
-        - port: Forward
-          uid: 11534
-        - port: Forward
-          uid: 11535
-        - port: Forward
-          uid: 11536
-        - port: Forward
-          uid: 11537
-        - port: Forward
-          uid: 11538
-        - port: Forward
-          uid: 11539
-        - port: Forward
-          uid: 11540
-        Right:
-        - port: Reverse
-          uid: 11533
-        - port: Reverse
-          uid: 11534
-        - port: Reverse
-          uid: 11535
-        - port: Reverse
-          uid: 11536
-        - port: Reverse
-          uid: 11537
-        - port: Reverse
-          uid: 11538
-        - port: Reverse
-          uid: 11539
-        - port: Reverse
-          uid: 11540
-        Middle:
-        - port: Off
-          uid: 11533
-        - port: Off
-          uid: 11534
-        - port: Off
-          uid: 11535
-        - port: Off
-          uid: 11536
-        - port: Off
-          uid: 11537
-        - port: Off
-          uid: 11538
-        - port: Off
-          uid: 11539
-        - port: Off
-          uid: 11540
-      type: SignalTransmitter
+    - linkedPorts:
+        11533:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11534:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11535:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11536:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11537:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11538:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11539:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11540:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+      type: DeviceLinkSource
   - uid: 11835
     components:
     - pos: 17.5,-9.5
       parent: 13329
       type: Transform
-    - outputs:
-        Left:
-        - port: Forward
-          uid: 11830
-        - port: Forward
-          uid: 11829
-        - port: Forward
-          uid: 11828
-        - port: Forward
-          uid: 11827
-        Right:
-        - port: Reverse
-          uid: 11830
-        - port: Reverse
-          uid: 11829
-        - port: Reverse
-          uid: 11828
-        - port: Reverse
-          uid: 11827
-        Middle:
-        - port: Off
-          uid: 11830
-        - port: Off
-          uid: 11829
-        - port: Off
-          uid: 11828
-        - port: Off
-          uid: 11827
-      type: SignalTransmitter
+    - linkedPorts:
+        11830:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11829:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11828:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        11827:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+      type: DeviceLinkSource
   - uid: 27080
     components:
     - pos: 125.5,-7.5
       parent: 13329
       type: Transform
-    - outputs:
-        Left:
-        - port: Forward
-          uid: 27057
-        - port: Forward
-          uid: 27056
-        - port: Forward
-          uid: 27055
-        - port: Forward
-          uid: 27058
-        - port: Forward
-          uid: 27059
-        - port: Forward
-          uid: 27060
-        - port: Forward
-          uid: 27061
-        - port: Forward
-          uid: 27062
-        - port: Forward
-          uid: 27063
-        - port: Forward
-          uid: 27064
-        - port: Forward
-          uid: 27054
-        - port: Forward
-          uid: 27053
-        - port: Forward
-          uid: 34655
-        Right:
-        - port: Reverse
-          uid: 27057
-        - port: Reverse
-          uid: 27056
-        - port: Reverse
-          uid: 27055
-        - port: Reverse
-          uid: 27058
-        - port: Reverse
-          uid: 27059
-        - port: Reverse
-          uid: 27060
-        - port: Reverse
-          uid: 27061
-        - port: Reverse
-          uid: 27062
-        - port: Reverse
-          uid: 27063
-        - port: Reverse
-          uid: 27064
-        - port: Reverse
-          uid: 27054
-        - port: Reverse
-          uid: 27053
-        - port: Reverse
-          uid: 34655
-        Middle:
-        - port: Off
-          uid: 27057
-        - port: Off
-          uid: 27056
-        - port: Off
-          uid: 27055
-        - port: Off
-          uid: 27058
-        - port: Off
-          uid: 27059
-        - port: Off
-          uid: 27060
-        - port: Off
-          uid: 27061
-        - port: Off
-          uid: 27062
-        - port: Off
-          uid: 27063
-        - port: Off
-          uid: 27064
-        - port: Off
-          uid: 27054
-        - port: Off
-          uid: 27053
-        - port: Off
-          uid: 34655
-      type: SignalTransmitter
+    - linkedPorts:
+        27057:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        27056:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        27055:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        27058:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        27059:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        27060:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        27061:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        27062:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        27063:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        27064:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        27054:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        27053:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+        34655:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+      type: DeviceLinkSource
   - uid: 27081
     components:
     - pos: 125.5,-3.5
       parent: 13329
       type: Transform
-    - outputs:
-        Left:
-        - port: Forward
-          uid: 27052
-        Right:
-        - port: Reverse
-          uid: 27052
-        Middle:
-        - port: Off
-          uid: 27052
-      type: SignalTransmitter
+    - linkedPorts:
+        27052:
+        - Left: Forward
+        - Right: Reverse
+        - Middle: Off
+      type: DeviceLinkSource
 - proto: UnfinishedMachineFrame
   entities:
   - uid: 12083
@@ -207738,8 +206699,6 @@ entities:
     - pos: 25.5,38.5
       parent: 13329
       type: Transform
-    - nextEmpEject: 378.0880196
-      type: VendingMachine
 - proto: VendingMachineCigs
   entities:
   - uid: 1145
@@ -208005,13 +206964,6 @@ entities:
     - pos: 79.5,-16.5
       parent: 13329
       type: Transform
-  - uid: 29160
-    components:
-    - flags: SessionSpecific
-      type: MetaData
-    - pos: 94.5,23.5
-      parent: 13329
-      type: Transform
   - uid: 29456
     components:
     - flags: SessionSpecific
@@ -208065,8 +207017,6 @@ entities:
     - pos: -11.5,22.5
       parent: 13329
       type: Transform
-    - nextEmpEject: 84.8595034
-      type: VendingMachine
 - proto: VendingMachineDetDrobe
   entities:
   - uid: 4532
@@ -208239,8 +207189,6 @@ entities:
     - pos: 33.5,-19.5
       parent: 13329
       type: Transform
-    - nextEmpEject: 350.5145517
-      type: VendingMachine
 - proto: VendingMachineSalvage
   entities:
   - uid: 11650
@@ -208514,6 +207462,15 @@ entities:
     - flags: SessionSpecific
       type: MetaData
     - pos: 22.5,64.5
+      parent: 13329
+      type: Transform
+- proto: VendingMachineWinter
+  entities:
+  - uid: 17357
+    components:
+    - flags: SessionSpecific
+      type: MetaData
+    - pos: 94.5,23.5
       parent: 13329
       type: Transform
 - proto: VendingMachineYouTool
@@ -232404,22 +231361,16 @@ entities:
     - pos: 19.52061,11.77124
       parent: 13329
       type: Transform
-    - nextFire: 67.3981568
-      type: Gun
   - uid: 1349
     components:
     - pos: 19.536236,11.443115
       parent: 13329
       type: Transform
-    - nextFire: 64.2499646
-      type: Gun
   - uid: 13339
     components:
     - pos: 19.536236,11.630615
       parent: 13329
       type: Transform
-    - nextFire: 65.33228
-      type: Gun
 - proto: WeaponSubMachineGunWt550
   entities:
   - uid: 10508
@@ -233175,18 +232126,9 @@ entities:
       pos: 28.5,4.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open:
-        - port: Timer
-          uid: 10576
-        Close:
-        - port: Start
-          uid: 10576
-        Toggle: []
-        AutoClose:
-        - port: Timer
-          uid: 10576
-      type: SignalReceiver
+    - links:
+      - 10576
+      type: DeviceLinkSink
   - uid: 9334
     components:
     - name: cell 2
@@ -233195,18 +232137,9 @@ entities:
       pos: 31.5,4.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open:
-        - port: Timer
-          uid: 10583
-        Close:
-        - port: Start
-          uid: 10583
-        Toggle: []
-        AutoClose:
-        - port: Timer
-          uid: 10583
-      type: SignalReceiver
+    - links:
+      - 10583
+      type: DeviceLinkSink
   - uid: 9335
     components:
     - name: cell 3
@@ -233215,18 +232148,9 @@ entities:
       pos: 34.5,4.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open:
-        - port: Timer
-          uid: 10586
-        Close:
-        - port: Start
-          uid: 10586
-        Toggle: []
-        AutoClose:
-        - port: Timer
-          uid: 10586
-      type: SignalReceiver
+    - links:
+      - 10586
+      type: DeviceLinkSink
   - uid: 9336
     components:
     - name: Drunk Tank
@@ -233235,18 +232159,9 @@ entities:
       pos: 37.5,4.5
       parent: 13329
       type: Transform
-    - inputs:
-        Open:
-        - port: Timer
-          uid: 10578
-        Close:
-        - port: Start
-          uid: 10578
-        Toggle: []
-        AutoClose:
-        - port: Timer
-          uid: 10578
-      type: SignalReceiver
+    - links:
+      - 10578
+      type: DeviceLinkSink
   - uid: 9423
     components:
     - rot: 1.5707963267948966 rad

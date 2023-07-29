@@ -9,6 +9,7 @@ using Robust.Shared.Enums;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 using Robust.Shared.Timing;
+using System.Numerics;
 
 namespace Content.Client.Sirena.EntityHealthBar;
 

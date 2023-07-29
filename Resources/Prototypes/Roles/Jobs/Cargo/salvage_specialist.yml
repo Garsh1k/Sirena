@@ -4,9 +4,9 @@
   description: job-description-salvagespec
   playTimeTracker: JobSalvageSpecialist
   requirements:
-    - !type:RoleTimeRequirement
-      role: JobCargoTechnician
-      time: 7200
+    - !type:DepartmentTimeRequirement
+      department: Cargo
+      time: 10800 # Corvax-RoleTime
   icon: "ShaftMiner"
   startingGear: SalvageSpecialistGear
   supervisors: job-supervisors-qm

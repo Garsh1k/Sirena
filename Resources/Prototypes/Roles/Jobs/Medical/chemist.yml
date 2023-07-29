@@ -4,8 +4,8 @@
   description: job-description-chemist
   playTimeTracker: JobChemist
   requirements:
-    - !type:RoleTimeRequirement
-      role: JobMedicalIntern
+    - !type:DepartmentTimeRequirement
+      department: Medical
       time: 7200
   startingGear: ChemistGear
   icon: "Chemist"
