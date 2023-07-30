@@ -29,6 +29,12 @@
   category: Animations
   chatMessages: [делает сальто]
   chatTriggers:
+    - flips
+    - flips.
+    - flips!
+    - does a flip
+    - does a flip.
+    - does a flip!
     - сделал сальто
     - сделала сальто
     - делает сальто
@@ -40,6 +46,10 @@
   category: Animations
   chatMessages: [прыгает]
   chatTriggers:
+    - jumps
+    - jumps.
+    #- jumps! # this one has a different RP use
+    - jumped
     - прыгает
     - прыгнула
     - прыгнул
@@ -52,6 +62,12 @@
   category: Animations
   chatMessages: [кружится]
   chatTriggers:
+    - spins
+    - spins.
+    - spins!
+    - does a spin
+    - does a spin.
+    - does a spin!
     - кружится
     - оборачивается
     - танцует
