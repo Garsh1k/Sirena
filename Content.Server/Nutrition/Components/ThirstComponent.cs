@@ -19,7 +19,7 @@ namespace Content.Server.Nutrition.Components
         // Base stuff
         [ViewVariables(VVAccess.ReadWrite)]
         [DataField("baseDecayRate")]
-        public float BaseDecayRate = 0.1f;
+        public float BaseDecayRate = 0.01f; // Sirena-Nutrition
 
         [ViewVariables(VVAccess.ReadWrite)]
         public float ActualDecayRate;
