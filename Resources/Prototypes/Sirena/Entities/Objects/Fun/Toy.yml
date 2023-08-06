@@ -23,10 +23,31 @@
   parent: BasePlushie
   id: PlushAurora
   name: plush Aurora
-  description: A nice touch plush toy made by Cybersun, which looks like one of the leaders of the fictional group Gorlaks. Sometimes it seems as if it moves.
+  description: A nice touch plush toy made by Cybersun, which looks like one of the leaders of the fictional Gorlax Marauders. Sometimes it seems as if it moves.
   components:
   - type: Sprite
     state: PlushAurora
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Machines/Nuke/general_beep.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Machines/Nuke/general_beep.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Machines/Nuke/general_beep.ogg
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Machines/Nuke/general_beep.ogg
+      
+- type: entity
+  parent: BasePlushie
+  id: PlushRaysoft
+  name: plush Raysoft
+  description: A nice touch plush toy made by Cybersun, which looks like one of the leaders of the fictional Gorlax Marauders. Staring at it, you can't help but notice it shimmering into the background.
+  components:
+  - type: Sprite
+    state: PlushRaysoft
   - type: EmitSoundOnUse
     sound:
       path: /Audio/Machines/Nuke/general_beep.ogg
