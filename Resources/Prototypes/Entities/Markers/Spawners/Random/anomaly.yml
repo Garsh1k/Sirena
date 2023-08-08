@@ -13,7 +13,7 @@
     - AnomalyPyroclastic
     - AnomalyGravity
     - AnomalyElectricity
-    - AnomalyFlesh
+    #- AnomalyFlesh # Sirena-Gamemodes
     - AnomalyBluespace
     - AnomalyIce
     chance: 1

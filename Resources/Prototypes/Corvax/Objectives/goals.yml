@@ -2,9 +2,10 @@
   id: StationGoalShuttle
   text: station-goal-shuttle
 
-- type: stationGoal
-  id: StationGoalSingularity
-  text: station-goal-singularity
+# Sirena-Goals
+#- type: stationGoal
+#  id: StationGoalSingularity
+#  text: station-goal-singularity
 
 - type: stationGoal
   id: StationGoalSolarPanels

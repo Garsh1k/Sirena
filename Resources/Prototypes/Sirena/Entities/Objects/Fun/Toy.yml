@@ -9,15 +9,19 @@
   - type: EmitSoundOnUse
     sound:
       path: /Audio/Sirena/PlushieRouter/router.ogg
+      volume: 12
   - type: EmitSoundOnLand
     sound:
       path: /Audio/Sirena/PlushieRouter/router.ogg
+      volume: 12
   - type: EmitSoundOnActivate
     sound:
       path: /Audio/Sirena/PlushieRouter/router.ogg
+      volume: 12
   - type: MeleeWeapon
     soundHit:
       path: /Audio/Sirena/PlushieRouter/router.ogg
+      volume: 12
 
 - type: entity
   parent: BasePlushie
