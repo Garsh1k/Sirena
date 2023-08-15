@@ -38,9 +38,7 @@
     sprite: Clothing/Eyes/Hud/sec.rsi
   - type: Clothing
     sprite: Clothing/Eyes/Hud/sec.rsi
-  - type: ClothingGrantComponent # Sirena-Edit's-Start
-    component:
-    - type: ShowJobInfo # Sirena-Edit's-End
+  - type: ShowSecurityIcons
 
 # Sirena-Edit's-Start
 - type: entity
@@ -53,9 +51,9 @@
     sprite: Clothing/Eyes/Hud/diag.rsi
   - type: Clothing
     sprite: Clothing/Eyes/Hud/diag.rsi
+  - type: ShowSecurityIcons
   - type: ClothingGrantComponent
     component:
-    - type: ShowJobInfo
     - type: ShowHealthBars
       damageContainer: Biological
 # Sirena-Edit's-End
@@ -125,6 +123,11 @@
     sprite: Clothing/Eyes/Hud/medsec.rsi
   - type: Clothing
     sprite: Clothing/Eyes/Hud/medsec.rsi
+  - type: ShowSecurityIcons
+  - type: ClothingGrantComponent  # Sirena-Edit's-Start
+    component:
+    - type: ShowHealthBars
+      damageContainer: Biological # Sirena-Edit's-End
 
 - type: entity
   parent: ClothingEyesBase
@@ -136,6 +139,7 @@
     sprite: Clothing/Eyes/Hud/medsecengi.rsi
   - type: Clothing
     sprite: Clothing/Eyes/Hud/medsecengi.rsi
+  - type: ShowSecurityIcons
 
 - type: entity
   parent: ClothingEyesBase
@@ -147,3 +151,8 @@
     sprite: Clothing/Eyes/Hud/omni.rsi
   - type: Clothing
     sprite: Clothing/Eyes/Hud/omni.rsi
+  - type: ShowSecurityIcons
+  - type: ClothingGrantComponent  # Sirena-Edit's-Start
+    component:
+    - type: ShowHealthBars
+      damageContainer: Biological # Sirena-Edit's-End

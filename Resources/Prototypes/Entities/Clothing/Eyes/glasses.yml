@@ -124,9 +124,7 @@
   - type: FlashImmunity
   - type: EyeProtection
     protectionTime: 5
-  - type: ClothingGrantComponent
-    component:
-    - type: ShowJobInfo
+  - type: ShowSecurityIcons
   - type: Tag
     tags:
     - HamsterWearable
@@ -162,3 +160,15 @@
       coefficients:
         Heat: 0.95
   - type: GroupExamine
+
+- type: entity
+  parent: ClothingEyesBase
+  id: ClothingEyesGlassesChemical
+  name: chemical analysis goggles
+  description: Goggles that can scan the chemical composition of a solution.
+  components:
+    - type: Sprite
+      sprite: Clothing/Eyes/Glasses/science.rsi
+    - type: Clothing
+      sprite: Clothing/Eyes/Glasses/science.rsi
+    - type: SolutionScanner

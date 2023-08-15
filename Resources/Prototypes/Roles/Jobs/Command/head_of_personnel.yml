@@ -8,7 +8,7 @@
       department: Civilian
       time: 14400
   startingGear: HoPGear
-  icon: "HeadOfPersonnel"
+  icon: "JobIconHeadOfPersonnel"
   requireAdminNotify: true
   supervisors: job-supervisors-captain
   canBeAntag: false
@@ -29,7 +29,6 @@
   # Head level access that isn't their own was deliberately left out, get AA from the captain instead.
   - Chemistry
   - Engineering
-  - Quartermaster
   - Research
   - Detective
   - Salvage
@@ -37,7 +36,6 @@
   - Brig
   - Cargo
   - Atmospherics
-  - Cargo
   - Medical
 
 - type: startingGear
