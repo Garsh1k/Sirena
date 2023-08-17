@@ -5,7 +5,6 @@
   id: BaseMobDiona
   abstract: true
   components:
-  - type: CombatMode
   - type: HumanoidAppearance
     species: Diona
   - type: Hunger
@@ -62,6 +61,7 @@
   - type: BodyEmotes
     soundsId: DionaBodyEmotes
   - type: IgnoreKudzu
+  # Пацифизм вырезан. НИКАКИХ навязанных стандартов вахтёрвокса!
 
 - type: entity
   save: false
