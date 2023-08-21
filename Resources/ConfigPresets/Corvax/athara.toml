@@ -1,6 +1,6 @@
 ﻿[game]
-hostname = "🛰️ Corvax — Атара 🌌"
-desc = "Корвакс первый русскоязычный проект в Space Station 14.\nНа этом сервере средние требования к RP.\n[Имеется интеграция TTS (Text-To-Speech)]"
+hostname = "[RU][MRP][TTS] Corvax 🌌 Athara (ss14.ru)"
+desc = "Русскоязычный сервер проекта Corvax со средним уровнем РП отыгрыша"
 map_pool = "CorvaxMapPool"
 maxplayers = 150
 soft_max_players = 70

@@ -2,8 +2,9 @@
   id: CorvaxDefaultMapPool
   maps:
   - CorvaxDelta
-  - CorvaxAvrite
+  - CorvaxBox
   - CorvaxIshimura
+  - CorvaxAvrite
   - Aspid
   - Bagel
   - Barratry

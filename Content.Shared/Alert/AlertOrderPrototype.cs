@@ -1,6 +1,4 @@
-﻿using System.Linq;
-using Robust.Shared.Prototypes;
-using Robust.Shared.Utility;
+﻿using Robust.Shared.Prototypes;
 
 namespace Content.Shared.Alert
 {
@@ -16,24 +14,21 @@ namespace Content.Shared.Alert
         public string ID { get; } = default!;
 
         [DataField("order")]
-        private (string type, string alert)[] Order
+        private List<(string type, string alert)> Order
         {
-            // why would paul do this to me.
             get
             {
-                var res = new (string, string)[_typeToIdx.Count + _categoryToIdx.Count];
+                var res = new List<(string, string)>(_typeToIdx.Count + _categoryToIdx.Count);
 
                 foreach (var (type, id) in _typeToIdx)
                 {
-                    res[id] = ("alertType", type.ToString());
+                    res.Insert(id, ("alertType", type.ToString()));
                 }
 
                 foreach (var (category, id) in _categoryToIdx)
                 {
-                    res[id] = ("category", category.ToString());
+                    res.Insert(id, ("category", category.ToString()));
                 }
-
-                DebugTools.Assert(res.All(x => x != default));
 
                 return res;
             }

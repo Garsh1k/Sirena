@@ -106,11 +106,8 @@
       proto: CartridgeCaselessRifle
       capacity: 500
     - type: HTN
-      rootTask:
-        task: TurretCompound
+      rootTask: TurretCompound
       blackboard:
-        RotateSpeed: !type:Single
-          3.141
         SoundTargetInLOS: !type:SoundPathSpecifier
           path: /Audio/Effects/double_beep.ogg
 
@@ -146,7 +143,14 @@
           behaviors:
             - !type:DoActsBehavior
               acts: [ "Destruction" ]
-            - !type:TriggerBehavior
+            - !type:PlaySoundBehavior
+              sound:
+                path: /Audio/Effects/metalbreak.ogg
+            - !type:SpawnEntitiesBehavior
+              spawn:
+                WeaponTurretSyndicateBroken:
+                  min: 1
+                  max: 1
     - type: Gun
       fireRate: 2
       selectedMode: FullAuto
@@ -156,6 +160,7 @@
     - type: BallisticAmmoProvider
       proto: CartridgePistol
       capacity: 50
+      cycleable: false
     - type: Construction
       deconstructionTarget: null
       graph: WeaponTurretSyndicateDisposable
@@ -163,14 +168,6 @@
     - type: Repairable
       qualityNeeded: "Anchoring"
       doAfterDelay: 3
-    - type: TriggerWhenEmpty
-    - type: ExplodeOnTrigger
-    - type: Explosive
-      explosionType: Default
-      maxIntensity: 10
-      intensitySlope: 1.5
-      totalIntensity: 30
-      canCreateVacuum: false
 
 - type: entity
   parent: BaseWeaponTurret
@@ -213,8 +210,7 @@
       selectedMode: FullAuto
       soundGunshot: /Audio/Weapons/Xeno/alien_spitacid.ogg
     - type: HTN
-      rootTask:
-        task: TurretCompound
+      rootTask: TurretCompound
       blackboard:
         SoundTargetInLOS: !type:SoundPathSpecifier
           path: /Audio/Animals/snake_hiss.ogg

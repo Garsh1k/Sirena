@@ -25,7 +25,7 @@
       role: JobHeadOfSecurity
       time: 7200
   startingGear: IAAGear
-  icon: "JobIconIAA"
+  icon: "IAA"
   supervisors: job-supervisors-centcom
   canBeAntag: false
   access:

@@ -27,8 +27,8 @@
   - type: Organ
   - type: Input
     context: "ghost"
+  - type: InputMover
   - type: Brain
-  - type: BlockMovement
 
 - type: entity
   id: OrganHumanEyes
@@ -40,6 +40,7 @@
     layers:
       - state: eyeball-l
       - state: eyeball-r
+  - type: Organ
 
 - type: entity
   id: OrganHumanTongue
@@ -49,6 +50,7 @@
   components:
   - type: Sprite
     state: tongue
+  - type: Organ
 
 - type: entity
   id: OrganHumanAppendix
@@ -60,6 +62,7 @@
     - state: appendix
     - state: appendix-inflamed
       visible: false
+  - type: Organ
 
 - type: entity
   id: OrganHumanEars
@@ -69,6 +72,7 @@
   components:
   - type: Sprite
     state: ears
+  - type: Organ
 
 - type: entity
   id: OrganHumanLungs
@@ -80,6 +84,7 @@
     layers:
       - state: lung-l
       - state: lung-r
+  - type: Organ
   - type: Lung
   - type: Metabolizer
     removeEmpty: true
@@ -107,6 +112,7 @@
   components:
   - type: Sprite
     state: heart-on
+  - type: Organ
   # The heart 'metabolizes' medicines and poisons that aren't filtered out by other organs.
   # This is done because these chemicals need to have some effect even if they aren't being filtered out of your body.
   # You're technically 'immune to poison' without a heart, but.. uhh, you'll have bigger problems on your hands.
@@ -126,6 +132,7 @@
   components:
   - type: Sprite
     state: stomach
+  - type: Organ
   - type: SolutionContainerManager
     solutions:
       stomach:
@@ -150,6 +157,7 @@
   components:
   - type: Sprite
     state: liver
+  - type: Organ
   - type: Metabolizer # The liver metabolizes certain chemicals only, like alcohol.
     maxReagents: 1
     metabolizerTypes: [Human]
@@ -167,6 +175,7 @@
     layers:
       - state: kidney-l
       - state: kidney-r
+  - type: Organ
   # The kidneys just remove anything that doesn't currently have any metabolisms, as a stopgap.
   - type: Metabolizer
     maxReagents: 5

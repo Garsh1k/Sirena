@@ -2,7 +2,6 @@ using Content.Server.Holiday.Interfaces;
 
 namespace Content.Server.Holiday.Greet
 {
-    [DataDefinition]
     public sealed class DefaultHolidayGreet : IHolidayGreet
     {
         public string Greet(HolidayPrototype holiday)

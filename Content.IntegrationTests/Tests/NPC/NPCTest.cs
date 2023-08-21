@@ -12,7 +12,7 @@ public sealed class NPCTest
     [Test]
     public async Task CompoundRecursion()
     {
-        var pool = await PoolManager.GetServerClient();
+        var pool = await PoolManager.GetServerClient(new PoolSettings() { NoClient = true });
         var server = pool.Pair.Server;
 
         await server.WaitIdleAsync();
@@ -24,9 +24,9 @@ public sealed class NPCTest
         {
             var counts = new Dictionary<string, int>();
 
-            foreach (var compound in protoManager.EnumeratePrototypes<HTNCompoundPrototype>())
+            foreach (var compound in protoManager.EnumeratePrototypes<HTNCompoundTask>())
             {
-                Count(compound, counts, htnSystem, protoManager);
+                Count(compound, counts, htnSystem);
                 counts.Clear();
             }
         });
@@ -34,11 +34,13 @@ public sealed class NPCTest
         await pool.CleanReturnAsync();
     }
 
-    private static void Count(HTNCompoundPrototype compound, Dictionary<string, int> counts, HTNSystem htnSystem, IPrototypeManager protoManager)
+    private static void Count(HTNCompoundTask compound, Dictionary<string, int> counts, HTNSystem htnSystem)
     {
-        foreach (var branch in compound.Branches)
+        var compoundBranches = htnSystem.CompoundBranches[compound];
+
+        for (var i = 0; i < compound.Branches.Count; i++)
         {
-            foreach (var task in branch.Tasks)
+            foreach (var task in compoundBranches[i])
             {
                 if (task is HTNCompoundTask compoundTask)
                 {
@@ -47,7 +49,7 @@ public sealed class NPCTest
 
                     Assert.That(count, Is.LessThan(50));
                     counts[compound.ID] = count;
-                    Count(protoManager.Index<HTNCompoundPrototype>(compoundTask.Task), counts, htnSystem, protoManager);
+                    Count(compoundTask, counts, htnSystem);
                 }
             }
         }

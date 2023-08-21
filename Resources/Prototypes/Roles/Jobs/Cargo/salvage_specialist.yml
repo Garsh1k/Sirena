@@ -7,7 +7,7 @@
     - !type:DepartmentTimeRequirement
       department: Cargo
       time: 10800 # Corvax-RoleTime
-  icon: "JobIconShaftMiner"
+  icon: "ShaftMiner"
   startingGear: SalvageSpecialistGear
   supervisors: job-supervisors-qm
   access:

@@ -1,4 +1,4 @@
-using Content.Shared.Eui;
+﻿using Content.Shared.Eui;
 using Robust.Shared.Serialization;
 
 namespace Content.Shared.Fax;
@@ -55,16 +55,14 @@ public static class AdminFaxEuiMsg
         public string From { get; }
         public string Content { get; }
         public string StampState { get; }
-        public Color StampColor { get; }
 
-        public Send(EntityUid target, string title, string from, string content, string stamp, Color stampColor)
+        public Send(EntityUid target, string title, string from, string content, string stamp)
         {
             Target = target;
             Title = title;
             From = from;
             Content = content;
             StampState = stamp;
-            StampColor = stampColor;
         }
     }
 }

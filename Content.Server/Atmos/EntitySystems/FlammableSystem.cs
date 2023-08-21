@@ -74,7 +74,7 @@ namespace Content.Server.Atmos.EntitySystems
                     continue;
 
                 flammable.FireStacks += component.FireStacks;
-                Ignite(entity, args.Weapon, flammable, args.User);
+                Ignite(entity, flammable);
             }
         }
 
@@ -94,7 +94,7 @@ namespace Content.Server.Atmos.EntitySystems
                 return;
 
             flammable.FireStacks += component.FireStacks;
-            Ignite(otherEnt, uid, flammable);
+            Ignite(otherEnt, flammable);
             component.Count--;
 
             if (component.Count == 0)
@@ -125,7 +125,7 @@ namespace Content.Server.Atmos.EntitySystems
             if (!isHotEvent.IsHot)
                 return;
 
-            Ignite(uid, args.Used, flammable, args.User);
+            Ignite(uid, flammable);
             args.Handled = true;
         }
 
@@ -148,37 +148,22 @@ namespace Content.Server.Atmos.EntitySystems
             {
                 if (otherFlammable.OnFire)
                 {
-                    if (flammable.CanExtinguish)
-                    {
-                        var fireSplit = (flammable.FireStacks + otherFlammable.FireStacks) / 2;
-                        flammable.FireStacks = fireSplit;
-                        otherFlammable.FireStacks = fireSplit;
-                    }
-                    else
-                    {
-                        otherFlammable.FireStacks = flammable.FireStacks / 2;
-                    }
+                    var fireSplit = (flammable.FireStacks + otherFlammable.FireStacks) / 2;
+                    flammable.FireStacks = fireSplit;
+                    otherFlammable.FireStacks = fireSplit;
                 }
                 else
                 {
-                    if (!flammable.CanExtinguish)
-                    {
-                        otherFlammable.FireStacks += flammable.FireStacks / 2;
-                        Ignite(otherUid, uid, otherFlammable);
-                    }
-                    else
-                    {
-                        flammable.FireStacks /= 2;
-                        otherFlammable.FireStacks += flammable.FireStacks;
-                        Ignite(otherUid, uid, otherFlammable);
-                    }
+                    flammable.FireStacks /= 2;
+                    otherFlammable.FireStacks += flammable.FireStacks;
+                    Ignite(otherUid, otherFlammable);
                 }
             }
             else if (otherFlammable.OnFire)
             {
                 otherFlammable.FireStacks /= 2;
                 flammable.FireStacks += otherFlammable.FireStacks;
-                Ignite(uid, otherUid, flammable);
+                Ignite(uid, flammable);
             }
         }
 
@@ -230,7 +215,7 @@ namespace Content.Server.Atmos.EntitySystems
             if (!Resolve(uid, ref flammable))
                 return;
 
-            if (!flammable.OnFire || !flammable.CanExtinguish)
+            if (!flammable.OnFire)
                 return;
 
             _adminLogger.Add(LogType.Flammable, $"{ToPrettyString(flammable.Owner):entity} stopped being on fire damage");
@@ -242,23 +227,14 @@ namespace Content.Server.Atmos.EntitySystems
             UpdateAppearance(uid, flammable);
         }
 
-        public void Ignite(EntityUid uid, EntityUid ignitionSource, FlammableComponent? flammable = null,
-            EntityUid? ignitionSourceUser = null)
+        public void Ignite(EntityUid uid, FlammableComponent? flammable = null)
         {
             if (!Resolve(uid, ref flammable))
                 return;
 
-            if (flammable.AlwaysCombustible)
-            {
-                flammable.FireStacks = Math.Max(flammable.FirestacksOnIgnite, flammable.FireStacks);
-            }
-
             if (flammable.FireStacks > 0 && !flammable.OnFire)
             {
-                if (ignitionSourceUser != null)
-                    _adminLogger.Add(LogType.Flammable, $"{ToPrettyString(uid):target} set on fire by {ToPrettyString(ignitionSourceUser.Value):actor} with {ToPrettyString(ignitionSource):tool}");
-                else
-                    _adminLogger.Add(LogType.Flammable, $"{ToPrettyString(uid):target} set on fire by {ToPrettyString(ignitionSource):actor}");
+                _adminLogger.Add(LogType.Flammable, $"{ToPrettyString(flammable.Owner):entity} is on fire");
                 flammable.OnFire = true;
             }
 
@@ -296,12 +272,11 @@ namespace Content.Server.Atmos.EntitySystems
                 // 100 -> 1, 200 -> 2, 400 -> 3...
                 var fireStackMod = Math.Max(MathF.Log2(deltaTemp / 100) + 1, 0);
                 var fireStackDelta = fireStackMod - flammable.FireStacks;
-                var flammableEntity = flammable.Owner;
                 if (fireStackDelta > 0)
                 {
-                    AdjustFireStacks(flammableEntity, fireStackDelta, flammable);
+                    AdjustFireStacks(flammable.Owner, fireStackDelta, flammable);
                 }
-                Ignite(flammableEntity, flammableEntity, flammable);
+                Ignite(flammable.Owner, flammable);
             }
             _fireEvents.Clear();
 

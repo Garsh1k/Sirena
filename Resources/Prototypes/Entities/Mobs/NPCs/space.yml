@@ -6,8 +6,7 @@
   description: It looks friendly. Why don't you give it a hug?
   components:
   - type: HTN
-    rootTask:
-      task: SimpleHostileCompound
+    rootTask: SimpleHostileCompound
   - type: NpcFactionMember
     factions:
     - SimpleHostile
@@ -36,7 +35,7 @@
       0: Alive
       150: Dead
   - type: Stamina
-    critThreshold: 150
+    excess: 150
   - type: MovementAlwaysTouching
   - type: Bloodstream
     bloodMaxVolume: 300
@@ -163,7 +162,7 @@
       Dead:
         Base: kangaroo-space-dead
   - type: Stamina
-    critThreshold: 180
+    excess: 180
   - type: Inventory
     speciesId: kangaroo
     templateId: spacekangaroo
@@ -220,7 +219,7 @@
       0: Alive
       130: Dead
   - type: Stamina
-    critThreshold: 150
+    excess: 150
   - type: DamageStateVisuals
     states:
       Alive:

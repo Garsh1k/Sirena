@@ -15,12 +15,11 @@ public sealed partial class MiniArticleCardControl : Control
     public Action? OnDeletePressed;
     public int ArtcileNum;
 
-    public MiniArticleCardControl(string name, string author)
+    public MiniArticleCardControl(string name)
     {
         RobustXamlLoader.Load(this);
 
-        Name.Text = name;
-        Author.SetMarkup(author);
+        Name.SetMarkup(name);
 
         Delete.OnPressed += _ => OnDeletePressed?.Invoke();
     }

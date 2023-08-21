@@ -1,11 +1,8 @@
-using Robust.Shared.GameStates;
-
-namespace Content.Shared.Implants.Components;
-
+﻿namespace Content.Shared.Implants.Components;
 /// <summary>
 /// Triggers implants when the action is pressed
 /// </summary>
-[RegisterComponent, NetworkedComponent]
+[RegisterComponent]
 public sealed class TriggerImplantActionComponent : Component
 {
 

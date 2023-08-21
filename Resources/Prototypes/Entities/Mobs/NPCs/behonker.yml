@@ -12,8 +12,7 @@
       description: ghost-role-information-behonker-description
     - type: GhostTakeoverAvailable
     - type: HTN
-      rootTask:
-        task: SimpleHostileCompound
+      rootTask: SimpleHostileCompound
     - type: NpcFactionMember
       factions:
         - SimpleHostile

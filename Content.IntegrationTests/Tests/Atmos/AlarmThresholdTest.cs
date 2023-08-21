@@ -7,10 +7,9 @@ namespace Content.IntegrationTests.Tests.Atmos
     [TestOf(typeof(AtmosAlarmThreshold))]
     public sealed class AlarmThresholdTest
     {
-        [TestPrototypes]
         private const string Prototypes = @"
 - type: alarmThreshold
-  id: AlarmThresholdTestDummy
+  id: testThreshold
   upperBound: !type:AlarmThresholdSetting
     threshold: 5
   lowerBound: !type:AlarmThresholdSetting
@@ -24,14 +23,16 @@ namespace Content.IntegrationTests.Tests.Atmos
         [Test]
         public async Task TestAlarmThreshold()
         {
-            await using var pairTracker = await PoolManager.GetServerClient();
+            await using var pairTracker = await PoolManager.GetServerClient(new PoolSettings { NoClient = true, ExtraPrototypes = Prototypes });
             var server = pairTracker.Pair.Server;
 
             var prototypeManager = server.ResolveDependency<IPrototypeManager>();
             AtmosAlarmThreshold threshold = default!;
 
-            var proto = prototypeManager.Index<AtmosAlarmThresholdPrototype>("AlarmThresholdTestDummy");
-            threshold = new(proto);
+            await server.WaitPost(() =>
+            {
+                threshold = prototypeManager.Index<AtmosAlarmThreshold>("testThreshold");
+            });
 
             await server.WaitAssertion(() =>
             {

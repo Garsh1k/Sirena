@@ -35,7 +35,7 @@
   components:
   - type: StorageFill
     contents:
-      - id: WeaponLaserCarbine
+      - id: WeaponLaserGun
         amount: 3
 
 - type: entity

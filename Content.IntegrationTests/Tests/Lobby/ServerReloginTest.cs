@@ -10,11 +10,7 @@ public sealed class ServerReloginTest
     [Test]
     public async Task Relogin()
     {
-        await using var pairTracker = await PoolManager.GetServerClient(new PoolSettings
-        {
-            Connected = true,
-            DummyTicker = false
-        });
+        await using var pairTracker = await PoolManager.GetServerClient();
         var server = pairTracker.Pair.Server;
         var client = pairTracker.Pair.Client;
         var originalMaxPlayers = 0;

@@ -335,8 +335,9 @@
   reactants:
     GargleBlaster:
       amount: 1
-    THC:
+    THCOil:
       amount: 1
+      # TODO replace THCOil with Mushroom Hallucinogen once added
   products:
     HippiesDelight: 2
 

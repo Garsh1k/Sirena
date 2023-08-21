@@ -12,12 +12,11 @@ namespace Content.IntegrationTests.Tests.Utility
         private const string InvalidComponent = "Sprite";
         private const string ValidComponent = "Physics";
 
-        [TestPrototypes]
-        private const string Prototypes = $@"
+        private static readonly string Prototypes = $@"
 - type: Tag
-  id: WhitelistTestValidTag
+  id: ValidTag
 - type: Tag
-  id: WhitelistTestInvalidTag
+  id: InvalidTag
 
 - type: entity
   id: WhitelistDummy
@@ -31,34 +30,34 @@ namespace Content.IntegrationTests.Tests.Utility
           components:
           - {ValidComponent}
           tags:
-          - WhitelistTestValidTag
+          - ValidTag
 
 - type: entity
   id: InvalidComponentDummy
   components:
   - type: {InvalidComponent}
 - type: entity
-  id: WhitelistTestInvalidTagDummy
+  id: InvalidTagDummy
   components:
   - type: Tag
     tags:
-    - WhitelistTestInvalidTag
+    - InvalidTag
 
 - type: entity
   id: ValidComponentDummy
   components:
   - type: {ValidComponent}
 - type: entity
-  id: WhitelistTestValidTagDummy
+  id: ValidTagDummy
   components:
   - type: Tag
     tags:
-    - WhitelistTestValidTag";
+    - ValidTag";
 
         [Test]
         public async Task Test()
         {
-            await using var pairTracker = await PoolManager.GetServerClient();
+            await using var pairTracker = await PoolManager.GetServerClient(new PoolSettings { NoClient = true, ExtraPrototypes = Prototypes });
             var server = pairTracker.Pair.Server;
 
             var testMap = await PoolManager.CreateTestMap(pairTracker);
@@ -69,16 +68,16 @@ namespace Content.IntegrationTests.Tests.Utility
             await server.WaitAssertion(() =>
             {
                 var validComponent = sEntities.SpawnEntity("ValidComponentDummy", mapCoordinates);
-                var WhitelistTestValidTag = sEntities.SpawnEntity("WhitelistTestValidTagDummy", mapCoordinates);
+                var validTag = sEntities.SpawnEntity("ValidTagDummy", mapCoordinates);
 
                 var invalidComponent = sEntities.SpawnEntity("InvalidComponentDummy", mapCoordinates);
-                var WhitelistTestInvalidTag = sEntities.SpawnEntity("WhitelistTestInvalidTagDummy", mapCoordinates);
+                var invalidTag = sEntities.SpawnEntity("InvalidTagDummy", mapCoordinates);
 
                 // Test instantiated on its own
                 var whitelistInst = new EntityWhitelist
                 {
                     Components = new[] { $"{ValidComponent}" },
-                    Tags = new() { "WhitelistTestValidTag" }
+                    Tags = new() { "ValidTag" }
                 };
                 whitelistInst.UpdateRegistrations();
                 Assert.That(whitelistInst, Is.Not.Null);
@@ -92,10 +91,10 @@ namespace Content.IntegrationTests.Tests.Utility
                 Assert.Multiple(() =>
                 {
                     Assert.That(whitelistInst.IsValid(validComponent), Is.True);
-                    Assert.That(whitelistInst.IsValid(WhitelistTestValidTag), Is.True);
+                    Assert.That(whitelistInst.IsValid(validTag), Is.True);
 
                     Assert.That(whitelistInst.IsValid(invalidComponent), Is.False);
-                    Assert.That(whitelistInst.IsValid(WhitelistTestInvalidTag), Is.False);
+                    Assert.That(whitelistInst.IsValid(invalidTag), Is.False);
                 });
 
                 // Test from serialized
@@ -112,10 +111,10 @@ namespace Content.IntegrationTests.Tests.Utility
                 Assert.Multiple(() =>
                 {
                     Assert.That(whitelistSer.IsValid(validComponent), Is.True);
-                    Assert.That(whitelistSer.IsValid(WhitelistTestValidTag), Is.True);
+                    Assert.That(whitelistSer.IsValid(validTag), Is.True);
 
                     Assert.That(whitelistSer.IsValid(invalidComponent), Is.False);
-                    Assert.That(whitelistSer.IsValid(WhitelistTestInvalidTag), Is.False);
+                    Assert.That(whitelistSer.IsValid(invalidTag), Is.False);
                 });
             });
             await pairTracker.CleanReturnAsync();

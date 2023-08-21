@@ -1,9 +1,11 @@
 - type: entity
-  id: BaseHandheldStationMap
+  id: HandheldStationMap
   name: station map
   description: Displays a readout of the current station.
-  abstract: true
-  parent: BaseItem
+  parent:
+    - BaseItem
+    - PowerCellSlotSmallItem
+  suffix: Handheld
   components:
     - type: StationMap
     - type: Sprite
@@ -12,6 +14,10 @@
         - state: tablet
         - state: generic
           shader: unshaded
+    - type: PowerCellDraw
+      drawRate: 0
+      useRate: 20
+    - type: ActivatableUIRequiresPowerCell
     - type: ActivatableUI
       inHandsOnly: true
       singleUser: true
@@ -30,20 +36,3 @@
       interfaces:
         - key: enum.StationMapUiKey.Key
           type: StationMapBoundUserInterface
-
-- type: entity
-  id: HandheldStationMap
-  parent:
-    - BaseHandheldStationMap
-    - PowerCellSlotSmallItem
-  suffix: Handheld, Powered
-  components:
-    - type: PowerCellDraw
-      drawRate: 0
-      useRate: 20
-    - type: ActivatableUIRequiresPowerCell
-
-- type: entity
-  id: HandheldStationMapUnpowered
-  parent: BaseHandheldStationMap
-  suffix: Handheld, Unpowered

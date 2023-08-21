@@ -55,18 +55,11 @@ public partial class ChatSystem
     /// <param name="hideLog">Whether or not this message should appear in the adminlog window</param>
     /// <param name="range">Conceptual range of transmission, if it shows in the chat window, if it shows to far-away ghosts or ghosts at all...</param>
     /// <param name="nameOverride">The name to use for the speaking entity. Usually this should just be modified via <see cref="TransformSpeakerNameEvent"/>. If this is set, the event will not get raised.</param>
-    public void TryEmoteWithChat(
-        EntityUid source,
-        string emoteId,
-        ChatTransmitRange range = ChatTransmitRange.Normal,
-        bool hideLog = false,
-        string? nameOverride = null,
-        bool ignoreActionBlocker = false
-        )
+    public void TryEmoteWithChat(EntityUid source, string emoteId, ChatTransmitRange range = ChatTransmitRange.Normal, bool hideLog = false, string? nameOverride = null)
     {
         if (!_prototypeManager.TryIndex<EmotePrototype>(emoteId, out var proto))
             return;
-        TryEmoteWithChat(source, proto, range, hideLog, nameOverride, ignoreActionBlocker);
+        TryEmoteWithChat(source, proto, range, hideLog, nameOverride);
     }
 
     /// <summary>
@@ -78,44 +71,35 @@ public partial class ChatSystem
     /// <param name="hideChat">Whether or not this message should appear in the chat window</param>
     /// <param name="range">Conceptual range of transmission, if it shows in the chat window, if it shows to far-away ghosts or ghosts at all...</param>
     /// <param name="nameOverride">The name to use for the speaking entity. Usually this should just be modified via <see cref="TransformSpeakerNameEvent"/>. If this is set, the event will not get raised.</param>
-    public void TryEmoteWithChat(
-        EntityUid source,
-        EmotePrototype emote,
-        ChatTransmitRange range = ChatTransmitRange.Normal,
-        bool hideLog = false,
-        string? nameOverride = null,
-        bool ignoreActionBlocker = false
-        )
+    public void TryEmoteWithChat(EntityUid source, EmotePrototype emote, ChatTransmitRange range = ChatTransmitRange.Normal, bool hideLog = false, string? nameOverride = null)
     {
         // check if proto has valid message for chat
         if (emote.ChatMessages.Count != 0)
         {
-            // not all emotes are loc'd, but for the ones that are we pass in entity
-            var action = Loc.GetString(_random.Pick(emote.ChatMessages), ("entity", source));
-            SendEntityEmote(source, action, range, nameOverride, false, hideLog, ignoreActionBlocker);
+            var action = _random.Pick(emote.ChatMessages);
+            SendEntityEmote(source, action, range, nameOverride, false, hideLog);
         }
 
         // do the rest of emote event logic here
-        TryEmoteWithoutChat(source, emote, ignoreActionBlocker);
+        TryEmoteWithoutChat(source, emote);
     }
 
     /// <summary>
     ///     Makes selected entity to emote using <see cref="EmotePrototype"/> without sending any messages to chat.
     /// </summary>
-    public void TryEmoteWithoutChat(EntityUid uid, string emoteId, bool ignoreActionBlocker = false)
+    public void TryEmoteWithoutChat(EntityUid uid, string emoteId)
     {
         if (!_prototypeManager.TryIndex<EmotePrototype>(emoteId, out var proto))
             return;
-
-        TryEmoteWithoutChat(uid, proto, ignoreActionBlocker);
+        TryEmoteWithoutChat(uid, proto);
     }
 
     /// <summary>
     ///     Makes selected entity to emote using <see cref="EmotePrototype"/> without sending any messages to chat.
     /// </summary>
-    public void TryEmoteWithoutChat(EntityUid uid, EmotePrototype proto, bool ignoreActionBlocker = false)
+    public void TryEmoteWithoutChat(EntityUid uid, EmotePrototype proto)
     {
-        if (!_actionBlocker.CanEmote(uid) && !ignoreActionBlocker)
+        if (!_actionBlocker.CanEmote(uid))
             return;
 
         InvokeEmoteEvent(uid, proto);

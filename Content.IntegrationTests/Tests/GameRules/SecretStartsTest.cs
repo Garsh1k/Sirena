@@ -13,7 +13,11 @@ public sealed class SecretStartsTest
     [Test]
     public async Task TestSecretStarts()
     {
-        await using var pairTracker = await PoolManager.GetServerClient(new PoolSettings { Dirty = true });
+        await using var pairTracker = await PoolManager.GetServerClient(new PoolSettings()
+        {
+            NoClient = true,
+            Dirty = true,
+        });
 
         var server = pairTracker.Pair.Server;
         await server.WaitIdleAsync();

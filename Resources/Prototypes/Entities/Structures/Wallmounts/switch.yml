@@ -14,7 +14,6 @@
   - type: Physics
     canCollide: false
   - type: Sprite
-    drawdepth: SmallObjects
     sprite: Structures/Wallmounts/switch.rsi
     state: on
   - type: SignalSwitch
@@ -51,7 +50,6 @@
   - type: Physics
     canCollide: false
   - type: Sprite
-    drawdepth: SmallObjects
     sprite: Structures/Wallmounts/switch.rsi
     state: dead
   - type: UseDelay
@@ -111,7 +109,6 @@
     - type: Transform
       anchored: true
     - type: Sprite
-      drawdepth: SmallObjects
       sprite: Structures/Wallmounts/switch.rsi
       state: on
     - type: Rotatable
@@ -136,7 +133,6 @@
     - type: Clickable
     - type: InteractionOutline
     - type: Sprite
-      drawdepth: FloorObjects
       sprite: Structures/conveyor.rsi
       layers:
         - state: switch-off

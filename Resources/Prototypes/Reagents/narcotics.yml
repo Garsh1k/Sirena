@@ -67,10 +67,26 @@
         conditions:
         - !type:ReagentThreshold
           min: 20
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
         damage:
           types:
             Poison: 2 # this is added to the base damage of the meth.
             Asphyxiation: 2
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentThreshold
+          min: 20
+        - !type:OrganType
+          type: Slime
+        damage:
+          types:
+            Poison: -2 # this is added to the base damage of the meth.
+            Asphyxiation: 2
+          groups:
+            Brute: -0.35
+            Burn: -0.35            
       - !type:Jitter
       - !type:GenericStatusEffect
         key: Stun
@@ -124,11 +140,6 @@
         key: KnockedDown
         time: 3
         type: Remove
-      - !type:GenericStatusEffect
-        key: StaminaModifier
-        component: StaminaModifier
-        time: 3
-        type: Add
     Medicine:
       metabolismRate: 1.0
       effects:
@@ -153,7 +164,6 @@
   group: Narcotics
   desc: reagent-desc-thc
   flavor: bitter
-  flavorMinimum: 0.05
   color: "#808080"
   physicalDesc: reagent-physical-desc-crystalline
   plantMetabolism:
@@ -172,7 +182,7 @@
         refresh: false
 
 - type: reagent
-  id: THCOil # deprecated in favor of THC, preserved here for forks
+  id: THCOil
   name: reagent-name-thc-oil
   group: Narcotics
   desc: reagent-desc-thc-oil
@@ -263,6 +273,28 @@
   metabolisms:
     Narcotic:
       effects:
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentThreshold
+          min: 60
+        - !type:OrganType
+          type: Slime
+          shouldHave: false
+        damage:
+          types:
+            Poison: 1
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentThreshold
+          min: 60
+        - !type:OrganType
+          type: Slime
+        damage:
+          types:
+            Poison: -1
+          groups:
+            Brute: -0.35
+            Burn: -0.35
       - !type:GenericStatusEffect
         conditions:
         - !type:ReagentThreshold

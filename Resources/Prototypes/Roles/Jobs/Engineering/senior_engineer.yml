@@ -14,7 +14,7 @@
       department: Engineering
       time: 216000 # 60 hrs
   startingGear: SeniorEngineerGear
-  icon: "JobIconSeniorEngineer"
+  icon: "SeniorEngineer"
   supervisors: job-supervisors-ce
   access:
   - Maintenance

@@ -36,9 +36,9 @@ public sealed class MedibotInjectOperator : HTNOperator
         _solution = sysManager.GetEntitySystem<SolutionContainerSystem>();
     }
 
-    public override void TaskShutdown(NPCBlackboard blackboard, HTNOperatorStatus status)
+    public override void Shutdown(NPCBlackboard blackboard, HTNOperatorStatus status)
     {
-        base.TaskShutdown(blackboard, status);
+        base.Shutdown(blackboard, status);
         blackboard.Remove<EntityUid>(TargetKey);
     }
 

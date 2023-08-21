@@ -21,15 +21,13 @@ namespace Content.MapRenderer.Painters
 {
     public sealed class MapPainter
     {
-        public static async IAsyncEnumerable<RenderedGridImage<Rgba32>> Paint(string map)
+        public async IAsyncEnumerable<RenderedGridImage<Rgba32>> Paint(string map)
         {
             var stopwatch = new Stopwatch();
             stopwatch.Start();
 
             await using var pairTracker = await PoolManager.GetServerClient(new PoolSettings
             {
-                DummyTicker = false,
-                Connected = true,
                 Fresh = true,
                 Map = map
             });
@@ -78,9 +76,9 @@ namespace Content.MapRenderer.Painters
                 var mapId = sMapManager.GetAllMapIds().Last();
                 grids = sMapManager.GetAllMapGrids(mapId).Select(o => (o.Owner, o)).ToArray();
 
-                foreach (var (uid, _) in grids)
+                foreach (var grid in grids)
                 {
-                    var gridXform = xformQuery.GetComponent(uid);
+                    var gridXform = xformQuery.GetComponent(grid.Uid);
                     xformSystem.SetWorldRotation(gridXform, Angle.Zero);
                 }
             });
@@ -88,19 +86,19 @@ namespace Content.MapRenderer.Painters
             await PoolManager.RunTicksSync(pairTracker.Pair, 10);
             await Task.WhenAll(client.WaitIdleAsync(), server.WaitIdleAsync());
 
-            foreach (var (uid, grid) in grids)
+            foreach (var grid in grids)
             {
                 // Skip empty grids
-                if (grid.LocalAABB.IsEmpty())
+                if (grid.Grid.LocalAABB.IsEmpty())
                 {
-                    Console.WriteLine($"Warning: Grid {uid} was empty. Skipping image rendering.");
+                    Console.WriteLine($"Warning: Grid {grid.Uid} was empty. Skipping image rendering.");
                     continue;
                 }
 
-                var tileXSize = grid.TileSize * TilePainter.TileImageSize;
-                var tileYSize = grid.TileSize * TilePainter.TileImageSize;
+                var tileXSize = grid.Grid.TileSize * TilePainter.TileImageSize;
+                var tileYSize = grid.Grid.TileSize * TilePainter.TileImageSize;
 
-                var bounds = grid.LocalAABB;
+                var bounds = grid.Grid.LocalAABB;
 
                 var left = bounds.Left;
                 var right = bounds.Right;
@@ -114,16 +112,16 @@ namespace Content.MapRenderer.Painters
 
                 await server.WaitPost(() =>
                 {
-                    tilePainter.Run(gridCanvas, uid, grid);
-                    entityPainter.Run(gridCanvas, uid, grid);
+                    tilePainter.Run(gridCanvas, grid.Uid, grid.Grid);
+                    entityPainter.Run(gridCanvas, grid.Uid, grid.Grid);
 
                     gridCanvas.Mutate(e => e.Flip(FlipMode.Vertical));
                 });
 
                 var renderedImage = new RenderedGridImage<Rgba32>(gridCanvas)
                 {
-                    GridUid = uid,
-                    Offset = xformSystem.GetWorldPosition(uid),
+                    GridUid = grid.Uid,
+                    Offset = xformSystem.GetWorldPosition(grid.Uid),
                 };
 
                 yield return renderedImage;

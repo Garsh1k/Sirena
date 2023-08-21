@@ -1,4 +1,4 @@
-- type: entity
+﻿- type: entity
   parent: SimpleMobBase
   id: BaseMobFlesh
   name: aberrant flesh
@@ -6,11 +6,8 @@
   abstract: true
   components:
   - type: HTN
-    rootTask:
-      task: SimpleHostileCompound
+    rootTask: SimpleHostileCompound
     blackboard:
-      NavClimb: !type:Bool
-        true
       NavSmash: !type:Bool
         true
   - type: NpcFactionMember
@@ -36,7 +33,7 @@
       0: Alive
       75: Dead
   - type: Stamina
-    critThreshold: 50
+    excess: 50
   - type: Butcherable
     spawned:
     - id: FoodMeat

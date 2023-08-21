@@ -65,10 +65,10 @@
 - type: latheRecipe
   id: Pickaxe
   result: Pickaxe
-  completetime: 4
+  completetime: 2
   materials:
-    Steel: 1000
-    Wood: 500
+    Steel: 200
+    Wood: 100
 
 - type: latheRecipe
   id: Shovel
@@ -143,8 +143,8 @@
     Glass: 300
 
 - type: latheRecipe
-  id: SprayPainter
-  result: SprayPainter
+  id: AirlockPainter
+  result: AirlockPainter
   completetime: 2
   materials:
     Steel: 300

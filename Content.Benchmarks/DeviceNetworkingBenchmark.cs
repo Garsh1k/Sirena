@@ -26,12 +26,10 @@ public class DeviceNetworkingBenchmark
 
 
     private NetworkPayload _payload = default!;
-
-    [TestPrototypes]
     private const string Prototypes = @"
 - type: entity
-  name: DummyNetworkDevicePrivate
-  id: DummyNetworkDevicePrivate
+  name: DummyNetworkDevice
+  id: DummyNetworkDevice
   components:
     - type: DeviceNetwork
       transmitFrequency: 100
@@ -58,7 +56,7 @@ public class DeviceNetworkingBenchmark
     public async Task SetupAsync()
     {
         ProgramShared.PathOffset = "../../../../";
-        _pair = await PoolManager.GetServerClient();
+        _pair = await PoolManager.GetServerClient(new PoolSettings { NoClient = true, ExtraPrototypes = Prototypes });
         var server = _pair.Pair.Server;
 
         await server.WaitPost(() =>
@@ -75,21 +73,15 @@ public class DeviceNetworkingBenchmark
                 ["testbool"] = true
             };
 
-            _sourceEntity = entityManager.SpawnEntity("DummyNetworkDevicePrivate", MapCoordinates.Nullspace);
+            _sourceEntity = entityManager.SpawnEntity("DummyNetworkDevice", MapCoordinates.Nullspace);
             _sourceWirelessEntity = entityManager.SpawnEntity("DummyWirelessNetworkDevice", MapCoordinates.Nullspace);
 
             for (var i = 0; i < EntityCount; i++)
             {
-                _targetEntities.Add(entityManager.SpawnEntity("DummyNetworkDevicePrivate", MapCoordinates.Nullspace));
+                _targetEntities.Add(entityManager.SpawnEntity("DummyNetworkDevice", MapCoordinates.Nullspace));
                 _targetWirelessEntities.Add(entityManager.SpawnEntity("DummyWirelessNetworkDevice", MapCoordinates.Nullspace));
             }
         });
-    }
-
-    [GlobalCleanup]
-    public async Task Cleanup()
-    {
-        await _pair.DisposeAsync();
     }
 
     [Benchmark(Baseline = true, Description = "Entity Events")]

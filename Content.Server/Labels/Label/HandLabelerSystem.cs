@@ -93,8 +93,7 @@ namespace Content.Server.Labels
             if (args.Session.AttachedEntity is not {Valid: true} player)
                 return;
 
-            var label = args.Label.Trim();
-            handLabeler.AssignedLabel = label.Substring(0, Math.Min(handLabeler.MaxLabelChars, label.Length));
+            handLabeler.AssignedLabel = args.Label.Trim().Substring(0, Math.Min(handLabeler.MaxLabelChars, args.Label.Length));
             DirtyUI(uid, handLabeler);
 
             // Log label change

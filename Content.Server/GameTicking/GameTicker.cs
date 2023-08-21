@@ -14,6 +14,7 @@ using Content.Server.Station.Systems;
 using Content.Shared.Chat;
 using Content.Shared.Damage;
 using Content.Shared.GameTicking;
+using Content.Shared.Ghost;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Roles;
 using Robust.Server;
@@ -38,9 +39,7 @@ namespace Content.Server.GameTicking
         [Dependency] private readonly SharedTransformSystem _transform = default!;
         [Dependency] private readonly GhostSystem _ghost = default!;
         [Dependency] private readonly MindSystem _mind = default!;
-        [Dependency] private readonly MindTrackerSystem _mindTracker = default!;
         [Dependency] private readonly MobStateSystem _mobState = default!;
-        [Dependency] private readonly IAdminLogManager _adminLogs = default!;
 
         [ViewVariables] private bool _initialized;
         [ViewVariables] private bool _postInitialized;
@@ -70,7 +69,6 @@ namespace Content.Server.GameTicking
                 "Overflow role does not have the correct name!");
             InitializeGameRules();
             InitializeReplays();
-            InitializeRoundFlow();
             _initialized = true;
         }
 
@@ -80,8 +78,7 @@ namespace Content.Server.GameTicking
             DebugTools.Assert(!_postInitialized);
 
             // We restart the round now that entities are initialized and prototypes have been loaded.
-            if (!DummyTicker)
-                RestartRound();
+            RestartRound();
 
             _postInitialized = true;
         }
@@ -95,14 +92,11 @@ namespace Content.Server.GameTicking
 
         private void SendServerMessage(string message)
         {
-            var wrappedMessage = Loc.GetString("chat-manager-server-wrap-message", ("message", message));
-            _chatManager.ChatMessageToAll(ChatChannel.Server, message, wrappedMessage, default, false, true);
+            _chatManager.ChatMessageToAll(ChatChannel.Server, message, "", default, false, true);
         }
 
         public override void Update(float frameTime)
         {
-            if (DummyTicker)
-                return;
             base.Update(frameTime);
             UpdateRoundFlow(frameTime);
         }

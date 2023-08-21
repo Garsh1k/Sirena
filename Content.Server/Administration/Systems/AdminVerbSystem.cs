@@ -1,4 +1,4 @@
-using System.Linq;
+using Content.Server.Administration.Commands;
 using Content.Server.Administration.Logs;
 using Content.Server.Administration.Managers;
 using Content.Server.Administration.UI;
@@ -31,7 +31,6 @@ using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
-using Robust.Shared.Toolshed;
 using Robust.Shared.Utility;
 using static Content.Shared.Configurable.ConfigurationComponent;
 
@@ -56,25 +55,18 @@ namespace Content.Server.Administration.Systems
         [Dependency] private readonly PrayerSystem _prayerSystem = default!;
         [Dependency] private readonly EuiManager _eui = default!;
         [Dependency] private readonly MindSystem _mindSystem = default!;
-        [Dependency] private readonly ToolshedManager _toolshed = default!;
-        [Dependency] private readonly RejuvenateSystem _rejuvenate = default!;
 
         private readonly Dictionary<IPlayerSession, EditSolutionsEui> _openSolutionUis = new();
 
         public override void Initialize()
         {
-            SubscribeLocalEvent<GetVerbsEvent<Verb>>(GetVerbs);
+            SubscribeLocalEvent<GetVerbsEvent<Verb>>(AddAdminVerbs);
+            SubscribeLocalEvent<GetVerbsEvent<Verb>>(AddDebugVerbs);
+            SubscribeLocalEvent<GetVerbsEvent<Verb>>(AddSmiteVerbs);
+            SubscribeLocalEvent<GetVerbsEvent<Verb>>(AddTricksVerbs);
+            SubscribeLocalEvent<GetVerbsEvent<Verb>>(AddAntagVerbs);
             SubscribeLocalEvent<RoundRestartCleanupEvent>(Reset);
             SubscribeLocalEvent<SolutionContainerManagerComponent, SolutionChangedEvent>(OnSolutionChanged);
-        }
-
-        private void GetVerbs(GetVerbsEvent<Verb> ev)
-        {
-            AddAdminVerbs(ev);
-            AddDebugVerbs(ev);
-            AddSmiteVerbs(ev);
-            AddTricksVerbs(ev);
-            AddAntagVerbs(ev);
         }
 
         private void AddAdminVerbs(GetVerbsEvent<Verb> args)
@@ -86,14 +78,6 @@ namespace Content.Server.Administration.Systems
 
             if (_adminManager.IsAdmin(player))
             {
-                Verb mark = new();
-                mark.Text = Loc.GetString("toolshed-verb-mark");
-                mark.Message = Loc.GetString("toolshed-verb-mark-description");
-                mark.Category = VerbCategory.Admin;
-                mark.Act = () => _toolshed.InvokeCommand(player, "=> $marked", Enumerable.Repeat(args.Target, 1), out _);
-                mark.Impact = LogImpact.Low;
-                args.Verbs.Add(mark);
-
                 if (TryComp(args.Target, out ActorComponent? targetActor))
                 {
                     // AdminHelp
@@ -204,6 +188,8 @@ namespace Content.Server.Administration.Systems
                         Category = VerbCategory.Admin,
                         Act = () =>
                         {
+                            if (!TryComp<ActorComponent>(args.Target, out var actor)) return;
+
                             _console.ExecuteCommand(player, $"respawn {actor.PlayerSession.Name}");
                         },
                         ConfirmationPopup = true,
@@ -221,7 +207,7 @@ namespace Content.Server.Administration.Systems
             var player = actor.PlayerSession;
 
             // Delete verb
-            if (_toolshed.ActivePermissionController?.CheckInvokable(new CommandSpec(_toolshed.GetCommand("delete"), null), player, out _) ?? false)
+            if (_groupController.CanCommand(player, "deleteentity"))
             {
                 Verb verb = new()
                 {
@@ -236,14 +222,14 @@ namespace Content.Server.Administration.Systems
             }
 
             // Rejuvenate verb
-            if (_toolshed.ActivePermissionController?.CheckInvokable(new CommandSpec(_toolshed.GetCommand("rejuvenate"), null), player, out _) ?? false)
+            if (_groupController.CanCommand(player, "rejuvenate"))
             {
                 Verb verb = new()
                 {
                     Text = Loc.GetString("rejuvenate-verb-get-data-text"),
                     Category = VerbCategory.Debug,
                     Icon = new SpriteSpecifier.Texture(new ("/Textures/Interface/VerbIcons/rejuvenate.svg.192dpi.png")),
-                    Act = () => _rejuvenate.PerformRejuvenate(args.Target),
+                    Act = () => RejuvenateCommand.PerformRejuvenate(args.Target),
                     Impact = LogImpact.Medium
                 };
                 args.Verbs.Add(verb);
@@ -261,11 +247,11 @@ namespace Content.Server.Administration.Systems
                     Act = () =>
                     {
                         MakeSentientCommand.MakeSentient(args.Target, EntityManager);
-
+                        
                         var mind = player.ContentData()?.Mind;
                         if (mind == null)
                             return;
-
+                        
                         _mindSystem.TransferTo(mind, args.Target, ghostCheckOverride: true);
                     },
                     Impact = LogImpact.High,

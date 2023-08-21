@@ -1,7 +1,7 @@
 using System.Linq;
 using Content.Server.Fax;
 using Content.Shared.GameTicking;
-using Content.Shared.Paper;
+using Content.Shared.Random.Helpers;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 
@@ -51,10 +51,7 @@ namespace Content.Server.Corvax.StationGoal
                     Loc.GetString("station-goal-fax-paper-name"),
                     null,
                     "paper_stamp-centcom",
-                    new List<StampDisplayInfo>
-                    {
-                        new() { StampedName = Loc.GetString("stamp-component-stamped-name-centcom"), StampedColor = Color.FromHex("#BB3232") },
-                    });
+                    new() { Loc.GetString("stamp-component-stamped-name-centcom") });
                 _faxSystem.Receive(fax.Owner, printout, null, fax);
 
                 wasSent = true;

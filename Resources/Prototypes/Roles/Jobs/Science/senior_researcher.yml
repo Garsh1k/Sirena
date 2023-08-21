@@ -8,7 +8,7 @@
       department: Science
       time: 216000 #60 hrs
   startingGear: SeniorResearcherGear
-  icon: "JobIconSeniorResearcher"
+  icon: "SeniorResearcher"
   supervisors: job-supervisors-rd
   access:
   - Research

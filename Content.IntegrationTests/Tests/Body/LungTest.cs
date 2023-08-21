@@ -19,11 +19,10 @@ namespace Content.IntegrationTests.Tests.Body
     [TestOf(typeof(LungSystem))]
     public sealed class LungTest
     {
-        [TestPrototypes]
         private const string Prototypes = @"
 - type: entity
-  name: HumanLungDummy
-  id: HumanLungDummy
+  name: HumanBodyDummy
+  id: HumanBodyDummy
   components:
   - type: SolutionContainerManager
   - type: Body
@@ -53,7 +52,11 @@ namespace Content.IntegrationTests.Tests.Body
         public async Task AirConsistencyTest()
         {
             // --- Setup
-            await using var pairTracker = await PoolManager.GetServerClient();
+            await using var pairTracker = await PoolManager.GetServerClient(new PoolSettings
+            {
+                NoClient = true,
+                ExtraPrototypes = Prototypes
+            });
             var server = pairTracker.Pair.Server;
 
             await server.WaitIdleAsync();
@@ -101,7 +104,7 @@ namespace Content.IntegrationTests.Tests.Body
             {
                 var coords = new Vector2(0.5f, -1f);
                 var coordinates = new EntityCoordinates(grid.Value, coords);
-                human = entityManager.SpawnEntity("HumanLungDummy", coordinates);
+                human = entityManager.SpawnEntity("HumanBodyDummy", coordinates);
                 respSys = entityManager.System<RespiratorSystem>();
                 metaSys = entityManager.System<MetabolizerSystem>();
                 relevantAtmos = entityManager.GetComponent<GridAtmosphereComponent>(grid.Value);
@@ -138,7 +141,11 @@ namespace Content.IntegrationTests.Tests.Body
         [Test]
         public async Task NoSuffocationTest()
         {
-            await using var pairTracker = await PoolManager.GetServerClient();
+            await using var pairTracker = await PoolManager.GetServerClient(new PoolSettings
+            {
+                NoClient = true,
+                ExtraPrototypes = Prototypes
+            });
             var server = pairTracker.Pair.Server;
 
             var mapManager = server.ResolveDependency<IMapManager>();
@@ -172,7 +179,7 @@ namespace Content.IntegrationTests.Tests.Body
                 var center = new Vector2(0.5f, 0.5f);
 
                 var coordinates = new EntityCoordinates(grid.Value, center);
-                human = entityManager.SpawnEntity("HumanLungDummy", coordinates);
+                human = entityManager.SpawnEntity("HumanBodyDummy", coordinates);
 
                 var mixture = entityManager.System<AtmosphereSystem>().GetContainingMixture(human);
 #pragma warning disable NUnit2045

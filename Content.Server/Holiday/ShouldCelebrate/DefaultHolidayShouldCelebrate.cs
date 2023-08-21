@@ -2,7 +2,7 @@ using Content.Server.Holiday.Interfaces;
 
 namespace Content.Server.Holiday.ShouldCelebrate
 {
-    [Virtual, DataDefinition]
+    [Virtual]
     public class DefaultHolidayShouldCelebrate : IHolidayShouldCelebrate
     {
         public virtual bool ShouldCelebrate(DateTime date, HolidayPrototype holiday)

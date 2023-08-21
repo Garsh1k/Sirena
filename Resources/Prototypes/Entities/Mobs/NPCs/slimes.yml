@@ -9,8 +9,7 @@
     factions:
     - SimpleNeutral
   - type: HTN
-    rootTask:
-      task: SimpleHostileCompound
+    rootTask: SimpleHostileCompound
   - type: Sprite
     drawdepth: Mobs
     sprite: Mobs/Aliens/slimes.rsi

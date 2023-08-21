@@ -306,7 +306,7 @@ public abstract partial class SharedBuckleSystem
 
         AppearanceSystem.SetData(strapUid, StrapVisuals.State, true);
 
-        Dirty(strapUid, strapComp);
+        Dirty(strapComp);
         return true;
     }
 

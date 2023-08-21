@@ -11,8 +11,8 @@ namespace Content.Server.Forensics
         public override void Initialize()
         {
             SubscribeLocalEvent<FingerprintComponent, ContactInteractionEvent>(OnInteract);
-            SubscribeLocalEvent<FingerprintComponent, MapInitEvent>(OnFingerprintInit);
-            SubscribeLocalEvent<DnaComponent, MapInitEvent>(OnDNAInit);
+            SubscribeLocalEvent<FingerprintComponent, ComponentInit>(OnFingeprintInit);
+            SubscribeLocalEvent<DnaComponent, ComponentInit>(OnDNAInit);
         }
 
         private void OnInteract(EntityUid uid, FingerprintComponent component, ContactInteractionEvent args)
@@ -20,31 +20,31 @@ namespace Content.Server.Forensics
             ApplyEvidence(uid, args.Other);
         }
 
-        private void OnFingerprintInit(EntityUid uid, FingerprintComponent component, MapInitEvent args)
+        private void OnFingeprintInit(EntityUid uid, FingerprintComponent component, ComponentInit args)
         {
             component.Fingerprint = GenerateFingerprint();
         }
 
-        private void OnDNAInit(EntityUid uid, DnaComponent component, MapInitEvent args)
+        private void OnDNAInit(EntityUid uid, DnaComponent component, ComponentInit args)
         {
             component.DNA = GenerateDNA();
         }
 
         private string GenerateFingerprint()
         {
-            var fingerprint = new byte[16];
+            byte[] fingerprint = new byte[16];
             _random.NextBytes(fingerprint);
             return Convert.ToHexString(fingerprint);
         }
 
         private string GenerateDNA()
         {
-            var letters = new[] { "A", "C", "G", "T" };
-            var DNA = string.Empty;
+            var letters = new List<string> { "A", "C", "G", "T" };
+            string DNA = String.Empty;
 
-            for (var i = 0; i < 16; i++)
+            for (int i = 0; i < 16; i++)
             {
-                DNA += letters[_random.Next(letters.Length)];
+                DNA += letters[_random.Next(letters.Count)];
             }
 
             return DNA;

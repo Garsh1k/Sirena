@@ -50,5 +50,4 @@ public sealed class AmbientSoundComponentState : ComponentState
     public bool Enabled { get; init; }
     public float Range { get; init; }
     public float Volume { get; init; }
-    public SoundSpecifier Sound { get; init; } = default!;
 }

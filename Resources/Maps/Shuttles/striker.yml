@@ -1241,7 +1241,7 @@ entities:
       type: DeviceNetwork
     - enabled: False
       type: AmbientSound
-- proto: GeneratorBasic15kW
+- proto: GeneratorUranium
   entities:
   - uid: 41
     components:

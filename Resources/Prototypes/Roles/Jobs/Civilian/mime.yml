@@ -7,7 +7,7 @@
   - !type:OverallPlaytimeRequirement
       time: 90000 #25 hrs # Corvax-RoleTime
   startingGear: MimeGear
-  icon: "JobIconMime"
+  icon: "Mime"
   supervisors: job-supervisors-hop
   access:
   - Theatre

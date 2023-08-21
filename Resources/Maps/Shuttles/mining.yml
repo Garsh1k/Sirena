@@ -982,7 +982,7 @@ entities:
     - pos: -1.5,-5.5
       parent: 181
       type: Transform
-- proto: GeneratorBasic15kW
+- proto: GeneratorPlasma
   entities:
   - uid: 67
     components:

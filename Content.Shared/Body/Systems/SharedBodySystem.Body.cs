@@ -8,14 +8,11 @@ using Content.Shared.Coordinates;
 using Content.Shared.DragDrop;
 using Robust.Shared.Containers;
 using Robust.Shared.GameStates;
-using Robust.Shared.Network;
 
 namespace Content.Shared.Body.Systems;
 
 public partial class SharedBodySystem
 {
-    [Dependency] private readonly INetManager _netManager = default!;
-
     public void InitializeBody()
     {
         SubscribeLocalEvent<BodyComponent, ComponentInit>(OnBodyInit);
@@ -37,10 +34,7 @@ public partial class SharedBodySystem
             return;
 
         var prototype = Prototypes.Index<BodyPrototype>(body.Prototype);
-
-        if (!_netManager.IsClient || bodyId.IsClientSide())
-            InitBody(body, prototype);
-
+        InitBody(body, prototype);
         Dirty(body); // Client doesn't actually spawn the body, need to sync it
     }
 
@@ -54,7 +48,7 @@ public partial class SharedBodySystem
         if (args.Current is not BodyComponentState state)
             return;
 
-        body.Root = state.Root; // TODO use containers. This is broken and does not work.
+        body.Root = state.Root;
         body.GibSound = state.GibSound;
     }
 
@@ -78,21 +72,7 @@ public partial class SharedBodySystem
         return true;
     }
 
-    protected void InitBody(BodyComponent body, BodyPrototype prototype)
-    {
-        var root = prototype.Slots[prototype.Root];
-        Containers.EnsureContainer<Container>(body.Owner, BodyContainerId);
-        if (root.Part == null)
-            return;
-        var bodyId = Spawn(root.Part, body.Owner.ToCoordinates());
-        var partComponent = Comp<BodyPartComponent>(bodyId);
-        var slot = new BodyPartSlot(root.Part, body.Owner, partComponent.PartType);
-        body.Root = slot;
-        partComponent.Body = bodyId;
-
-        AttachPart(bodyId, slot, partComponent);
-        InitPart(partComponent, prototype, prototype.Root);
-    }
+    protected abstract void InitBody(BodyComponent body, BodyPrototype prototype);
 
     protected void InitPart(BodyPartComponent parent, BodyPrototype prototype, string slotId, HashSet<string>? initialized = null)
     {

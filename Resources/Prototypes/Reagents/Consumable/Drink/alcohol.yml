@@ -361,7 +361,7 @@
 
 - type: reagent
   id: Champagne
-  name: reagent-name-champagne
+  name: reagent-name-сhampagne
   parent: BaseAlcohol
   desc: reagent-desc-champagne
   physicalDesc: reagent-physical-desc-strong-smelling

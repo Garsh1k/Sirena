@@ -507,9 +507,6 @@
           Quantity: 7
         - ReagentId: Vitamin
           Quantity: 12
-  - type: Tag
-    tags:
-      - ClothMade
 # Tastes like bun, ectoplasm.
 
 - type: entity
@@ -800,7 +797,7 @@
     flavors:
       - bun
       - meaty
-      - acid
+      - acidic
   - type: Sprite
     state: x
   - type: SolutionContainerManager

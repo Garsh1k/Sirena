@@ -1243,7 +1243,7 @@ entities:
       type: Transform
     - enabled: False
       type: AmbientSound
-- proto: GeneratorBasic15kW
+- proto: GeneratorUranium
   entities:
   - uid: 114
     components:

@@ -96,7 +96,8 @@ namespace Content.Server.Database
                 .HasKey(log => new {log.Id, log.RoundId});
 
             modelBuilder.Entity<AdminLog>()
-                .Property(log => log.Id);
+                .Property(log => log.Id)
+                .ValueGeneratedOnAdd();
 
             modelBuilder.Entity<AdminLog>()
                 .HasIndex(log => log.Date);
@@ -491,7 +492,7 @@ namespace Content.Server.Database
     [Index(nameof(Type))]
     public class AdminLog
     {
-        [Key]
+        [Key, DatabaseGenerated(DatabaseGeneratedOption.Identity)]
         public int Id { get; set; }
 
         [Key, ForeignKey("Round")] public int RoundId { get; set; }

@@ -32,7 +32,6 @@
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
 
 - type: entity
   name: Old Ian
@@ -91,15 +90,13 @@
     factions:
       - PetsNT
   - type: HTN
-    rootTask:
-      task: SimpleHostileCompound
+    rootTask: SimpleHostileCompound
   - type: Grammar
     attributes:
       gender: female
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
 
 - type: entity
   name: Exception
@@ -116,7 +113,6 @@
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
 
 - type: entity
   name: Floppa
@@ -141,7 +137,6 @@
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
 
 - type: entity
   name: Bandito
@@ -155,7 +150,6 @@
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
 
 - type: entity
   name: bingus
@@ -214,7 +208,6 @@
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
 
 - type: entity
   name: mcgriff
@@ -276,7 +269,6 @@
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
 
 - type: entity
   name: Paperwork
@@ -310,6 +302,9 @@
     attributes:
       proper: true
       gender: male
+  - type: Tag
+    tags:
+    - CannotSuicide
 
 - type: entity
   name: Walter
@@ -371,7 +366,6 @@
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
 
 - type: entity
   name: Morty
@@ -388,7 +382,6 @@
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
 
 - type: entity
   name: Morticia
@@ -405,7 +398,6 @@
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
 
 - type: entity
   name: Alexander
@@ -419,7 +411,8 @@
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
+    - DoorBumpOpener
+    - Pig
 
 - type: entity
   name: Renault
@@ -442,7 +435,6 @@
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
 
 - type: entity
   name: Hamlet
@@ -476,8 +468,8 @@
   - type: Tag
     tags:
     - CannotSuicide
+    - Trash
     - Hamster
-    - VimPilot
 
 - type: entity
   name: Shiva
@@ -495,8 +487,7 @@
       state: shiva
       sprite: Mobs/Pets/shiva.rsi
   - type: HTN
-    rootTask:
-      task: SimpleHostileCompound
+    rootTask: SimpleHostileCompound
   - type: Physics
   - type: Fixtures
     fixtures:
@@ -546,7 +537,6 @@
   - type: Tag
     tags:
     - CannotSuicide
-    - VimPilot
 
 - type: entity
   name: Willow
@@ -602,7 +592,6 @@
     - FootstepSound
     - DoorBumpOpener
     - CannotSuicide
-    - VimPilot
   - type: DamageStateVisuals
     states:
       Alive:

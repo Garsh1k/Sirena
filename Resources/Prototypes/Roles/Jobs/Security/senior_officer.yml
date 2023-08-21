@@ -17,7 +17,7 @@
       department: Security
       time: 216000 # 60 hrs
   startingGear: SeniorOfficerGear
-  icon: "JobIconSeniorOfficer"
+  icon: "SeniorOfficer"
   supervisors: job-supervisors-hos
   canBeAntag: false
   access:

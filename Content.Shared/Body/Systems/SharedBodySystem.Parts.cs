@@ -42,9 +42,9 @@ public partial class SharedBodySystem
             return;
 
         part.Body = state.Body;
-        part.ParentSlot = state.ParentSlot; // TODO use containers. This is broken and does not work.
-        part.Children = state.Children; // TODO use containers. This is broken and does not work.
-        part.Organs = state.Organs; // TODO end my suffering.
+        part.ParentSlot = state.ParentSlot;
+        part.Children = state.Children;
+        part.Organs = state.Organs;
         part.PartType = state.PartType;
         part.IsVital = state.IsVital;
         part.Symmetry = state.Symmetry;
@@ -55,7 +55,7 @@ public partial class SharedBodySystem
         if (part.ParentSlot is { } slot)
         {
             slot.Child = null;
-            DirtyAllComponents(slot.Parent);
+            Dirty(slot.Parent);
         }
 
         foreach (var childSlot in part.Children.Values.ToArray())
@@ -207,8 +207,8 @@ public partial class SharedBodySystem
             part.Body = null;
         }
 
-        DirtyAllComponents(slot.Parent);
-        DirtyAllComponents(partId.Value);
+        Dirty(slot.Parent);
+        Dirty(partId.Value);
 
         if (part.Body is { } newBody)
         {
@@ -226,7 +226,7 @@ public partial class SharedBodySystem
                 RaiseLocalEvent(organ.Id, new AddedToBodyEvent(newBody), true);
             }
 
-            DirtyAllComponents(newBody);
+            Dirty(newBody);
         }
 
         return true;
@@ -281,8 +281,8 @@ public partial class SharedBodySystem
             }
         }
 
-        DirtyAllComponents(slot.Parent);
-        DirtyAllComponents(partId.Value);
+        Dirty(slot.Parent);
+        Dirty(partId.Value);
 
         return true;
     }

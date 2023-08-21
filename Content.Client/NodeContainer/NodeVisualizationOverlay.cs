@@ -65,7 +65,7 @@ namespace Content.Client.NodeContainer
             var mousePos = _inputManager.MouseScreenPosition.Position;
             _mouseWorldPos = args
                 .ViewportControl!
-                .PixelToMap(mousePos)
+                .ScreenToMap(new Vector2(mousePos.X, mousePos.Y))
                 .Position;
 
             if (_hovered == null)

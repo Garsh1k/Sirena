@@ -9,19 +9,18 @@ namespace Content.IntegrationTests.Tests.Gravity
     [TestOf(typeof(GravityGeneratorComponent))]
     public sealed class WeightlessStatusTests
     {
-        [TestPrototypes]
         private const string Prototypes = @"
 - type: entity
-  name: HumanWeightlessDummy
-  id: HumanWeightlessDummy
+  name: HumanDummy
+  id: HumanDummy
   components:
   - type: Alerts
   - type: Physics
     bodyType: Dynamic
 
 - type: entity
-  name: WeightlessGravityGeneratorDummy
-  id: WeightlessGravityGeneratorDummy
+  name: GravityGeneratorDummy
+  id: GravityGeneratorDummy
   components:
   - type: GravityGenerator
     chargeRate: 1000000000 # Set this really high so it discharges in a single tick.
@@ -33,7 +32,11 @@ namespace Content.IntegrationTests.Tests.Gravity
         [Test]
         public async Task WeightlessStatusTest()
         {
-            await using var pairTracker = await PoolManager.GetServerClient();
+            await using var pairTracker = await PoolManager.GetServerClient(new PoolSettings
+            {
+                NoClient = true,
+                ExtraPrototypes = Prototypes
+            });
             var server = pairTracker.Pair.Server;
 
             var entityManager = server.ResolveDependency<IEntityManager>();
@@ -45,7 +48,7 @@ namespace Content.IntegrationTests.Tests.Gravity
 
             await server.WaitAssertion(() =>
             {
-                human = entityManager.SpawnEntity("HumanWeightlessDummy", testMap.GridCoords);
+                human = entityManager.SpawnEntity("HumanDummy", testMap.GridCoords);
 
                 Assert.That(entityManager.TryGetComponent(human, out AlertsComponent alerts));
             });
@@ -58,7 +61,7 @@ namespace Content.IntegrationTests.Tests.Gravity
                 // No gravity without a gravity generator
                 Assert.That(alertsSystem.IsShowingAlert(human, AlertType.Weightless));
 
-                generatorUid = entityManager.SpawnEntity("WeightlessGravityGeneratorDummy", entityManager.GetComponent<TransformComponent>(human).Coordinates);
+                generatorUid = entityManager.SpawnEntity("GravityGeneratorDummy", entityManager.GetComponent<TransformComponent>(human).Coordinates);
             });
 
             // Let WeightlessSystem and GravitySystem tick

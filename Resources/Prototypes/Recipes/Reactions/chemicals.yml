@@ -21,11 +21,11 @@
 - type: reaction
   id: Phenol
   reactants:
-    Oxygen:
+    Water:
       amount: 1
-    Hydrogen:
+    Chlorine:
       amount: 1
-    Carbon:
+    Oil:
       amount: 1
   products:
     Phenol: 3
@@ -57,7 +57,7 @@
   reactants:
     SulfuricAcid:
       amount: 1
-    Plasma:
+    Chlorine:
       amount: 1
     Potassium:
       amount: 1
@@ -176,24 +176,6 @@
       prototypeId: AluminiumMetalFoam
       sound:
         path: /Audio/Effects/extinguish.ogg
-
-- type: reaction
-  id: UraniumEmpExplosion
-  impact: High
-  priority: 20
-  reactants:
-    Iron:
-      amount: 1
-    Uranium:
-      amount: 1
-    Aluminium:
-      amount: 1
-  effects:
-    - !type:EmpReactionEffect
-      rangePerUnit: 0.2
-      maxRange: 6
-      energyConsumption: 12500
-      duration: 15
 
 - type: reaction
   id: TableSalt
@@ -365,12 +347,14 @@
   reactants:
     Ethyloxyephedrine:
       amount: 1
-    SodiumCarbonate:
+    Charcoal:
+      amount: 1
+    Pax:
       amount: 1
     Coffee:
       amount: 1
   products:
-    Diphenylmethylamine: 3
+    Diphenylmethylamine: 2
 
 - type: reaction
   id: SodiumCarbonate

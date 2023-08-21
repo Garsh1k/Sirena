@@ -1,6 +1,6 @@
 ﻿[game]
-hostname = "🛰️ Corvax — Эхо ☄️"
-desc = "[Требуется 10 часов на другом сервере Corvax!]\nКорвакс первый русскоязычный проект в Space Station 14.\nНа этом сервере средние требования к RP.\nИмеется интеграция TTS (Text-To-Speech)."
+hostname = "[RU][MRP][TTS] Corvax ☄️ Echo (ss14.ru)"
+desc = "[Требуется 10 часов на другом сервере Corvax]\n[Имеется интеграция TTS (Text-To-Speech)]\nРусскоязычный сервер проекта Corvax со средним уровнем РП отыгрыша"
 map_pool = "CorvaxDefaultMapPool"
 maxplayers = 160
 soft_max_players = 70

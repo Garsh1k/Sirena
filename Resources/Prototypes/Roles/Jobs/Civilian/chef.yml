@@ -4,7 +4,7 @@
   description: job-description-chef
   playTimeTracker: JobChef
   startingGear: ChefGear
-  icon: "JobIconChef"
+  icon: "Chef"
   supervisors: job-supervisors-hop
   access:
   - Service

@@ -44,6 +44,9 @@ public sealed partial class ShuttleSystem : SharedShuttleSystem
 
     public const float TileMassMultiplier = 0.5f;
 
+    public const float ShuttleLinearDamping = 0.05f;
+    public const float ShuttleAngularDamping = 0.05f;
+
     public override void Initialize()
     {
         base.Initialize();
@@ -122,7 +125,7 @@ public sealed partial class ShuttleSystem : SharedShuttleSystem
 
         if (component.Enabled)
         {
-            Enable(uid, physicsComponent, component);
+            Enable(uid, physicsComponent);
         }
     }
 
@@ -135,7 +138,7 @@ public sealed partial class ShuttleSystem : SharedShuttleSystem
 
         if (component.Enabled)
         {
-            Enable(uid, physicsComponent, component);
+            Enable(uid, physicsComponent);
         }
         else
         {
@@ -143,15 +146,15 @@ public sealed partial class ShuttleSystem : SharedShuttleSystem
         }
     }
 
-    private void Enable(EntityUid uid, PhysicsComponent component, ShuttleComponent shuttle)
+    private void Enable(EntityUid uid, PhysicsComponent component)
     {
         FixturesComponent? manager = null;
 
         _physics.SetBodyType(uid, BodyType.Dynamic, manager: manager, body: component);
         _physics.SetBodyStatus(component, BodyStatus.InAir);
         _physics.SetFixedRotation(uid, false, manager: manager, body: component);
-        _physics.SetLinearDamping(component, shuttle.LinearDamping);
-        _physics.SetAngularDamping(component, shuttle.AngularDamping);
+        _physics.SetLinearDamping(component, ShuttleLinearDamping);
+        _physics.SetAngularDamping(component, ShuttleAngularDamping);
     }
 
     private void Disable(EntityUid uid, PhysicsComponent component)

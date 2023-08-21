@@ -12,8 +12,7 @@ namespace Content.IntegrationTests.Tests.Utility
     {
         private const string BlockerDummyId = "BlockerDummy";
 
-        [TestPrototypes]
-        private const string Prototypes = $@"
+        private static readonly string Prototypes = $@"
 - type: entity
   id: {BlockerDummyId}
   name: {BlockerDummyId}
@@ -32,7 +31,11 @@ namespace Content.IntegrationTests.Tests.Utility
         [Test]
         public async Task Test()
         {
-            await using var pairTracker = await PoolManager.GetServerClient();
+            await using var pairTracker = await PoolManager.GetServerClient(new PoolSettings
+            {
+                NoClient = true,
+                ExtraPrototypes = Prototypes
+            });
             var server = pairTracker.Pair.Server;
 
             var testMap = await PoolManager.CreateTestMap(pairTracker);

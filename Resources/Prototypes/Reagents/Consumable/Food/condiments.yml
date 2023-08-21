@@ -73,8 +73,7 @@
   group: Foods
   desc: reagent-desc-ketchunaise
   physicalDesc: reagent-physical-desc-saucey
-  #I love it when people just make up fake prototypes.
-  #flavor: piquant
+  flavor: piquant
   color: "#fba399"
   recognizable: true
 
@@ -86,16 +85,6 @@
   physicalDesc: reagent-physical-desc-thick
   flavor: sour
   color: "#f9f5e5"
-  recognizable: true
-
-- type: reagent
-  id: Mustard
-  name: reagent-name-mustard
-  group: Foods
-  desc: reagent-desc-mustard
-  physicalDesc: reagent-physical-desc-thick
-  flavor: sour
-  color: "#ffdb58"
   recognizable: true
 
 - type: reagent

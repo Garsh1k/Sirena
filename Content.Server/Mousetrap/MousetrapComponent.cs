@@ -4,8 +4,7 @@ namespace Content.Server.Mousetrap;
 public sealed class MousetrapComponent : Component
 {
     [ViewVariables]
-	[DataField("isActive")]
-    public bool IsActive = false;
+    public bool IsActive;
 
     /// <summary>
     ///     Set this to change where the

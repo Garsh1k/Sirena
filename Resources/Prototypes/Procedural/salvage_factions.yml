@@ -22,10 +22,6 @@
       amount: 3
     prob: 0.25
   - entries:
-      - id: MobXenoSpitter
-        amount: 2
-    prob: 0.25
-  - entries:
     - id: MobXenoRavager
       amount: 1
     prob: 0.1

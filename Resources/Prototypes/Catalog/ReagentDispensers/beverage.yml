@@ -27,6 +27,12 @@
 - type: reagentDispenserInventory
   id: BoozeDispenserInventory
   inventory:
+  - LemonLime
+  - Sugar
+  - JuiceOrange
+  - JuiceLime
+  - SodaWater
+  - TonicWater
   - Beer
   - CoffeeLiqueur
   - Whiskey

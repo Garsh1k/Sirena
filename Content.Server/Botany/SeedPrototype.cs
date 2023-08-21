@@ -125,9 +125,9 @@ public class SeedData
 
     #region Tolerances
 
-    [DataField("nutrientConsumption")] public float NutrientConsumption = 0.75f;
+    [DataField("nutrientConsumption")] public float NutrientConsumption = 0.25f;
 
-    [DataField("waterConsumption")] public float WaterConsumption = 0.5f;
+    [DataField("waterConsumption")] public float WaterConsumption = 3f;
     [DataField("idealHeat")] public float IdealHeat = 293f;
     [DataField("heatTolerance")] public float HeatTolerance = 10f;
     [DataField("idealLight")] public float IdealLight = 7f;

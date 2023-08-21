@@ -16,7 +16,7 @@ public sealed class TypingIndicatorVisualizerSystem : VisualizerSystem<TypingInd
 
         if (!_prototypeManager.TryIndex<TypingIndicatorPrototype>(component.Prototype, out var proto))
         {
-            Log.Error($"Unknown typing indicator id: {component.Prototype}");
+            Logger.Error($"Unknown typing indicator id: {component.Prototype}");
             return;
         }
 

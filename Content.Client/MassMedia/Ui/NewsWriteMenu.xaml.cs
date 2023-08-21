@@ -32,8 +32,7 @@ public sealed partial class NewsWriteMenu : DefaultWindow
 
         for (int i = 0; i < articles.Length; i++)
         {
-            var article = articles[i];
-            var mini = new MiniArticleCardControl(article.Name, (article.Author != null ? article.Author : Loc.GetString("news-read-ui-no-author")));
+            var mini = new MiniArticleCardControl(articles[i].Name);
             mini.ArtcileNum = i;
             mini.OnDeletePressed += () => DeleteButtonPressed?.Invoke(mini.ArtcileNum);
 

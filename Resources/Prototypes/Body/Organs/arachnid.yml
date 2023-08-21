@@ -45,6 +45,7 @@
     layers:
       - state: lung-l
       - state: lung-r
+  - type: Organ
   - type: Lung
   - type: Metabolizer
     updateFrequency: 1.5
@@ -73,6 +74,7 @@
   components:
   - type: Sprite
     state: heart-on
+  - type: Organ
   - type: Metabolizer
     updateFrequency: 1.5
     maxReagents: 2
@@ -91,6 +93,7 @@
   components:
   - type: Sprite
     state: liver
+  - type: Organ
   - type: Metabolizer # The liver metabolizes certain chemicals only, like alcohol.
     updateFrequency: 1.5
     maxReagents: 1
@@ -110,6 +113,7 @@
     layers:
       - state: kidney-l
       - state: kidney-r
+  - type: Organ
   # The kidneys just remove anything that doesn't currently have any metabolisms, as a stopgap.
   - type: Metabolizer
     updateFrequency: 1.5
@@ -127,6 +131,7 @@
     layers:
       - state: eyeball-l
       - state: eyeball-r
+  - type: Organ
 
 - type: entity
   id: OrganArachnidTongue
@@ -136,3 +141,4 @@
   components:
   - type: Sprite
     state: tongue
+  - type: Organ

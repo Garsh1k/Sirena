@@ -40,7 +40,7 @@ public sealed class LizardAccentSystem : EntitySystem
         message = Regex.Replace(
             message,
             "С+",
-            _random.Pick(new List<string>() { "СС", "ССС" })
+            _random.Pick(new List<string>() { "Сс", "Ссс" })
         );
         // з => ссс
         message = Regex.Replace(
@@ -52,7 +52,7 @@ public sealed class LizardAccentSystem : EntitySystem
         message = Regex.Replace(
             message,
             "З+",
-            _random.Pick(new List<string>() { "СС", "ССС" })
+            _random.Pick(new List<string>() { "Сс", "Ссс" })
         );
         // ш => шшш
         message = Regex.Replace(
@@ -64,7 +64,7 @@ public sealed class LizardAccentSystem : EntitySystem
         message = Regex.Replace(
             message,
             "Ш+",
-            _random.Pick(new List<string>() { "ШШ", "ШШШ" })
+            _random.Pick(new List<string>() { "Шш", "Шшш" })
         );
         // ч => щщщ
         message = Regex.Replace(
@@ -76,7 +76,7 @@ public sealed class LizardAccentSystem : EntitySystem
         message = Regex.Replace(
             message,
             "Ч+",
-            _random.Pick(new List<string>() { "ЩЩ", "ЩЩЩ" })
+            _random.Pick(new List<string>() { "Щщ", "Щщщ" })
         );
         // Corvax-Localization-End
         args.Message = message;

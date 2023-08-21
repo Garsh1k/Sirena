@@ -8,8 +8,7 @@ namespace Content.IntegrationTests.Tests.Destructible
         public const string DestructibleDamageTypeEntityId = "DestructibleTestsDestructibleDamageTypeEntity";
         public const string DestructibleDamageGroupEntityId = "DestructibleTestsDestructibleDamageGroupEntity";
 
-        [TestPrototypes]
-        public const string DamagePrototypes = $@"
+        public static readonly string Prototypes = $@"
 - type: damageType
   id: TestBlunt
 

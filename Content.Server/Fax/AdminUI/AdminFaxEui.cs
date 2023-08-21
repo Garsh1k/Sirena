@@ -1,10 +1,9 @@
-using Content.Server.DeviceNetwork.Components;
+﻿using Content.Server.DeviceNetwork.Components;
 using Content.Server.EUI;
 using Content.Server.Ghost.Components;
 using Content.Shared.Eui;
 using Content.Shared.Fax;
 using Content.Shared.Follower;
-using Content.Shared.Paper;
 
 namespace Content.Server.Fax.AdminUI;
 
@@ -54,8 +53,7 @@ public sealed class AdminFaxEui : BaseEui
             }
             case AdminFaxEuiMsg.Send sendData:
             {
-                var printout = new FaxPrintout(sendData.Content, sendData.Title, null, sendData.StampState,
-                        new() { new StampDisplayInfo { StampedName = sendData.From, StampedColor = sendData.StampColor } });
+                var printout = new FaxPrintout(sendData.Content, sendData.Title, null, sendData.StampState, new() { sendData.From });
                 _faxSystem.Receive(sendData.Target, printout);
                 break;
             }

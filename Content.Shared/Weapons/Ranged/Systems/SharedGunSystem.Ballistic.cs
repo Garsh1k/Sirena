@@ -50,7 +50,7 @@ public abstract partial class SharedGunSystem
         Audio.PlayPredicted(component.SoundInsert, uid, args.User);
         args.Handled = true;
         UpdateBallisticAppearance(uid, component);
-        Dirty(uid, component);
+        Dirty(component);
     }
 
     private void OnBallisticAfterInteract(EntityUid uid, BallisticAmmoProviderComponent component, AfterInteractEvent args)
@@ -130,19 +130,15 @@ public abstract partial class SharedGunSystem
 
     private void OnBallisticVerb(EntityUid uid, BallisticAmmoProviderComponent component, GetVerbsEvent<Verb> args)
     {
-        if (!args.CanAccess || !args.CanInteract || args.Hands == null || !component.Cycleable)
+        if (!args.CanAccess || !args.CanInteract || args.Hands == null)
             return;
-
-        if (component.Cycleable)
-        {
+        if (component.Cycleable == true)
             args.Verbs.Add(new Verb()
             {
                 Text = Loc.GetString("gun-ballistic-cycle"),
                 Disabled = GetBallisticShots(component) == 0,
                 Act = () => ManualCycle(uid, component, Transform(uid).MapPosition, args.User),
             });
-
-        }
     }
 
     private void OnBallisticExamine(EntityUid uid, BallisticAmmoProviderComponent component, ExaminedEvent args)
@@ -155,9 +151,6 @@ public abstract partial class SharedGunSystem
 
     private void ManualCycle(EntityUid uid, BallisticAmmoProviderComponent component, MapCoordinates coordinates, EntityUid? user = null, GunComponent? gunComp = null)
     {
-        if (!component.Cycleable)
-            return;
-
         // Reset shotting for cycling
         if (Resolve(uid, ref gunComp, false) &&
             gunComp is { FireRate: > 0f } &&
@@ -166,10 +159,12 @@ public abstract partial class SharedGunSystem
             gunComp.NextFire = Timing.CurTime + TimeSpan.FromSeconds(1 / gunComp.FireRate);
         }
 
-        Dirty(uid, component);
+        Dirty(component);
         Audio.PlayPredicted(component.SoundRack, uid, user);
 
         var shots = GetBallisticShots(component);
+        component.Cycled = true;
+
         Cycle(uid, component, coordinates);
 
         var text = Loc.GetString(shots == 0 ? "gun-ballistic-cycled-empty" : "gun-ballistic-cycled");
@@ -184,9 +179,6 @@ public abstract partial class SharedGunSystem
     private void OnBallisticInit(EntityUid uid, BallisticAmmoProviderComponent component, ComponentInit args)
     {
         component.Container = Containers.EnsureContainer<Container>(uid, "ballistic-ammo");
-        // TODO: This is called twice though we need to support loading appearance data (and we need to call it on MapInit
-        // to ensure it's correct).
-        UpdateBallisticAppearance(uid, component);
     }
 
     private void OnBallisticMapInit(EntityUid uid, BallisticAmmoProviderComponent component, MapInitEvent args)
@@ -196,8 +188,7 @@ public abstract partial class SharedGunSystem
         if (component.FillProto != null)
         {
             component.UnspawnedCount = Math.Max(0, component.Capacity - component.Container.ContainedEntities.Count);
-            UpdateBallisticAppearance(uid, component);
-            Dirty(uid, component);
+            Dirty(component);
         }
     }
 
@@ -210,6 +201,9 @@ public abstract partial class SharedGunSystem
     {
         for (var i = 0; i < args.Shots; i++)
         {
+            if (!component.Cycled)
+                break;
+
             EntityUid entity;
 
             if (component.Entities.Count > 0)
@@ -217,6 +211,14 @@ public abstract partial class SharedGunSystem
                 entity = component.Entities[^1];
 
                 args.Ammo.Add((entity, EnsureComp<AmmoComponent>(entity)));
+
+                // Leave the entity as is if it doesn't auto cycle
+                // TODO: Suss this out with NewAmmoComponent as I don't think it gets removed from container properly
+                if (!component.AutoCycle)
+                {
+                    return;
+                }
+
                 component.Entities.RemoveAt(component.Entities.Count - 1);
                 component.Container.Remove(entity);
             }
@@ -225,11 +227,30 @@ public abstract partial class SharedGunSystem
                 component.UnspawnedCount--;
                 entity = Spawn(component.FillProto, args.Coordinates);
                 args.Ammo.Add((entity, EnsureComp<AmmoComponent>(entity)));
+
+                // Put it back in if it doesn't auto-cycle
+                if (HasComp<CartridgeAmmoComponent>(entity) && !component.AutoCycle)
+                {
+                    if (!entity.IsClientSide())
+                    {
+                        component.Entities.Add(entity);
+                        component.Container.Insert(entity);
+                    }
+                    else
+                    {
+                        component.UnspawnedCount++;
+                    }
+                }
+            }
+
+            if (!component.AutoCycle)
+            {
+                component.Cycled = false;
             }
         }
 
         UpdateBallisticAppearance(uid, component);
-        Dirty(uid, component);
+        Dirty(component);
     }
 
     private void OnBallisticAmmoCount(EntityUid uid, BallisticAmmoProviderComponent component, ref GetAmmoCountEvent args)

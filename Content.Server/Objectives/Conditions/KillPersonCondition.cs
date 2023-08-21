@@ -24,11 +24,14 @@ namespace Content.Server.Objectives.Conditions
         {
             get
             {
-                var targetName = Target?.CharacterName ?? "Unknown";
+                var targetName = string.Empty;
                 var jobName = Target?.CurrentJob?.Name ?? "Unknown";
 
                 if (Target == null)
                     return Loc.GetString("objective-condition-kill-person-title", ("targetName", targetName), ("job", jobName));
+
+                if (Target.OwnedEntity is {Valid: true} owned)
+                    targetName = EntityManager.GetComponent<MetaDataComponent>(owned).EntityName;
 
                 return Loc.GetString("objective-condition-kill-person-title", ("targetName", targetName), ("job", jobName));
             }

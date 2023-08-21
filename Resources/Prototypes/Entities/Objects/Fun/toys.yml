@@ -721,11 +721,6 @@
     size: 24
     sprite: Objects/Fun/toys.rsi
     heldPrefix: synb
-  - type: Damageable
-    damageContainer: Inorganic
-  - type: Tag
-    tags:
-    - Balloon
 
 - type: entity
   parent: BaseItem
@@ -740,11 +735,6 @@
     size: 24
     sprite: Objects/Fun/toys.rsi
     heldPrefix: corgib
-  - type: Damageable
-    damageContainer: Inorganic
-  - type: Tag
-    tags:
-    - Balloon
 
 - type: entity
   parent: BaseItem
@@ -827,8 +817,6 @@
             shader: unshaded
     - type: DisarmMalus
       malus: 0
-    - type: StaminaDamageOnHit
-      damage: 8
     - type: MeleeWeapon
       damage:
         types:

@@ -72,5 +72,3 @@ ent-WatermelonSeeds = пакет семян арбуза
     .desc = { ent-SeedBase.desc }
 ent-GrapeSeeds = пакет семян винограда
     .desc = { ent-SeedBase.desc }
-ent-CocoaSeeds = пакет семян какао-бобов
-    .desc = { ent-SeedBase.desc }

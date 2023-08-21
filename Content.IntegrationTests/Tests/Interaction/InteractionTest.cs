@@ -120,8 +120,7 @@ public abstract partial class InteractionTest
 
 
     // Simple mob that has one hand and can perform misc interactions.
-    [TestPrototypes]
-    private const string TestPrototypes = @"
+    public const string TestPrototypes = @"
 - type: entity
   id: InteractionTestMob
   components:
@@ -140,7 +139,7 @@ public abstract partial class InteractionTest
     [SetUp]
     public virtual async Task Setup()
     {
-        PairTracker = await PoolManager.GetServerClient(new PoolSettings { Connected = true });
+        PairTracker = await PoolManager.GetServerClient(new PoolSettings { ExtraPrototypes = TestPrototypes });
 
         // server dependencies
         SEntMan = Server.ResolveDependency<IEntityManager>();
@@ -234,14 +233,9 @@ public abstract partial class InteractionTest
     }
 
     [TearDown]
-    public async Task TearDownInternal()
+    public virtual async Task Cleanup()
     {
         await Server.WaitPost(() => MapMan.DeleteMap(MapId));
         await PairTracker.CleanReturnAsync();
-        await TearDown();
-    }
-
-    protected virtual async Task TearDown()
-    {
     }
 }

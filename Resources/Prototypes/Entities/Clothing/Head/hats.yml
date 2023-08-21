@@ -21,7 +21,6 @@
     sprite: Clothing/Head/Hats/beret.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -48,7 +47,6 @@
     sprite: Clothing/Head/Hats/beret_rnd.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -64,7 +62,6 @@
     sprite: Clothing/Head/Hats/beret_engineering.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -80,7 +77,6 @@
     sprite: Clothing/Head/Hats/beret_hos.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -140,7 +136,6 @@
     sprite: Clothing/Head/Hats/captain.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -173,7 +168,7 @@
 - type: entity
   parent: ClothingHeadBase
   id: ClothingHeadHatChef
-  name: chef's hat
+  name: chefs hat
   description: "It's a hat used by chefs to keep hair out of your food. Judging by the food in the mess, they don't work."
   components:
   - type: Sprite
@@ -191,7 +186,6 @@
       storagebase: !type:Container
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -207,7 +201,6 @@
     sprite: Clothing/Head/Hats/brownfedora.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -245,7 +238,6 @@
     sprite: Clothing/Head/Hats/hopcap.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -261,7 +253,6 @@
     sprite: Clothing/Head/Hats/hoshat.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -365,7 +356,6 @@
     sprite: Clothing/Head/Hats/surgcap_blue.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -403,7 +393,6 @@
     sprite: Clothing/Head/Hats/tophat.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -476,7 +465,6 @@
     sprite: Clothing/Head/Hats/wizardhat.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -494,7 +482,7 @@
 - type: entity
   parent: ClothingHeadBase
   id: ClothingHeadHatTrucker
-  name: trucker hat
+  name: truckers hat
   description: Formerly Chucks, this hat is yours now.
   components:
   - type: Sprite
@@ -582,7 +570,6 @@
     sprite: Clothing/Head/Hats/nursehat.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -640,7 +627,6 @@
     sprite: Clothing/Head/Hats/beret_cmo.rsi
   - type: Tag
     tags:
-    - ClothMade
     - HamsterWearable
     - WhitelistChameleon
 
@@ -744,8 +730,7 @@
   - type: ContainerContainer
     containers:
       storagebase: !type:Container
-  - type: Tag
-
+      
 - type: entity
   parent: ClothingHeadBase
   id: ClothingHeadHatCapcap
@@ -758,6 +743,4 @@
     sprite: Clothing/Head/Hats/capcap.rsi
   - type: Tag
     tags:
-    - ClothMade
     - WhitelistChameleon
-    - HamsterWearable

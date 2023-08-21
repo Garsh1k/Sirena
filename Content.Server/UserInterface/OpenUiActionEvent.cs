@@ -7,9 +7,9 @@ namespace Content.Server.UserInterface;
 public sealed class OpenUiActionEvent : InstantActionEvent, ISerializationHooks
 {
     [ViewVariables]
-    public Enum? Key { get; private set; }
+    public Enum? Key { get; set; }
 
-    [DataField("key", required: true)]
+    [DataField("key", readOnly: true, required: true)]
     private string _keyRaw = default!;
 
     void ISerializationHooks.AfterDeserialization()

@@ -11,7 +11,6 @@
   cost: 7500
   recipeUnlocks:
   - MiningDrill
-  - BorgModuleMining
   - OreProcessorMachineCircuitboard
 
 - type: technology
@@ -82,7 +81,6 @@
   tier: 1
   cost: 7500
   recipeUnlocks:
-  - BorgModuleGasAnalyzer
   - ThermomachineFreezerMachineCircuitBoard
   - GasRecyclerMachineCircuitboard
 
@@ -98,8 +96,7 @@
   tier: 2
   cost: 5000
   recipeUnlocks:
-  - WeaponGrapplingGun
-  - BorgModuleGrapplingGun
+    - WeaponGrapplingGun
 
 - type: technology
   id: RapidConstruction
@@ -113,7 +110,6 @@
   recipeUnlocks:
   - RCD
   - RCDAmmo
-  - BorgModuleRCD
 
 - type: technology
   id: Shuttlecraft
@@ -129,7 +125,6 @@
   - RadarConsoleCircuitboard
   - ThrusterMachineCircuitboard
   - GyroscopeMachineCircuitboard
-  - MiniGravityGeneratorCircuitboard
 
 - type: technology
   id: RipleyAPLU
@@ -190,4 +185,3 @@
     - WelderExperimental
     - PowerDrill
     - JawsOfLife
-    - BorgModuleAdvancedTool

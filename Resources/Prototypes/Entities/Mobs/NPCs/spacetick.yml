@@ -7,8 +7,7 @@
   - type: InputMover
   - type: MobMover
   - type: HTN
-    rootTask:
-      task: SimpleHostileCompound
+    rootTask: SimpleHostileCompound
   - type: NpcFactionMember
     factions:
     - SimpleHostile
@@ -43,7 +42,7 @@
       0: Alive
       15: Dead
   - type: Stamina
-    critThreshold: 15
+    excess: 15
   - type: MovementAlwaysTouching
   - type: DamageStateVisuals
     states:

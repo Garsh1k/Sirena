@@ -25,6 +25,7 @@
     count: 4
   - type: Tag
     tags:
+    - NoSpinOnThrow
     - Pie
 
 - type: entity
@@ -49,6 +50,9 @@
           Quantity: 1.2
         - ReagentId: Vitamin
           Quantity: 1
+  - type: Tag
+    tags:
+    - NoSpinOnThrow
 
 # Pie
 
@@ -261,7 +265,7 @@
   - type: FlavorProfile
     flavors:
       - meaty
-      - acid
+      - acidic
   - type: Sprite
     layers:
     - state: tin
@@ -277,7 +281,7 @@
   - type: FlavorProfile
     flavors:
       - meaty
-      - acid
+      - acidic
   - type: Sprite
     layers:
     - state: plate-small

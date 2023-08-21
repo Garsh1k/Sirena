@@ -7,11 +7,6 @@
     sprite: Structures/Storage/Crates/generic.rsi
   - type: Sprite
     sprite: Structures/Storage/Crates/generic.rsi
-  - type: Reflect
-    reflects:
-    - Energy
-    reflectProb: 0.2
-    spread: 90
 
 - type: entity
   parent: CrateBaseWeldable
@@ -31,7 +26,7 @@
     price: 80
 
 - type: entity
-  parent: CratePlastic
+  parent: CrateBaseWeldable
   id: CrateFreezer
   name: freezer
   components:
@@ -42,9 +37,9 @@
   - type: AntiRottingContainer
 
 - type: entity
-  parent: CratePlastic
   id: CrateHydroponics
   name: hydroponics crate
+  parent: CrateBaseWeldable
   components:
   - type: Icon
     sprite: Structures/Storage/Crates/hydroponics.rsi
@@ -52,7 +47,7 @@
     sprite: Structures/Storage/Crates/hydroponics.rsi
 
 - type: entity
-  parent: CratePlastic
+  parent: CrateBaseWeldable
   id: CrateMedical
   name: medical crate
   components:
@@ -62,7 +57,7 @@
     sprite: Structures/Storage/Crates/medical.rsi
 
 - type: entity
-  parent: CrateGenericSteel
+  parent: CrateBaseWeldable
   id: CrateRadiation
   name: radiation gear crate
   description: Is not actually lead lined. Do not store your plutonium in this.
@@ -73,7 +68,7 @@
     sprite: Structures/Storage/Crates/radiation.rsi
 
 - type: entity
-  parent: CratePlastic
+  parent: CrateBaseWeldable
   id: CrateInternals
   name: oxygen crate
   components:
@@ -83,7 +78,7 @@
     sprite: Structures/Storage/Crates/o2.rsi
 
 - type: entity
-  parent: CratePlastic
+  parent: CrateBaseWeldable
   id: CrateElectrical
   name: electrical crate
   components:
@@ -93,7 +88,7 @@
     sprite: Structures/Storage/Crates/electrical.rsi
 
 - type: entity
-  parent: CrateGenericSteel
+  parent: CrateBaseWeldable
   id: CrateEngineering
   name: engineering crate
   components:
@@ -103,7 +98,7 @@
     sprite: Structures/Storage/Crates/engineering.rsi
 
 - type: entity
-  parent: CrateGenericSteel
+  parent: CrateBaseWeldable
   id: CrateScience
   name: science crate
   components:
@@ -113,7 +108,7 @@
     sprite: Structures/Storage/Crates/science.rsi
 
 - type: entity
-  parent: CrateGenericSteel
+  parent: CrateBaseWeldable
   id: CrateSurgery
   name: surgery crate
   components:
@@ -487,35 +482,3 @@
   - type: Icon
     sprite: Structures/Storage/Crates/stone_grave.rsi
     state: base
-
-- type: entity
-  parent: CrateGenericSteel
-  id: CrateSyndicate
-  components:
-  - type: Icon
-    sprite: Structures/Storage/Crates/syndicate.rsi
-  - type: Sprite
-    sprite: Structures/Storage/Crates/syndicate.rsi
-
-- type: entity
-  parent: CrateBaseWeldable
-  id: CrateTrashCart
-  name: trash cart
-  components:
-  - type: Icon
-    sprite: Structures/Storage/Crates/trashcart.rsi
-  - type: Sprite
-    sprite: Structures/Storage/Crates/trashcart.rsi
-
-- type: entity
-  parent: CrateBaseSecure
-  id: CrateTrashCartJani
-  name: janitorial trash cart
-  components:
-  - type: Icon
-    sprite: Structures/Storage/Crates/trashcart_jani.rsi
-  - type: Sprite
-    sprite: Structures/Storage/Crates/trashcart_jani.rsi
-  - type: AccessReader
-    access: [["Janitor"]]
-

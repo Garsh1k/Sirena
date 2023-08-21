@@ -7,5 +7,4 @@
     - type: Paper
       stampState: paper_stamp-centcom
       stampedBy:
-      - stampedName: stamp-component-stamped-name-centcom
-        stampedColor: "#bb3232"
+        - CentComm

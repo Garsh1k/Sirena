@@ -130,21 +130,18 @@ namespace Content.Server.PDA.Ringer
         private Note[] GenerateRingtone()
         {
             // Default to using C pentatonic so it at least sounds not terrible.
-            return GenerateRingtone(new[]
+            var notes = new[]
             {
                 Note.C,
                 Note.D,
                 Note.E,
                 Note.G,
-                Note.A
-            });
-        }
+                Note.A,
+            };
 
-        private Note[] GenerateRingtone(Note[] notes)
-        {
             var ringtone = new Note[RingtoneLength];
 
-            for (var i = 0; i < RingtoneLength; i++)
+            for (var i = 0; i < 4; i++)
             {
                 ringtone[i] = _random.Pick(notes);
             }
@@ -199,7 +196,7 @@ namespace Content.Server.PDA.Ringer
 
                 ringer.NoteCount++;
 
-                if (ringer.NoteCount > RingtoneLength - 1)
+                if (ringer.NoteCount > 3)
                 {
                     remove.Add(uid);
                     UpdateRingerUserInterface(uid, ringer);

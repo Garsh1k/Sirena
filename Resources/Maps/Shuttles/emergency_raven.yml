@@ -11414,7 +11414,7 @@ entities:
       type: AmbientSound
     - color: '#0055CCFF'
       type: AtmosPipeColor
-- proto: GeneratorBasic15kW
+- proto: GeneratorUranium
   entities:
   - uid: 609
     components:

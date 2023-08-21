@@ -4,9 +4,9 @@
   description: job-description-passenger
   playTimeTracker: JobPassenger
   startingGear: PassengerGear
-  icon: "JobIconPassenger"
-  supervisors: job-supervisors-everyone
-#  access: # Corvax-MRP
+  icon: "Passenger"
+  supervisors: job-supervisors-hop # Corvax-JobSupervisors
+#  access: # Corvax
 #  - Maintenance
 
 - type: startingGear

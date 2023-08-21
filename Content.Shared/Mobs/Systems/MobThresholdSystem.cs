@@ -322,12 +322,10 @@ public sealed class MobThresholdSystem : EntitySystem
         }
 
         if (mobState.CurrentState != MobState.Dead || thresholds.AllowRevives)
-        {
             thresholds.CurrentThresholdState = newState;
-            Dirty(target, thresholds);
-        }
-
         _mobStateSystem.UpdateMobState(target, mobState);
+
+        Dirty(target);
     }
 
     private void UpdateAlerts(EntityUid target, MobState currentMobState, MobThresholdsComponent? threshold = null,
