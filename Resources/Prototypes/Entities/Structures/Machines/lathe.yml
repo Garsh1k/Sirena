@@ -192,18 +192,6 @@
   - type: Lathe
     idleState: icon
     runningState: building
-    staticRecipes:
-      - SirenaRodMetal  # Sirena processor
-      - SheetSteel # Sirena processor
-      - SirenaSheetPlasteel # Sirena processor
-      - SheetPlastic # Sirena processor
-      - SheetGlass1 # Sirena processor
-      - SheetRGlass # Sirena processor
-      - SirenaSheetPlasma1 # Sirena processor
-      - SirenaSheetPGlass # Sirena processor
-      - SirenaSheetRPGlass # Sirena processor
-      - SirenaIngotSilver1 # Sirena processor
-      - SirenaIngotGold1 # Sirena processor
     dynamicRecipes:
       - PowerDrill
       - MiningDrill
