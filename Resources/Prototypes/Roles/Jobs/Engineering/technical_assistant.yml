@@ -4,7 +4,7 @@
   description: job-description-technical-assistant
   playTimeTracker: JobTechnicalAssistant
   startingGear: TechnicalAssistantGear
-  icon: "TechnicalAssistant"
+  icon: "JobIconTechnicalAssistant"
   supervisors: job-supervisors-engineering
   canBeAntag: false
   access:

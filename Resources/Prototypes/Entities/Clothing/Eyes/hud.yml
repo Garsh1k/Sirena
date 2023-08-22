@@ -38,27 +38,7 @@
     sprite: Clothing/Eyes/Hud/sec.rsi
   - type: Clothing
     sprite: Clothing/Eyes/Hud/sec.rsi
-  - type: ClothingGrantComponent # Sirena-Edit's-Start
-    component:
-    - type: ShowJobInfo # Sirena-Edit's-End
-
-# Sirena-Edit's-Start
-- type: entity
-  parent: ClothingEyesBase
-  id: ClothingEyesHudAdvanced
-  name: advanced hud
-  description: Advanced device. You can see entity's job and health level.
-  components:
-  - type: Sprite
-    sprite: Clothing/Eyes/Hud/diag.rsi
-  - type: Clothing
-    sprite: Clothing/Eyes/Hud/diag.rsi
-  - type: ClothingGrantComponent
-    component:
-    - type: ShowJobInfo
-    - type: ShowHealthBars
-      damageContainer: Biological
-# Sirena-Edit's-End
+  - type: ShowSecurityIcons
 
 - type: entity
   parent: ClothingEyesBase
@@ -125,6 +105,7 @@
     sprite: Clothing/Eyes/Hud/medsec.rsi
   - type: Clothing
     sprite: Clothing/Eyes/Hud/medsec.rsi
+  - type: ShowSecurityIcons
 
 - type: entity
   parent: ClothingEyesBase
@@ -136,6 +117,7 @@
     sprite: Clothing/Eyes/Hud/medsecengi.rsi
   - type: Clothing
     sprite: Clothing/Eyes/Hud/medsecengi.rsi
+  - type: ShowSecurityIcons
 
 - type: entity
   parent: ClothingEyesBase
@@ -147,3 +129,4 @@
     sprite: Clothing/Eyes/Hud/omni.rsi
   - type: Clothing
     sprite: Clothing/Eyes/Hud/omni.rsi
+  - type: ShowSecurityIcons

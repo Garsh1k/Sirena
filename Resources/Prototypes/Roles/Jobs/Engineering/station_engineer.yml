@@ -8,7 +8,7 @@
       role: JobTechnicalAssistant
       time: 7200
   startingGear: StationEngineerGear
-  icon: "StationEngineer"
+  icon: "JobIconStationEngineer"
   supervisors: job-supervisors-ce
   access:
   - Maintenance

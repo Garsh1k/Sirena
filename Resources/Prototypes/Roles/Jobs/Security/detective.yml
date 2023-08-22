@@ -8,7 +8,7 @@
     role: JobSecurityCadet
     time: 7200
   startingGear: DetectiveGear
-  icon: "Detective"
+  icon: "JobIconDetective"
   supervisors: job-supervisors-hos
   canBeAntag: false
   access:

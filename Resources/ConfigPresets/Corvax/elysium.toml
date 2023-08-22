@@ -1,6 +1,6 @@
 ﻿[game]
-hostname = "[RU][MRP]{Новичкам} Corvax 🌑 Elysium (ss14.ru)"
-desc = "[Помошь новичкам]\nРусскоязычный сервер проекта Corvax со сниженным уровнем РП отыгрыша"
+hostname = "🛰️ Corvax — Элизиум 🌑"
+desc = "Корвакс первый русскоязычный проект в Space Station 14.\nЗдесь помогут новичкам!\nНа этом сервере пониженные требования к RP."
 map_pool = "CorvaxMapPool"
 maxplayers = 180
 soft_max_players = 100
@@ -20,4 +20,4 @@ enabled = true
 
 [hub]
 advertise = true
-tags = "lang:ru,rp:med,region:eu_e,tts"
+tags = "lang:ru,rp:low,rp:med,region:eu_e"

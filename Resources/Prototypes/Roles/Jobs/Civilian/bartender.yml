@@ -4,7 +4,7 @@
   description: job-description-bartender
   playTimeTracker: JobBartender
   startingGear: BartenderGear
-  icon: "Bartender"
+  icon: "JobIconBartender"
   supervisors: job-supervisors-hop
   access:
   - Service

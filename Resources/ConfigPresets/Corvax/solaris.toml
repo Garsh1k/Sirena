@@ -1,6 +1,6 @@
 ﻿[game]
-hostname = "[RU][MRP][TTS] Corvax 🌕 Solaris (ss14.ru)"
-desc = "Русскоязычный сервер проекта Corvax со средним уровнем РП отыгрыша"
+hostname = "🛰️ Corvax — Солярис 🌕 [TTS]"
+desc = "Корвакс первый русскоязычный проект в Space Station 14.\nНа Солярисе средние требования к RP.\nИмеется интеграция TTS (Text-To-Speech)."
 map_pool = "CorvaxDefaultMapPool"
 maxplayers = 160
 soft_max_players = 80
