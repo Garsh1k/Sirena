@@ -22,7 +22,7 @@
   name: research-technology-sophisticatedresourcegenerationalgorithms
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi
-    state:science
+    state: science
   discipline: experimental
   tier: 3
   cost: 7500
