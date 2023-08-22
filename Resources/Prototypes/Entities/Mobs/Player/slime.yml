@@ -4,3 +4,4 @@
   id: MobSlimePerson
   components:
     - type: TypingIndicator #Sirena: adding unused typingIndicators
+      proto: slime
