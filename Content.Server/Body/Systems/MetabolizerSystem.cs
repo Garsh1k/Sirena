@@ -67,39 +67,25 @@ namespace Content.Server.Body.Systems
         public override void Update(float frameTime)
         {
             base.Update(frameTime);
-            
-            //Sirena: reagent + start
-            int idx = 0; 
-            while(true)
+
+            var metabolizers = new ValueList<(EntityUid Uid, MetabolizerComponent Component)>(Count<MetabolizerComponent>());
+            var query = EntityQueryEnumerator<MetabolizerComponent>();
+
+            while (query.MoveNext(out var uid, out var comp))
             {
-                var metabolizers = new ValueList<(EntityUid Uid, MetabolizerComponent Component)>(Count<MetabolizerComponent>());
-                var query = EntityQueryEnumerator<MetabolizerComponent>();
+                metabolizers.Add((uid, comp));
+            }
 
-                while (query.MoveNext(out var uid, out var comp))
-                {
-                    metabolizers.Add((uid, comp));
-                }
+            foreach (var (uid, metab) in metabolizers)
+            {
+                metab.AccumulatedFrametime += frameTime;
 
-                var compList = EntityManager.EntityQuery<MetabolizerComponent>(false).ToList();
-                if(idx >= compList.Count)
-                    break;
+                // Only update as frequently as it should
+                if (metab.AccumulatedFrametime < metab.UpdateFrequency)
+                    continue;
 
-                foreach (var (uid, metab) in metabolizers)
-                {
-                    var metab = compList[idx];
-                
-                    metab.AccumulatedFrametime += frameTime;
-
-                    // Only update as frequently as it should
-                    if (metab.AccumulatedFrametime < metab.UpdateFrequency)
-                        continue;
-
-                    metab.AccumulatedFrametime -= metab.UpdateFrequency;
-                    TryMetabolize(uid, metab);
-                }
-                
-                idx++;
-                //Sirena: reagent + end
+                metab.AccumulatedFrametime -= metab.UpdateFrequency;
+                TryMetabolize(uid, metab);
             }
         }
 

@@ -124,9 +124,7 @@
   - type: FlashImmunity
   - type: EyeProtection
     protectionTime: 5
-  - type: ClothingGrantComponent
-    component:
-    - type: ShowJobInfo
+  - type: ShowSecurityIcons
   - type: Tag
     tags:
     - HamsterWearable

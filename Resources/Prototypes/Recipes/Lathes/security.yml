@@ -89,14 +89,6 @@
   materials:
     Steel: 300
     Glass: 200
-    
-- type: latheRecipe
-  id: ClothingEyesHudSecurity
-  result: ClothingEyesHudSecurity
-  completetime: 2
-  materials:
-    Steel: 300
-    Glass: 200
 
 - type: latheRecipe
   id: RiotShield
