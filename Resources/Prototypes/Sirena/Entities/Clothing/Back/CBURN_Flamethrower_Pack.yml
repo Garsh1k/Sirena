@@ -37,7 +37,7 @@
     - key: enum.StorageUiKey.Key
       type: StorageBoundUserInterface
   - type: Storage
-    capacity: 255
+    capacity: 250
   - type: ContainerContainer
     containers:
       storagebase: !type:Container
@@ -64,5 +64,5 @@
       amount: 2
     - id: MedkitCombatFilled
     - id: MedkitAdvancedFilled
-    - id: PillAmbuzolPlus
+    - id: PillRomerol
       amount: 5
