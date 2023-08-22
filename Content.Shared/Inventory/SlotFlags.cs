@@ -29,6 +29,5 @@ public enum SlotFlags
 	UNDERWEART = 1 << 10, // Sirena add
     UNDERWEARB = 1 << 10, // Sirena add
     SOCKS = 1 << 10,      // Sirena add
-    MODULE = 1 << 10,     // Sirena add
     All = ~NONE,
 }

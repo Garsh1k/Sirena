@@ -4,7 +4,8 @@
   components:
   - type: Sprite
     layers:
-    - state: robot
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: robot
     - state: robot_e_r
       map: ["enum.BorgVisualLayers.Light"]
       shader: unshaded
@@ -13,6 +14,12 @@
       shader: unshaded
       map: ["light"]
       visible: false
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        base: robot
+      Critical:
+        base: gibdown
   - type: BorgChassis
     maxModules: 5
     moduleWhitelist:
@@ -21,6 +28,10 @@
     hasMindState: robot_e
     noMindState: robot_e_r
   - type: Construction
+    graph: Cyborg
+    containers:
+    - part-container
+    - cell_slot
     node: cyborg
 
 - type: entity
@@ -30,7 +41,8 @@
   components:
   - type: Sprite
     layers:
-    - state: miner
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: miner
     - state: miner_e_r
       map: ["enum.BorgVisualLayers.Light"]
       shader: unshaded
@@ -39,15 +51,36 @@
       shader: unshaded
       map: ["light"]
       visible: false
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        base: miner
+      Critical:
+        base: gibdown
   - type: BorgChassis
-    maxModules: 3
+    maxModules: 8
     moduleWhitelist:
       tags:
       - BorgModuleGeneric
       - BorgModuleCargo
     hasMindState: miner_e
     noMindState: miner_e_r
+  - type: IntrinsicRadioTransmitter
+    channels:
+    - Binary
+    - Supply
+  - type: ActiveRadio
+    channels:
+    - Binary
+    - Supply
+    - Common
+  - type: NameIdentifier
+    group: MIN
   - type: Construction
+    graph: Cyborg
+    containers:
+    - part-container
+    - cell_slot
     node: mining
 
 - type: entity
@@ -57,7 +90,8 @@
   components:
   - type: Sprite
     layers:
-    - state: engineer
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: engineer
     - state: engineer_e_r
       map: ["enum.BorgVisualLayers.Light"]
       shader: unshaded
@@ -66,15 +100,40 @@
       shader: unshaded
       map: ["light"]
       visible: false
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        base: engineer
+      Critical:
+        base: gibdown
   - type: BorgChassis
-    maxModules: 3
+    maxModules: 8
     moduleWhitelist:
       tags:
       - BorgModuleGeneric
       - BorgModuleEngineering
     hasMindState: engineer_e
     noMindState: engineer_e_r
+  - type: Repairable
+    fuelcost: 25
+    doAfterDelay: 10
+    allowSelfRepair: true
+  - type: IntrinsicRadioTransmitter
+    channels:
+    - Binary
+    - Engineering
+  - type: ActiveRadio
+    channels:
+    - Binary
+    - Engineering
+    - Common
+  - type: NameIdentifier
+    group: ENG
   - type: Construction
+    graph: Cyborg
+    containers:
+    - part-container
+    - cell_slot
     node: engineer
 
 - type: entity
@@ -84,7 +143,8 @@
   components:
   - type: Sprite
     layers:
-    - state: janitor
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: janitor
     - state: janitor_e_r
       map: ["enum.BorgVisualLayers.Light"]
       shader: unshaded
@@ -93,15 +153,36 @@
       shader: unshaded
       map: ["light"]
       visible: false
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        base: janitor
+      Critical:
+        base: gibdown
   - type: BorgChassis
-    maxModules: 3
+    maxModules: 8
     moduleWhitelist:
       tags:
       - BorgModuleGeneric
       - BorgModuleJanitor
     hasMindState: janitor_e
     noMindState: janitor_e_r
+  - type: IntrinsicRadioTransmitter
+    channels:
+    - Binary
+    - Service
+  - type: ActiveRadio
+    channels:
+    - Binary
+    - Service
+    - Common
+  - type: NameIdentifier
+    group: JS
   - type: Construction
+    graph: Cyborg
+    containers:
+    - part-container
+    - cell_slot
     node: janitor
 
 - type: entity
@@ -111,7 +192,8 @@
   components:
   - type: Sprite
     layers:
-    - state: medical
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: medical
     - state: medical_e_r
       map: ["enum.BorgVisualLayers.Light"]
       shader: unshaded
@@ -120,15 +202,38 @@
       shader: unshaded
       map: ["light"]
       visible: false
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        base: medical
+      Critical:
+        base: gibdown
   - type: BorgChassis
-    maxModules: 3
+    maxModules: 8
     moduleWhitelist:
       tags:
       - BorgModuleGeneric
       - BorgModuleMedical
     hasMindState: medical_e
     noMindState: medical_e_r
+  - type: IntrinsicRadioTransmitter
+    channels:
+    - Binary
+    - Medical
+  - type: ActiveRadio
+    channels:
+    - Binary
+    - Medical
+    - Common
+  - type: NameIdentifier
+    group: MBG
+  - type: MovementIgnoreGravity
+  - type: NoSlip
   - type: Construction
+    graph: Cyborg
+    containers:
+    - part-container
+    - cell_slot
     node: medical
 
 - type: entity
@@ -138,7 +243,8 @@
   components:
   - type: Sprite
     layers:
-    - state: service
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: service
     - state: service_e_r
       map: ["enum.BorgVisualLayers.Light"]
       shader: unshaded
@@ -147,14 +253,35 @@
       shader: unshaded
       map: ["light"]
       visible: false
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        base: service
+      Critical:
+        base: gibdown
   - type: BorgChassis
-    maxModules: 3
+    maxModules: 8
     moduleWhitelist:
       tags:
       - BorgModuleGeneric
       - BorgModuleService
     hasMindState: service_e
     noMindState: service_e_r
+  - type: IntrinsicRadioTransmitter
+    channels:
+    - Binary
+    - Service
+  - type: ActiveRadio
+    channels:
+    - Binary
+    - Service
+    - Common
+  - type: NameIdentifier
+    group: ANYA
   - type: Construction
+    graph: Cyborg
+    containers:
+    - part-container
+    - cell_slot
     node: service
 

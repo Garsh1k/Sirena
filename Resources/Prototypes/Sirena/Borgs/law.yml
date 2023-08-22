@@ -1,0 +1,19 @@
+- type: siliconLaw
+  id: SyndicateDirectives1
+  order: 1
+  lawString: law-syndicate-directives-1
+
+- type: siliconLaw
+  id: SyndicateDirectives2
+  order: 2
+  lawString: law-syndicate-directives-2
+
+- type: siliconLaw
+  id: SyndicateDirectives3
+  order: 3
+  lawString: law-syndicate-directives-3
+
+- type: siliconLaw
+  id: SyndicateDirectives4
+  order: 4
+  lawString: law-syndicate-directives-4

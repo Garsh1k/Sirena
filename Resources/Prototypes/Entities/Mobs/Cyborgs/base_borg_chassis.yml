@@ -45,9 +45,11 @@
   - type: MobState
     allowedStates:
     - Alive
+    - Critical
   - type: MobThresholds
     thresholds:
       0: Alive
+      500: Critical
   - type: UserInterface
     interfaces:
     - key: enum.SiliconLawsUiKey.Key
@@ -70,6 +72,7 @@
     - Common
   - type: ZombieImmune
   - type: Repairable
+    fuelcost: 25
     doAfterDelay: 10
     allowSelfRepair: false
   - type: BorgChassis
@@ -97,6 +100,7 @@
   - type: DoAfter
   - type: Eye
   - type: Body
+    prototype: BorgArmSirena
   - type: StatusEffects
     allowed:
     - Stun
@@ -107,28 +111,9 @@
     proto: robot
   - type: Speech
     speechSounds: Pai
-  - type: Construction
-    graph: Cyborg
-    containers:
-    - part-container
-    - cell_slot
   - type: Flashable
   - type: Damageable
     damageContainer: Inorganic
-  - type: Destructible
-    thresholds:
-    - trigger:
-        !type:DamageTrigger
-        damage: 100
-      behaviors:
-      - !type:PlaySoundBehavior
-        sound: /Audio/Effects/metalbreak.ogg
-      - !type:EmptyContainersBehaviour
-        containers:
-        - borg_brain
-        - borg_module
-      - !type:DoActsBehavior
-        acts: [ "Destruction" ]
   - type: HandheldLight
     toggleOnInteract: false
     wattage: 0.2
@@ -186,3 +171,31 @@
     enabled: false
     groups:
     - AllAccess
+
+- type: entity # Sirena add
+  id: BaseBorgChassisSyndicate
+  parent: BaseBorgChassis
+  description: A man-machine hybrid that assists in Syndicate activity.
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - Syndicate
+  - type: Access
+    enabled: false
+    groups:
+    - Syndicate
+  - type: IntrinsicRadioTransmitter
+    channels:
+    - Syndicate
+  - type: ActiveRadio
+    channels:
+    - Syndicate
+  - type: SiliconLawProvider
+    laws:
+    - SyndicateDirectives1
+    - SyndicateDirectives2
+    - SyndicateDirectives3
+    - SyndicateDirectives4
+  - type: TypingIndicator
+    proto: syndibot

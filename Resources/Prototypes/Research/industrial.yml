@@ -11,7 +11,7 @@
   cost: 7500
   recipeUnlocks:
   - MiningDrill
-  - BorgModuleMining
+  # - BorgModuleMining # Sirena module reworck
   - OreProcessorMachineCircuitboard
 
 - type: technology
@@ -82,7 +82,7 @@
   tier: 1
   cost: 7500
   recipeUnlocks:
-  - BorgModuleGasAnalyzer
+  # - BorgModuleGasAnalyzer # Sirena module reworck
   - ThermomachineFreezerMachineCircuitBoard
   - GasRecyclerMachineCircuitboard
 
@@ -99,7 +99,7 @@
   cost: 5000
   recipeUnlocks:
   - WeaponGrapplingGun
-  - BorgModuleGrapplingGun
+  # - BorgModuleGrapplingGun # Sirena module reworck
 
 - type: technology
   id: RapidConstruction
@@ -113,7 +113,7 @@
   recipeUnlocks:
   - RCD
   - RCDAmmo
-  - BorgModuleRCD
+  - RCDModuleEngineeringSirena # Sirena module reworck
 
 - type: technology
   id: Shuttlecraft
@@ -190,6 +190,4 @@
     - WelderExperimental
     - PowerDrill
     - JawsOfLife
-    - BorgModuleAdvancedTool
-
-# Tier 3
+    # - BorgModuleAdvancedTool # Sirena module reworck

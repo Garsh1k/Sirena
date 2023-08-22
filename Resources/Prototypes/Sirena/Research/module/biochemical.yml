@@ -1,0 +1,66 @@
+﻿# Tier 1
+
+# Tier 2
+- type: technology
+  id: ApplicationRoboticsMedicine
+  name: research-technology-applicationroboticsmedicine
+  icon:
+    sprite: Objects/Specific/Robotics/borgmodule.rsi
+    state: medical
+  discipline: biochemical
+  tier: 2
+  cost: 7000
+  recipeUnlocks:
+  - BaseAidModuleMedicalSirena
+  technologyPrerequisites:
+  - BasicRoboticsSystemsSirena
+
+# Tier 3
+- type: technology
+  id: ChemicalGeneratorModules
+  name: research-technology-chemicalgeneratormodules
+  icon:
+    sprite: Objects/Specific/Robotics/borgmodule.rsi
+    state: medical
+  discipline: biochemical
+  tier: 3
+  cost: 7000
+  recipeUnlocks:
+  - LiquidAidModuleMedicalSirena
+  technologyPrerequisites:
+  - BasicRoboticsSystemsSirena
+  - TUHMR
+  - ApplicationRoboticsMedicine
+
+- type: technology
+  id: AdvApplicationRoboticsMedicine
+  name: research-technology-advapplicationroboticsmedicine
+  icon:
+    sprite: Objects/Specific/Robotics/borgmodule.rsi
+    state: medical
+  discipline: biochemical
+  tier: 3
+  cost: 8000
+  recipeUnlocks:
+  - AdvAidModuleMedicalSirena
+  technologyPrerequisites:
+  - BasicRoboticsSystemsSirena
+  - ApplicationRoboticsMedicine
+
+- type: technology
+  id: RenimationModule
+  name: research-technology-renimationmodule
+  icon:
+    sprite: Objects/Specific/Robotics/borgmodule.rsi
+    state: medical
+  discipline: biochemical
+  tier: 3
+  cost: 8000
+  recipeUnlocks:
+  - ReanimationModuleMedicalSirena
+  technologyPrerequisites:
+  - BasicRoboticsSystemsSirena
+  - TUHMR
+  - ApplicationRoboticsMedicine
+
+# Tier 4

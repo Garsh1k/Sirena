@@ -1,0 +1,9 @@
+ent-BorgChassisSyndicateMedical = киборг-медик
+    .desc = Гибрид человека и машины, помогающий в деятельности Синдиката.
+    .suffix = { "Синдикат" }
+ent-BorgChassisSyndicateEngineer = киборг-инженер
+    .desc = { ent-BorgChassisSyndicateMedical.desc }
+    .suffix = { "Синдикат" }
+ent-BorgChassisSyndicateSec = киборг-охранник
+    .desc = { ent-BorgChassisSyndicateMedical.desc }
+    .suffix = { "Синдикат" }

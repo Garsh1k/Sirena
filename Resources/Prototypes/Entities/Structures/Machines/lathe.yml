@@ -409,12 +409,6 @@
     - MMI
     - PositronicBrain
     - Flash
-    - BorgModuleCable
-    - BorgModuleFireExtinguisher
-    - BorgModuleGPS
-    - BorgModuleRadiationDetection
-    - BorgModuleTool
-    - BorgModuleAppraisal
     - CyborgEndoskeleton
     - LeftArmBorg
     - RightArmBorg
@@ -452,23 +446,6 @@
     - TorsoBorgService
     dynamicRecipes:
     - ProximitySensor
-    - BorgModuleLightReplacer
-    - BorgModuleCleaning
-    - BorgModuleTrashCollection
-    - BorgModuleMining
-    - BorgModuleGrapplingGun
-    - BorgModuleGasAnalyzer
-    - BorgModuleAdvancedTool
-    - BorgModuleRCD
-    - BorgModuleArtifact
-    - BorgModuleAnomaly
-    - BorgModuleGardening
-    - BorgModuleMusique
-    - BorgModuleLiteracy
-    - BorgModuleClowning
-    - BorgModuleDiagnosis
-    - BorgModuleTreatment
-    - BorgModuleDefibrillator
     - RipleyHarness
     - RipleyLArm
     - RipleyRArm
@@ -488,6 +465,29 @@
     - HamtrLLeg
     - HamtrRLeg
     - VimHarness
+    - AdvAidModuleMedicalSirena # Sirena module reworck start
+    - AdvCleanerModuleJanitorSirena
+    - AdvInstrumentalModuleEngineeringSirena
+    - AdvMiningModuleCargoSirena
+    - AdvResourceModuleEngineeringSirena
+    - AdvStorageModuleGenericSirena
+    - BartenderModuleServiceSirena
+    - BaseAidModuleMedicalSirena
+    - BorgModuleTool
+    - CableModuleEngineeringSirena
+    - CleanerModuleJanitorSirena
+    - ClownModuleServiceSirena
+    - DeliveryModuleCargoSirena
+    - ExplorationModuleScienceSirena
+    - HydroponicsModuleServiceSirena
+    - JetpackModuleGenericSirena
+    - LiquidAidModuleMedicalSirena
+    - MiningModuleCargoSirena
+    - MusicalModuleServiceSirena
+    - RCDModuleEngineeringSirena
+    - ReanimationModuleMedicalSirena
+    - ResourceModuleEngineeringSirena
+    - SearchModuleGenericSirena # Sirena module reworck end
   - type: MaterialStorage
     whitelist:
       tags:

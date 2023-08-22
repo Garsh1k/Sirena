@@ -9,3 +9,12 @@
   
 - type: Tag
   id: FlamethrowerBackTank
+
+- type: Tag
+  id: BorgModuleSyndicate
+
+- type: Tag
+  id: BorgModuleScience
+
+- type: Tag
+  id: BorgModuleSecurity

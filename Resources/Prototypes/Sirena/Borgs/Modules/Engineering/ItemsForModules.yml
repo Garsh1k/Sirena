@@ -1,0 +1,118 @@
+- type: entity # Сталь
+  parent: SheetSteel
+  id: SheetSteelLingering10
+  noSpawn: true
+  components:
+  - type: Stack
+    lingering: true
+    isRegen: true
+    duration: 10
+    count: 10
+
+- type: entity # Стекло
+  parent: SheetGlass
+  id: SheetGlassLingering10
+  noSpawn: true
+  components:
+  - type: Stack
+    lingering: true
+    isRegen: true
+    duration: 10
+    count: 10
+
+- type: entity # Стекло бронированное
+  parent: SheetRGlass
+  id: SheetRGlassLingering10
+  noSpawn: true
+  components:
+  - type: Stack
+    lingering: true
+    isRegen: true
+    duration: 10
+    count: 10
+
+- type: entity  # Стекло плазменное
+  parent: SheetPGlass
+  id: SheetPGlassLingering10
+  noSpawn: true
+  components:
+  - type: Stack
+    lingering: true
+    isRegen: true
+    duration: 10
+    count: 10
+
+- type: entity  # Стекло бронированное плазменное
+  parent: SheetRPGlass
+  id: SheetRPGlassLingering10
+  noSpawn: true
+  components:
+  - type: Stack
+    lingering: true
+    isRegen: true
+    duration: 10
+    count: 10
+
+- type: entity # Стекло урановое
+  parent: SheetUGlass
+  id: SheetUGlassLingering10
+  noSpawn: true
+  components:
+  - type: Stack
+    lingering: true
+    isRegen: true
+    duration: 10
+    count: 10
+
+- type: entity # Стекло бронированное урановое
+  parent: SheetRUGlass
+  id: SheetRUGlassLingering10
+  noSpawn: true
+  components:
+  - type: Stack
+    lingering: true
+    isRegen: true
+    duration: 10
+    count: 10
+
+- type: entity # Пласталь
+  parent: SheetPlasteel
+  id: SheetPlasteelLingering10
+  noSpawn: true
+  components:
+  - type: Stack
+    lingering: true
+    isRegen: true
+    duration: 10
+    count: 10
+
+- type: entity # Пластик
+  parent: SheetPlastic
+  id: SheetPlasticLingering10
+  noSpawn: true
+  components:
+  - type: Stack
+    lingering: true
+    isRegen: true
+    duration: 10
+    count: 10
+
+- type: entity # Железные жезлы
+  parent: PartRodMetal
+  id: PartRodMetalLingering10
+  noSpawn: true
+  components:
+  - type: Stack
+    lingering: true
+    isRegen: true
+    duration: 10
+    count: 10
+
+- type: entity
+  parent: RCDRecharging
+  id: SirenaRCD
+  noSpawn: true
+  components:
+  - type: LimitedCharges
+    maxCharges: 15
+    charges: 15

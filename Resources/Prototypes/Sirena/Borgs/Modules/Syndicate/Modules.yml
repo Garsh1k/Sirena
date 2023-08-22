@@ -1,0 +1,20 @@
+- type: entity
+  id: BaseBorgModuleSyndicate
+  parent: BaseBorgModule
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+    - BorgModuleSyndicate
+
+# - type: entity
+  # id: TestModuleSyndicateSirena
+  # parent: [ BaseBorgModuleSyndicate, BaseProviderBorgModule ]
+  # components:
+  # - type: Sprite
+    # layers:
+    # - state: syndicate
+    # - state: icon-template
+  # - type: ItemBorgModule
+    # items:
+    # - бла бла бла

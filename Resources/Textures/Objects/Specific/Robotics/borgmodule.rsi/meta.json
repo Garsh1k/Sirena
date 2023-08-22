@@ -1,7 +1,7 @@
 {
   "version": 1,
   "license": "CC0-1.0",
-  "copyright": "Created by EmoGarbage404 (github) for Space Station 14.",
+  "copyright": "Created by EmoGarbage404 (github) for Space Station 14. | Add some icons for Sirena by discord user serj3428(490213271102685214)",
   "size": {
     "x": 32,
     "y": 32
@@ -38,6 +38,9 @@
       "name": "icon-diagnosis"
     },
     {
+      "name": "icon-drink"
+    },
+    {
       "name": "icon-fire-extinguisher"
     },
     {
@@ -59,7 +62,13 @@
       "name": "icon-mining"
     },
     {
+      "name": "icon-mining-adv"
+    },
+    {
       "name": "icon-mop"
+    },
+    {
+      "name": "icon-mop-adv"
     },
     {
       "name": "icon-musique"
@@ -72,6 +81,16 @@
     },
     {
       "name": "icon-rcd"
+    },
+    {
+      "name": "icon-resources"
+    },
+    {
+      "name": "icon-resources-adv"
+    },
+    {
+      "name": "icon-storage-of-holding",
+      "delays": [ [ 0.1, 0.1, 0.1, 0.1, 0.1, 0.1 ] ]
     },
     {
       "name": "icon-template"
@@ -88,6 +107,18 @@
     {
       "name": "icon-treatment"
     },
+    {
+      "name": "icon-treatment-adv"
+    },
+    {
+      "name": "icon-treatment-hypo"
+    },
+	{
+	  "name": "icon-jetpack"
+	},
+	{
+	  "name": "icon-exploring"
+	},
     {
       "name": "janitor"
     },

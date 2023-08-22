@@ -1,0 +1,21 @@
+- type: entity
+  id: BaseBorgModuleSecurity
+  parent: BaseBorgModule
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+    - BorgModuleGeneric # Ибо нет у нас борга данного отдела
+    - BorgModuleSecurity
+
+# - type: entity
+  # id: TestModuleSecuritySirena
+  # parent: [ BaseBorgModuleSecurity, BaseProviderBorgModule ]
+  # components:
+  # - type: Sprite
+    # layers:
+    # - state: syndicate
+    # - state: icon-template
+  # - type: ItemBorgModule
+    # items:
+    # - бла бла бла

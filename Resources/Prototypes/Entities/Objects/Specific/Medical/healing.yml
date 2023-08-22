@@ -60,10 +60,13 @@
 - type: entity
   id: Ointment10Lingering
   parent: Ointment
+  noSpawn: true
   suffix: 10, Lingering
   components:
   - type: Stack
     lingering: true
+    isRegen: true # Sirena module rewock
+    duration: 10 # Sirena module rewock
     count: 10
 
 - type: entity
@@ -150,10 +153,13 @@
 - type: entity
   id: Brutepack10Lingering
   parent: Brutepack
+  noSpawn: true
   suffix: 10, Lingering
   components:
   - type: Stack
     lingering: true
+    isRegen: true # Sirena module rewock
+    duration: 10 # Sirena module rewock
     count: 10
 
 - type: entity
@@ -228,10 +234,13 @@
 - type: entity
   parent: Bloodpack
   id: Bloodpack10Lingering
+  noSpawn: true
   suffix: 10, Lingering
   components:
   - type: Stack
     lingering: true
+    isRegen: true # Sirena module rewock
+    duration: 10 # Sirena module rewock
 
 - type: entity
   name: roll of gauze
@@ -279,10 +288,13 @@
 - type: entity
   id: Gauze10Lingering
   parent: Gauze
+  noSpawn: true
   suffix: 10, Lingering
   components:
   - type: Stack
     lingering: true
+    isRegen: true # Sirena module rewock
+    duration: 10 # Sirena module rewock
     count: 10
 
 - type: entity
