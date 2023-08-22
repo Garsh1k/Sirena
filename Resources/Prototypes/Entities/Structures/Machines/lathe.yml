@@ -192,6 +192,18 @@
   - type: Lathe
     idleState: icon
     runningState: building
+    staticRecipes:
+      - SirenaRodMetal  # Sirena processor
+      - SheetSteel # Sirena processor
+      - SirenaSheetPlasteel # Sirena processor
+      - SheetPlastic # Sirena processor
+      - SheetGlass1 # Sirena processor
+      - SheetRGlass # Sirena processor
+      - SirenaSheetPlasma1 # Sirena processor
+      - SirenaSheetPGlass # Sirena processor
+      - SirenaSheetRPGlass # Sirena processor
+      - SirenaIngotSilver1 # Sirena processor
+      - SirenaIngotGold1 # Sirena processor
     dynamicRecipes:
       - PowerDrill
       - MiningDrill
@@ -258,6 +270,15 @@
       - WelderExperimental
       - JawsOfLife
       - ClothingEyesGlassesChemical
+      - BlueSpaceCrystal # Sirena processor
+      - QuadraticCapacitorStockPart # Sirena Bluespace add
+      - BluespaceMatterBinStockPart # Sirena Bluespace add
+      - FemtoManipulatorStockPart # Sirena Bluespace add
+      - ClothingBackpackSatchelHolding # Sirena Bluespace add
+      - ClothingBackpackDuffelHolding # Sirena Bluespace add
+      - ClothingBackpackHolding # Sirena Bluespace add
+      - BlueSpaceOreBag # Sirena Bluespace add
+      - ClothingEyesHudOmni # Sirena Bluespace add
   - type: EmagLatheRecipes
     emagDynamicRecipes:
       - ExplosivePayload
@@ -647,6 +668,7 @@
       - MedkitAdvanced
       - MedkitRadiation
       - MedkitCombat
+      - ClothingEyesHudMedical # Sirena add
     dynamicRecipes:
       - HandheldCrewMonitor
       - ClothingHandsGlovesNitrile
@@ -661,6 +683,7 @@
       - Hemostat
       - BluespaceBeaker
       - SyringeBluespace
+      - BlueSpacePillCanister # Sirena Bluespace add
   - type: Machine
     board: MedicalTechFabCircuitboard
 
@@ -780,6 +803,9 @@
       - ClothingOuterWinterSci
       - ClothingOuterWinterRobo
       - ClothingOuterWinterSec
+      - ClothingBackpackSatchelHolding # Sirena Bluespace add
+      - ClothingBackpackDuffelHolding # Sirena Bluespace add
+      - ClothingBackpackHolding # Sirena Bluespace add
   - type: MaterialStorage
     whitelist:
       tags:
@@ -828,6 +854,8 @@
         - IngotGold1
         - IngotSilver1
         - MaterialBananium1
+      dynamicRecipes:
+        - BlueSpaceCrystal1 # Sirena Bluespace add
 
 - type: entity
   parent: BaseLathe

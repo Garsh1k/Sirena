@@ -7,11 +7,11 @@
     state: beakerbluespace
   discipline: Biochemical
   tier: 4
-  cost: 50000
+  cost: 15000
   recipeUnlocks:
   - BluespaceBeaker
   - BlueSpacePillCanister
   - SyringeBluespace
   technologyPrerequisites:
-  - BlueSpaceParts
+  - BluespaceProcessing
   - Chemistry

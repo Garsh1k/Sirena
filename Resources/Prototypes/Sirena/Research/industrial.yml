@@ -1,19 +1,16 @@
 ﻿# Tier 3
 - type: technology
-  id: HUD
-  name: technologies-hud
+  id: BluespaceProcessing
+  name: technologies-bluespace-processing
   icon:
-    sprite: Clothing/Eyes/Hud/diag.rsi
-    state: icon
+    sprite: Sirena/Bluespace/BluespaceCrystal.rsi
+    state: bluespace_crystal_ore
   discipline: Industrial
   tier: 3
-  cost: 7000
+  cost: 6000
   recipeUnlocks:
-  - ClothingEyesHudDiagnostic
-  - ClothingEyesHudMedical
-  - ClothingEyesHudSecurity
-  technologyPrerequisites:
-  - CompactPower
+  - BlueSpaceCrystal
+  - BlueSpaceCrystal1
 
 # Tier 4
 - type: technology
@@ -24,11 +21,11 @@
     state: icon
   discipline: Industrial
   tier: 4
-  cost: 50000
+  cost: 15000
   recipeUnlocks:
   - ClothingBackpackSatchelHolding
   - ClothingBackpackDuffelHolding
   - ClothingBackpackHolding
   - BlueSpaceOreBag
   technologyPrerequisites:
-  - BlueSpaceParts
+  - BluespaceProcessing

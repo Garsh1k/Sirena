@@ -7,10 +7,25 @@
     state: quadratic_capacitor
   discipline: Experimental
   tier: 4
-  cost: 50000
+  cost: 15000
   recipeUnlocks:
   - QuadraticCapacitorStockPart
   - BluespaceMatterBinStockPart
   - FemtoManipulatorStockPart
   technologyPrerequisites:
   - SuperParts
+  - BluespaceProcessing
+
+- type: technology
+  id: AdvHUD
+  name: technologies-advhud
+  icon:
+    sprite: Clothing/Eyes/Hud/omni.rsi
+    state: icon
+  discipline: Experimental
+  tier: 4
+  cost: 5000
+  recipeUnlocks:
+  - ClothingEyesHudOmni
+  technologyPrerequisites:
+  - BluespaceProcessing

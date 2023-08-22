@@ -1,0 +1,9 @@
+ent-WallRockBluespace = { ent-WallRock }
+    .desc = Рудная жила, богатая блюспейс кристаллами.
+    .suffix = Блюспейс кристаллы
+ent-WallRockBasaltGold = { ent-WallRockBasalt }
+    .desc = { ent-WallRockBluespace.desc }
+    .suffix = Блюспейс кристаллы
+ent-WallRockSnowGold = { ent-WallRockSnow }
+    .desc = { ent-WallRockBluespace.desc }
+    .suffix = Блюспейс кристаллы

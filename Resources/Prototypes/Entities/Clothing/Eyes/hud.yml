@@ -130,3 +130,8 @@
   - type: Clothing
     sprite: Clothing/Eyes/Hud/omni.rsi
   - type: ShowSecurityIcons
+  - type: SolutionScanner # Sirena-Edit's-Start
+  - type: ClothingGrantComponent  
+    component:
+    - type: ShowHealthBars
+      damageContainer: Biological # Sirena-Edit's-End

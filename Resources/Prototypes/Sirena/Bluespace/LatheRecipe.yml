@@ -1,3 +1,19 @@
+- type: latheRecipe # Ore into cut crystal
+  id: BlueSpaceCrystal
+  result: BlueSpaceCrystalCut1
+  applyMaterialDiscount: false  # Abuse ban 
+  completetime: 1
+  materials:
+    BlueSpaceCrystal: 100
+
+- type: latheRecipe 
+  id: BlueSpaceCrystal1
+  result: BlueSpaceCrystalCut1
+  completetime: 1
+  materials:
+    BlueSpaceCrystal: 100
+
+# Research
 # Biochemical
 - type: latheRecipe
   id: BluespaceBeaker
@@ -28,7 +44,7 @@
     Plastic: 300
     Plasma: 150
     Silver: 150
-    BlueSpaceCrystal: 10
+    BlueSpaceCrystal: 100
 
 # Civilianservices
 # No fun
@@ -44,7 +60,7 @@
     Plastic: 300
     Plasma: 150
     Gold: 175
-    BlueSpaceCrystal: 60
+    BlueSpaceCrystal: 600
 
 - type: latheRecipe
   id: BluespaceMatterBinStockPart
@@ -55,7 +71,7 @@
     Plastic: 300
     Plasma: 150
     Gold: 175
-    BlueSpaceCrystal: 50
+    BlueSpaceCrystal: 500
 
 - type: latheRecipe
   id: FemtoManipulatorStockPart
@@ -66,7 +82,7 @@
     Plastic: 300
     Plasma: 150
     Gold: 175
-    BlueSpaceCrystal: 30
+    BlueSpaceCrystal: 300
 
 # Industrial
 # Mining
@@ -79,7 +95,7 @@
     Plasma: 100
     Gold: 100
     Silver: 100
-    BlueSpaceCrystal: 250
+    BlueSpaceCrystal: 2500
     
 # Backpacs Holding
 - type: latheRecipe
@@ -91,7 +107,7 @@
     Plasma: 100
     Gold: 100
     Silver: 100
-    BlueSpaceCrystal: 250
+    BlueSpaceCrystal: 2500
     
 - type: latheRecipe
   id: ClothingBackpackDuffelHolding
@@ -102,7 +118,7 @@
     Plasma: 100
     Gold: 100
     Silver: 100
-    BlueSpaceCrystal: 250
+    BlueSpaceCrystal: 2500
     
 - type: latheRecipe
   id: ClothingBackpackHolding
@@ -113,4 +129,4 @@
     Plasma: 100
     Gold: 100
     Silver: 100
-    BlueSpaceCrystal: 250
+    BlueSpaceCrystal: 2500

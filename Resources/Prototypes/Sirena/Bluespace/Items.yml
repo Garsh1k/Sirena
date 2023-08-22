@@ -6,15 +6,15 @@
   components:
   - type: Sprite
     netsync: false
-    sprite: Sirena/T4/BluespaceOreBag.rsi
+    sprite: Sirena/Bluespace/BluespaceOreBag.rsi
     state: bluespace_ore_bag
   - type: Clothing 
-    sprite: Objects/Specific/Mining/ore_bag.rsi #TODO: Найти грёбанный спрайт бс сачели из тг стейшен.
+    sprite: Objects/Specific/Mining/ore_bag.rsi
     quickEquip: false
     slots:
     - belt
   - type: Item
-    size: 175
+    size: 50
   - type: Storage
     capacity: 9999
     quickInsert: true
@@ -31,10 +31,10 @@
   description: "Holds up to 9999 pills."
   components:
   - type: Sprite
-    sprite: Sirena/T4/BluespacePillCanister.rsi
+    sprite: Sirena/Bluespace/BluespacePillCanister.rsi
     state: bluespace_pill_canister
   - type: Item
-    sprite: Sirena/T4/BluespacePillCanister.rsi
+    sprite: Sirena/Bluespace/BluespacePillCanister.rsi
   - type: Tag
     tags:
       - PillCanister
@@ -42,7 +42,7 @@
     capacity: 9999
     quickInsert: true
     areaInsert: true
-    areaInsertRadius: 1
+    areaInsertRadius: 2
     storageInsertSound: /Audio/Effects/pill_insert.ogg
     storageRemoveSound: /Audio/Effects/pill_remove.ogg
     whitelist:

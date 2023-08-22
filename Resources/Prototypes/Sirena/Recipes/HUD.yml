@@ -6,7 +6,7 @@
   materials:
     Steel: 300
     Glass: 200
-
+    
 - type: latheRecipe
   id: ClothingEyesHudMedical
   result: ClothingEyesHudMedical
@@ -14,6 +14,17 @@
   materials:
     Steel: 300
     Glass: 200
+
+- type: latheRecipe
+  id: ClothingEyesHudOmni
+  result: ClothingEyesHudOmni
+  completetime: 30
+  materials:
+    Steel: 300
+    Glass: 200
+    Silver: 100
+    Gold: 100
+    Plasma: 200
     
 - type: latheRecipe
   id: ClothingEyesHudSecurity

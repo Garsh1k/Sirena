@@ -42,14 +42,6 @@
   minOreYield: 2
   maxOreYield: 4
 
-#Sirena T4 add - Start
-- type: ore 
-  id: OreBSCrystal
-  oreEntity: BlueSpaceCrystalOre1
-  minOreYield: 1
-  maxOreYield: 1
-#Sirena T4 add - End
-
 - type: weightedRandomOre
   id: RandomOreDistributionStandard
   weights:
@@ -59,6 +51,6 @@
     OrePlasma: 4
     OreSilver: 1
     OreUranium: 1
-    OreBSCrystal: 2 #Sirena T4 add
     OreBananium: 0.5
     OreArtifactFragment: 0.5
+    OreBSCrystal: 0.25 # Sirena Bluespace add
