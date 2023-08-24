@@ -44,6 +44,7 @@
   recipeUnlocks:
   - AdvStorageModuleGenericSirena
   - AdvMiningModuleCargoSirena
-  recipeUnlocks:
+  technologyPrerequisites:
   - AdvInstrumentalModuleEngineeringSirena
   - BluespaceProcessing
+  - BasicRoboticsSystemsSirena
