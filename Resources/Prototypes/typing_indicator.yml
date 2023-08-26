@@ -62,6 +62,7 @@
   id: slime
   typingState: slime0
   idleState: slime3
+  offset: 0.20, 0.35
 
 - type: typingIndicator
   id: syndibot
