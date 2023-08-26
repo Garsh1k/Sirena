@@ -1,2 +1,2 @@
-ent-ClothingBackpackHoldingDeadsquad = { ent-ClothingBackpackHolding }
-    .desc = { ent-ClothingBackpackHolding.desc }
+ent-ClothingDeathSquadronBackpackFilled = { ent-ClothingDeathSquadronBackpack }
+    .desc = { ent-ClothingDeathSquadronBackpack.desc }

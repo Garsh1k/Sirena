@@ -1,9 +1,9 @@
 - type: entity
   noSpawn: True
-  parent: ClothingBackpackHolding
-  id: ClothingBackpackHoldingDeadsquad
-  name: "bag of holding"
-  description: "A backpack that opens into a localized pocket of bluespace."
+  parent: ClothingDeathSquadronBackpack
+  id: ClothingDeathSquadronBackpackFilled
+  name: death squadron backpack
+  description: A spacious backpack using bluespace technology.
   components:
   - type: StorageFill
     contents:

@@ -38,7 +38,7 @@
 - type: startingGear
   id: DeathSquadGear
   equipment:
-    back: ClothingBackpackHoldingDeadsquad
+    back: ClothingDeathSquadronBackpackFilled
     jumpsuit: ClothingUniformJumpsuitDeathSquad
     mask: ClothingMaskGasDeathSquad
     eyes: ClothingEyesGlassesSecurity
@@ -54,8 +54,8 @@
   underweart: ClothingUnderwearTopBraWhite # Sirena-Underwear
   underwearb: ClothingUnderwearBottomPantiesWhite # Sirena-Underwear
   innerclothingskirt: ClothingUniformJumpskirtColorBlack
-  satchel: ClothingBackpackHoldingDeadsquad
-  duffelbag: ClothingBackpackHoldingDeadsquad
+  satchel: ClothingDeathSquadronBackpackFilled
+  duffelbag: ClothingDeathSquadronBackpackFilled
 
 
 # Syndicate Operative Outfit - Monkey

@@ -18,7 +18,7 @@
   - type: Sprite
     sprite: Corvax/Back/Backpacks/deathsquad-backpack.rsi
   - type: Storage
-    capacity: 300
+    capacity: 9999
 
 - type: entity
   parent: ClothingBackpack
