@@ -1,15 +1,15 @@
 - type: entity
-  id: BaseBorgModuleSyndicate
+  id: BaseBorgModuleSyndicateEng
   parent: BaseBorgModule
   abstract: true
   components:
   - type: Tag
     tags:
-    - BorgModuleSyndicate
+    - BorgModuleSyndicateEng
 
 # - type: entity
   # id: TestModuleSyndicateSirena
-  # parent: [ BaseBorgModuleSyndicate, BaseProviderBorgModule ]
+  # parent: [ BaseBorgModuleSyndicateEng, BaseProviderBorgModule ]
   # components:
   # - type: Sprite
     # layers:

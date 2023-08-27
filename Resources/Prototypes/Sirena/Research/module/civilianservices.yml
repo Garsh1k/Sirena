@@ -36,11 +36,12 @@
     sprite: Objects/Specific/Robotics/borgmodule.rsi
     state: generic
   discipline: civilianservices
-  tier: 1
+  tier: 2
   cost: 3000
   recipeUnlocks:
   - SearchModuleGenericSirena
   - ExplorationModuleScienceSirena
+  - AnomalyModuleScienceSirena
   technologyPrerequisites:
   - BasicRoboticsSystemsSirena
 
@@ -51,7 +52,7 @@
     sprite: Objects/Specific/Robotics/borgmodule.rsi 
     state: janitor
   discipline: civilianservices
-  tier: 1
+  tier: 2
   cost: 3000
   recipeUnlocks:
   - CleanerModuleJanitorSirena 
@@ -66,7 +67,7 @@
     sprite: Objects/Specific/Robotics/borgmodule.rsi 
     state: janitor
   discipline: civilianservices
-  tier: 1
+  tier: 3
   cost: 4000
   recipeUnlocks:
   - AdvCleanerModuleJanitorSirena

@@ -1,0 +1,137 @@
+- type: entity
+  id: BorgChassisERT
+  parent: BaseBorgChassisERT
+  components:
+  - type: Sprite
+    sprite: Sirena/borg.rsi
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: ERT
+    - state: ERT_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: ERT_l
+      shader: unshaded
+      map: ["light"]
+      visible: false
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      750: Critical
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        base: ERT
+      Critical:
+        base: gibdown
+  - type: BorgChassis
+    maxModules: 8
+    moduleWhitelist:
+      tags: [ BorgModuleCargo, BorgModuleEngineering, BorgModuleERT, BorgModuleGeneric, BorgModuleJanitor, BorgModuleMedical, BorgModuleScience, BorgModuleSecurity, BorgModuleService, BorgModuleService ]
+    hasMindState: ERT_e
+    noMindState: ERT_e_r
+  - type: MovementIgnoreGravity
+  - type: NoSlip
+  - type: NameIdentifier
+    group: ERT
+
+- type: entity
+  id: BorgChassisScience
+  parent: BaseBorgChassisNT
+  components:
+  - type: Sprite
+    sprite: Sirena/borg.rsi
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: science
+    - state: science_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: science_l
+      shader: unshaded
+      map: ["light"]
+      visible: false
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        base: science
+      Critical:
+        base: gibdown
+  - type: BorgChassis
+    maxModules: 8
+    moduleWhitelist:
+      tags: [ BorgModuleGeneric, BorgModuleScience ]
+    hasMindState: science_e
+    noMindState: science_e_r
+  - type: IntrinsicRadioTransmitter
+    channels:
+    - Binary
+    - Science
+  - type: ActiveRadio
+    channels:
+    - Binary
+    - Science
+    - Common
+  - type: MovementIgnoreGravity
+  - type: NoSlip
+  - type: NameIdentifier
+    group: SIN
+  - type: Construction
+    graph: Cyborg
+    containers:
+    - part-container
+    - cell_slot
+    node: science
+
+- type: entity
+  id: BorgChassisSec
+  parent: BaseBorgChassisNT
+  components:
+  - type: Sprite
+    sprite: Sirena/borg.rsi
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: Sec
+    - state: Sec_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: Sec_l
+      shader: unshaded
+      map: ["light"]
+      visible: false
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      750: Critical
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        base: Sec
+      Critical:
+        base: gibdown
+  - type: BorgChassis
+    maxModules: 8
+    moduleWhitelist:
+      tags: [ BorgModuleGeneric, BorgModuleScience ]
+    hasMindState: Sec_e
+    noMindState: Sec_e_r
+  - type: IntrinsicRadioTransmitter
+    channels:
+    - Binary
+    - Security
+  - type: ActiveRadio
+    channels:
+    - Binary
+    - Security
+    - Common
+  - type: NameIdentifier
+    group: SEC
+  - type: Construction
+    graph: Cyborg
+    containers:
+    - part-container
+    - cell_slot
+    node: sec

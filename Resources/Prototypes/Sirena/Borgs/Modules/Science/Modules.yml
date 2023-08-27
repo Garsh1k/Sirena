@@ -5,7 +5,6 @@
   components:
   - type: Tag
     tags:
-    - BorgModuleGeneric # Ибо нет у нас борга данного отдела
     - BorgModuleScience
 
 # - type: entity
@@ -34,6 +33,18 @@
     - GeigerCounter
     - GasAnalyzer
     - trayScanner
+
+- type: entity
+  id: AnomalyModuleScienceSirena
+  parent: [ BaseBorgModuleScience, BaseProviderBorgModule ]
+  components:
+  - type: Sprite
+    layers:
+    - state: science
+    - state: icon-anomalies
+  - type: ItemBorgModule
+    items:
     - AnomalyLocatorUnpowered
     - AnomalyPinpointer
     - AnomalyScanner
+    - NodeScanner

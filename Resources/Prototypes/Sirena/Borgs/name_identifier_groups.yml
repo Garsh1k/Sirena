@@ -29,6 +29,24 @@
   minValue: 1000
   maxValue: 9999
 
+- type: nameIdentifierGroup
+  id: ERT
+  prefix: Ert
+  minValue: 1000
+  maxValue: 9999
+
+- type: nameIdentifierGroup
+  id: SEC
+  prefix: Sec
+  minValue: 1000
+  maxValue: 9999
+
+- type: nameIdentifierGroup
+  id: SIN
+  prefix: Sin
+  minValue: 1000
+  maxValue: 9999
+
 # Syndicate
 - type: nameIdentifierGroup
   id: SMBG
@@ -45,5 +63,12 @@
 - type: nameIdentifierGroup
   id: SSEC
   prefix: GLX-Sec
+  minValue: 1000
+  maxValue: 9999
+
+# UIC
+- type: nameIdentifierGroup
+  id: UIC
+  prefix: Uic
   minValue: 1000
   maxValue: 9999

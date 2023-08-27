@@ -116,7 +116,7 @@
     noMindState: engineer_e_r
   - type: Repairable
     fuelcost: 25
-    doAfterDelay: 10
+    doAfterDelay: 30
     allowSelfRepair: true
   - type: IntrinsicRadioTransmitter
     channels:

@@ -431,7 +431,19 @@
     - LeftLegBorgService
     - RightLegBorgService
     - HeadBorgService
-    - TorsoBorgService
+    - TorsoBorgService 
+    - LeftArmBorgScience # Sirena add new robot start
+    - RightArmBorgScience
+    - LeftLegBorgScience
+    - RightLegBorgScience
+    - HeadBorgScience
+    - TorsoBorgScience
+    - LeftArmBorgSec
+    - RightArmBorgSec
+    - LeftLegBorgSec
+    - RightLegBorgSec
+    - HeadBorgSec
+    - TorsoBorgSec # Sirena add new robot end
     dynamicRecipes:
     - ProximitySensor
     - RipleyHarness
@@ -454,6 +466,9 @@
     - HamtrRLeg
     - VimHarness
     - AdvAidModuleMedicalSirena # Sirena module reworck start
+    - AnomalyModuleScienceSirena
+    - NonLethalModuleSecuritySirena
+    - CriminalisticModuleSecuritySirena
     - AdvCleanerModuleJanitorSirena
     - AdvInstrumentalModuleEngineeringSirena
     - AdvMiningModuleCargoSirena

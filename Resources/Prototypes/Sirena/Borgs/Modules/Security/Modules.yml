@@ -5,7 +5,6 @@
   components:
   - type: Tag
     tags:
-    - BorgModuleGeneric # Ибо нет у нас борга данного отдела
     - BorgModuleSecurity
 
 # - type: entity
@@ -14,8 +13,37 @@
   # components:
   # - type: Sprite
     # layers:
-    # - state: syndicate
+    # - state: security
     # - state: icon-template
   # - type: ItemBorgModule
     # items:
     # - бла бла бла
+
+- type: entity
+  id: NonLethalModuleSecuritySirena
+  parent: [ BaseBorgModuleSecurity, BaseProviderBorgModule ]
+  components:
+  - type: Sprite
+    layers:
+    - state: security
+    - state: icon-sec
+  - type: ItemBorgModule
+    items:
+    - StunbatonSirena
+    - WeaponDisablerSirena
+    - BoxZiptie
+
+- type: entity
+  id: CriminalisticModuleSecuritySirena
+  parent: [ BaseBorgModuleSecurity, BaseProviderBorgModule ]
+  components:
+  - type: Sprite
+    layers:
+    - state: security
+    - state: icon-forensic
+  - type: ItemBorgModule
+    items:
+    - ForensicScanner
+    - BoxFolderBlack
+    - BoxForensicPad
+    - HoloprojectorSecurity

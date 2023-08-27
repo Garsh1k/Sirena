@@ -1,3 +1,8 @@
+# arsenal
+
+research-technology-cyborgsecsystems = Системы роботизированной службы безопасности
+
+
 # indastrial
 
 research-technology-basicroboticssystemssirena = Базовые системы робототехники

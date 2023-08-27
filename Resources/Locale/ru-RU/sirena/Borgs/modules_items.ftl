@@ -73,3 +73,6 @@ ent-PortableSodaDispenser = портативный раздатчик безал
 
 #Syndicate
 
+#UIC
+ent-TechFabUIC = мобильный техфаб UIC
+    .desc = техфаб UIC.

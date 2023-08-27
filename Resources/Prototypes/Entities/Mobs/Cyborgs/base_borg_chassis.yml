@@ -73,7 +73,7 @@
   - type: ZombieImmune
   - type: Repairable
     fuelcost: 25
-    doAfterDelay: 10
+    doAfterDelay: 30
     allowSelfRepair: false
   - type: BorgChassis
   - type: WiresPanel
@@ -149,11 +149,13 @@
     netsync: false
   - type: Pullable
   - type: Puller
-    needsHands: false
   - type: Examiner
   - type: Appearance
   - type: StandingState
   - type: Alerts
+  - type: Climbing
+  - type: RotationVisuals
+  - type: FloatingVisuals
   - type: Tag
     tags:
     - ShoesRequiredStepTriggerImmune
@@ -171,31 +173,3 @@
     enabled: false
     groups:
     - AllAccess
-
-- type: entity # Sirena add
-  id: BaseBorgChassisSyndicate
-  parent: BaseBorgChassis
-  description: A man-machine hybrid that assists in Syndicate activity.
-  abstract: true
-  components:
-  - type: NpcFactionMember
-    factions:
-    - Syndicate
-  - type: Access
-    enabled: false
-    groups:
-    - Syndicate
-  - type: IntrinsicRadioTransmitter
-    channels:
-    - Syndicate
-  - type: ActiveRadio
-    channels:
-    - Syndicate
-  - type: SiliconLawProvider
-    laws:
-    - SyndicateDirectives1
-    - SyndicateDirectives2
-    - SyndicateDirectives3
-    - SyndicateDirectives4
-  - type: TypingIndicator
-    proto: syndibot

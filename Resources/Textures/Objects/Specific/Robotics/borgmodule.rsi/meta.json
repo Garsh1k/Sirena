@@ -1,7 +1,7 @@
 {
   "version": 1,
   "license": "CC0-1.0",
-  "copyright": "Created by EmoGarbage404 (github) for Space Station 14. | Add some icons for Sirena by discord user serj3428(490213271102685214)",
+  "copyright": "Created by EmoGarbage404 (github) for Space Station 14. | Add some icons for Sirena by discord user serj3428(490213271102685214) | Add module template for Sirena by discord user blazeba(437213945200377856)",
   "size": {
     "x": 32,
     "y": 32
@@ -119,6 +119,30 @@
 	{
 	  "name": "icon-exploring"
 	},
+	{
+	  "name": "icon-cr20"
+	},
+	{
+	  "name": "icon-emelee"
+	},
+	{
+	  "name": "icon-emag"
+	},
+	{
+	  "name": "icon-epsilon"
+	},
+	{
+	  "name": "icon-forensic"
+	},
+	{
+	  "name": "icon-sec"
+	},
+	{
+	  "name": "icon-treatment-syndie"
+	},
+	{
+	  "name": "icon-uic"
+	},
     {
       "name": "janitor"
     },
@@ -136,6 +160,8 @@
     },
     {
       "name": "syndicate"
-    }
+    },
+	{ "name": "uic" },
+	{ "name": "ert" }
   ]
 }

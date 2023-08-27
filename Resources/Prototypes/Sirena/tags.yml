@@ -11,10 +11,25 @@
   id: FlamethrowerBackTank
 
 - type: Tag
-  id: BorgModuleSyndicate
+  id: BorgModuleSyndicateSec
+
+- type: Tag
+  id: BorgModuleSyndicateMed
+
+- type: Tag
+  id: BorgModuleSyndicateGen
+
+- type: Tag
+  id: BorgModuleSyndicateEng
 
 - type: Tag
   id: BorgModuleScience
 
 - type: Tag
   id: BorgModuleSecurity
+
+- type: Tag
+  id: BorgModuleUIC
+
+- type: Tag
+  id: BorgModuleERT
