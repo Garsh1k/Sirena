@@ -115,7 +115,7 @@
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
-      tags: [ BorgModuleGeneric, BorgModuleScience ]
+      tags: [ BorgModuleGeneric, BorgModuleSecurity ]
     hasMindState: Sec_e
     noMindState: Sec_e_r
   - type: IntrinsicRadioTransmitter
