@@ -5,7 +5,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi
     state: service
-  discipline: civilianservices
+  discipline: CivilianServices
   tier: 1
   cost: 2000
   recipeUnlocks:
@@ -20,7 +20,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi
     state: service
-  discipline: civilianservices
+  discipline: CivilianServices
   tier: 1
   cost: 2000
   recipeUnlocks:
@@ -35,7 +35,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi
     state: generic
-  discipline: civilianservices
+  discipline: CivilianServices
   tier: 2
   cost: 3000
   recipeUnlocks:
@@ -51,7 +51,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi 
     state: janitor
-  discipline: civilianservices
+  discipline: CivilianServices
   tier: 2
   cost: 3000
   recipeUnlocks:
@@ -66,7 +66,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi 
     state: janitor
-  discipline: civilianservices
+  discipline: CivilianServices
   tier: 3
   cost: 4000
   recipeUnlocks:

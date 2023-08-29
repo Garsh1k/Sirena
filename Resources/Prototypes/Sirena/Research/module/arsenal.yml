@@ -6,7 +6,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi
     state: security
-  discipline: arsenal
+  discipline: Arsenal
   tier: 2
   cost: 3000
   recipeUnlocks:

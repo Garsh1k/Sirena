@@ -6,7 +6,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi 
     state: science
-  discipline: experimental
+  discipline: Experimental
   tier: 2
   cost: 6000
   recipeUnlocks:
@@ -23,7 +23,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi
     state: science
-  discipline: experimental
+  discipline: Experimental
   tier: 3
   cost: 7500
   recipeUnlocks:
@@ -38,7 +38,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi
     state: science
-  discipline: experimental
+  discipline: Experimental
   tier: 4
   cost: 10000
   recipeUnlocks:

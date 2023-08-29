@@ -7,7 +7,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi
     state: medical
-  discipline: biochemical
+  discipline: Biochemical
   tier: 2
   cost: 7000
   recipeUnlocks:
@@ -22,7 +22,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi
     state: medical
-  discipline: biochemical
+  discipline: Biochemical
   tier: 3
   cost: 7000
   recipeUnlocks:
@@ -38,7 +38,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi
     state: medical
-  discipline: biochemical
+  discipline: Biochemical
   tier: 3
   cost: 8000
   recipeUnlocks:
@@ -53,7 +53,7 @@
   icon:
     sprite: Objects/Specific/Robotics/borgmodule.rsi
     state: medical
-  discipline: biochemical
+  discipline: Biochemical
   tier: 3
   cost: 8000
   recipeUnlocks:
