@@ -335,7 +335,8 @@ namespace Content.Shared.Stacks
         }
 
         private void OnStackStarted(EntityUid uid, StackComponent component, ComponentStartup args)
-        {	
+        {
+
             if (!TryComp(uid, out AppearanceComponent? appearance))
                 return;
 

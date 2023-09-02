@@ -5,7 +5,7 @@ using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototy
 namespace Content.Shared.Sirena.HardsuitIdentification;
 
 [NetworkedComponent, RegisterComponent]
-public sealed class HardsuitIdentificationComponent : Component
+public sealed partial class HardsuitIdentificationComponent : Component
 {
     [DataField("faction", customTypeSerializer: typeof(PrototypeIdSerializer<InstantActionPrototype>))]
     public string Faction = string.Empty;
