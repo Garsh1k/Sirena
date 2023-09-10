@@ -1,4 +1,4 @@
-<p align="center"> <img alt="Space Station 14" width="440" height="150" src="https://codeberg.org/DocNITE/SS14-Sirena/raw/branch/sirena-logo/Resources/Textures/Logo/logo-sirena.png" /></p>
+<p align="center"> <img alt="Space Station 14" width="500" height="154" src="https://codeberg.org/Sirena/Sirena_website/raw/commit/2251dfb284b514df7adce6c558ca92f7c18cfa10/static/images/logo.png" /></p>
 
 Space Station 14 это ремейк SS13, который работает на собственном движке [Robust Toolbox](https://github.com/space-wizards/RobustToolbox), написанном на C#.
 
@@ -32,8 +32,8 @@ Space Station 14 это ремейк SS13, который работает на 
 
 Обратите внимание, что некоторые ассеты лицензированы на некоммерческой основе [CC-BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) или аналогичной некоммерческой лицензией, и их необходимо удалить, если вы хотите использовать этот проект в коммерческих целях.
 
-## Проверки
-[![status-badge](https://ci.codeberg.org/api/badges/Sirena/SS14-Sirena/status.svg)](https://ci.codeberg.org/Sirena/SS14-Sirena)
+<!--## Проверки
+[![status-badge](https://ci.codeberg.org/api/badges/Sirena/SS14-Sirena/status.svg)](https://ci.codeberg.org/Sirena/SS14-Sirena)-->
 
 ## Feedback/обратная связь
 If you notice that any license is infringing, please report it immediately either on Neko Dar#8948 in discord, or at email sirena.server@mail.ru
