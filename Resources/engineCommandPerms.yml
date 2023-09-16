@@ -124,7 +124,7 @@
   - replay_recording_start
   - replay_recording_stop
 
-- Flags: QUERY
+- Flags: UPLOADFILES
   Commands:
   - uploadfile
   - loadprototype
