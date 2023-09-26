@@ -32,7 +32,6 @@
     hasMindState: ERT_e
     noMindState: ERT_e_r
   - type: MovementIgnoreGravity
-  - type: NoSlip
   - type: NameIdentifier
     group: ERT
 
@@ -75,7 +74,6 @@
     - Science
     - Common
   - type: MovementIgnoreGravity
-  - type: NoSlip
   - type: NameIdentifier
     group: SIN
   - type: Construction

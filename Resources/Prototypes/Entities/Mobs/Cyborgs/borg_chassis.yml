@@ -228,7 +228,6 @@
   - type: NameIdentifier
     group: MBG
   - type: MovementIgnoreGravity
-  - type: NoSlip
   - type: Construction
     graph: Cyborg
     containers:

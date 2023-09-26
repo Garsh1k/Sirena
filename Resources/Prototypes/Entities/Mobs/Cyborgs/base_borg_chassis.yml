@@ -162,6 +162,7 @@
   - type: Climbing
   - type: RotationVisuals
   - type: FloatingVisuals
+  - type: NoSlip
   - type: Tag
     tags:
     - ShoesRequiredStepTriggerImmune
