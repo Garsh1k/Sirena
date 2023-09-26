@@ -11,6 +11,20 @@
     size: 1
   - type: Clothing
     slots: [underwearb]
+  - type: Butcherable
+    butcheringType: Knife
+    spawned:
+    - id: MaterialCloth1
+      amount: 1
+  - type: Food
+    requiresSpecialDigestion: true
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 10
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 10
   - type: Tag
     tags:
       - underwearb
@@ -61,6 +75,15 @@
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/cmo/boxers.rsi
     state: icon
+      - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 30
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 10
+        - ReagentId: ChloralHydrate
+          Quantity: 20
     
 - type: entity
   parent: ClothingUnderwearBottomBase
