@@ -37,6 +37,8 @@
         amount: 3
       - id: PoppySeeds
         amount: 3
+      - id: BloodVineSeed # Sirena add Blood Vine
+        amount: 3
 
 - type: entity
   id: CrateHydroponicsTools

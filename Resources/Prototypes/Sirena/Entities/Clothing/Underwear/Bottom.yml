@@ -75,7 +75,7 @@
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/heads/cmo/boxers.rsi
     state: icon
-      - type: SolutionContainerManager
+  - type: SolutionContainerManager
     solutions:
       food:
         maxVol: 30
