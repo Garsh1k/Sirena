@@ -1,3 +1,12 @@
+<<<<<<< HEAD:Resources/Locale/ru-RU/sirena/entities/objects/specific/robotics/modules_legasy.ftl
+=======
+ent-BaseBorgModule = модуль борга
+    .desc = Техническая деталь, дающая киборгам новые способности.
+ent-BaseProviderBorgModule = { "" }
+    .desc = { "" }
+ent-ActionBorgSwapModule = Сменить модуль
+    .desc = Выбор этого модуля позволит вам использовать предоставляемые им инструменты.
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a:Resources/Locale/ru-RU/ss14-ru/prototypes/entities/objects/specific/robotics/borg_modules.ftl
 ent-BaseBorgModuleCargo = { ent-BaseBorgModule }
     .desc = { ent-BaseBorgModule.desc }
     .suffix = { "Legasy" }
@@ -39,7 +48,12 @@ ent-BorgModuleAdvancedTool = продвинутый инструментальн
     .suffix = { "Legasy" }
 ent-BorgModuleGasAnalyzer = газоанализаторный модуль киборга
     .desc = { ent-BaseBorgModule.desc }
+<<<<<<< HEAD:Resources/Locale/ru-RU/sirena/entities/objects/specific/robotics/modules_legasy.ftl
     .suffix = { "Legasy" }
+=======
+ent-BorgModuleConstruction = строительный модуль киборга
+    .desc = { ent-BaseBorgModule.desc }
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a:Resources/Locale/ru-RU/ss14-ru/prototypes/entities/objects/specific/robotics/borg_modules.ftl
 ent-BorgModuleRCD = РСУ-модуль киборга
     .desc = { ent-BaseBorgModule.desc }
     .suffix = { "Legasy" }
@@ -75,7 +89,12 @@ ent-BorgModuleMusique = музыкальный модуль киборга
     .suffix = { "Legasy" }
 ent-BorgModuleGardening = садовый модуль киборга
     .desc = { ent-BaseBorgModule.desc }
+<<<<<<< HEAD:Resources/Locale/ru-RU/sirena/entities/objects/specific/robotics/modules_legasy.ftl
     .suffix = { "Legasy" }
+=======
+ent-BorgModuleHarvesting = урожайный модуль киборга
+    .desc = { ent-BaseBorgModule.desc }
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a:Resources/Locale/ru-RU/ss14-ru/prototypes/entities/objects/specific/robotics/borg_modules.ftl
 ent-BorgModuleClowning = клоунский модуль киборга
     .desc = { ent-BaseBorgModule.desc }
     .suffix = { "Legasy" }

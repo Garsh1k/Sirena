@@ -24,6 +24,7 @@ ent-ClothingOuterHardsuitRd = experimental research hardsuit
     .desc = A special suit that protects against hazardous, low pressure environments. Has an additional layer of armor. Able to be compressed to small sizes.
 ent-ClothingOuterHardsuitSecurityRed = head of security's hardsuit
     .desc = A special suit that protects against hazardous, low pressure environments. Has an additional layer of armor.
+<<<<<<< HEAD
 # Sirena hardsuit-identification start
 ent-ClothingOuterHardsuitSyndie = { ent-ClothingOuterHardsuitSyndieNoIdentification }
     .desc = { ent-ClothingOuterHardsuitSyndieNoIdentification.desc }
@@ -46,6 +47,20 @@ ent-ClothingOuterHardsuitSyndieCommanderNoIdentification = syndicate commander h
     .desc = A blood red hardsuit heavily modified for use by the commander of operative squads.
     .suffix = no identification system
 # Sirena hardsuit-identification end
+=======
+ent-ClothingOuterHardsuitLuxury = luxury mining hardsuit
+    .desc = A refurbished mining hardsuit, fashioned after the Quartermaster's colors. Graphene lining provides less protection, but is much easier to move.
+ent-ClothingOuterHardsuitSyndie = blood-red hardsuit
+    .desc = A heavily armored hardsuit designed for work in special operations. Property of Gorlex Marauders.
+ent-ClothingOuterHardsuitMedic = blood-red medic hardsuit
+    .desc = A heavily armored and agile advanced hardsuit specifically designed for field medic operations.
+ent-ClothingOuterHardsuitSyndieElite = syndicate elite hardsuit
+    .desc = An elite version of the blood-red hardsuit, with improved armor and fireproofing. Property of Gorlex Marauders.
+ent-ClothingOuterHardsuitSyndieCommander = syndicate commander hardsuit
+    .desc = A bulked up version of the blood-red hardsuit, purpose-built for the commander of a syndicate operative squad. Has significantly improved armor for those deadly front-lines firefights.
+ent-ClothingOuterHardsuitJuggernaut = cybersun juggernaut suit
+    .desc = A suit made by the cutting edge R&D department at cybersun to be hyper resilient.
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 ent-ClothingOuterHardsuitWizard = wizard hardsuit
     .desc = A bizarre gem-encrusted suit that radiates magical energies.
 ent-ClothingOuterHardsuitLing = organic space suit

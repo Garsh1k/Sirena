@@ -2,12 +2,21 @@ using Content.Server.Cargo.Systems;
 using Content.Server.Power.EntitySystems;
 using Content.Server.Xenoarchaeology.Equipment.Components;
 using Content.Server.Xenoarchaeology.XenoArtifacts.Events;
+<<<<<<< HEAD
+=======
+using Content.Server.Xenoarchaeology.XenoArtifacts.Triggers.Components;
+using Content.Shared.CCVar;
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 using Content.Shared.Xenoarchaeology.XenoArtifacts;
 using JetBrains.Annotations;
+using Robust.Shared.Configuration;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
+<<<<<<< HEAD
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
+=======
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 
 namespace Content.Server.Xenoarchaeology.XenoArtifacts;
 
@@ -25,16 +34,10 @@ public sealed partial class ArtifactSystem : EntitySystem
 
         _sawmill = Logger.GetSawmill("artifact");
 
-        SubscribeLocalEvent<ArtifactComponent, MapInitEvent>(OnInit);
         SubscribeLocalEvent<ArtifactComponent, PriceCalculationEvent>(GetPrice);
 
         InitializeCommands();
         InitializeActions();
-    }
-
-    private void OnInit(EntityUid uid, ArtifactComponent component, MapInitEvent args)
-    {
-        RandomizeArtifact(uid, component);
     }
 
     /// <summary>

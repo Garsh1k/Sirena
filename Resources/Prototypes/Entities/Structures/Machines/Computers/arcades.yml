@@ -83,11 +83,16 @@
     - BirdToyInstrument
     - PlushieXeno
     - BeachBall
+<<<<<<< HEAD
     - PlushieRouter #Sirena Router
+=======
+    - PlushieMoth
+    - PlushieHampter
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
   - type: WiresPanel
   - type: Wires
     LayoutId: Arcade
-    BoardName: "Arcade"
+    BoardName: wires-board-name-arcade
   - type: ActivatableUI
     key: enum.SpaceVillainArcadeUiKey.Key
   - type: ActivatableUIRequiresPower
@@ -108,7 +113,7 @@
   - type: SpaceVillainArcade
     rewardMinAmount: 5
     rewardMaxAmount: 8
-    
+
 - type: entity
   id: BlockGameArcade
   description: An arcade cabinet with a strangely familiar game.
@@ -129,7 +134,7 @@
   - type: WiresPanel
   - type: Wires
     LayoutId: Arcade
-    BoardName: "Arcade"
+    BoardName: wires-board-name-arcade
   - type: UserInterface
     interfaces:
       - key: enum.BlockGameUiKey.Key

@@ -55,6 +55,7 @@
 - type: gamePreset
   id: Suspicion
   alias:
+<<<<<<< HEAD
     - suspicion
     - sus
   name: suspicion-title
@@ -82,6 +83,17 @@
   # rules:
     # - TraitorDeathMatch
     # - MaxTimeRestart
+=======
+    - deathmatch
+    - dm
+  name: death-match-title
+  description: death-match-description
+  maxPlayers: 15
+  showInVote: true
+  supportedMaps: DeathMatchMapPool
+  rules:
+    - DeathMatch31
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 
 - type: gamePreset
   id: Nukeops

@@ -1,7 +1,6 @@
 using Content.Server.Administration.Logs;
 using Content.Server.Chat.Systems;
 using Content.Server.Popups;
-using Content.Shared.Actions;
 using Content.Shared.Database;
 using Content.Shared.Inventory.Events;
 using Content.Shared.Preferences;
@@ -85,9 +84,11 @@ public sealed partial class VoiceMaskSystem : EntitySystem
         {
             return;
         }
-    }
-}
+<<<<<<< HEAD
+=======
 
-public sealed class VoiceMaskSetNameEvent : InstantActionEvent
-{
+        if (_uiSystem.TryGetUi(owner, VoiceMaskUIKey.Key, out var bui))
+            _uiSystem.SetUiState(bui, new VoiceMaskBuiState(component.VoiceName, component.VoiceId)); // Corvax-TTS
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+    }
 }

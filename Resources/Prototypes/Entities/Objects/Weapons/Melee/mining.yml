@@ -7,12 +7,6 @@
   components:
   - type: Sharp
   - type: UnpoweredFlashlight
-    toggleAction:
-      name: action-name-toggle-light
-      description: action-description-toggle-light
-      icon: { sprite: Objects/Tools/flashlight.rsi, state: flashlight }
-      iconOn: Objects/Tools/flashlight.rsi/flashlight-on.png
-      event: !type:ToggleActionEvent
   - type: PointLight
     color: "#ffeead"
     enabled: false
@@ -67,6 +61,7 @@
   - type: Tool
     qualities:
       - Prying
+  - type: Prying
 
 - type: entity
   name: crusher dagger
@@ -84,6 +79,7 @@
         Slash: 6.5
   - type: Item
     size: 10
+<<<<<<< HEAD
   - type: Tool
     qualities:
       - Prying # Окей теперь эта вещица не настолько плоха. / Okay, now this thing isn't that bad.
@@ -91,6 +87,11 @@
     useSound:
       path: /Audio/Items/crowbar.ogg
   - type: TilePrying     
+=======
+  - type: Tag
+    tags:
+    - Knife
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 
 # Like a crusher... but better
 - type: entity

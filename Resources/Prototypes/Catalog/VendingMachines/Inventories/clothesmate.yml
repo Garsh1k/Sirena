@@ -58,6 +58,7 @@
     ClothingHeadFishCap: 2
     ClothingHeadRastaHat: 2
     ClothingBeltStorageWaistbag: 3
+<<<<<<< HEAD
     # Sirena-Start
     ClothingNeckChokerHeart: 2
     ClothingNeckChokerSpike: 2
@@ -65,6 +66,9 @@
     ClothingUnderwearTopBraWhite: 5
     ClothingUnderwearBottomBoxersWhite: 5
     # Sirena-End
+=======
+    ClothingEyesGlasses: 6
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
   contrabandInventory:
     ClothingUniformJumpsuitTacticool: 1
     ClothingUniformJumpskirtTacticool: 1

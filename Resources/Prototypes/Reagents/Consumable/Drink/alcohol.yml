@@ -120,10 +120,15 @@
   boilingPoint: 78.2
   meltingPoint: -114.1
   metabolisms:
-    Poison:
+    Alcohol:
       effects:
       - !type:HealthChange
         conditions:
+<<<<<<< HEAD
+=======
+        - !type:ReagentThreshold
+          min: 15
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
         - !type:OrganType
           type: Slime
           shouldHave: false
@@ -132,20 +137,47 @@
             Caustic: 0.1
       - !type:HealthChange
         conditions:
+<<<<<<< HEAD
+=======
+        - !type:ReagentThreshold
+          min: 15
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
         - !type:OrganType
           type: Slime
         damage:
           types:
+<<<<<<< HEAD
             Caustic: -1
+=======
+            Poison: 0.2
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentThreshold
+          min: 15
+        - !type:OrganType
+          type: Dwarf
+        damage:
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
           groups:
             Brute: -0.35
             Burn: -0.35
       - !type:ChemVomit
         probability: 0.04
+<<<<<<< HEAD
     Alcohol:
       effects:
+=======
+        conditions:
+        - !type:ReagentThreshold
+          reagent: Ethanol
+          min: 12
+        # dwarves immune to vomiting from alcohol
+        - !type:OrganType
+          type: Dwarf
+          shouldHave: false
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
       - !type:Drunk
-        boozePower: 20
+        boozePower: 2
 
 - type: reagent
   id: Gin
@@ -644,7 +676,7 @@
         factor: 2
       - !type:AdjustReagent
         reagent: Ethanol
-        amount: 0.15
+        amount: 0.07
 
 - type: reagent
   id: DemonsBlood
@@ -771,7 +803,7 @@
         factor: 2
       - !type:AdjustReagent
         reagent: Ethanol
-        amount: 0.15
+        amount: 0.07
 
 - type: reagent
   id: GinTonic
@@ -791,7 +823,7 @@
         factor: 2
       - !type:AdjustReagent
         reagent: Ethanol
-        amount: 0.15
+        amount: 0.07
 
 - type: reagent
   id: Goldschlager
@@ -1153,7 +1185,7 @@
         factor: 2
       - !type:AdjustReagent
         reagent: Ethanol
-        amount: 0.15
+        amount: 0.07
 
 - type: reagent
   id: CogChamp
@@ -1339,7 +1371,7 @@
         factor: 2
       - !type:AdjustReagent
         reagent: Ethanol
-        amount: 0.15
+        amount: 0.07
 
 - type: reagent
   id: WhiskeyCola
@@ -1359,7 +1391,7 @@
         factor: 2
       - !type:AdjustReagent
         reagent: Ethanol
-        amount: 0.15
+        amount: 0.07
 
 - type: reagent
   id: WhiskeySoda
@@ -1379,7 +1411,7 @@
         factor: 2
       - !type:AdjustReagent
         reagent: Ethanol
-        amount: 0.15
+        amount: 0.07
 
 - type: reagent
   id: WhiteRussian

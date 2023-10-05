@@ -1,22 +1,17 @@
 ﻿[game]
 hostname = "🛰️ Corvax — Атара 🌌 [TTS]"
 desc = "Корвакс первый русскоязычный проект в Space Station 14.\nНа этом сервере средние требования к RP.\n[Имеется интеграция TTS (Text-To-Speech)]"
-map_pool = "CorvaxMapPool"
+map_pool = "CorvaxDefaultMapPool"
 maxplayers = 150
 soft_max_players = 70
-map_rotation = false
-
-[game.panic_bunker]
-enabled = true
-show_reason = true
-min_account_age = 0
-min_overall_hours = 30
+map_rotation = true
 
 [rules]
-time = 10.0
+time = 180.0
 
 [queue]
 enabled = true
+alt_servers = true
 
 [tts]
 enabled = true

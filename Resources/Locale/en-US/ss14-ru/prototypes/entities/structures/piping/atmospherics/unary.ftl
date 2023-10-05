@@ -9,7 +9,12 @@ ent-GasVentScrubber = air scrubber
 ent-GasOutletInjector = air injector
     .desc = Has a valve and pump attached to it.
 ent-BaseGasThermoMachine = thermomachine
+<<<<<<< HEAD
   .desc = [ ent-['BaseMachinePowered', 'ConstructibleMachine'].desc ]
+=======
+
+  .desc = { ent-BaseMachinePowered.desc }
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 ent-GasThermoMachineFreezer = freezer
     .desc = Cools gas in connected pipes.
 ent-GasThermoMachineFreezerEnabled = { ent-GasThermoMachineFreezer }

@@ -1,4 +1,4 @@
-﻿# Tier 1
+# Tier 1
 
 - type: technology
   id: JanitorialEquipment
@@ -38,7 +38,12 @@
   tier: 1
   cost: 5000
   recipeUnlocks:
+<<<<<<< HEAD
   # - BorgModuleGardening # Sirena module reworck
+=======
+  - BorgModuleGardening
+  - BorgModuleHarvesting
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
   - SeedExtractorMachineCircuitboard
   - HydroponicsTrayMachineCircuitboard
 
@@ -74,6 +79,7 @@
   recipeUnlocks: #remove all of these once we have more kitchen equipment
   - MicrowaveMachineCircuitboard
   - ReagentGrinderMachineCircuitboard
+  - ElectricGrillMachineCircuitboard
   - BoozeDispenserMachineCircuitboard
   - SodaDispenserMachineCircuitboard
 

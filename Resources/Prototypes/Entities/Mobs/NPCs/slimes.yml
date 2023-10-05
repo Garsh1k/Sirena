@@ -94,6 +94,9 @@
         type: Local
         messages: [ "slime-hurt-by-water-popup" ]
         probability: 0.25
+  - type: Body
+    prototype: Slimes
+    requiredLegs: 1
   - type: CombatMode
   - type: MeleeWeapon
     hidden: true
@@ -117,6 +120,13 @@
     makeSentient: true
     name: ghost-role-information-slimes-name
     description: ghost-role-information-slimes-description
+<<<<<<< HEAD
+=======
+  - type: Speech
+    speechVerb: Slime
+  - type: TTS # Corvax-TTS
+    voice: Chen
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 
 - type: entity
   name: blue slime

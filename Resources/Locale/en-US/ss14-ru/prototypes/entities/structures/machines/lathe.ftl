@@ -1,5 +1,9 @@
 ent-BaseLathe = lathe
+<<<<<<< HEAD
   .desc = [ ent-['BaseMachinePowered', 'ConstructibleMachine'].desc ]
+=======
+  .desc = { ent-BaseMachinePowered.desc }
+>>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 ent-Autolathe = autolathe
     .desc = It produces items using metal and glass.
 ent-Protolathe = protolathe
