@@ -1,7 +1,7 @@
+using Content.Server.Mind;
+using Content.Server.Objectives.Interfaces;
 using Content.Server.Shuttles.Systems;
 using Content.Shared.Cuffs.Components;
-using Content.Shared.Mind;
-using Content.Shared.Objectives.Interfaces;
 using JetBrains.Annotations;
 using Robust.Shared.Utility;
 
@@ -9,15 +9,13 @@ namespace Content.Server.Objectives.Conditions
 {
     [UsedImplicitly]
     [DataDefinition]
-    public sealed partial class EscapeShuttleCondition : IObjectiveCondition
+    public sealed class EscapeShuttleCondition : IObjectiveCondition
     {
-        // TODO refactor all of this to be ecs
-        private MindComponent? _mind;
+        private Mind.Mind? _mind;
 
-        public IObjectiveCondition GetAssigned(EntityUid mindId, MindComponent mind)
+        public IObjectiveCondition GetAssigned(Mind.Mind mind)
         {
-            return new EscapeShuttleCondition
-            {
+            return new EscapeShuttleCondition {
                 _mind = mind,
             };
         }
@@ -32,7 +30,7 @@ namespace Content.Server.Objectives.Conditions
         {
             get {
                 var entMan = IoCManager.Resolve<IEntityManager>();
-                var mindSystem = entMan.System<SharedMindSystem>();
+                var mindSystem = entMan.System<MindSystem>();
 
                 if (_mind?.OwnedEntity == null
                     || !entMan.TryGetComponent<TransformComponent>(_mind.OwnedEntity, out var xform))

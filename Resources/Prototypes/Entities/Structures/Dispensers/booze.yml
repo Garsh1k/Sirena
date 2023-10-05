@@ -17,7 +17,7 @@
   - type: Machine
     board: BoozeDispenserMachineCircuitboard
   - type: Wires
-    BoardName: wires-board-name-booze
+    BoardName: "BoozeDispenser"
     LayoutId: BoozeDispenser
   - type: GuideHelp
     guides:

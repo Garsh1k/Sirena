@@ -14,16 +14,16 @@ public sealed partial class SiliconLawMenu : FancyWindow
         IoCManager.InjectDependencies(this);
     }
 
-    public void Update(EntityUid uid, SiliconLawBuiState state)
+    public void Update(SiliconLawBuiState state)
     {
         state.Laws.Sort();
         LawDisplayContainer.Children.Clear();
-
         foreach (var law in state.Laws)
         {
-            var control = new LawDisplay(uid, law, state.RadioChannels);
+            var control = new LawDisplay(law);
 
             LawDisplayContainer.AddChild(control);
         }
     }
 }
+

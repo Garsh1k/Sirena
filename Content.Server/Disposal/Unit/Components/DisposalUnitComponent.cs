@@ -6,7 +6,8 @@ namespace Content.Server.Disposal.Unit.Components;
 
 // GasMixture life.
 [RegisterComponent]
-public sealed partial class DisposalUnitComponent : SharedDisposalUnitComponent
+[ComponentReference(typeof(SharedDisposalUnitComponent))]
+public sealed class DisposalUnitComponent : SharedDisposalUnitComponent
 {
     [DataField("air")]
     public GasMixture Air = new(Atmospherics.CellVolume);

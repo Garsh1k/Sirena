@@ -1,7 +1,7 @@
 {
   "version": 1,
   "license": "CC0-1.0",
-  "copyright": "Created by EmoGarbage404 (github) for Space Station 14. icon-construction.png created by deltanedas (github). | Add some icons for Sirena by discord user serj3428(490213271102685214) | Add module template for Sirena by discord user blazeba(437213945200377856)",
+  "copyright": "Created by EmoGarbage404 (github) for Space Station 14. | Add some icons for Sirena by discord user serj3428(490213271102685214) | Add module template for Sirena by discord user blazeba(437213945200377856)",
   "size": {
     "x": 32,
     "y": 32
@@ -32,9 +32,6 @@
       "name": "icon-clown"
     },
     {
-      "name": "icon-construction"
-    },
-    {
       "name": "icon-defib"
     },
     {
@@ -57,9 +54,6 @@
     },
     {
       "name": "icon-grappling-gun"
-    },
-    {
-      "name": "icon-harvesting"
     },
     {
       "name": "icon-light-replacer"

@@ -13,9 +13,9 @@ public sealed class SecretStartsTest
     [Test]
     public async Task TestSecretStarts()
     {
-        await using var pair = await PoolManager.GetServerClient(new PoolSettings { Dirty = true });
+        await using var pairTracker = await PoolManager.GetServerClient(new PoolSettings { Dirty = true });
 
-        var server = pair.Server;
+        var server = pairTracker.Pair.Server;
         await server.WaitIdleAsync();
         var gameTicker = server.ResolveDependency<IEntitySystemManager>().GetEntitySystem<GameTicker>();
 
@@ -38,6 +38,6 @@ public sealed class SecretStartsTest
             gameTicker.ClearGameRules();
         });
 
-        await pair.CleanReturnAsync();
+        await pairTracker.CleanReturnAsync();
     }
 }

@@ -1,15 +1,14 @@
-﻿using Content.Shared.Mind;
-using Content.Shared.Objectives.Interfaces;
+﻿using Content.Server.Objectives.Interfaces;
 
 namespace Content.Server.Objectives.Requirements
 {
     [DataDefinition]
-    public sealed partial class IncompatibleObjectivesRequirement : IObjectiveRequirement
+    public sealed class IncompatibleObjectivesRequirement : IObjectiveRequirement
     {
         [DataField("objectives")]
-        private List<string> _incompatibleObjectives = new();
+        private readonly List<string> _incompatibleObjectives = new();
 
-        public bool CanBeAssigned(EntityUid mindId, MindComponent mind)
+        public bool CanBeAssigned(Mind.Mind mind)
         {
             foreach (var objective in mind.AllObjectives)
             {

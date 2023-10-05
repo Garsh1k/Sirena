@@ -44,12 +44,6 @@
   - type: FireAlarm
   - type: AccessReader
     access: [ [ "Atmospherics" ] ]
-  - type: ContainerFill
-    containers:
-      board: [ FireAlarmElectronics ]
-  - type: ContainerContainer
-    containers:
-      board: !type:Container
   - type: Appearance
   - type: WiresVisuals
   - type: AlertLevelDisplay
@@ -66,7 +60,7 @@
       type: WiresBoundUserInterface
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-firealarm
+    BoardName: "Fire Alarm"
     LayoutId: FireAlarm
   - type: Sprite
     sprite: Structures/Wallmounts/air_monitors.rsi

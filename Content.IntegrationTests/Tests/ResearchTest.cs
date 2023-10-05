@@ -12,8 +12,8 @@ public sealed class ResearchTest
     [Test]
     public async Task DisciplineValidTierPrerequesitesTest()
     {
-        await using var pair = await PoolManager.GetServerClient();
-        var server = pair.Server;
+        await using var pairTracker = await PoolManager.GetServerClient();
+        var server = pairTracker.Pair.Server;
 
         var protoManager = server.ResolveDependency<IPrototypeManager>();
 
@@ -42,14 +42,14 @@ public sealed class ResearchTest
             });
         });
 
-        await pair.CleanReturnAsync();
+        await pairTracker.CleanReturnAsync();
     }
 
     [Test]
     public async Task AllTechPrintableTest()
     {
-        await using var pair = await PoolManager.GetServerClient();
-        var server = pair.Server;
+        await using var pairTracker = await PoolManager.GetServerClient();
+        var server = pairTracker.Pair.Server;
 
         var protoManager = server.ResolveDependency<IPrototypeManager>();
 
@@ -62,7 +62,7 @@ public sealed class ResearchTest
                 if (proto.Abstract)
                     continue;
 
-                if (pair.IsTestPrototype(proto))
+                if (pairTracker.Pair.IsTestPrototype(proto))
                     continue;
 
                 if (!proto.TryGetComponent<LatheComponent>(out var lathe))
@@ -94,6 +94,6 @@ public sealed class ResearchTest
             });
         });
 
-        await pair.CleanReturnAsync();
+        await pairTracker.CleanReturnAsync();
     }
 }

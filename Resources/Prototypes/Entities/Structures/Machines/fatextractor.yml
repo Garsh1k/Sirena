@@ -96,7 +96,7 @@
     board: FatExtractorMachineCircuitboard
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-fatextractor
+    BoardName: FatExtractor
     LayoutId: FatExtractor
   - type: Appearance
   - type: Speech

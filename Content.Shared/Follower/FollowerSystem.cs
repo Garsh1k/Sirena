@@ -61,7 +61,7 @@ public sealed class FollowerSystem : EntitySystem
         if (ev.User == ev.Target || ev.Target.IsClientSide())
             return;
 
-        if (HasComp<GhostComponent>(ev.User))
+        if (HasComp<SharedGhostComponent>(ev.User))
         {
             var verb = new AlternativeVerb()
             {

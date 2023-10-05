@@ -13,7 +13,7 @@ public sealed class NPCTest
     public async Task CompoundRecursion()
     {
         var pool = await PoolManager.GetServerClient();
-        var server = pool.Server;
+        var server = pool.Pair.Server;
 
         await server.WaitIdleAsync();
 

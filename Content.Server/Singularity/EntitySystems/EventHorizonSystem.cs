@@ -1,18 +1,19 @@
-using System.Numerics;
 using Content.Server.Administration.Logs;
-using Content.Server.Singularity.Events;
+using Content.Server.Ghost.Components;
+using Content.Server.Mind.Components;
 using Content.Server.Station.Components;
+using Content.Server.Singularity.Events;
 using Content.Shared.Database;
-using Content.Shared.Ghost;
-using Content.Shared.Mind.Components;
 using Content.Shared.Singularity.Components;
 using Content.Shared.Singularity.EntitySystems;
 using Content.Shared.Tag;
 using Robust.Shared.Containers;
+using Robust.Shared.Timing;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Physics.Events;
-using Robust.Shared.Timing;
+using System.Numerics;
+
 
 namespace Content.Server.Singularity.EntitySystems;
 
@@ -397,7 +398,7 @@ public sealed class EventHorizonSystem : SharedEventHorizonSystem
     {
         if (comp.BeingConsumedByAnotherEventHorizon)
             return;
-        if (args.OurFixtureId != comp.ConsumerFixtureId)
+        if (args.OurFixture.ID != comp.ConsumerFixtureId)
             return;
 
         AttemptConsumeEntity(uid, args.OtherEntity, comp);

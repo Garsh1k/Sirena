@@ -3,7 +3,7 @@ using System.Numerics;
 namespace Content.Server.Shuttles.Components
 {
     [RegisterComponent]
-    public sealed partial class ShuttleComponent : Component
+    public sealed class ShuttleComponent : Component
     {
         [ViewVariables]
         public bool Enabled = true;
@@ -29,14 +29,7 @@ namespace Content.Server.Shuttles.Components
         /// <summary>
         /// The thrusters contributing to each direction for impulse.
         /// </summary>
-        // No touchy
-        public readonly List<EntityUid>[] LinearThrusters = new List<EntityUid>[]
-        {
-            new(),
-            new(),
-            new(),
-            new(),
-        };
+        public readonly List<EntityUid>[] LinearThrusters = new List<EntityUid>[4];
 
         /// <summary>
         /// The thrusters contributing to the angular impulse of the shuttle.

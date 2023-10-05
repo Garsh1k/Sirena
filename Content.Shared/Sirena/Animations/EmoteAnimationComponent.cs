@@ -7,19 +7,19 @@ namespace Content.Shared.Sirena.Animations;
 
 /// <summary>
 /// </summary>
-public partial class EmoteFlipActionEvent : InstantActionEvent { };
+public class EmoteFlipActionEvent : InstantActionEvent { };
 
 /// <summary>
 /// </summary>
-public partial class EmoteJumpActionEvent : InstantActionEvent { };
+public class EmoteJumpActionEvent : InstantActionEvent { };
 
 /// <summary>
 /// </summary>
-public partial class EmoteTurnActionEvent : InstantActionEvent { };
+public class EmoteTurnActionEvent : InstantActionEvent { };
 
 [RegisterComponent]
 [NetworkedComponent]
-public partial class EmoteAnimationComponent : Component
+public class EmoteAnimationComponent : Component
 {
     [ViewVariables(VVAccess.ReadWrite)]
     public string AnimationId = "none";

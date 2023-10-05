@@ -23,7 +23,7 @@
       type: WiresBoundUserInterface
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-pa
+    BoardName: "Mk2 Particle Accelerator"
     LayoutId: ParticleAccelerator
 
 # Unfinished

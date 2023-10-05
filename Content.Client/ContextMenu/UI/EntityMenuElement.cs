@@ -107,12 +107,12 @@ namespace Content.Client.ContextMenu.UI
             // _entityManager.Deleted() implicitly checks all of these.
             if (_entityManager.Deleted(entity))
             {
-                Icon.SetEntity(null);
+                Icon.Sprite = null;
                 Text = string.Empty;
             }
             else
             {
-                Icon.SetEntity(entity);
+                Icon.Sprite = _entityManager.GetComponentOrNull<SpriteComponent>(entity);
                 Text = GetEntityDescription(entity.Value);
             }
         }

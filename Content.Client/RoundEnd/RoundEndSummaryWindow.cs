@@ -125,17 +125,16 @@ namespace Content.Client.RoundEnd
                     VerticalExpand = true,
                 };
 
-                if (_entityManager.HasComponent<SpriteComponent>(playerInfo.PlayerEntityUid))
+                if (_entityManager.TryGetComponent(playerInfo.PlayerEntityUid, out SpriteComponent? sprite))
                 {
-                    var spriteView = new SpriteView
+                    hBox.AddChild(new SpriteView
                     {
+                        Sprite = sprite,
                         OverrideDirection = Direction.South,
                         VerticalAlignment = VAlignment.Center,
                         SetSize = new Vector2(32, 32),
                         VerticalExpand = true,
-                    };
-                    spriteView.SetEntity(playerInfo.PlayerEntityUid);
-                    hBox.AddChild(spriteView);
+                    });
                 }
 
                 if (playerInfo.PlayerICName != null)

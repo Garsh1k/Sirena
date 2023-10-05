@@ -3,13 +3,13 @@ using Robust.Shared.Audio;
 namespace Content.Server.Wires;
 
 [RegisterComponent]
-public sealed partial class WiresComponent : Component
+public sealed class WiresComponent : Component
 {
     /// <summary>
     ///     The name of this entity's internal board.
     /// </summary>
     [DataField("BoardName")]
-    public string BoardName { get; set; } = "wires-board-name-default";
+    public string BoardName { get; set; } = "Wires";
 
     /// <summary>
     ///     The layout ID of this entity's wires.
@@ -48,7 +48,7 @@ public sealed partial class WiresComponent : Component
     ///     layout ID is generated, or if a new wire order should be generated every time.
     /// </summary>
     [DataField("alwaysRandomize")]
-    public bool AlwaysRandomize { get; private set; }
+    public bool AlwaysRandomize { get; }
 
     /// <summary>
     ///     Per wire status, keyed by an object.

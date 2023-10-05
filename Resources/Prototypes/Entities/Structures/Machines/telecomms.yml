@@ -49,7 +49,7 @@
     board: TelecomServerCircuitboard
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-telecomserver
+    BoardName: "TelecomServer"
     LayoutId: TelecomServer
   - type: Transform
     anchored: true

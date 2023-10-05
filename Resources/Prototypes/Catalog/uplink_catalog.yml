@@ -821,7 +821,7 @@
   description: uplink-carp-dehydrated-desc
   productEntity: DehydratedSpaceCarp
   cost:
-    Telecrystal: 2
+    Telecrystal: 3
   categories:
   - UplinkTools
   conditions:
@@ -965,9 +965,10 @@
   categories:
   - UplinkJob
   conditions:
-    - !type:BuyerDepartmentCondition
+    - !type:BuyerJobCondition
       whitelist:
-      - Science
+        - Scientist
+        - SeniorResearcher
 
 - type: listing
   id: uplinkProximityMine
@@ -998,12 +999,11 @@
   categories:
   - UplinkJob
   conditions:
-  - !type:BuyerJobCondition # We can't use BuyerDepartmentCondition here since Zookeeper and Chef can also get this
+  - !type:BuyerJobCondition
     whitelist:
     - Zookeeper
     - Scientist
     - SeniorResearcher
-    - ResearchDirector
     - Chef
 
 # Armor
@@ -1190,7 +1190,7 @@
   description: uplink-combat-medipen-desc
   productEntity: CombatMedipen
   cost:
-    Telecrystal: 4
+    Telecrystal: 8
   categories:
   - UplinkMisc
 

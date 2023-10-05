@@ -1,4 +1,4 @@
-using Content.Shared.Actions;
+﻿using Content.Shared.Actions;
 using Content.Shared.Actions.ActionTypes;
 using Robust.Shared.Serialization;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
@@ -9,7 +9,7 @@ namespace Content.Shared.Silicons.Laws.Components;
 /// This is used for entities which are bound to silicon laws and can view them.
 /// </summary>
 [RegisterComponent, Access(typeof(SharedSiliconLawSystem))]
-public sealed partial class SiliconLawBoundComponent : Component
+public sealed class SiliconLawBoundComponent : Component
 {
     /// <summary>
     /// The sidebar action that toggles the laws screen.
@@ -48,7 +48,7 @@ public record struct GetSiliconLawsEvent(EntityUid Entity)
     public bool Handled = false;
 }
 
-public sealed partial class ToggleLawsScreenEvent : InstantActionEvent
+public sealed class ToggleLawsScreenEvent : InstantActionEvent
 {
 
 }
@@ -63,11 +63,9 @@ public enum SiliconLawsUiKey : byte
 public sealed class SiliconLawBuiState : BoundUserInterfaceState
 {
     public List<SiliconLaw> Laws;
-    public HashSet<string>? RadioChannels;
 
-    public SiliconLawBuiState(List<SiliconLaw> laws, HashSet<string>? radioChannels)
+    public SiliconLawBuiState(List<SiliconLaw> laws)
     {
         Laws = laws;
-        RadioChannels = radioChannels;
     }
 }

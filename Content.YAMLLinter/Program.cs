@@ -51,20 +51,20 @@ namespace Content.YAMLLinter
         private static async Task<(Dictionary<string, HashSet<ErrorNode>> YamlErrors, List<string> FieldErrors)>
             ValidateClient()
         {
-            await using var pair = await PoolManager.GetServerClient();
-            var client = pair.Client;
+            await using var pairTracker = await PoolManager.GetServerClient();
+            var client = pairTracker.Pair.Client;
             var result = await ValidateInstance(client);
-            await pair.CleanReturnAsync();
+            await pairTracker.CleanReturnAsync();
             return result;
         }
 
         private static async Task<(Dictionary<string, HashSet<ErrorNode>> YamlErrors, List<string> FieldErrors)>
             ValidateServer()
         {
-            await using var pair = await PoolManager.GetServerClient();
-            var server = pair.Server;
+            await using var pairTracker = await PoolManager.GetServerClient();
+            var server = pairTracker.Pair.Server;
             var result = await ValidateInstance(server);
-            await pair.CleanReturnAsync();
+            await pairTracker.CleanReturnAsync();
             return result;
         }
 

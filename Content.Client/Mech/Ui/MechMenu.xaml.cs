@@ -23,7 +23,10 @@ public sealed partial class MechMenu : FancyWindow
 
         _mech = mech;
 
-        MechView.SetEntity(mech);
+        if (!_ent.TryGetComponent<SpriteComponent>(mech, out var sprite))
+            return;
+
+        MechView.Sprite = sprite;
     }
 
     public void UpdateMechStats()
@@ -51,13 +54,14 @@ public sealed partial class MechMenu : FancyWindow
         EquipmentControlContainer.Children.Clear();
         foreach (var ent in mechComp.EquipmentContainer.ContainedEntities)
         {
-            if (!_ent.TryGetComponent<MetaDataComponent>(ent, out var metaData))
+            if (!_ent.TryGetComponent<SpriteComponent>(ent, out var sprite) ||
+                !_ent.TryGetComponent<MetaDataComponent>(ent, out var metaData))
                 continue;
 
             var uicomp = _ent.GetComponentOrNull<UIFragmentComponent>(ent);
             var ui = uicomp?.Ui?.GetUIFragmentRoot();
 
-            var control = new MechEquipmentControl(ent, metaData.EntityName, ui);
+            var control = new MechEquipmentControl(metaData.EntityName, sprite, ui);
 
             control.OnRemoveButtonPressed += () => OnRemoveButtonPressed?.Invoke(ent);
 

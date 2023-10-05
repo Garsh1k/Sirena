@@ -10,11 +10,11 @@ using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototy
 
 namespace Content.Server.Sirena.Chemistry.ReagentEffects;
 
-public sealed partial class PolymorphEffect : ReagentEffect
+public sealed class PolymorphEffect : ReagentEffect
 {
     [DataField("polymorphId", required: true, customTypeSerializer: typeof(PrototypeIdSerializer<PolymorphPrototype>))]
     [ViewVariables(VVAccess.ReadWrite)]
-    public string PolymorphId = default!;
+    public readonly string PolymorphId = default!;
 
     [DataField("polymorphSound")]
     [ViewVariables(VVAccess.ReadWrite)]
@@ -37,5 +37,5 @@ public sealed partial class PolymorphEffect : ReagentEffect
     protected override string? ReagentEffectGuidebookText(IPrototypeManager prototype, IEntitySystemManager entSys)
         => Loc.GetString("reagent-effect-guidebook-create-polymorph-reaction-effect",
             ("chance", Probability));
-    //("entname", IoCManager.Resolve<IPrototypeManager>().Index<EntityPrototype>(PolymorphId).Name)); //TODO: починить
+            //("entname", IoCManager.Resolve<IPrototypeManager>().Index<EntityPrototype>(PolymorphId).Name)); //TODO: починить
 }

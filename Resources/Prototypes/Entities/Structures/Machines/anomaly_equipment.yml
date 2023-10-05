@@ -38,7 +38,7 @@
   - type: Appearance
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-vessel
+    BoardName: "Vessel"
     LayoutId: Vessel
   - type: AmbientSound
     enabled: false
@@ -175,7 +175,7 @@
   - type: WiresPanel
   - type: WiresVisuals
   - type: Wires
-    BoardName: wires-board-name-ape
+    BoardName: "Ape"
     LayoutId: Ape
   - type: GenericVisualizer
     visuals:
@@ -264,7 +264,7 @@
     doAfterDelay: 5
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-anomalygenerator
+    BoardName: "AnomalyGenerator"
     LayoutId: AnomalyGenerator
   - type: Destructible
     thresholds:

@@ -1,7 +1,6 @@
-﻿using Content.Server.Chemistry.Components.SolutionManager;
-using Content.Shared.Chemistry.Reagent;
-using Content.Shared.FixedPoint;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+﻿using Content.Shared.Chemistry.Reagent;
+using Content.Shared.Whitelist;
+using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Dictionary;
 
 namespace Content.Server.Power.Generator;
 
@@ -9,32 +8,17 @@ namespace Content.Server.Power.Generator;
 /// This is used for chemical fuel input into generators.
 /// </summary>
 [RegisterComponent, Access(typeof(GeneratorSystem))]
-public sealed partial class ChemicalFuelGeneratorAdapterComponent : Component
+public sealed class ChemicalFuelGeneratorAdapterComponent : Component
 {
     /// <summary>
-    /// The reagent to accept as fuel.
+    /// The acceptable list of input entities.
     /// </summary>
-    [DataField("reagent", customTypeSerializer: typeof(PrototypeIdSerializer<ReagentPrototype>))]
-    [ViewVariables(VVAccess.ReadWrite)]
-    public string Reagent = "WeldingFuel";
+    [DataField("whitelist")]
+    public EntityWhitelist? Whitelist;
 
     /// <summary>
-    /// The solution on the <see cref="SolutionContainerManagerComponent"/> to use.
+    /// The conversion factor for different chems you can put in.
     /// </summary>
-    [DataField("solution")]
-    [ViewVariables(VVAccess.ReadWrite)]
-    public string Solution = "tank";
-
-    /// <summary>
-    /// Value to multiply reagent amount by to get fuel amount.
-    /// </summary>
-    [DataField("multiplier"), ViewVariables(VVAccess.ReadWrite)]
-    public float Multiplier = 1f;
-
-    /// <summary>
-    /// How much reagent (can be fractional) is left in the generator.
-    /// Stored in units of <see cref="FixedPoint2.Epsilon"/>.
-    /// </summary>
-    [DataField("fractionalReagent"), ViewVariables(VVAccess.ReadWrite)]
-    public float FractionalReagent;
+    [DataField("chemConversionFactors", required: true, customTypeSerializer:typeof(PrototypeIdDictionarySerializer<float, ReagentPrototype>))]
+    public Dictionary<string, float> ChemConversionFactors = default!;
 }

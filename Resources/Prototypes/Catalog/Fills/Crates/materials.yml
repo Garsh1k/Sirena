@@ -54,7 +54,7 @@
 
 - type: entity
   id: CrateMaterialPlasma
-  parent: CratePlasma
+  parent: CrateGenericSteel
   components:
   - type: StorageFill
     contents:

@@ -1,6 +1,6 @@
 ent-BaseGameRule = { "" }
     .desc = { "" }
-ent-DeathMatch31 = { ent-BaseGameRule }
+ent-DeathMatch = { ent-BaseGameRule }
     .desc = { ent-BaseGameRule.desc }
 ent-InactivityTimeRestart = { ent-BaseGameRule }
     .desc = { ent-BaseGameRule.desc }

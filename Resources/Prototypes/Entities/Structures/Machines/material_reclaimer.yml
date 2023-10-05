@@ -59,7 +59,7 @@
     board: MaterialReclaimerMachineCircuitboard
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-reclaimer
+    BoardName: "reclaimer"
     LayoutId: Reclaimer
   - type: MaterialReclaimer
     whitelist:

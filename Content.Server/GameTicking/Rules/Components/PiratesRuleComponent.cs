@@ -3,10 +3,10 @@
 namespace Content.Server.GameTicking.Rules.Components;
 
 [RegisterComponent, Access(typeof(PiratesRuleSystem))]
-public sealed partial class PiratesRuleComponent : Component
+public sealed class PiratesRuleComponent : Component
 {
     [ViewVariables]
-    public List<EntityUid> Pirates = new();
+    public List<Mind.Mind> Pirates = new();
     [ViewVariables]
     public EntityUid PirateShip = EntityUid.Invalid;
     [ViewVariables]
@@ -18,7 +18,7 @@ public sealed partial class PiratesRuleComponent : Component
     ///     Path to antagonist alert sound.
     /// </summary>
     [DataField("pirateAlertSound")]
-    public SoundSpecifier PirateAlertSound = new SoundPathSpecifier(
+    public readonly SoundSpecifier PirateAlertSound = new SoundPathSpecifier(
         "/Audio/Ambience/Antag/pirate_start.ogg",
         AudioParams.Default.WithVolume(4));
 }

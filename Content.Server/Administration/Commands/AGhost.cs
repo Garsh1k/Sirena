@@ -1,7 +1,9 @@
 ﻿using Content.Server.GameTicking;
+using Content.Server.Ghost.Components;
+using Content.Server.Mind;
+using Content.Server.Players;
 using Content.Shared.Administration;
 using Content.Shared.Ghost;
-using Content.Shared.Mind;
 using Robust.Server.Player;
 using Robust.Shared.Console;
 
@@ -25,18 +27,19 @@ namespace Content.Server.Administration.Commands
                 return;
             }
 
-            var mindSystem = _entities.System<SharedMindSystem>();
-            if (!mindSystem.TryGetMind(player, out var mindId, out var mind))
+            var mind = player.ContentData()?.Mind;
+
+            if (mind == null)
             {
                 shell.WriteLine("You can't ghost here!");
                 return;
             }
-
-            var metaDataSystem = _entities.System<MetaDataSystem>();
+            
+            var mindSystem = _entities.System<MindSystem>();
 
             if (mind.VisitingEntity != default && _entities.TryGetComponent<GhostComponent>(mind.VisitingEntity, out var oldGhostComponent))
             {
-                mindSystem.UnVisit(mindId, mind);
+                mindSystem.UnVisit(mind);
                 // If already an admin ghost, then return to body.
                 if (oldGhostComponent.CanGhostInteract)
                     return;
@@ -48,22 +51,22 @@ namespace Content.Server.Administration.Commands
                 ? _entities.GetComponent<TransformComponent>(player.AttachedEntity.Value).Coordinates
                 : EntitySystem.Get<GameTicker>().GetObserverSpawnPoint();
             var ghost = _entities.SpawnEntity("AdminObserver", coordinates);
-            _entities.System<SharedTransformSystem>().AttachToGridOrMap(ghost);
+            _entities.GetComponent<TransformComponent>(ghost).AttachToGridOrMap();
 
             if (canReturn)
             {
                 // TODO: Remove duplication between all this and "GamePreset.OnGhostAttempt()"...
-                if (!string.IsNullOrWhiteSpace(mind.CharacterName))
-                    metaDataSystem.SetEntityName(ghost, mind.CharacterName);
+                if(!string.IsNullOrWhiteSpace(mind.CharacterName))
+                    _entities.GetComponent<MetaDataComponent>(ghost).EntityName = mind.CharacterName;
                 else if (!string.IsNullOrWhiteSpace(mind.Session?.Name))
-                    metaDataSystem.SetEntityName(ghost, mind.Session.Name);
+                    _entities.GetComponent<MetaDataComponent>(ghost).EntityName = mind.Session.Name;
 
-                mindSystem.Visit(mindId, ghost, mind);
+                mindSystem.Visit(mind, ghost);
             }
             else
             {
-                metaDataSystem.SetEntityName(ghost, player.Name);
-                mindSystem.TransferTo(mindId, ghost, mind: mind);
+                _entities.GetComponent<MetaDataComponent>(ghost).EntityName = player.Name;
+                mindSystem.TransferTo(mind, ghost);
             }
 
             var comp = _entities.GetComponent<GhostComponent>(ghost);

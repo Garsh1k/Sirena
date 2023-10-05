@@ -1,9 +1,8 @@
 using Content.Server.GameTicking.Rules;
+using Content.Server.Mind.Components;
 using Content.Server.Zombies;
 using Content.Shared.Administration;
 using Content.Shared.Database;
-using Content.Shared.Mind;
-using Content.Shared.Mind.Components;
 using Content.Shared.Verbs;
 using Robust.Server.GameObjects;
 using Robust.Shared.Utility;
@@ -16,12 +15,11 @@ public sealed partial class AdminVerbSystem
     [Dependency] private readonly TraitorRuleSystem _traitorRule = default!;
     [Dependency] private readonly NukeopsRuleSystem _nukeopsRule = default!;
     [Dependency] private readonly PiratesRuleSystem _piratesRule = default!;
-    [Dependency] private readonly SharedMindSystem _minds = default!;
 
     // All antag verbs have names so invokeverb works.
     private void AddAntagVerbs(GetVerbsEvent<Verb> args)
     {
-        if (!EntityManager.TryGetComponent(args.User, out ActorComponent? actor))
+        if (!EntityManager.TryGetComponent<ActorComponent?>(args.User, out var actor))
             return;
 
         var player = actor.PlayerSession;
@@ -40,10 +38,10 @@ public sealed partial class AdminVerbSystem
             Icon = new SpriteSpecifier.Rsi(new ResPath("/Textures/Structures/Wallmounts/posters.rsi"), "poster5_contraband"),
             Act = () =>
             {
-                if (!_minds.TryGetSession(targetMindComp.Mind, out var session))
+                if (targetMindComp.Mind == null || targetMindComp.Mind.Session == null)
                     return;
 
-                _traitorRule.MakeTraitor(session);
+                _traitorRule.MakeTraitor(targetMindComp.Mind.Session);
             },
             Impact = LogImpact.High,
             Message = Loc.GetString("admin-verb-make-traitor"),
@@ -72,10 +70,10 @@ public sealed partial class AdminVerbSystem
             Icon = new SpriteSpecifier.Rsi(new("/Textures/Structures/Wallmounts/signs.rsi"), "radiation"),
             Act = () =>
             {
-                if (!_minds.TryGetMind(args.Target, out var mindId, out var mind))
+                if (targetMindComp.Mind == null || targetMindComp.Mind.Session == null)
                     return;
 
-                _nukeopsRule.MakeLoneNukie(mindId, mind);
+                _nukeopsRule.MakeLoneNukie(targetMindComp.Mind);
             },
             Impact = LogImpact.High,
             Message = Loc.GetString("admin-verb-make-nuclear-operative"),
@@ -89,10 +87,10 @@ public sealed partial class AdminVerbSystem
             Icon = new SpriteSpecifier.Rsi(new("/Textures/Clothing/Head/Hats/pirate.rsi"), "icon"),
             Act = () =>
             {
-                if (!_minds.TryGetMind(args.Target, out var mindId, out var mind))
+                if (targetMindComp.Mind == null || targetMindComp.Mind.Session == null)
                     return;
 
-                _piratesRule.MakePirate(mindId, mind);
+                _piratesRule.MakePirate(targetMindComp.Mind);
             },
             Impact = LogImpact.High,
             Message = Loc.GetString("admin-verb-make-pirate"),

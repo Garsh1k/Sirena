@@ -1,43 +1,46 @@
-using System.Linq;
-using Content.Shared.Mind;
-using Content.Shared.Mind.Components;
+using Content.Server.Mind.Components;
+using Content.Server.Objectives.Interfaces;
+using Content.Server.Roles;
 using Content.Shared.Mobs.Components;
-using Content.Shared.Objectives.Interfaces;
 using Robust.Shared.Random;
+using System.Linq;
 
 namespace Content.Server.Objectives.Conditions;
 
 [DataDefinition]
-public sealed partial class KillRandomHeadCondition : KillPersonCondition
+public sealed class KillRandomHeadCondition : KillPersonCondition
 {
-    // TODO refactor all of this to be ecs
-    public override IObjectiveCondition GetAssigned(EntityUid mindId, MindComponent mind)
+    public override IObjectiveCondition GetAssigned(Mind.Mind mind)
     {
         RequireDead = true;
 
         var allHumans = EntityManager.EntityQuery<MindContainerComponent>(true).Where(mc =>
         {
-            var entity = EntityManagerExt.GetComponentOrNull<MindComponent>(EntityManager, (EntityUid?) mc.Mind)?.OwnedEntity;
+            var entity = mc.Mind?.OwnedEntity;
 
             if (entity == default)
                 return false;
 
             return EntityManager.TryGetComponent(entity, out MobStateComponent? mobState) &&
-                   MobStateSystem.IsAlive(entity.Value, mobState) &&
-                   mc.Mind != mindId;
+                  MobStateSystem.IsAlive(entity.Value, mobState) &&
+                   mc.Mind != mind;
         }).Select(mc => mc.Mind).ToList();
 
         if (allHumans.Count == 0)
             return new DieCondition(); // I guess I'll die
 
-        var allHeads = allHumans
-            .Where(mind => Jobs.MindTryGetJob(mind, out _, out var prototype) && prototype.RequireAdminNotify)
-            .ToList();
+        var allHeads = allHumans.Where(mind => mind?.AllRoles.Any(role => {
+            if (role is not Job job)
+                return false;
+
+            // basically a command department check, pretty sussy but whatever
+            return job.Prototype.RequireAdminNotify;
+        }) ?? false).ToList();
 
         if (allHeads.Count == 0)
             allHeads = allHumans; // fallback to non-head target
 
-        return new KillRandomHeadCondition { TargetMindId = IoCManager.Resolve<IRobustRandom>().Pick(allHeads) };
+        return new KillRandomHeadCondition {Target = IoCManager.Resolve<IRobustRandom>().Pick(allHeads)};
     }
 
     public string Description => Loc.GetString("objective-condition-kill-head-description");

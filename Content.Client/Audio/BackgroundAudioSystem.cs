@@ -34,7 +34,7 @@ public sealed class BackgroundAudioSystem : EntitySystem
 
         _client.PlayerLeaveServer += OnLeave;
 
-        _gameTicker.LobbySongUpdated += LobbySongUpdated;
+        _gameTicker.LobbyStatusUpdated += LobbySongReceived;
     }
 
     public override void Shutdown()
@@ -48,7 +48,7 @@ public sealed class BackgroundAudioSystem : EntitySystem
 
         _client.PlayerLeaveServer -= OnLeave;
 
-        _gameTicker.LobbySongUpdated -= LobbySongUpdated;
+        _gameTicker.LobbyStatusUpdated -= LobbySongReceived;
 
         EndLobbyMusic();
     }
@@ -95,9 +95,17 @@ public sealed class BackgroundAudioSystem : EntitySystem
         }
     }
 
-    private void LobbySongUpdated()
+    private void LobbySongReceived()
     {
-        RestartLobbyMusic();
+        if (_lobbyStream != null) //Toggling Ready status fires this method. This check ensures we only start the lobby music if it's not playing.
+        {
+            return;
+        }
+
+        if (_stateManager.CurrentState is LobbyState)
+        {
+            StartLobbyMusic();
+        }
     }
 
     public void RestartLobbyMusic()

@@ -78,7 +78,7 @@
     board: MedicalScannerMachineCircuitboard
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-medicalscanner
+    BoardName: "MedicalScanner"
     LayoutId: MedicalScanner
   - type: Appearance
   - type: Climbable

@@ -1,5 +1,4 @@
-using Content.Shared.Mind;
-using Content.Shared.Objectives.Interfaces;
+using Content.Server.Objectives.Interfaces;
 using JetBrains.Annotations;
 using Robust.Shared.Containers;
 using Robust.Shared.Prototypes;
@@ -11,9 +10,9 @@ namespace Content.Server.Objectives.Conditions
     // Oh god my eyes
     [UsedImplicitly]
     [DataDefinition]
-    public sealed partial class StealCondition : IObjectiveCondition, ISerializationHooks
+    public sealed class StealCondition : IObjectiveCondition, ISerializationHooks
     {
-        private EntityUid? _mind;
+        private Mind.Mind? _mind;
         [DataField("prototype")] private string _prototypeId = string.Empty;
 
         /// <summary>
@@ -22,11 +21,11 @@ namespace Content.Server.Objectives.Conditions
         /// </summary>
         [DataField("owner")] private string? _owner = null;
 
-        public IObjectiveCondition GetAssigned(EntityUid mindId, MindComponent mind)
+        public IObjectiveCondition GetAssigned(Mind.Mind mind)
         {
             return new StealCondition
             {
-                _mind = mindId,
+                _mind = mind,
                 _prototypeId = _prototypeId,
                 _owner = _owner
             };
@@ -50,6 +49,7 @@ namespace Content.Server.Objectives.Conditions
         {
             get
             {
+                var uid = _mind?.OwnedEntity;
                 var entMan = IoCManager.Resolve<IEntityManager>();
 
                 // TODO make this a container system function
@@ -59,16 +59,13 @@ namespace Content.Server.Objectives.Conditions
                 var managerQuery = entMan.GetEntityQuery<ContainerManagerComponent>();
                 var stack = new Stack<ContainerManagerComponent>();
 
-                if (!entMan.TryGetComponent(_mind, out MindComponent? mind))
-                    return 0;
-
-                if (!metaQuery.TryGetComponent(mind.OwnedEntity, out var meta))
+                if (!metaQuery.TryGetComponent(_mind?.OwnedEntity, out var meta))
                     return 0;
 
                 if (meta.EntityPrototype?.ID == _prototypeId)
                     return 1;
 
-                if (!managerQuery.TryGetComponent(mind.OwnedEntity, out var currentManager))
+                if (!managerQuery.TryGetComponent(uid, out var currentManager))
                     return 0;
 
                 do

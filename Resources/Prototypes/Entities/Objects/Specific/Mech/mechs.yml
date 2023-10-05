@@ -38,7 +38,7 @@
   - type: Clickable
   - type: WiresPanel
   - type: Wires #we just want the panel
-    BoardName: wires-board-name-mech
+    BoardName: Mech
     LayoutId: Mech
   - type: Fixtures
     fixtures:

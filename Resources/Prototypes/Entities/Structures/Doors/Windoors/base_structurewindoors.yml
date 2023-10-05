@@ -118,7 +118,7 @@
     usesApcPower: true
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-windoor
+    BoardName: "Windoor Control"
     LayoutId: Airlock
   - type: UserInterface
     interfaces:

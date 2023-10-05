@@ -1,4 +1,5 @@
-﻿using Content.Shared.Preferences;
+﻿using Content.Server.Roles;
+using Content.Shared.Preferences;
 using Content.Shared.Roles;
 using Robust.Server.Player;
 using Robust.Shared.Audio;
@@ -7,14 +8,14 @@ using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototy
 namespace Content.Server.GameTicking.Rules.Components;
 
 [RegisterComponent, Access(typeof(TraitorRuleSystem))]
-public sealed partial class TraitorRuleComponent : Component
+public sealed class TraitorRuleComponent : Component
 {
-    public readonly List<EntityUid> TraitorMinds = new();
+    public List<TraitorRole> Traitors = new();
 
     [DataField("traitorPrototypeId", customTypeSerializer: typeof(PrototypeIdSerializer<AntagPrototype>))]
     public string TraitorPrototypeId = "Traitor";
 
-    public int TotalTraitors => TraitorMinds.Count;
+    public int TotalTraitors => Traitors.Count;
     public string[] Codewords = new string[3];
 
     public enum SelectionState

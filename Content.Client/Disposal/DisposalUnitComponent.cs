@@ -3,7 +3,8 @@ using Content.Shared.Disposal.Components;
 namespace Content.Client.Disposal;
 
 [RegisterComponent]
-public sealed partial class DisposalUnitComponent : SharedDisposalUnitComponent
+[ComponentReference(typeof(SharedDisposalUnitComponent))]
+public sealed class DisposalUnitComponent : SharedDisposalUnitComponent
 {
 
 }

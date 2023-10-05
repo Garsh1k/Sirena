@@ -2,152 +2,91 @@
     xmlns="https://spacestation14.io"
     xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
     Title="{Loc 'lathe-menu-title'}"
-    MinSize="550 450"
-    SetSize="750 500">
+    MinSize="300 450"
+    SetSize="350 475">
     <BoxContainer
-        Orientation="Horizontal"
+        Orientation="Vertical"
         VerticalExpand="True"
         HorizontalExpand="True"
         SeparationOverride="5">
-        <!-- Left Col-->
         <BoxContainer
-            VerticalExpand="True"
+            Orientation="Horizontal"
+            Align="End"
             HorizontalExpand="True">
-            <BoxContainer
-                Orientation="Vertical"
-                VerticalExpand="True"
-                HorizontalExpand="True"
-                SeparationOverride="5">
-                <BoxContainer
-                    Orientation="Horizontal"
-                    Align="End"
-                    HorizontalExpand="True">
-                    <Button
-                        Name="ServerListButton"
-                        Text="{Loc 'lathe-menu-server-list'}"
-                        TextAlign="Center"
-                        Mode="Press"
-                        StyleClasses="OpenLeft">
-                    </Button>
-                </BoxContainer>
-                <BoxContainer Orientation="Horizontal"
-                    HorizontalExpand="True">
-                    <LineEdit
-                        Name="SearchBar"
-                        PlaceHolder="{Loc 'lathe-menu-search-designs'}"
-                        HorizontalExpand="True">
-                    </LineEdit>
-                    <Button
-                        Name="FilterButton"
-                        Text="{Loc 'lathe-menu-search-filter'}"
-                        TextAlign="Center"
-                        Margin="5 0 0 0"
-                        Disabled="True"
-                        StyleClasses="ButtonSquare">
-                    </Button>
-                </BoxContainer>
-                <BoxContainer Orientation="Vertical"
-                    MinHeight="225"
-                    VerticalExpand="True"
-                    HorizontalExpand="True"
-                    SizeFlagsStretchRatio="4">
-                    <PanelContainer VerticalExpand="True">
-                        <PanelContainer.PanelOverride>
-                            <gfx:StyleBoxFlat BackgroundColor="#1B1B1E" />
-                        </PanelContainer.PanelOverride>
-                        <ScrollContainer VerticalExpand="True" HScrollEnabled="False">
-                            <BoxContainer
-                                Name="RecipeList"
-                                Orientation="Vertical"
-                                HorizontalExpand="True"
-                                VerticalExpand="True"
-                                RectClipContent="True">
-                            </BoxContainer>
-                        </ScrollContainer>
-                    </PanelContainer>
-                </BoxContainer>
-                <BoxContainer Orientation="Horizontal"
-                    HorizontalExpand="True">
-                    <Label Margin="8 0 8 0" Text="{Loc 'lathe-menu-amount'}" />
-                    <LineEdit
-                        Name="AmountLineEdit"
-                        PlaceHolder="0"
-                        Text="1"
-                        HorizontalExpand="True" />
-                </BoxContainer>
-            </BoxContainer>
+            <Button
+                Name="QueueButton"
+                Text="{Loc 'lathe-menu-queue'}"
+                TextAlign="Center"
+                Mode="Press"
+                StyleClasses="OpenRight">
+            </Button>
+            <Button
+                Name="ServerListButton"
+                Text="{Loc 'lathe-menu-server-list'}"
+                TextAlign="Center"
+                Mode="Press"
+                StyleClasses="OpenLeft">
+            </Button>
         </BoxContainer>
-
-        <!-- Right Col-->
-        <BoxContainer
-            Orientation="Vertical"
-            VerticalExpand="True"
-            HorizontalExpand="True"
-            SeparationOverride="5"
-        >
-            <BoxContainer Orientation="Vertical"  MinHeight="225">
-                <Label Text="{Loc 'lathe-menu-queue-title'}" Margin="5 5 5 5" HorizontalAlignment="Center"/>
-                <BoxContainer
-                    Orientation="Horizontal"
-                    HorizontalExpand="True"
-                    SizeFlagsStretchRatio="2">
-                    <PanelContainer
-                        VerticalExpand="True"
-                        HorizontalExpand="True"
-                        SizeFlagsStretchRatio="3">
-                        <PanelContainer.PanelOverride>
-                            <gfx:StyleBoxFlat BackgroundColor="#408040" />
-                        </PanelContainer.PanelOverride>
-                        <Label
-                        Name="FabricatingActiveLabel"
-                        RectClipContent="False"
-                        HorizontalAlignment="Left"
-                        Margin="5 0 0 0">
-                        </Label>
-                        <TextureRect
-                        Name="Icon"
-                        HorizontalExpand="True"
-                        SizeFlagsStretchRatio="2"
-                        Margin="100 0 0 0">
-                        </TextureRect>
-                        <Label
-                            Name="NameLabel"
-                            RectClipContent="True"
-                            HorizontalAlignment="Left"
-                            Margin="130 0 0 0">
-                        </Label>
-                    </PanelContainer>
-                </BoxContainer>
-                <ItemList
-                    Name="QueueList"
-                    VerticalExpand="True"
-                    SizeFlagsStretchRatio="3"
-                    SelectMode="None">
-                </ItemList>
-            </BoxContainer>
-            <BoxContainer
-            VerticalExpand="True"
-            HorizontalExpand="True"
-            Orientation="Vertical"
-            MinHeight="225"
-            >
-            <Label Text="{Loc 'lathe-menu-materials-title'}" Margin="5 5 5 5" HorizontalAlignment="Center"/>
-            <BoxContainer
-                Orientation="Vertical"
-                VerticalExpand="True"
+        <BoxContainer Orientation="Horizontal"
+                      HorizontalExpand="True">
+            <LineEdit
+                Name="SearchBar"
+                PlaceHolder="{Loc 'lathe-menu-search-designs'}"
                 HorizontalExpand="True">
-                <BoxContainer
-                Name="MaterialsList"
-                Orientation="Vertical"
-                SizeFlagsStretchRatio="8"
-                HorizontalExpand="True"
+            </LineEdit>
+            <Button
+                Name="FilterButton"
+                Text="{Loc 'lathe-menu-search-filter'}"
+                TextAlign="Center"
+                Margin="5 0 0 0"
+                Disabled="True"
+                StyleClasses="ButtonSquare">
+            </Button>
+        </BoxContainer>
+        <BoxContainer Orientation="Vertical"
+                      MinHeight="225"
+                      VerticalExpand="True"
+                      HorizontalExpand="True"
+                      SizeFlagsStretchRatio="4">
+            <PanelContainer VerticalExpand="True">
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#1B1B1E" />
+                </PanelContainer.PanelOverride>
+                <ScrollContainer VerticalExpand="True" HScrollEnabled="False">
+                    <BoxContainer
+                        Name="RecipeList"
+                        Orientation="Vertical"
+                        HorizontalExpand="True"
+                        VerticalExpand="True"
+                        RectClipContent="True">
+                    </BoxContainer>
+                </ScrollContainer>
+            </PanelContainer>
+        </BoxContainer>
+        <BoxContainer Orientation="Horizontal"
+                      HorizontalExpand="True">
+            <Label Margin="8 0 8 0" Text="{Loc 'lathe-menu-amount'}"/>
+            <LineEdit
+                Name="AmountLineEdit"
+                PlaceHolder="0"
+                Text="1"
+                HorizontalExpand="True"/>
+        </BoxContainer>
+        <BoxContainer Orientation="Vertical" VerticalExpand="True" HorizontalExpand="True">
+            <ItemList
+                Name="Materials"
                 VerticalExpand="True">
-                <!-- Materials populated in C# file -->
-                </BoxContainer>
-            </BoxContainer>
+            </ItemList>
         </BoxContainer>
-        </BoxContainer>
-
+        <Button
+                Name="MaterialsEjectionButton"
+                Text="{Loc 'lathe-menu-materials-ejection'}"
+                TextAlign="Center"
+                Mode="Press"
+                StyleClasses="OpenRight">
+        </Button>
     </BoxContainer>
-
 </DefaultWindow>
+
+

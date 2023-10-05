@@ -17,7 +17,7 @@
   - type: Machine
     board: SodaDispenserMachineCircuitboard
   - type: Wires
-    BoardName: wires-board-name-soda
+    BoardName: "SodaDispenser"
     LayoutId: SodaDispenser
   - type: GuideHelp
     guides:

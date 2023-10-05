@@ -1,26 +1,24 @@
 using System.Linq;
-using Content.Server.GameTicking.Rules;
-using Content.Shared.Mind;
-using Content.Shared.Objectives.Interfaces;
-using Content.Shared.Roles.Jobs;
+using Content.Server.Objectives.Interfaces;
 using Robust.Shared.Random;
 using Robust.Shared.Utility;
+using Content.Server.GameTicking.Rules;
+using Content.Server.Roles;
 
 namespace Content.Server.Objectives.Conditions
 {
     [DataDefinition]
-    public sealed partial class RandomTraitorProgressCondition : IObjectiveCondition
+    public sealed class RandomTraitorProgressCondition : IObjectiveCondition
     {
-        // TODO ecs all of this
-        private EntityUid? _targetMind;
+        private Mind.Mind? _target;
 
-        public IObjectiveCondition GetAssigned(EntityUid mindId, MindComponent mind)
+        public IObjectiveCondition GetAssigned(Mind.Mind mind)
         {
             //todo shit of a fuck
             var entityMgr = IoCManager.Resolve<IEntityManager>();
 
-            var traitors = entityMgr.System<TraitorRuleSystem>().GetOtherTraitorMindsAliveAndConnected(mind).ToList();
-            List<EntityUid> removeList = new();
+            var traitors = entityMgr.EntitySysManager.GetEntitySystem<TraitorRuleSystem>().GetOtherTraitorsAliveAndConnected(mind).ToList();
+            List<TraitorRole> removeList = new();
 
             foreach (var traitor in traitors)
             {
@@ -30,7 +28,7 @@ namespace Content.Server.Objectives.Conditions
                     {
                         if (condition is RandomTraitorProgressCondition)
                         {
-                            removeList.Add(traitor.Id);
+                            removeList.Add(traitor);
                         }
                     }
                 }
@@ -38,11 +36,11 @@ namespace Content.Server.Objectives.Conditions
 
             foreach (var traitor in removeList)
             {
-                traitors.RemoveAll(t => t.Id == traitor);
+                traitors.Remove(traitor);
             }
 
             if (traitors.Count == 0) return new EscapeShuttleCondition{}; //You were made a traitor by admins, and are the first/only.
-            return new RandomTraitorProgressCondition { _targetMind = IoCManager.Resolve<IRobustRandom>().Pick(traitors).Id };
+            return new RandomTraitorProgressCondition { _target = IoCManager.Resolve<IRobustRandom>().Pick(traitors).Mind };
         }
 
         public string Title
@@ -50,18 +48,13 @@ namespace Content.Server.Objectives.Conditions
             get
             {
                 var targetName = string.Empty;
-                var entities = IoCManager.Resolve<IEntityManager>();
-                var jobs = entities.System<SharedJobSystem>();
-                var jobName = jobs.MindTryGetJobName(_targetMind);
+                var jobName = _target?.CurrentJob?.Name ?? "Unknown";
 
-                if (_targetMind == null)
+                if (_target == null)
                     return Loc.GetString("objective-condition-other-traitor-progress-title", ("targetName", targetName), ("job", jobName));
 
-                if (entities.TryGetComponent(_targetMind, out MindComponent? mind) &&
-                    mind.OwnedEntity is {Valid: true} owned)
-                {
-                    targetName = entities.GetComponent<MetaDataComponent>(owned).EntityName;
-                }
+                if (_target.OwnedEntity is {Valid: true} owned)
+                    targetName = IoCManager.Resolve<IEntityManager>().GetComponent<MetaDataComponent>(owned).EntityName;
 
                 return Loc.GetString("objective-condition-other-traitor-progress-title", ("targetName", targetName), ("job", jobName));
             }
@@ -73,27 +66,24 @@ namespace Content.Server.Objectives.Conditions
 
         public float Progress
         {
-            get
-            {
+            get {
+                var entMan = IoCManager.Resolve<IEntityManager>();
+
                 float total = 0f; // how much progress they have
                 float max = 0f; // how much progress is needed for 100%
 
-                if (_targetMind == null)
+                if (_target == null)
                 {
                     Logger.Error("Null target on RandomTraitorProgressCondition.");
                     return 1f;
                 }
 
-                var entities = IoCManager.Resolve<IEntityManager>();
-                if (entities.TryGetComponent(_targetMind, out MindComponent? mind))
+                foreach (var objective in _target.AllObjectives)
                 {
-                    foreach (var objective in mind.AllObjectives)
+                    foreach (var condition in objective.Conditions)
                     {
-                        foreach (var condition in objective.Conditions)
-                        {
-                            max++; // things can only be up to 100% complete yeah
-                            total += condition.Progress;
-                        }
+                        max++; // things can only be up to 100% complete yeah
+                        total += condition.Progress;
                     }
                 }
 
@@ -116,7 +106,7 @@ namespace Content.Server.Objectives.Conditions
 
         public bool Equals(IObjectiveCondition? other)
         {
-            return other is RandomTraitorProgressCondition kpc && Equals(_targetMind, kpc._targetMind);
+            return other is RandomTraitorProgressCondition kpc && Equals(_target, kpc._target);
         }
 
         public override bool Equals(object? obj)
@@ -128,7 +118,7 @@ namespace Content.Server.Objectives.Conditions
 
         public override int GetHashCode()
         {
-            return _targetMind?.GetHashCode() ?? 0;
+            return _target?.GetHashCode() ?? 0;
         }
     }
 }

@@ -12,8 +12,7 @@ namespace Content.Server.Power.Components
         public string? NodeId { get; }
     }
 
-    public abstract partial class BaseNetConnectorComponent<TNetType> : Component, IBaseNetConnectorComponent<TNetType>
-        where TNetType : class
+    public abstract class BaseNetConnectorComponent<TNetType> : Component, IBaseNetConnectorComponent<TNetType>
     {
         [Dependency] private readonly IEntityManager _entMan = default!;
 
@@ -47,10 +46,7 @@ namespace Content.Server.Power.Components
         public void ClearNet()
         {
             if (_net != null)
-            {
                 RemoveSelfFromNet(_net);
-                _net = null;
-            }
         }
 
         protected abstract void AddSelfToNet(TNetType net);
@@ -59,7 +55,7 @@ namespace Content.Server.Power.Components
 
         private bool TryFindNet([NotNullWhen(true)] out TNetType? foundNet)
         {
-            if (_entMan.TryGetComponent(Owner, out NodeContainerComponent? container))
+            if (_entMan.TryGetComponent<NodeContainerComponent?>(Owner, out var container))
             {
                 var compatibleNet = container.Nodes.Values
                     .Where(node => (NodeId == null || NodeId == node.Name) && node.NodeGroupID == (NodeGroupID) Voltage)

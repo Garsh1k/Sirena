@@ -51,7 +51,7 @@
   - type: WiresVisuals
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-cryopod
+    BoardName: "Cryo pod"
     LayoutId: CryoPod
   - type: Damageable
     damageContainer: Inorganic

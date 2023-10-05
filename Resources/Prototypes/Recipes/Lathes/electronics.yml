@@ -438,28 +438,20 @@
      Glass: 900
 
 - type: latheRecipe
-  id: PortableGeneratorPacmanMachineCircuitboard
-  result: PortableGeneratorPacmanMachineCircuitboard
+  id: GeneratorPlasmaMachineCircuitboard
+  result: GeneratorPlasmaMachineCircuitboard
   completetime: 4
   materials:
      Steel: 50
      Glass: 350
 
 - type: latheRecipe
-  id: PortableGeneratorSuperPacmanMachineCircuitboard
-  result: PortableGeneratorSuperPacmanMachineCircuitboard
+  id: GeneratorUraniumMachineCircuitboard
+  result: GeneratorUraniumMachineCircuitboard
   completetime: 4
   materials:
      Steel: 50
      Glass: 350
-
-- type: latheRecipe
-  id: PortableGeneratorJrPacmanMachineCircuitboard
-  result: PortableGeneratorJrPacmanMachineCircuitboard
-  completetime: 4
-  materials:
-    Steel: 50
-    Glass: 350
 
 - type: latheRecipe
   id: WallmountGeneratorElectronics

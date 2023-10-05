@@ -2,7 +2,7 @@
   id: JobIcon
   abstract: true
   priority: 1
-  locationPreference: Left # Corvax-TypingIndicator
+  locationPreference: Left
 
 - type: statusIcon
   parent: JobIcon

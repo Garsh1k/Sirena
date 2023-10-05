@@ -7,13 +7,13 @@
     - type: MapGrid
     - type: BlobFloorPlanBuilder
       floorTileset:
-      - FloorAsteroidSand
+      - FloorAsteroidCoarseSand0
       blobDrawProb: 0.5
       radius: 6
       floorPlacements: 16
     - type: SimpleFloorPlanPopulator
       entries:
-        FloorAsteroidSand:
+        FloorAsteroidCoarseSand0:
           - id: WallRock
             prob: 0.5
             orGroup: rock

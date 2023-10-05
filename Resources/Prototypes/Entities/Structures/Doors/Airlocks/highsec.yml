@@ -68,7 +68,7 @@
     usesApcPower: true
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-highsec
+    BoardName: "HighSec Control"
     LayoutId: HighSec
     alwaysRandomize: true
   - type: UserInterface

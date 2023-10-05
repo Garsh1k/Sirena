@@ -24,7 +24,7 @@ public sealed partial class AnomalyGeneratorWindow : FancyWindow
         RobustXamlLoader.Load(this);
         IoCManager.InjectDependencies(this);
 
-        EntityView.SetEntity(gen);
+        EntityView.Sprite = _entityManager.GetComponent<SpriteComponent>(gen);
         EntityView.SpriteOffset = false;
 
         GenerateButton.OnPressed += _ => OnGenerateButtonPressed?.Invoke();

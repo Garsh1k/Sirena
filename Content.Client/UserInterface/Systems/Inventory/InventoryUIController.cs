@@ -125,8 +125,9 @@ public sealed class InventoryUIController : UIController, IOnStateEntered<Gamepl
                 container.AddButton(button);
             }
 
+            var sprite = _entities.GetComponentOrNull<SpriteComponent>(data.HeldEntity);
             var showStorage = _entities.HasComponent<ClientStorageComponent>(data.HeldEntity);
-            var update = new SlotSpriteUpdate(data.HeldEntity, data.SlotGroup, data.SlotName, showStorage);
+            var update = new SlotSpriteUpdate(data.SlotGroup, data.SlotName, sprite, showStorage);
             SpriteUpdated(update);
         }
     }
@@ -150,8 +151,9 @@ public sealed class InventoryUIController : UIController, IOnStateEntered<Gamepl
                 _strippingWindow!.InventoryButtons.AddButton(button, data.ButtonOffset);
             }
 
+            var sprite = _entities.GetComponentOrNull<SpriteComponent>(data.HeldEntity);
             var showStorage = _entities.HasComponent<ClientStorageComponent>(data.HeldEntity);
-            var update = new SlotSpriteUpdate(data.HeldEntity, data.SlotGroup, data.SlotName, showStorage);
+            var update = new SlotSpriteUpdate(data.SlotGroup, data.SlotName, sprite, showStorage);
             SpriteUpdated(update);
         }
     }
@@ -286,7 +288,7 @@ public sealed class InventoryUIController : UIController, IOnStateEntered<Gamepl
         hoverSprite.CopyFrom(sprite);
         hoverSprite.Color = fits ? new Color(0, 255, 0, 127) : new Color(255, 0, 0, 127);
 
-        control.HoverSpriteView.SetEntity(hoverEntity);
+        control.HoverSpriteView.Sprite = hoverSprite;
     }
 
     private void AddSlot(SlotData data)
@@ -336,18 +338,18 @@ public sealed class InventoryUIController : UIController, IOnStateEntered<Gamepl
 
     private void SpriteUpdated(SlotSpriteUpdate update)
     {
-        var (entity, group, name, showStorage) = update;
+        var (group, name, sprite, showStorage) = update;
 
         if (_strippingWindow?.InventoryButtons.GetButton(update.Name) is { } inventoryButton)
         {
-            inventoryButton.SpriteView.SetEntity(entity);
+            inventoryButton.SpriteView.Sprite = sprite;
             inventoryButton.StorageButton.Visible = showStorage;
         }
 
         if (_slotGroups.GetValueOrDefault(group)?.GetButton(name) is not { } button)
             return;
 
-        button.SpriteView.SetEntity(entity);
+        button.SpriteView.Sprite = sprite;
         button.StorageButton.Visible = showStorage;
     }
 

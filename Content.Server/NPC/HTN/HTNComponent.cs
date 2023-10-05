@@ -3,8 +3,8 @@ using Content.Server.NPC.Components;
 
 namespace Content.Server.NPC.HTN;
 
-[RegisterComponent]
-public sealed partial class HTNComponent : NPCComponent
+[RegisterComponent, ComponentReference(typeof(NPCComponent))]
+public sealed class HTNComponent : NPCComponent
 {
     /// <summary>
     /// The base task to use for planning

@@ -204,7 +204,7 @@
   - type: Sprite
     sprite: Structures/Storage/Crates/plasma.rsi
   - type: AccessReader
-    access: [["Engineering"], ["Research"], ["Chemistry"]]
+    access: [["Engineering"]]
 
 - type: entity
   parent: CrateBaseSecure

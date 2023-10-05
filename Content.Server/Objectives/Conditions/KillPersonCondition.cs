@@ -1,9 +1,8 @@
+using Content.Server.Mind;
+using Content.Server.Objectives.Interfaces;
 using Content.Server.Shuttles.Systems;
 using Content.Shared.CCVar;
-using Content.Shared.Mind;
 using Content.Shared.Mobs.Systems;
-using Content.Shared.Objectives.Interfaces;
-using Content.Shared.Roles.Jobs;
 using Robust.Shared.Configuration;
 using Robust.Shared.Utility;
 
@@ -11,14 +10,10 @@ namespace Content.Server.Objectives.Conditions
 {
     public abstract class KillPersonCondition : IObjectiveCondition
     {
-        // TODO refactor all of this to be ecs
         protected IEntityManager EntityManager => IoCManager.Resolve<IEntityManager>();
-        protected SharedMindSystem Minds => EntityManager.System<SharedMindSystem>();
-        protected SharedJobSystem Jobs => EntityManager.System<SharedJobSystem>();
-        protected MobStateSystem MobStateSystem => EntityManager.System<MobStateSystem>();
-        protected EntityUid? TargetMindId;
-        protected MindComponent? TargetMind => EntityManager.GetComponentOrNull<MindComponent>(TargetMindId);
-        public abstract IObjectiveCondition GetAssigned(EntityUid mindId, MindComponent mind);
+        protected MobStateSystem MobStateSystem => EntityManager.EntitySysManager.GetEntitySystem<MobStateSystem>();
+        protected Mind.Mind? Target;
+        public abstract IObjectiveCondition GetAssigned(Mind.Mind mind);
 
         /// <summary>
         /// Whether the target must be truly dead, ignores missing evac.
@@ -29,11 +24,10 @@ namespace Content.Server.Objectives.Conditions
         {
             get
             {
-                var mind = TargetMind;
-                var targetName = mind?.CharacterName ?? "Unknown";
-                var jobName = Jobs.MindTryGetJobName(TargetMindId);
+                var targetName = Target?.CharacterName ?? "Unknown";
+                var jobName = Target?.CurrentJob?.Name ?? "Unknown";
 
-                if (TargetMind == null)
+                if (Target == null)
                     return Loc.GetString("objective-condition-kill-person-title", ("targetName", targetName), ("job", jobName));
 
                 return Loc.GetString("objective-condition-kill-person-title", ("targetName", targetName), ("job", jobName));
@@ -48,12 +42,12 @@ namespace Content.Server.Objectives.Conditions
         {
             get
             {
-                if (TargetMindId == null || TargetMind?.OwnedEntity == null)
+                if (Target == null || Target.OwnedEntity == null)
                     return 1f;
 
                 var entMan = IoCManager.Resolve<EntityManager>();
-                var mindSystem = entMan.System<SharedMindSystem>();
-                if (mindSystem.IsCharacterDeadIc(TargetMind))
+                var mindSystem = entMan.System<MindSystem>();
+                if (mindSystem.IsCharacterDeadIc(Target))
                     return 1f;
 
                 if (RequireDead)
@@ -66,7 +60,7 @@ namespace Content.Server.Objectives.Conditions
 
                 // target is escaping so you fail
                 var emergencyShuttle = entMan.System<EmergencyShuttleSystem>();
-                if (emergencyShuttle.IsTargetEscaping(TargetMind.OwnedEntity.Value))
+                if (emergencyShuttle.IsTargetEscaping(Target.OwnedEntity.Value))
                     return 0f;
 
                 // evac has left without the target, greentext since the target is afk in space with a full oxygen tank and coordinates off.
@@ -82,7 +76,7 @@ namespace Content.Server.Objectives.Conditions
 
         public bool Equals(IObjectiveCondition? other)
         {
-            return other is KillPersonCondition kpc && Equals(TargetMindId, kpc.TargetMindId);
+            return other is KillPersonCondition kpc && Equals(Target, kpc.Target);
         }
 
         public override bool Equals(object? obj)
@@ -95,7 +89,7 @@ namespace Content.Server.Objectives.Conditions
 
         public override int GetHashCode()
         {
-            return TargetMindId?.GetHashCode() ?? 0;
+            return Target?.GetHashCode() ?? 0;
         }
     }
 }

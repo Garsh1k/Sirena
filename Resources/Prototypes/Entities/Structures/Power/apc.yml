@@ -91,7 +91,7 @@
   - type: WallMount
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-apc
+    BoardName: "APC"
     LayoutId: APC
   - type: WiresVisuals
   - type: Damageable

@@ -7,7 +7,7 @@ using YamlDotNet.Core.Tokens;
 
 namespace Content.Server.Sirena.Chemistry.ReagentEffectsCondition;
 
-public sealed partial class SexCondition : ReagentEffectCondition
+public sealed class SexCondition : ReagentEffectCondition
 {
     [DataField("sex")]
     public Sex Sex = default!;

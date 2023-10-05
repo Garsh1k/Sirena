@@ -91,7 +91,7 @@ namespace Content.Client.Inventory
             UpdateSlot(args.Equipee, component, args.Slot);
             if (args.Equipee != _playerManager.LocalPlayer?.ControlledEntity)
                 return;
-            var update = new SlotSpriteUpdate(null, args.SlotGroup, args.Slot, false);
+            var update = new SlotSpriteUpdate(args.SlotGroup, args.Slot, null, false);
             OnSpriteUpdate?.Invoke(update);
         }
 
@@ -100,7 +100,8 @@ namespace Content.Client.Inventory
             UpdateSlot(args.Equipee, component, args.Slot);
             if (args.Equipee != _playerManager.LocalPlayer?.ControlledEntity)
                 return;
-            var update = new SlotSpriteUpdate(args.Equipment, args.SlotGroup, args.Slot,
+            var sprite = EntityManager.GetComponentOrNull<SpriteComponent>(args.Equipment);
+            var update = new SlotSpriteUpdate(args.SlotGroup, args.Slot, sprite,
                 HasComp<ClientStorageComponent>(args.Equipment));
             OnSpriteUpdate?.Invoke(update);
         }
@@ -339,9 +340,9 @@ namespace Content.Client.Inventory
         }
 
         public readonly record struct SlotSpriteUpdate(
-            EntityUid? Entity,
             string Group,
             string Name,
+            SpriteComponent? Sprite,
             bool ShowStorage
         );
     }

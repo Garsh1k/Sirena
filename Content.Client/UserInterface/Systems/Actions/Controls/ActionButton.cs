@@ -203,12 +203,13 @@ public sealed class ActionButton : Control
             return;
         }
 
-        if (Action?.EntityIcon is not { } entity || !entityManager.HasComponent<SpriteComponent>(entity))
+        if (Action?.EntityIcon == null ||
+            !entityManager.TryGetComponent(Action.EntityIcon.Value, out SpriteComponent? sprite))
         {
             _bigItemSpriteView.Visible = false;
-            _bigItemSpriteView.SetEntity(null);
+            _bigItemSpriteView.Sprite = null;
             _smallItemSpriteView.Visible = false;
-            _smallItemSpriteView.SetEntity(null);
+            _smallItemSpriteView.Sprite = null;
         }
         else
         {
@@ -216,21 +217,24 @@ public sealed class ActionButton : Control
             {
                 case ItemActionIconStyle.BigItem:
                     _bigItemSpriteView.Visible = true;
-                    _bigItemSpriteView.SetEntity(entity);
+                    _bigItemSpriteView.Sprite = sprite;
                     _smallItemSpriteView.Visible = false;
-                    _smallItemSpriteView.SetEntity(null);
+                    _smallItemSpriteView.Sprite = null;
                     break;
                 case ItemActionIconStyle.BigAction:
+
                     _bigItemSpriteView.Visible = false;
-                    _bigItemSpriteView.SetEntity(null);
+                    _bigItemSpriteView.Sprite = null;
                     _smallItemSpriteView.Visible = true;
-                    _smallItemSpriteView.SetEntity(entity);
+                    _smallItemSpriteView.Sprite = sprite;
                     break;
+
                 case ItemActionIconStyle.NoItem:
+
                     _bigItemSpriteView.Visible = false;
-                    _bigItemSpriteView.SetEntity(null);
+                    _bigItemSpriteView.Sprite = null;
                     _smallItemSpriteView.Visible = false;
-                    _smallItemSpriteView.SetEntity(null);
+                    _smallItemSpriteView.Sprite = null;
                     break;
             }
         }

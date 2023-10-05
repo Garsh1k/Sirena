@@ -164,7 +164,7 @@
   - type: WiresVisuals
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-dawinstrument
+    BoardName: "DawInstrument"
     LayoutId: DawInstrument
   - type: Machine
     board: DawInstrumentMachineCircuitboard

@@ -23,12 +23,6 @@
   - type: Clickable
   - type: InteractionOutline
   - type: Appearance
-  - type: ContainerFill
-    containers:
-      board: [ IntercomElectronics ]
-  - type: ContainerContainer
-    containers:
-      board: !type:Container
   - type: Sprite
     noRot: false
     sprite: Structures/Wallmounts/intercom.rsi
@@ -50,7 +44,7 @@
     anchored: true
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-intercom
+    BoardName: "Intercom"
     LayoutId: Intercom
   - type: ActivatableUIRequiresPower
   - type: ActivatableUI

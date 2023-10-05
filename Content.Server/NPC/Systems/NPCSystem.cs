@@ -1,9 +1,9 @@
-using System.Diagnostics.CodeAnalysis;
 using Content.Server.NPC.Components;
 using Content.Server.NPC.HTN;
 using Content.Shared.CCVar;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Systems;
+using JetBrains.Annotations;
 using Robust.Server.GameObjects;
 using Robust.Shared.Configuration;
 
@@ -12,6 +12,7 @@ namespace Content.Server.NPC.Systems
     /// <summary>
     ///     Handles NPCs running every tick.
     /// </summary>
+    [UsedImplicitly]
     public sealed partial class NPCSystem : EntitySystem
     {
         [Dependency] private readonly IConfigurationManager _configurationManager = default!;
@@ -32,16 +33,21 @@ namespace Content.Server.NPC.Systems
         {
             base.Initialize();
 
+            SubscribeLocalEvent<NPCComponent, MobStateChangedEvent>(OnMobStateChange);
+            SubscribeLocalEvent<NPCComponent, MapInitEvent>(OnNPCMapInit);
+            SubscribeLocalEvent<NPCComponent, ComponentShutdown>(OnNPCShutdown);
+            SubscribeLocalEvent<NPCComponent, PlayerAttachedEvent>(OnPlayerNPCAttach);
+            SubscribeLocalEvent<NPCComponent, PlayerDetachedEvent>(OnPlayerNPCDetach);
             _configurationManager.OnValueChanged(CCVars.NPCEnabled, SetEnabled, true);
             _configurationManager.OnValueChanged(CCVars.NPCMaxUpdates, SetMaxUpdates, true);
         }
 
-        public void OnPlayerNPCAttach(EntityUid uid, HTNComponent component, PlayerAttachedEvent args)
+        private void OnPlayerNPCAttach(EntityUid uid, NPCComponent component, PlayerAttachedEvent args)
         {
             SleepNPC(uid, component);
         }
 
-        public void OnPlayerNPCDetach(EntityUid uid, HTNComponent component, PlayerDetachedEvent args)
+        private void OnPlayerNPCDetach(EntityUid uid, NPCComponent component, PlayerDetachedEvent args)
         {
             if (_mobState.IsIncapacitated(uid) || TerminatingOrDeleted(uid))
                 return;
@@ -59,13 +65,13 @@ namespace Content.Server.NPC.Systems
             _configurationManager.UnsubValueChanged(CCVars.NPCMaxUpdates, SetMaxUpdates);
         }
 
-        public void OnNPCMapInit(EntityUid uid, HTNComponent component, MapInitEvent args)
+        private void OnNPCMapInit(EntityUid uid, NPCComponent component, MapInitEvent args)
         {
             component.Blackboard.SetValue(NPCBlackboard.Owner, uid);
             WakeNPC(uid, component);
         }
 
-        public void OnNPCShutdown(EntityUid uid, HTNComponent component, ComponentShutdown args)
+        private void OnNPCShutdown(EntityUid uid, NPCComponent component, ComponentShutdown args)
         {
             SleepNPC(uid, component);
         }
@@ -73,29 +79,15 @@ namespace Content.Server.NPC.Systems
         /// <summary>
         /// Is the NPC awake and updating?
         /// </summary>
-        public bool IsAwake(EntityUid uid, HTNComponent component, ActiveNPCComponent? active = null)
+        public bool IsAwake(EntityUid uid, NPCComponent component, ActiveNPCComponent? active = null)
         {
             return Resolve(uid, ref active, false);
-        }
-
-        public bool TryGetNpc(EntityUid uid, [NotNullWhen(true)] out NPCComponent? component)
-        {
-            // If you add your own NPC components then add them here.
-
-            if (TryComp<HTNComponent>(uid, out var htn))
-            {
-                component = htn;
-                return true;
-            }
-
-            component = null;
-            return false;
         }
 
         /// <summary>
         /// Allows the NPC to actively be updated.
         /// </summary>
-        public void WakeNPC(EntityUid uid, HTNComponent? component = null)
+        public void WakeNPC(EntityUid uid, NPCComponent? component = null)
         {
             if (!Resolve(uid, ref component, false))
             {
@@ -106,7 +98,7 @@ namespace Content.Server.NPC.Systems
             EnsureComp<ActiveNPCComponent>(uid);
         }
 
-        public void SleepNPC(EntityUid uid, HTNComponent? component = null)
+        public void SleepNPC(EntityUid uid, NPCComponent? component = null)
         {
             if (!Resolve(uid, ref component, false))
             {
@@ -142,7 +134,7 @@ namespace Content.Server.NPC.Systems
             _htn.UpdateNPC(ref _count, _maxUpdates, frameTime);
         }
 
-        public void OnMobStateChange(EntityUid uid, HTNComponent component, MobStateChangedEvent args)
+        private void OnMobStateChange(EntityUid uid, NPCComponent component, MobStateChangedEvent args)
         {
             if (HasComp<ActorComponent>(uid))
                 return;

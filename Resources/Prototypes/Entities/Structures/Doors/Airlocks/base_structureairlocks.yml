@@ -76,7 +76,7 @@
     usesApcPower: true
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-airlock
+    BoardName: "Airlock Control"
     LayoutId: Airlock
   - type: DoorSignalControl
   - type: DeviceNetwork

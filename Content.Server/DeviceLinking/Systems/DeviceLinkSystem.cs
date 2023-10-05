@@ -1,4 +1,3 @@
-﻿using Content.Server.DeviceLinking.Components;
 ﻿using Content.Server.DeviceLinking.Events;
 using Content.Server.DeviceNetwork;
 using Content.Server.DeviceNetwork.Components;
@@ -96,23 +95,9 @@ public sealed class DeviceLinkSystem : SharedDeviceLinkSystem
                     }
                 }
 
-                // force using wireless network so things like atmos devices are able to send signals
-                var network = (int) DeviceNetworkComponent.DeviceNetIdDefaults.Wireless;
-                _deviceNetworkSystem.QueuePacket(uid, sinkNetworkComponent.Address, payload, sinkNetworkComponent.ReceiveFrequency, network);
+                _deviceNetworkSystem.QueuePacket(uid, sinkNetworkComponent.Address, payload, sinkNetworkComponent.ReceiveFrequency);
             }
         }
-    }
-
-    /// <summary>
-    /// Helper function that invokes a port with a high/low binary logic signal.
-    /// </summary>
-    public void SendSignal(EntityUid uid, string port, bool signal, DeviceLinkSourceComponent? comp = null)
-    {
-        var data = new NetworkPayload
-        {
-            [DeviceNetworkConstants.LogicState] = signal ? SignalState.High : SignalState.Low
-        };
-        InvokePort(uid, port, data, comp);
     }
 
     /// <summary>

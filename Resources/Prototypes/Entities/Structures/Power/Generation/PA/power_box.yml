@@ -8,13 +8,13 @@
     sprite: Structures/Power/Generation/PA/power_box.rsi
   - type: ParticleAcceleratorPowerBox
   - type: PowerConsumer
-    voltage: Medium
+    voltage: High
   - type: NodeContainer
     examinable: true
     nodes:
       input:
         !type:CableDeviceNode
-        nodeGroupID: MVPower
+        nodeGroupID: HVPower
   - type: Construction
     graph: ParticleAcceleratorPowerBox
 

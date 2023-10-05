@@ -599,14 +599,14 @@
           ExamineName: Woodwind Instrument
 
 - type: entity
-  id: PortableGeneratorPacmanMachineCircuitboard
+  id: GeneratorPlasmaMachineCircuitboard
   parent: BaseMachineCircuitboard
-  name: P.A.C.M.A.N.-type portable generator machine board
+  name: generator (plasma) machine board
   components:
     - type: Sprite
       state: engineering
     - type: MachineBoard
-      prototype: PortableGeneratorPacman
+      prototype: GeneratorPlasma
       requirements:
         Capacitor: 1
       materialRequirements:
@@ -643,37 +643,18 @@
       Glass: 2
 
 - type: entity
-  id: PortableGeneratorSuperPacmanMachineCircuitboard
+  id: GeneratorUraniumMachineCircuitboard
   parent: BaseMachineCircuitboard
-  name: S.U.P.E.R.P.A.C.M.A.N.-type portable generator machine board
+  name: generator (uranium) machine board
   components:
     - type: Sprite
       state: engineering
     - type: MachineBoard
-      prototype: PortableGeneratorSuperPacman
+      prototype: GeneratorUranium
       requirements:
         Capacitor: 2
       materialRequirements:
         CableHV: 10
-    - type: PhysicalComposition
-      materialComposition:
-        Glass: 200
-      chemicalComposition:
-        Silicon: 20
-
-- type: entity
-  id: PortableGeneratorJrPacmanMachineCircuitboard
-  parent: BaseMachineCircuitboard
-  name: J.R.P.A.C.M.A.N.-type portable generator machine board
-  components:
-    - type: Sprite
-      state: engineering
-    - type: MachineBoard
-      prototype: PortableGeneratorJrPacman
-      requirements:
-        Capacitor: 1
-      materialRequirements:
-        Cable: 10
     - type: PhysicalComposition
       materialComposition:
         Glass: 200

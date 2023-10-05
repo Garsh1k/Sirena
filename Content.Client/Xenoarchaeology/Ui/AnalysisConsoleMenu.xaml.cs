@@ -56,7 +56,10 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
         }
         ArtifactDisplay.Visible = true;
 
-        ArtifactDisplay.SetEntity(uid);
+        if (!_ent.TryGetComponent<SpriteComponent>(uid, out var sprite))
+            return;
+
+        ArtifactDisplay.Sprite = sprite;
     }
 
     public void UpdateInformationDisplay(AnalysisConsoleScanUpdateState state)

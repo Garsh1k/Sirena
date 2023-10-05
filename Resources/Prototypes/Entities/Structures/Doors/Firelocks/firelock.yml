@@ -84,7 +84,7 @@
     - type: WiresVisuals
     - type: WiresPanel
     - type: Wires
-      BoardName: wires-board-name-firelock
+      BoardName: "Firelock Control"
       LayoutId: Firelock
     - type: UserInterface
       interfaces:

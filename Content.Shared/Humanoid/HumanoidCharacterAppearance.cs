@@ -9,7 +9,7 @@ namespace Content.Shared.Humanoid
 {
     [DataDefinition]
     [Serializable, NetSerializable]
-    public sealed partial class HumanoidCharacterAppearance : ICharacterAppearance
+    public sealed class HumanoidCharacterAppearance : ICharacterAppearance
     {
         public HumanoidCharacterAppearance(string hairStyleId,
             Color hairColor,
@@ -29,25 +29,25 @@ namespace Content.Shared.Humanoid
         }
 
         [DataField("hair")]
-        public string HairStyleId { get; private set; }
+        public string HairStyleId { get; }
 
         [DataField("hairColor")]
-        public Color HairColor { get; private set; }
+        public Color HairColor { get; }
 
         [DataField("facialHair")]
-        public string FacialHairStyleId { get; private set; }
+        public string FacialHairStyleId { get; }
 
         [DataField("facialHairColor")]
-        public Color FacialHairColor { get; private set; }
+        public Color FacialHairColor { get; }
 
         [DataField("eyeColor")]
-        public Color EyeColor { get; private set; }
+        public Color EyeColor { get; }
 
         [DataField("skinColor")]
-        public Color SkinColor { get; private set; }
+        public Color SkinColor { get; }
 
         [DataField("markings")]
-        public List<Marking> Markings { get; private set; }
+        public List<Marking> Markings { get; }
 
         public HumanoidCharacterAppearance WithHairStyleName(string newName)
         {
@@ -163,9 +163,9 @@ namespace Content.Shared.Humanoid
                     break;
                 case HumanoidSkinColor.Hues:
                 case HumanoidSkinColor.TintedHues:
-                    var rbyte = random.NextByte();
-                    var gbyte = random.NextByte();
-                    var bbyte = random.NextByte();
+                    var rbyte = random.Next(0, 255);
+                    var gbyte = random.Next(0, 255);
+                    var bbyte = random.Next(0, 255);
                     newSkinColor = new Color(rbyte, gbyte, bbyte);
                     break;
             }

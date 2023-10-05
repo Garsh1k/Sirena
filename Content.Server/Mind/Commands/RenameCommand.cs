@@ -1,11 +1,11 @@
 using Content.Server.Access.Systems;
 using Content.Server.Administration;
 using Content.Server.Administration.Systems;
+using Content.Server.Mind.Components;
 using Content.Server.PDA;
 using Content.Server.StationRecords.Systems;
 using Content.Shared.Access.Components;
 using Content.Shared.Administration;
-using Content.Shared.Mind;
 using Content.Shared.PDA;
 using Content.Shared.StationRecords;
 using Robust.Server.GameObjects;
@@ -44,18 +44,18 @@ public sealed class RenameCommand : IConsoleCommand
         // Metadata
         var metadata = entMan.GetComponent<MetaDataComponent>(entityUid);
         var oldName = metadata.EntityName;
-        entMan.System<MetaDataSystem>().SetEntityName(entityUid, name, metadata);
+        metadata.EntityName = name;
 
-        var minds = entMan.System<SharedMindSystem>();
+        var entSysMan = IoCManager.Resolve<IEntitySystemManager>();
 
-        if (minds.TryGetMind(entityUid, out var mindId, out var mind))
+        if (entMan.TryGetComponent(entityUid, out MindContainerComponent? mind) && mind.Mind != null)
         {
             // Mind
-            mind.CharacterName = name;
+            mind.Mind.CharacterName = name;
         }
 
         // Id Cards
-        if (entMan.TrySystem<IdCardSystem>(out var idCardSystem))
+        if (entSysMan.TryGetEntitySystem<IdCardSystem>(out var idCardSystem))
         {
             if (idCardSystem.TryFindIdCard(entityUid, out var idCard))
             {
@@ -63,7 +63,7 @@ public sealed class RenameCommand : IConsoleCommand
 
                 // Records
                 // This is done here because ID cards are linked to station records
-                if (entMan.TrySystem<StationRecordsSystem>(out var recordsSystem)
+                if (entSysMan.TryGetEntitySystem<StationRecordsSystem>(out var recordsSystem)
                     && entMan.TryGetComponent(idCard.Owner, out StationRecordKeyStorageComponent? keyStorage)
                     && keyStorage.Key != null)
                 {
@@ -80,7 +80,7 @@ public sealed class RenameCommand : IConsoleCommand
         }
 
         // PDAs
-        if (entMan.TrySystem<PdaSystem>(out var pdaSystem))
+        if (entSysMan.TryGetEntitySystem<PdaSystem>(out var pdaSystem))
         {
             var query = entMan.EntityQueryEnumerator<PdaComponent>();
             while (query.MoveNext(out var uid, out var pda))
@@ -93,7 +93,7 @@ public sealed class RenameCommand : IConsoleCommand
         }
 
         // Admin Overlay
-        if (entMan.TrySystem<AdminSystem>(out var adminSystem)
+        if (entSysMan.TryGetEntitySystem<AdminSystem>(out var adminSystem)
             && entMan.TryGetComponent<ActorComponent>(entityUid, out var actorComp))
         {
             adminSystem.UpdatePlayerList(actorComp.PlayerSession);

@@ -37,7 +37,11 @@ public sealed partial class GuideEntityEmbed : BoxContainer, IDocumentTag
 
     public bool Interactive;
 
-    public SpriteComponent? Sprite => View.Sprite;
+    public SpriteComponent? Sprite
+    {
+        get => View.Sprite;
+        set => View.Sprite = value;
+    }
 
     public Vector2 Scale
     {
@@ -60,7 +64,7 @@ public sealed partial class GuideEntityEmbed : BoxContainer, IDocumentTag
         Interactive = interactive;
 
         var ent = _entityManager.SpawnEntity(proto, MapCoordinates.Nullspace);
-        View.SetEntity(ent);
+        Sprite = _entityManager.GetComponent<SpriteComponent>(ent);
 
         if (caption)
             Caption.Text = _entityManager.GetComponent<MetaDataComponent>(ent).EntityName;
@@ -142,7 +146,7 @@ public sealed partial class GuideEntityEmbed : BoxContainer, IDocumentTag
         var ent = _entityManager.SpawnEntity(proto, MapCoordinates.Nullspace);
 
         _tagSystem.AddTag(ent, GuidebookSystem.GuideEmbedTag);
-        View.SetEntity(ent);
+        Sprite = _entityManager.GetComponent<SpriteComponent>(ent);
 
         if (!args.TryGetValue("Caption", out var caption))
             caption = _entityManager.GetComponent<MetaDataComponent>(ent).EntityName;

@@ -47,8 +47,8 @@ namespace Content.Client.Hands.Systems
 
             SubscribeLocalEvent<HandsComponent, PlayerAttachedEvent>(HandlePlayerAttached);
             SubscribeLocalEvent<HandsComponent, PlayerDetachedEvent>(HandlePlayerDetached);
-            SubscribeLocalEvent<HandsComponent, ComponentStartup>(OnHandsStartup);
-            SubscribeLocalEvent<HandsComponent, ComponentShutdown>(OnHandsShutdown);
+            SubscribeLocalEvent<HandsComponent, ComponentAdd>(HandleCompAdd);
+            SubscribeLocalEvent<HandsComponent, ComponentRemove>(HandleCompRemove);
             SubscribeLocalEvent<HandsComponent, ComponentHandleState>(HandleComponentState);
             SubscribeLocalEvent<HandsComponent, VisualsChangedEvent>(OnVisualsChanged);
 
@@ -399,13 +399,13 @@ namespace Content.Client.Hands.Systems
             OnPlayerHandsRemoved?.Invoke();
         }
 
-        private void OnHandsStartup(EntityUid uid, HandsComponent component, ComponentStartup args)
+        private void HandleCompAdd(EntityUid uid, HandsComponent component, ComponentAdd args)
         {
             if (_playerManager.LocalPlayer?.ControlledEntity == uid)
                 OnPlayerHandsAdded?.Invoke(component);
         }
 
-        private void OnHandsShutdown(EntityUid uid, HandsComponent component, ComponentShutdown args)
+        private void HandleCompRemove(EntityUid uid, HandsComponent component, ComponentRemove args)
         {
             if (_playerManager.LocalPlayer?.ControlledEntity == uid)
                 OnPlayerHandsRemoved?.Invoke();

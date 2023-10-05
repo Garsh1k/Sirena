@@ -1,18 +1,17 @@
+using Content.Server.Objectives.Interfaces;
 using Content.Server.GameTicking.Rules;
-using Content.Shared.Mind;
-using Content.Shared.Objectives.Interfaces;
 
 namespace Content.Server.Objectives.Requirements
 {
     [DataDefinition]
-    public sealed partial class MultipleTraitorsRequirement : IObjectiveRequirement
+    public sealed class MultipleTraitorsRequirement : IObjectiveRequirement
     {
         [DataField("traitors")]
-        private int _requiredTraitors = 2;
+        private readonly int _requiredTraitors = 2;
 
-        public bool CanBeAssigned(EntityUid mindId, MindComponent mind)
+        public bool CanBeAssigned(Mind.Mind mind)
         {
-            return EntitySystem.Get<TraitorRuleSystem>().GetOtherTraitorMindsAliveAndConnected(mind).Count >= _requiredTraitors;
+            return EntitySystem.Get<TraitorRuleSystem>().GetOtherTraitorsAliveAndConnected(mind).Count >= _requiredTraitors;
         }
     }
 }

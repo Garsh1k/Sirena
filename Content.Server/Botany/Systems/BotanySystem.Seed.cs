@@ -28,7 +28,6 @@ public sealed partial class BotanySystem : EntitySystem
     [Dependency] private readonly PopupSystem _popupSystem = default!;
     [Dependency] private readonly IRobustRandom _robustRandom = default!;
     [Dependency] private readonly SolutionContainerSystem _solutionContainerSystem = default!;
-    [Dependency] private readonly MetaDataSystem _metaData = default!;
 
     public override void Initialize()
     {
@@ -103,7 +102,7 @@ public sealed partial class BotanySystem : EntitySystem
         var name = Loc.GetString(proto.Name);
         var noun = Loc.GetString(proto.Noun);
         var val = Loc.GetString("botany-seed-packet-name", ("seedName", name), ("seedNoun", noun));
-        _metaData.SetEntityName(seed, val);
+        MetaData(seed).EntityName = val;
 
         // try to automatically place in user's other hand
         _hands.TryPickupAnyHand(user, seed);
@@ -168,9 +167,8 @@ public sealed partial class BotanySystem : EntitySystem
             if (proto.Mysterious)
             {
                 var metaData = MetaData(entity);
-                _metaData.SetEntityName(entity, metaData.EntityName + "?", metaData);
-                _metaData.SetEntityDescription(entity,
-                    metaData.EntityDescription + " " + Loc.GetString("botany-mysterious-description-addon"), metaData);
+                metaData.EntityName += "?";
+                metaData.EntityDescription += " " + Loc.GetString("botany-mysterious-description-addon");
             }
 
             if (proto.Bioluminescent)

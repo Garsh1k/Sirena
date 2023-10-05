@@ -64,7 +64,7 @@
       type: WiresBoundUserInterface
   - type: WiresPanel
   - type: Wires
-    BoardName: wires-board-name-vendingmachine
+    BoardName: "Vending Machine"
     LayoutId: Vending
   - type: Anchorable
   - type: TypingIndicator
