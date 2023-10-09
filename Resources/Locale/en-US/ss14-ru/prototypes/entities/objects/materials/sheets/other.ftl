@@ -23,11 +23,7 @@ ent-SheetPlastic1 = plastic
     .desc = { ent-SheetPlastic.desc }
 ent-SheetUranium = uranium
   .suffix = Full
-<<<<<<< HEAD
-  .desc = [ ent-['SheetOtherBase', 'FoodBase'].desc ]
-=======
   .desc = { ent-SheetOtherBase.desc }
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 ent-SheetUranium1 = uranium
     .suffix = Single
     .desc = { ent-SheetUranium.desc }
