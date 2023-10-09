@@ -1,13 +1,9 @@
 using System.Linq;
 using Content.Shared.Humanoid.Markings;
 using Content.Shared.Humanoid.Prototypes;
-<<<<<<< HEAD
 using Robust.Shared.GameStates;
 using Robust.Shared.Prototypes;
 using System.Linq;
-=======
-using Content.Shared.Corvax.TTS;
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 using Content.Shared.Decals;
 using Content.Shared.Preferences;
 using Robust.Shared.GameObjects.Components.Localization;

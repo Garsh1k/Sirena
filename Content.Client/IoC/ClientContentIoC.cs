@@ -2,13 +2,6 @@ using Content.Client.Administration.Managers;
 using Content.Client.Changelog;
 using Content.Client.Chat.Managers;
 using Content.Client.Clickable;
-<<<<<<< HEAD
-using Content.Client.Corvax.DiscordAuth;
-using Content.Client.Corvax.JoinQueue;
-using Content.Client.Corvax.Sponsors;
-=======
-using Content.Client.Corvax.TTS;
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 using Content.Client.Options;
 using Content.Client.Eui;
 using Content.Client.GhostKick;
@@ -54,12 +47,6 @@ namespace Content.Client.IoC
             IoCManager.Register<GhostKickManager>();
             IoCManager.Register<ExtendedDisconnectInformationManager>();
             IoCManager.Register<JobRequirementsManager>();
-<<<<<<< HEAD
-            IoCManager.Register<SponsorsManager>(); // Corvax-Sponsors
-            IoCManager.Register<JoinQueueManager>(); // Corvax-Queue
-            IoCManager.Register<DiscordAuthManager>(); // Corvax-DiscordAuth
-=======
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
             IoCManager.Register<DocumentParsingManager>();
             IoCManager.Register<ContentReplayPlaybackManager, ContentReplayPlaybackManager>();
         }

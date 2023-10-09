@@ -44,8 +44,8 @@ namespace Content.IntegrationTests.Tests.Preferences
             return new(
                 "Charlie Charlieson",
                 "The biggest boy around.",
-                0,
                 "Human",
+                "Eugene", // Corvax-TTS
                 21,
                 Sex.Male,
                 Gender.Epicene,

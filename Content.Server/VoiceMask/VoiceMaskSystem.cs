@@ -84,11 +84,8 @@ public sealed partial class VoiceMaskSystem : EntitySystem
         {
             return;
         }
-<<<<<<< HEAD
-=======
 
         if (_uiSystem.TryGetUi(owner, VoiceMaskUIKey.Key, out var bui))
-            _uiSystem.SetUiState(bui, new VoiceMaskBuiState(component.VoiceName, component.VoiceId)); // Corvax-TTS
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+            _uiSystem.SetUiState(bui, new VoiceMaskBuiState(component.VoiceName));
     }
 }

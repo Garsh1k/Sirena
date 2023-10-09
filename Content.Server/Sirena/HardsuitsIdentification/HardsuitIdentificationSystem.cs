@@ -1,15 +1,13 @@
-using System;
-using Content.Server.Body.Systems;
-using Content.Shared.Inventory.Events;
-using Content.Server.Explosion.EntitySystems;
-using Content.Server.Chat.Systems;
-using Content.Shared.Sirena.HardsuitIdentification;
-using Content.Shared.Inventory;
-using Content.Server.NPC.Systems;
 using Content.Server.Administration.Logs;
-using Content.Shared.Database;
-using Timer = Robust.Shared.Timing.Timer;
+using Content.Server.Body.Systems;
+using Content.Server.Chat.Systems;
+using Content.Server.Explosion.EntitySystems;
 using Content.Server.NPC.Components;
+using Content.Shared.Database;
+using Content.Shared.Inventory;
+using Content.Shared.Inventory.Events;
+using Content.Shared.Sirena.HardsuitIdentification;
+using Timer = Robust.Shared.Timing.Timer;
 
 namespace Content.Server.Sirena.HardsuitIdentification;
 
@@ -19,7 +17,6 @@ public sealed class HardsuitIdentificationSystem : EntitySystem
     [Dependency] private readonly ExplosionSystem _explosionSystem = default!;
     [Dependency] private readonly ChatSystem _chat = default!;
     [Dependency] private readonly InventorySystem _inventory = default!;
-    [Dependency] private readonly NpcFactionSystem _npcFactionSystem = default!;
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;
 
     public override void Initialize()

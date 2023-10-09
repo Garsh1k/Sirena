@@ -63,12 +63,10 @@ namespace Content.Client.Preferences.UI
 
         private LineEdit _ageEdit => CAgeEdit;
         private LineEdit _nameEdit => CNameEdit;
-<<<<<<< HEAD
-        private LineEdit _flavorTextEdit = null!;
-        private OptionButton _erpStatus = null!; //#Sirena-ERPStatus
-=======
+
         private TextEdit _flavorTextEdit = null!;
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+
+        private OptionButton _erpStatus = null!; //#Sirena-ERPStatus
         private Button _nameRandomButton => CNameRandomize;
         private Button _randomizeEverythingButton => CRandomizeEverything;
         private RichTextLabel _warningLabel => CWarningLabel;
@@ -181,10 +179,6 @@ namespace Content.Client.Preferences.UI
             #region Species
 
             _speciesList = prototypeManager.EnumeratePrototypes<SpeciesPrototype>().Where(o => o.RoundStart).ToList();
-            // Corvax-Sponsors-Start
-            if (_sponsorsMgr != null)
-                _speciesList = _speciesList.Where(p => !p.SponsorOnly || _sponsorsMgr.Prototypes.Contains(p.ID)).ToList();
-            // Corvax-Sponsors-End
             for (var i = 0; i < _speciesList.Count; i++)
             {
                 var name = Loc.GetString(_speciesList[i].Name);
@@ -774,12 +768,8 @@ namespace Content.Client.Preferences.UI
                     break;
             }
             UpdateGenderControls();
-<<<<<<< HEAD
-=======
-            UpdateTTSVoicesControls(); // Corvax-TTS
             CMarkings.SetSex(newSex);
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
-            IsDirty = true;
+        IsDirty = true;
         }
 
         private void SetGender(Gender newGender)

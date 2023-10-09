@@ -44,9 +44,5 @@ public sealed class TechDisciplinePrototype : IPrototype
     /// Purchasing this tier of technology causes a server to become "locked" to this discipline.
     /// </summary>
     [DataField("lockoutTier")]
-<<<<<<< HEAD
-    public readonly int LockoutTier = 5; //Sirena lockoutTier off
-=======
-    public int LockoutTier = 3;
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+    public int LockoutTier = 5; //Sirena lockoutTier off
 }

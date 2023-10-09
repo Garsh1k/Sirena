@@ -5,13 +5,6 @@ using Content.Server.Administration.Notes;
 using Content.Server.Afk;
 using Content.Server.Chat.Managers;
 using Content.Server.Connection;
-<<<<<<< HEAD
-using Content.Server.Corvax.DiscordAuth;
-using Content.Server.Corvax.JoinQueue;
-using Content.Server.Corvax.Sponsors;
-=======
-using Content.Server.Corvax.TTS;
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 using Content.Server.Database;
 using Content.Server.Discord;
 using Content.Server.EUI;
@@ -61,13 +54,6 @@ namespace Content.Server.IoC
             IoCManager.Register<IAdminLogManager, AdminLogManager>();
             IoCManager.Register<PlayTimeTrackingManager>();
             IoCManager.Register<UserDbDataManager>();
-<<<<<<< HEAD
-            IoCManager.Register<SponsorsManager>(); // Corvax-Sponsors
-            IoCManager.Register<JoinQueueManager>(); // Corvax-Queue
-            IoCManager.Register<DiscordAuthManager>(); // Corvax-DiscordAuth
-=======
-            IoCManager.Register<TTSManager>(); // Corvax-TTS
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
             IoCManager.Register<ServerInfoManager>();
             IoCManager.Register<PoissonDiskSampler>();
             IoCManager.Register<DiscordWebhook>();

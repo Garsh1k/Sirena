@@ -519,25 +519,7 @@ namespace Content.Shared.Preferences
 
             _traitPreferences.Clear();
             _traitPreferences.AddRange(traits);
-<<<<<<< HEAD
         }
-=======
-
-            // Corvax-TTS-Start
-            prototypeManager.TryIndex<TTSVoicePrototype>(Voice, out var voice);
-            if (voice is null || !CanHaveVoice(voice, Sex))
-                Voice = SharedHumanoidAppearanceSystem.DefaultSexVoice[sex];
-            // Corvax-TTS-End
-        }
-
-        // Corvax-TTS-Start
-        // MUST NOT BE PUBLIC, BUT....
-        public static bool CanHaveVoice(TTSVoicePrototype voice, Sex sex)
-        {
-            return voice.RoundStart && sex == Sex.Unsexed || (voice.Sex == sex || voice.Sex == Sex.Unsexed);
-        }
-        // Corvax-TTS-End
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 
         // sorry this is kind of weird and duplicated,
         /// working inside these non entity systems is a bit wack

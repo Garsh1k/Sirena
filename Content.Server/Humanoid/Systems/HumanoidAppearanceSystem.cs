@@ -57,11 +57,6 @@ public sealed partial class HumanoidAppearanceSystem : SharedHumanoidAppearanceS
         SetSex(target, sourceHumanoid.Sex, false, targetHumanoid);
         targetHumanoid.CustomBaseLayers = new(sourceHumanoid.CustomBaseLayers);
         targetHumanoid.MarkingSet = new(sourceHumanoid.MarkingSet);
-<<<<<<< HEAD
-=======
-        SetTTSVoice(target, sourceHumanoid.Voice, targetHumanoid); // Corvax-TTS
-        targetHumanoid.SpeakerColor = sourceHumanoid.SpeakerColor; // Corvax-SpeakerColor
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 
         targetHumanoid.Gender = sourceHumanoid.Gender;
         if (TryComp<GrammarComponent>(target, out var grammar))

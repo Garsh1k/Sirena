@@ -343,15 +343,7 @@ namespace Content.Shared.Stacks
         }
 
         private void OnStackStarted(EntityUid uid, StackComponent component, ComponentStartup args)
-<<<<<<< HEAD
         {	
-=======
-        {
-            // on client, lingering stacks that start at 0 need to be darkened
-            // on server this does nothing
-            SetCount(uid, component.Count, component);
-
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
             if (!TryComp(uid, out AppearanceComponent? appearance))
                 return;
 
