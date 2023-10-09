@@ -1,12 +1,6 @@
 ﻿<Control Name="CFlavorText" xmlns="https://spacestation14.io">
-    <BoxContainer Orientation="Vertical" HorizontalExpand="True">
-<<<<<<< HEAD
-        <LineEdit Name="CFlavorTextInput" Access="Public" MinSize="220 0" HorizontalExpand="True" />
-        <!-- Sirena-ERPStatus-Start -->
-        <OptionButton Name="CERPStatusOption" Access="Public" MinSize="220 0" HorizontalExpand="True" />
-        <!-- Sirena-ERPStatus-End   -->
-=======
-        <TextEdit Name="CFlavorTextInput" Access="Public" MinSize="220 100" Margin="10" HorizontalExpand="True" VerticalExpand="True" />
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
-    </BoxContainer>
+	<BoxContainer Orientation="Vertical" HorizontalExpand="True">
+		<TextEdit Name="CFlavorTextInput" Access="Public" MinSize="220 100" Margin="10" HorizontalExpand="True" VerticalExpand="True" />
+        <OptionButton Name="CERPStatusOption" Access="Public" MinSize="220 0" HorizontalExpand="True" /> <!-- Sirena-ERPStatus -->
+	</BoxContainer>
 </Control>
