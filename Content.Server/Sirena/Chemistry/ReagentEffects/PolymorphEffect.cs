@@ -6,22 +6,18 @@ using Content.Shared.Popups;
 using Robust.Shared.Audio;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.Sirena.Chemistry.ReagentEffects;
 
-public sealed class PolymorphEffect : ReagentEffect
+public sealed partial class PolymorphEffect : ReagentEffect
 {
-    [DataField("polymorphId", required: true, customTypeSerializer: typeof(PrototypeIdSerializer<PolymorphPrototype>))]
-    [ViewVariables(VVAccess.ReadWrite)]
-    public readonly string PolymorphId = default!;
+    [DataField("polymorphId", required: true)]
+    public ProtoId<PolymorphPrototype> PolymorphId = default!;
 
     [DataField("polymorphSound")]
-    [ViewVariables(VVAccess.ReadWrite)]
     public SoundSpecifier? PolymorphSound;
 
     [DataField("polymorphMessage")]
-    [ViewVariables(VVAccess.ReadWrite)]
     public string? PolymorphMessage;
 
     public override void Effect(ReagentEffectArgs args)

@@ -1,13 +1,10 @@
-using Content.Server.Mind;
 using Content.Shared.Chemistry.Reagent;
 using Content.Shared.Humanoid;
-using Content.Shared.IdentityManagement;
 using Robust.Shared.Prototypes;
-using YamlDotNet.Core.Tokens;
 
 namespace Content.Server.Sirena.Chemistry.ReagentEffectsCondition;
 
-public sealed class SexCondition : ReagentEffectCondition
+public sealed partial class SexCondition : ReagentEffectCondition
 {
     [DataField("sex")]
     public Sex Sex = default!;
