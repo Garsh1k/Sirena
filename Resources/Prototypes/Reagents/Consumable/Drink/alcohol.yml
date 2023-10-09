@@ -124,32 +124,15 @@
       effects:
       - !type:HealthChange
         conditions:
-<<<<<<< HEAD
-=======
         - !type:ReagentThreshold
           min: 15
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
         - !type:OrganType
-          type: Slime
+          type: Dwarf
           shouldHave: false
         damage:
           types:
-            Caustic: 0.1
-      - !type:HealthChange
-        conditions:
-<<<<<<< HEAD
-=======
-        - !type:ReagentThreshold
-          min: 15
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
-        - !type:OrganType
-          type: Slime
-        damage:
-          types:
-<<<<<<< HEAD
-            Caustic: -1
-=======
-            Poison: 0.2
+            Poison: 0.1 # Sirena less damage from Ethanol
+      # dwarves take less toxin damage and heal a marginal amount of brute
       - !type:HealthChange
         conditions:
         - !type:ReagentThreshold
@@ -157,16 +140,19 @@
         - !type:OrganType
           type: Dwarf
         damage:
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+          types:
+            Poison: 0.02 # Sirena less damage from Ethanol
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentThreshold
+          min: 15
+        - !type:OrganType
+          type: Dwarf
+        damage:
           groups:
-            Brute: -0.35
-            Burn: -0.35
+            Brute: -1
       - !type:ChemVomit
         probability: 0.04
-<<<<<<< HEAD
-    Alcohol:
-      effects:
-=======
         conditions:
         - !type:ReagentThreshold
           reagent: Ethanol
@@ -175,7 +161,6 @@
         - !type:OrganType
           type: Dwarf
           shouldHave: false
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
       - !type:Drunk
         boozePower: 2
 
@@ -258,24 +243,9 @@
     Poison:
       effects:
       - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
           types:
             Poison: 1
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          types:
-            Poison: -1
-          groups:
-            Brute: -0.35
-            Burn: -0.35
-
 
 - type: reagent
   id: Rum
@@ -1104,24 +1074,9 @@
     Poison:
       effects:
       - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
           types:
             Poison: 1
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          types:
-            Poison: -1
-          groups:
-            Brute: -0.35
-            Burn: -0.35
-
 
 - type: reagent
   id: Patron

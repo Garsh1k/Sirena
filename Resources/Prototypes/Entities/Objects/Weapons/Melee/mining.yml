@@ -79,7 +79,6 @@
         Slash: 6.5
   - type: Item
     size: 10
-<<<<<<< HEAD
   - type: Tool
     qualities:
       - Prying # Окей теперь эта вещица не настолько плоха. / Okay, now this thing isn't that bad.
@@ -87,11 +86,9 @@
     useSound:
       path: /Audio/Items/crowbar.ogg
   - type: TilePrying     
-=======
   - type: Tag
     tags:
     - Knife
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 
 # Like a crusher... but better
 - type: entity

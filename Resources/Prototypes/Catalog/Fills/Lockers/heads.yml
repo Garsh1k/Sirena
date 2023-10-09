@@ -250,18 +250,13 @@
       - id: DoorRemoteMedical
       - id: RubberStampCMO
       - id: MedicalTechFabCircuitboard
-<<<<<<< HEAD
-      - id: MaterialBiomass
-        amount: 3
       - id: BoxEncryptionKeyMedical     
        # Sirena-Underwear-Start
       - id: ClothingUnderwearBottomBoxersCMO
       - id: ClothingUnderwearBottomPantiesCMO
       - id: ClothingUnderwearTopBraCMO
       # Sirena-Underwear-End
-=======
-      - id: BoxEncryptionKeyMedical
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+
 
 - type: entity
   id: LockerResearchDirectorFilledHardsuit
@@ -284,16 +279,13 @@
       - id: RubberStampRd
       - id: ClothingHeadsetAltScience
       - id: BoxEncryptionKeyScience
-<<<<<<< HEAD
-      - id: BoxEncryptionKeyRobo
       # Sirena-Underwear-Start
       - id: ClothingUnderwearBottomBoxersRD
       - id: ClothingUnderwearBottomPantiesRD
       - id: ClothingUnderwearTopBraRD
       - id: AnomalyPinpointer
       # Sirena-Underwear-End
-=======
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+
 
 - type: entity
   id: LockerResearchDirectorFilled
@@ -315,16 +307,13 @@
       - id: RubberStampRd
       - id: ClothingHeadsetAltScience
       - id: BoxEncryptionKeyScience
-<<<<<<< HEAD
-      - id: BoxEncryptionKeyRobo
       # Sirena-Underwear-Start
       - id: ClothingUnderwearBottomBoxersRD
       - id: ClothingUnderwearBottomPantiesRD
       - id: ClothingUnderwearTopBraRD
       - id: AnomalyPinpointer
       # Sirena-Underwear-End
-=======
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+
 
 - type: entity
   id: LockerHeadOfSecurityFilledHardsuit
@@ -365,15 +354,12 @@
       - id: BoxEncryptionKeySecurity
       - id: HoloprojectorSecurity
       - id: BookSecretDocuments
-<<<<<<< HEAD
+      - id: BookBusido # Corvax-Books
       # Sirena-Underwear-Start
       - id: ClothingUnderwearBottomBoxersHOS
       - id: ClothingUnderwearBottomPantiesHOS
       - id: ClothingUnderwearTopBraHOS
       # Sirena-Underwear-End
-=======
-      - id: BookBusido # Corvax-Books
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 
 - type: entity
   id: LockerHeadOfSecurityFilled

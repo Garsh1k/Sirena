@@ -43,7 +43,9 @@
   - type: SiliconLawProvider
     laws: [ SyndicateDirectives1, SyndicateDirectives2, SyndicateDirectives3, SyndicateDirectives4 ]
   - type: Access
-    enabled: false
+    tags:
+    - NuclearOperative
+    - SyndicateAgent
     groups: [ Syndicate ]
   - type: TypingIndicator
     proto: syndibot

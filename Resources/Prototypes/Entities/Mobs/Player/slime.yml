@@ -1,12 +1,4 @@
 - type: entity
   save: false
-<<<<<<< HEAD
-  parent: [BaseMobSlimePerson, BaseMob]
-  id: MobSlimePerson
-  components:
-    - type: TypingIndicator #Sirena: adding unused typingIndicators
-      proto: slime
-=======
   parent: BaseMobSlimePerson
   id: MobSlimePerson
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a

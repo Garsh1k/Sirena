@@ -132,10 +132,8 @@
     softness: 2
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-<<<<<<< HEAD
   - type: TypingIndicator
     proto: robot
-=======
 
 - type: entity
   parent: MobSiliconBaseVehicle
@@ -157,8 +155,6 @@
   - type: Construction
     graph: TaxiBot
     node: bot
-  - type: TTS # Corvax-TTS
-    voice: Robold
 
 - type: entity
   parent: MobSiliconBaseVehicle
@@ -187,9 +183,6 @@
     containers:
       storagebase: !type:Container
         ents: []
-  - type: TTS # Corvax-TTS
-    voice: Robold
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 
 - type: entity
   parent: MobSiliconBase

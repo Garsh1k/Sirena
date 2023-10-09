@@ -53,23 +53,9 @@
     Poison:
       effects:
       - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
           types:
             Poison: 3
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          types:
-            Poison: -3
-          groups:
-            Brute: -0.35
-            Burn: -0.35  
       - !type:AdjustReagent
         reagent: Inaprovaline
         amount: -2.0
@@ -78,22 +64,10 @@
       - !type:HealthChange
         scaleByQuantity: true
         ignoreResistances: true
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
           types:
-            Poison: 1
-      - !type:HealthChange
-        scaleByQuantity: true
-        ignoreResistances: true
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          types:
-            Poison: -0.1
+            Poison:
+              1
       # Cant be added until I add metabolism effects on reagent removal
       #- !type:AdjustAlert
       #  alertType: Toxins
@@ -127,7 +101,8 @@
         ignoreResistances: true
         damage:
           types:
-            Radiation: 1
+            Radiation:
+              1
       # Cant be added until I add metabolism effects on reagent removal
       #- !type:AdjustAlert
       #  alertType: Toxins
@@ -159,7 +134,8 @@
         ignoreResistances: true
         damage:
           types:
-            Poison: 0.2
+            Poison:
+              0.2
       # Cant be added until I add metabolism effects on reagent removal
       #- !type:AdjustAlert
       #  alertType: CarbonDioxide

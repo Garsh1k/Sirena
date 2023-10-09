@@ -148,14 +148,11 @@
     pocket1: DoubleEmergencyOxygenTankFilled
     pocket2: BaseUplinkRadio40TC
     belt: ClothingBeltMilitaryWebbing
-<<<<<<< HEAD
+  inhand:
+    right hand: NukeOpsDeclarationOfWar
     underwearb: ClothingUnderwearBottomBoxersWhite # Sirena-Underwear
   underweart: ClothingUnderwearTopBraWhite # Sirena-Underwear
   underwearb: ClothingUnderwearBottomPantiesWhite # Sirena-Underwear
-=======
-  inhand:
-    right hand: NukeOpsDeclarationOfWar
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
   innerclothingskirt: ClothingUniformJumpskirtOperative
   satchel: ClothingBackpackDuffelSyndicateOperative
   duffelbag: ClothingBackpackDuffelSyndicateOperative

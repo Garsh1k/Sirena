@@ -38,12 +38,8 @@
   tier: 1
   cost: 5000
   recipeUnlocks:
-<<<<<<< HEAD
-  # - BorgModuleGardening # Sirena module reworck
-=======
-  - BorgModuleGardening
-  - BorgModuleHarvesting
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+  # - BorgModuleGardening  # Sirena module reworck
+  # - BorgModuleHarvesting  # Sirena module reworck
   - SeedExtractorMachineCircuitboard
   - HydroponicsTrayMachineCircuitboard
 

@@ -605,12 +605,8 @@
     - state: syndie
   - type: Access
     tags:
-<<<<<<< HEAD
-    - NuclearOperative 
-=======
     - NuclearOperative
     - SyndicateAgent
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
 
 - type: entity
   parent: IDCardStandard

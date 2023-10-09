@@ -83,12 +83,9 @@
     - BirdToyInstrument
     - PlushieXeno
     - BeachBall
-<<<<<<< HEAD
-    - PlushieRouter #Sirena Router
-=======
     - PlushieMoth
     - PlushieHampter
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+    - PlushieRouter #Sirena Router
   - type: WiresPanel
   - type: Wires
     LayoutId: Arcade

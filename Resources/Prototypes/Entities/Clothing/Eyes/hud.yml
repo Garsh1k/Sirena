@@ -149,13 +149,10 @@
   - type: Clothing
     sprite: Clothing/Eyes/Hud/omni.rsi
   - type: ShowSecurityIcons
-<<<<<<< HEAD
+  - type: ShowHungerIcons
+  - type: ShowThirstIcons
   - type: SolutionScanner # Sirena-Edit's-Start
   - type: ClothingGrantComponent  
     component:
     - type: ShowHealthBars
       damageContainer: Biological # Sirena-Edit's-End
-=======
-  - type: ShowHungerIcons
-  - type: ShowThirstIcons
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a

@@ -391,37 +391,25 @@
     # Plastic: 250
     # Gold: 50
 
-<<<<<<< HEAD
 # - type: latheRecipe
-  # id: BorgModuleAdvancedTool
-  # result: BorgModuleAdvancedTool
+  # id: BorgModuleConstruction
+  # result: BorgModuleConstruction
   # completetime: 3
   # materials:
     # Steel: 500
     # Glass: 750
     # Plastic: 250
     # Gold: 50
-=======
-- type: latheRecipe
-  id: BorgModuleConstruction
-  result: BorgModuleConstruction
-  completetime: 3
-  materials:
-    Steel: 500
-    Glass: 750
-    Plastic: 250
-    Gold: 50
 
-- type: latheRecipe
-  id: BorgModuleGasAnalyzer
-  result: BorgModuleGasAnalyzer
-  completetime: 3
-  materials:
-    Steel: 500
-    Glass: 750
-    Plastic: 250
-    Gold: 50
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+# - type: latheRecipe
+  # id: BorgModuleGasAnalyzer
+  # result: BorgModuleGasAnalyzer
+  # completetime: 3
+  # materials:
+    # Steel: 500
+    # Glass: 750
+    # Plastic: 250
+    # Gold: 50
 
 # - type: latheRecipe
   # id: BorgModuleGasAnalyzer
@@ -483,37 +471,25 @@
     # Plastic: 250
     # Gold: 50
 
-<<<<<<< HEAD
 # - type: latheRecipe
-  # id: BorgModuleTreatment
-  # result: BorgModuleTreatment
+  # id: BorgModuleAdvancedTreatment
+  # result: BorgModuleAdvancedTreatment
   # completetime: 3
   # materials:
     # Steel: 500
     # Glass: 750
     # Plastic: 250
     # Gold: 50
-=======
-- type: latheRecipe
-  id: BorgModuleAdvancedTreatment
-  result: BorgModuleAdvancedTreatment
-  completetime: 3
-  materials:
-    Steel: 500
-    Glass: 750
-    Plastic: 250
-    Gold: 50
 
-- type: latheRecipe
-  id: BorgModuleDefibrillator
-  result: BorgModuleDefibrillator
-  completetime: 3
-  materials:
-    Steel: 500
-    Glass: 750
-    Plastic: 250
-    Gold: 50
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+# - type: latheRecipe
+  # id: BorgModuleDefibrillator
+  # result: BorgModuleDefibrillator
+  # completetime: 3
+  # materials:
+    # Steel: 500
+    # Glass: 750
+    # Plastic: 250
+    # Gold: 50
 
 # - type: latheRecipe
   # id: BorgModuleDefibrillator
@@ -565,10 +541,9 @@
     # Plastic: 250
     # Gold: 50
 
-<<<<<<< HEAD
 # - type: latheRecipe
-  # id: BorgModuleGardening
-  # result: BorgModuleGardening
+  # id: BorgModuleHarvesting
+  # result: BorgModuleHarvesting
   # completetime: 3
   # materials:
     # Steel: 500
@@ -585,24 +560,3 @@
     # Glass: 750
     # Plastic: 250
     # Gold: 50
-=======
-- type: latheRecipe
-  id: BorgModuleHarvesting
-  result: BorgModuleHarvesting
-  completetime: 3
-  materials:
-    Steel: 500
-    Glass: 750
-    Plastic: 250
-    Gold: 50
-
-- type: latheRecipe
-  id: BorgModuleClowning
-  result: BorgModuleClowning
-  completetime: 3
-  materials:
-    Steel: 500
-    Glass: 750
-    Plastic: 250
-    Gold: 50
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a

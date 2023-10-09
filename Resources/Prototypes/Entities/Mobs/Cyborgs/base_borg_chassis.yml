@@ -49,10 +49,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-<<<<<<< HEAD
       500: Critical
-=======
-      100: Dead
     stateAlertDict:
       Alive: BorgHealth
     showOverlays: false
@@ -64,7 +61,6 @@
       - Heat
       - Shock
     locPrefix: silicon
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
   - type: UserInterface
     interfaces:
     - key: enum.SiliconLawsUiKey.Key
@@ -136,32 +132,6 @@
   - type: Flashable
   - type: Damageable
     damageContainer: Inorganic
-<<<<<<< HEAD
-=======
-  - type: Destructible
-    thresholds:
-    - trigger:
-        !type:DamageTrigger
-        damage: 50
-      behaviors:
-      - !type:PlaySoundBehavior
-        sound:
-          path: /Audio/Machines/warning_buzzer.ogg
-          params:
-            volume: 5
-    - trigger:
-        !type:DamageTrigger
-        damage: 100
-      behaviors:
-      - !type:PlaySoundBehavior
-        sound: /Audio/Effects/metalbreak.ogg
-      - !type:EmptyContainersBehaviour
-        containers:
-        - borg_brain
-        - borg_module
-      - !type:DoActsBehavior
-        acts: [ "Destruction" ]
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
   - type: HandheldLight
     toggleOnInteract: false
     wattage: 0.2

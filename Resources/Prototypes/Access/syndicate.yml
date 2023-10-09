@@ -2,13 +2,7 @@
   id: NuclearOperative
   name: id-card-access-level-nuclear-operative
 
-<<<<<<< HEAD
-- type: accessGroup #Sirena add
-  id: Syndicate
-  tags:
-  - NuclearOperative
-=======
 - type: accessLevel
   id: SyndicateAgent
   name: id-card-access-level-syndicate-agent
->>>>>>> f76922feaf6bbdc1dee251393c03b49a85e92c9a
+
