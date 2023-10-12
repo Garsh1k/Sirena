@@ -1,3 +1,7 @@
 - type: lobbyBackground
   id: Slime
   background: /Textures/Sirena/LobbyScreens/slime.png
+
+- type: lobbyBackground
+  id: NekoAndHOS
+  background: /Textures/Sirena/LobbyScreens/nekoandhos.png
