@@ -16,4 +16,6 @@
     #- AnomalyFlesh # Sirena-Gamemodes
     - AnomalyBluespace
     - AnomalyIce
+    - AnomalyRock
+    - AnomalyLiquid
     chance: 1

@@ -114570,20 +114570,6 @@ entities:
     - pos: -26.642834,-74.42759
       parent: 2
       type: Transform
-- proto: FoodTinBeansOpen
-  entities:
-  - uid: 15378
-    components:
-    - pos: 45.71514,-14.89884
-      parent: 2
-      type: Transform
-- proto: FoodTinMREOpen
-  entities:
-  - uid: 15379
-    components:
-    - pos: 44.355766,-14.289465
-      parent: 2
-      type: Transform
 - proto: FoodTinPeaches
   entities:
   - uid: 15380
