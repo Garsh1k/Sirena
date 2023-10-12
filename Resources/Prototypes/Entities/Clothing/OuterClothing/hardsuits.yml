@@ -434,8 +434,8 @@
 
 # Syndicate Medic Hardsuit
 - type: entity
-  parent: ClothingOuterHardsuitSyndie
-  id: ClothingOuterHardsuitMedicNoIdentification
+  parent: ClothingOuterHardsuitMedicNoIdentification
+  id: ClothingOuterHardsuitMedic
   name: blood-red medic hardsuit
   description: A heavily armored and agile advanced hardsuit specifically designed for field medic operations.
   components:
