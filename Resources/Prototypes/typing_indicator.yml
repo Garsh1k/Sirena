@@ -31,6 +31,13 @@
   idleState: moth3 # Corvax-TypingIndicator
   offset: 0, 0.125
 
+- type: typingIndicator
+  id: spider
+  typingState: spider0
+  idleState: spider3 # Corvax-TypingIndicator
+  offset: 0, 0.125
+
+
 #Sirena: adding unused typingIndicators - Start
 
 - type: typingIndicator
@@ -58,6 +65,11 @@
   typingState: slime0
   idleState: slime3
   offset: 0.20, 0.35
+  
+- type: typingIndicator  
+  id: robot  
+  typingState: robot0  
+  idleState: robot3
 
 - type: typingIndicator
   id: syndibot
@@ -65,9 +77,3 @@
   idleState: syndibot3
 
 #Sirena: adding unused typingIndicators - End
-
-- type: typingIndicator
-  id: spider
-  typingState: spider0
-  idleState: spider3 # Corvax-TypingIndicator
-  offset: 0, 0.125
