@@ -36,6 +36,9 @@
         [ 1.8, 0.1, 0.2, 0.1, 0.5, 0.1, 0.1, 0.1, 0.1 ]]
     },
 	{
+	  "name": "gibdown-ERT"
+	},
+	{
       "name": "science",
       "directions": 4
     },
@@ -51,6 +54,9 @@
       "name": "science_l",
       "directions": 4
     },
+	{
+	  "name": "gibdown-science"
+	},
 	{
       "name": "UIC",
       "directions": 4,
@@ -72,6 +78,9 @@
       "name": "UIC_l",
       "directions": 4
     },
+	{
+	  "name": "gibdown-UIC"
+	},
     {
       "name": "Sec",
       "directions": 4
@@ -89,7 +98,7 @@
       "directions": 4
     },
 	{
-	  "name": "gibdown"
+	  "name": "gibdown-Sec"
 	}
   ]
 }

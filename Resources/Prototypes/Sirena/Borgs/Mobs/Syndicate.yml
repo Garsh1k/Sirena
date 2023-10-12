@@ -24,7 +24,7 @@
       Alive:
         base: synd_sec
       Critical:
-        base: gibdown
+        base: gibdown-synd_sec
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
@@ -56,7 +56,7 @@
       Alive:
         base: synd_engineer
       Critical:
-        base: gibdown
+        base: gibdown-synd_engineer
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
@@ -92,7 +92,7 @@
       Alive:
         base: synd_medical
       Critical:
-        base: gibdown
+        base: gibdown-synd_medical
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:

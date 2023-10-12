@@ -52,11 +52,11 @@
   - type: ItemBorgModule
     items:
     - HandheldHealthAnalyzerUnpowered
-    - SyringeBicaridineSirena 
-    - SyringeDexalinPlusSirena
-    - SyringeDermalineSirena
-    - SyringeDyloveneSirena
-    - SyringeSigynateSirena
+    - HyposprayBicaridineSirena 
+    - HyposprayDexalinPlusSirena
+    - HyposprayDermalineSirena
+    - HyposprayDyloveneSirena
+    - HypospraySigynateSirena
     
 - type: entity
   id: ReanimationModuleMedicalSirena

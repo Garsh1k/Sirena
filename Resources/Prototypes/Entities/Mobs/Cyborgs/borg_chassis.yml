@@ -19,7 +19,7 @@
       Alive:
         base: robot
       Critical:
-        base: gibdown
+        base: gibdown-robot
   - type: BorgChassis
     maxModules: 5
     moduleWhitelist:
@@ -58,7 +58,7 @@
       Alive:
         base: miner
       Critical:
-        base: gibdown
+        base: gibdown-miner
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
@@ -71,6 +71,7 @@
     channels:
     - Binary
     - Supply
+    - Common
   - type: ActiveRadio
     channels:
     - Binary
@@ -107,7 +108,7 @@
       Alive:
         base: engineer
       Critical:
-        base: gibdown
+        base: gibdown-engineer
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
@@ -124,6 +125,7 @@
     channels:
     - Binary
     - Engineering
+    - Common
   - type: ActiveRadio
     channels:
     - Binary
@@ -160,7 +162,7 @@
       Alive:
         base: janitor
       Critical:
-        base: gibdown
+        base: gibdown-janitor
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
@@ -173,6 +175,7 @@
     channels:
     - Binary
     - Service
+    - Common
   - type: ActiveRadio
     channels:
     - Binary
@@ -209,7 +212,7 @@
       Alive:
         base: medical
       Critical:
-        base: gibdown
+        base: gibdown-medical
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
@@ -222,6 +225,7 @@
     channels:
     - Binary
     - Medical
+    - Common
   - type: ActiveRadio
     channels:
     - Binary
@@ -259,7 +263,7 @@
       Alive:
         base: service
       Critical:
-        base: gibdown
+        base: gibdown-service
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
@@ -272,6 +276,7 @@
     channels:
     - Binary
     - Service
+    - Common
   - type: ActiveRadio
     channels:
     - Binary
@@ -285,4 +290,3 @@
     - part-container
     - cell_slot
     node: service
-

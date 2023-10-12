@@ -20,12 +20,11 @@
       Alive:
         base: UIC
       Critical:
-        base: gibdown
+        base: gibdown-UIC
   - type: BorgChassis
     maxModules: 5
     moduleWhitelist:
-      tags:
-      - BorgModuleUIC
+      tags: [ BorgModuleCargo, BorgModuleEngineering, BorgModuleGeneric, BorgModuleJanitor, BorgModuleMedical, BorgModuleScience, BorgModuleSecurity, BorgModuleService, BorgModuleService, BorgModuleUIC ]
     hasMindState: UIC_e
     noMindState: UIC_e_r
   - type: NameIdentifier

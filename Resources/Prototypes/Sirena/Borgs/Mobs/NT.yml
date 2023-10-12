@@ -24,7 +24,7 @@
       Alive:
         base: ERT
       Critical:
-        base: gibdown
+        base: gibdown-ERT
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
@@ -57,7 +57,7 @@
       Alive:
         base: science
       Critical:
-        base: gibdown
+        base: gibdown-science
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
@@ -68,6 +68,7 @@
     channels:
     - Binary
     - Science
+    - Common
   - type: ActiveRadio
     channels:
     - Binary
@@ -109,7 +110,7 @@
       Alive:
         base: Sec
       Critical:
-        base: gibdown
+        base: gibdown-Sec
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
@@ -120,6 +121,7 @@
     channels:
     - Binary
     - Security
+    - Common
   - type: ActiveRadio
     channels:
     - Binary

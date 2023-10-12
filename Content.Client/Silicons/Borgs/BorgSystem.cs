@@ -1,4 +1,6 @@
-﻿using Content.Shared.Silicons.Borgs;
+using Content.Shared.Mobs.Components;
+using Content.Shared.Mobs.Systems;
+using Content.Shared.Silicons.Borgs;
 using Content.Shared.Silicons.Borgs.Components;
 using Robust.Client.GameObjects;
 using Robust.Shared.Containers;
@@ -9,6 +11,7 @@ namespace Content.Client.Silicons.Borgs;
 public sealed class BorgSystem : SharedBorgSystem
 {
     [Dependency] private readonly AppearanceSystem _appearance = default!;
+    [Dependency] private readonly IEntityManager _entities = default!;
 
     public override void Initialize()
     {
@@ -48,11 +51,20 @@ public sealed class BorgSystem : SharedBorgSystem
         AppearanceComponent? appearance = null,
         SpriteComponent? sprite = null)
     {
+        var mobStateSystem = _entities.EntitySysManager.GetEntitySystem<MobStateSystem>();
+
         if (!Resolve(uid, ref component, ref appearance, ref sprite))
             return;
 
         if (!_appearance.TryGetData<bool>(uid, BorgVisuals.HasPlayer, out var hasPlayer, appearance))
             hasPlayer = false;
+
+        var mob = _entities.GetComponent<MobStateComponent>(uid);
+        if (!mobStateSystem.IsAlive(uid, mob)) //Sirena BorgVisualLayers.Light off when Critical or Dead
+        {
+            sprite.LayerSetVisible(BorgVisualLayers.Light, false);
+            return;
+        }
 
         sprite.LayerSetVisible(BorgVisualLayers.Light, component.BrainEntity != null || hasPlayer);
         sprite.LayerSetState(BorgVisualLayers.Light, hasPlayer ? component.HasMindState : component.NoMindState);

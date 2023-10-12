@@ -52,6 +52,7 @@
       500: Critical
     stateAlertDict:
       Alive: BorgHealth
+      Critical: BorgHealth
     showOverlays: false
   - type: HealthExaminable
     examinableTypes:
@@ -83,6 +84,7 @@
   - type: IntrinsicRadioTransmitter
     channels:
     - Binary
+    - Common
   - type: ActiveRadio
     channels:
     - Binary
@@ -167,9 +169,9 @@
   - type: StandingState
   - type: Alerts
   - type: Climbing
-  - type: RotationVisuals
-  - type: FloatingVisuals
   - type: NoSlip
+  - type: Stripping
+  - type: Strippable
   - type: Tag
     tags:
     - ShoesRequiredStepTriggerImmune

@@ -1,7 +1,11 @@
 - type: body
   id: BorgArmSirena
   name: "BorgArmSirena"
-  root: hand 1
+  root: hand_1
   slots:
-    hand 1:
+    hand_1:
+      part: RightArmBorg
+      connections:
+      - hand_2
+    hand_2:
       part: RightArmBorg
