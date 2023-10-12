@@ -435,16 +435,13 @@
 # Syndicate Medic Hardsuit
 - type: entity
   parent: ClothingOuterHardsuitSyndie
-  id: ClothingOuterHardsuitMedic
+  id: ClothingOuterHardsuitMedicNoIdentification
   name: blood-red medic hardsuit
   description: A heavily armored and agile advanced hardsuit specifically designed for field medic operations.
   components:
-  - type: Sprite
-    sprite: Clothing/OuterClothing/Hardsuits/syndiemedic.rsi
-  - type: Clothing
-    sprite: Clothing/OuterClothing/Hardsuits/syndiemedic.rsi
-  - type: ToggleableClothing
-    clothingPrototype: ClothingHeadHelmetHardsuitSyndieMedic
+  - type: HardsuitIdentification
+    faction: Syndicate
+  - type: Speech
 
 #Syndicate Elite Hardsuit
 - type: entity
