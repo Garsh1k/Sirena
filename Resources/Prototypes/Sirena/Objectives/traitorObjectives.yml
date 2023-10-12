@@ -1,15 +1,10 @@
-- type: objective
+- type: entity
+  noSpawn: true
+  parent: BaseTraitorStealObjective
   id: AnomalyPinpointerStealObjective
-  issuer: syndicate
-  difficultyOverride: 2.75
-  requirements:
-  - !type:TraitorRequirement {}
-  - !type:IncompatibleConditionsRequirement
-    conditions:
-    - DieCondition
-  - !type:NotRoleRequirement
-    roleId: ResearchDirector
-  conditions:
-  - !type:StealCondition
+  components:
+  - type: NotJobRequirement
+    job: ResearchDirector
+  - type: StealCondition
     prototype: AnomalyPinpointer
     owner: job-name-rd

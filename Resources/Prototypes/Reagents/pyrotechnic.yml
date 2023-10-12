@@ -161,23 +161,9 @@
     Poison:
       effects:
       - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-          shouldHave: false
         damage:
           types:
             Poison: 1
-      - !type:HealthChange
-        conditions:
-        - !type:OrganType
-          type: Slime
-        damage:
-          types:
-            Poison: -1
-          groups:
-            Brute: -0.35
-            Burn: -0.35  
       - !type:FlammableReaction
         multiplier: 0.4
 

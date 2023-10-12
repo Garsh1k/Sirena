@@ -26,7 +26,8 @@
   recipeUnlocks:
   - AnomalyScanner
   - AnomalyLocator
-  # - BorgModuleAnomaly # Sirena module reworck
+  # - AnomalyLocatorWide  # Sirena module reworck
+  # - BorgModuleAnomaly  # Sirena module reworck
   - APECircuitboard
   - AnomalyVesselCircuitboard
 

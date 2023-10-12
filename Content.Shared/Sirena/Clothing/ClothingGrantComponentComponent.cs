@@ -7,7 +7,7 @@ namespace Content.Shared.Sirena.Clothing
     {
         [DataField("component", required: true)]
         [AlwaysPushInheritance]
-        public ComponentRegistry Components { get; private set; } = new();
+        public ComponentRegistry Components { get; private set; } = new(); // Возможно будет крашить -.-
 
         [ViewVariables(VVAccess.ReadWrite)]
         public bool IsActive = false;

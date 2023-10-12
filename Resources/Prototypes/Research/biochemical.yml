@@ -15,6 +15,7 @@
   - HotplateMachineCircuitboard
   - ChemicalPayload
   - ClothingEyesGlassesChemical
+  - Jug
 
 - type: technology
   id: SurgicalTools
@@ -99,6 +100,7 @@
   recipeUnlocks:
   - ChemMasterMachineCircuitboard
   - ChemDispenserMachineCircuitboard
+  # - BorgModuleAdvancedTreatment
   technologyPrerequisites:
   - Chemistry
 
@@ -129,7 +131,7 @@
   # - BluespaceBeaker
   # - SyringeBluespace
 
-# look into revisiting this later once medical isn't a hellhole ## Sirena:Блять, вы сами понимаете что делаете хуйню, так нахуяяяя????
+# look into revisiting this later once medical isn't a hellhole ## Sirena: Блять, вы сами понимаете что делаете хуйню, так нахуяяяя????
 - type: technology
   id: Cloning
   name: research-technology-cloning

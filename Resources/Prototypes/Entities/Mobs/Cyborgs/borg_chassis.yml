@@ -33,6 +33,8 @@
     - part-container
     - cell_slot
     node: cyborg
+  - type: Speech
+    speechVerb: Robotic
 
 - type: entity
   id: BorgChassisMining
