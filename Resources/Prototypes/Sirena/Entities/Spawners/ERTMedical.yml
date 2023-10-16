@@ -1,0 +1,37 @@
+- type: randomHumanoidSettings
+  id: ERTMedicalSirena
+  speciesBlacklist: [ Arachnid, Diona, Dwarf, Moth, Reptilian, SlimePerson]
+  randomizeName: false
+  components:
+    - type: GhostRole
+    - type: GhostTakeoverAvailable
+    - type: Loadout
+      prototypes: [ ERTMedicalGearEVA ]
+    - type: RandomMetadata
+      nameSegments:
+      - NamesFirstMilitaryCorvax
+      - NamesLastERTCallsign
+
+- type: entity
+  id: RandomHumanoidSpawnerERTMedicalSirena
+  components:
+    - type: Sprite
+      sprite: Markers/jobs.rsi
+      state: ertmedicaleva
+    - type: RandomMetadata
+      nameSegments:
+      - NamesFirstMilitaryCorvax
+      - NamesLastERTCallsign
+    - type: RandomHumanoidSpawner
+      settings: ERTMedicalSirena
+
+- type: entity
+  id: SpawnerERTMedicalSirena
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+  - type: ConditionalSpawner
+    prototypes:
+      - RandomHumanoidSpawnerERTMedicalSirena

@@ -1,0 +1,37 @@
+- type: randomHumanoidSettings
+  id: CBURNUnitLeaderSirena
+  speciesBlacklist: [ Arachnid, Diona, Dwarf, Moth, Reptilian, SlimePerson]
+  randomizeName: false
+  components:
+    - type: GhostRole
+    - type: GhostTakeoverAvailable
+    - type: Loadout
+      prototypes: [ CBURNLeaderGear ]
+    - type: RandomMetadata
+      nameSegments:
+      - NamesFirstMilitaryLeaderCorvax
+      - NamesLastERTCallsign
+
+- type: entity
+  id: RandomHumanoidSpawnerCBURNUnitLeaderSirena
+  components:
+    - type: Sprite
+      sprite: Markers/jobs.rsi
+      state: cburn
+    - type: RandomMetadata
+      nameSegments:
+      - NamesFirstMilitaryLeaderCorvax
+      - NamesLastERTCallsign
+    - type: RandomHumanoidSpawner
+      settings: CBURNUnitLeaderSirena
+
+- type: entity
+  id: SpawnerCBURNUnitLeaderSirena
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+  - type: ConditionalSpawner
+    prototypes:
+      - RandomHumanoidSpawnerCBURNUnitLeaderSirena

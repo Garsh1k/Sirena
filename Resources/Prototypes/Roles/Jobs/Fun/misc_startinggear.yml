@@ -306,6 +306,29 @@
   satchel: CBURNFlamethrowerPackfilld
   duffelbag: CBURNFlamethrowerPackfilld
 
+- type: startingGear #Sirena add
+  id: CBURNLeaderGear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorBrown
+    back: CBURNFlamethrowerPackfilld
+    mask: ClothingMaskGasExplorer
+    eyes: ClothingEyesGlassesSecurity
+    ears: ClothingHeadsetAltCentCom
+    gloves: ClothingHandsGlovesCombat
+    outerClothing: ClothingOuterHardsuitCBURNLeader
+    shoes: ClothingShoesBootsCombatFilled
+    id: CBURNPDA
+    pocket1: RadioHandheld
+    pocket2: WeaponLaserGun
+    suitstorage: BluespaceAirTank
+    belt: ClothingBeltUtilityFilled
+    underwearb: ClothingUnderwearBottomBoxersWhite # Sirena-Underwear
+  underweart: ClothingUnderwearTopBraWhite # Sirena-Underwear
+  underwearb: ClothingUnderwearBottomPantiesWhite # Sirena-Underwear
+  innerclothingskirt: ClothingUniformJumpsuitColorBrown
+  satchel: CBURNFlamethrowerPackfilld
+  duffelbag: CBURNFlamethrowerPackfilld
+
 - type: startingGear
   id: BoxingKangarooGear
   equipment:
