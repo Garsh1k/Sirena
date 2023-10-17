@@ -1,0 +1,34 @@
+- type: construction
+  name: advanced health analyzer
+  id: advancedchip
+  graph: AdvancedChip
+  startNode: start
+  targetNode: end
+  category: construction-category-misc
+  objectType: Item
+  description: This bot can help supply basic healing.
+  icon:
+    sprite: Objects/Specific/Medical/healthanalyzer.rsi
+    state: icon-adv
+
+- type: constructionGraph
+  id: AdvancedChip
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: end
+      steps:
+      - tag: DiscreteHealthAnalyzer
+        icon:
+          sprite: Objects/Specific/Medical/healthanalyzer.rsi
+          state: icon
+        name: health analyzer
+      - tag: AdvancedChip
+        icon:
+          sprite: Sirena/Objects/advancedchip.rsi
+          state: icon
+        name: advanced chip
+        doAfter: 2
+  - node: end
+    entity: HandheldHealthAnalyzerAdvEmpty

@@ -1,0 +1,45 @@
+- type: entity
+  id: AdvancedChip
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: Sirena/Objects/advancedchip.rsi
+    state: icon
+  - type: Tag
+    tags:
+    - AdvancedChip
+
+- type: entity
+  id: HandheldHealthAnalyzerAdv
+  parent: [ HandheldHealthAnalyzerUnpowered, PowerCellSlotSmallItem, HandheldHealthAnalyzer]
+  suffix: Powered
+  components:
+  - type: HealthAnalyzer
+    isAdvanced: true
+    scanDelay: 0.6
+  - type: PowerCellDraw
+    drawRate: 0
+    useRate: 15
+  - type: ActivatableUIRequiresPowerCell
+  - type: Sprite
+    sprite: Objects/Specific/Medical/healthanalyzer.rsi
+    state: icon-adv
+    layers:
+      - state: icon-adv
+      - state: analyzer
+        shader: unshaded
+        visible: true
+        map: [ "enum.PowerDeviceVisualLayers.Powered" ]
+  - type: Construction
+    graph: advancedchip
+    node: start
+
+- type: entity
+  id: HandheldHealthAnalyzerAdvEmpty
+  parent: HandheldHealthAnalyzerAdv
+  suffix: Empty
+  components:
+  - type: ItemSlots
+    slots:
+      cell_slot:
+        name: power-cell-slot-component-slot-name-default

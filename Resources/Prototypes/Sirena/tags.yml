@@ -33,3 +33,6 @@
 
 - type: Tag
   id: BorgModuleERT
+
+- type: Tag
+  id: AdvancedChip

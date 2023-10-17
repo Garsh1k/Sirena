@@ -76,7 +76,7 @@ namespace Content.Server.Medical
             OpenUserInterface(user, uid);
 
             _uiSystem.SendUiMessage(ui, new HealthAnalyzerScannedUserMessage(GetNetEntity(target), temp != null ? temp.CurrentTemperature : float.NaN,
-                bloodstream != null ? bloodstream.BloodSolution.FillFraction : float.NaN));
+                bloodstream != null ? bloodstream.BloodSolution.FillFraction : float.NaN, bloodstream?.ChemicalSolution, healthAnalyzer.IsAdvanced));
         }
     }
 }

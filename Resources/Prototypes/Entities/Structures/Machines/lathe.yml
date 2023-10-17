@@ -707,6 +707,7 @@
       - BluespaceBeaker
       - SyringeBluespace
       - BlueSpacePillCanister # Sirena Bluespace add
+      - AdvancedChip # Sirena Advanced HandheldHealthAnalyzer
       - Jug
   - type: Machine
     board: MedicalTechFabCircuitboard

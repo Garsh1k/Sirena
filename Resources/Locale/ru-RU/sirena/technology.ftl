@@ -3,6 +3,7 @@ technologies-bluespacebackpacsholding = Блюспейс хранение вещ
 technologies-bluespace-processing = Обработка бс криссталов
 technologies-advhud = продвинутый HUD
 technologies-cheam = Блюспейс химия
+technologies-advhealthanalyzer = продвинутое сканирование
 
 #Borgs
 # arsenal

@@ -1,4 +1,17 @@
-﻿# Tier 4
+﻿# Tier 2
+- type: technology
+  id: AdvHealthAnalyzer
+  name: technologies-advhealthanalyzer
+  icon:
+    sprite: Objects/Specific/Medical/healthanalyzer.rsi
+    state: icon-adv
+  discipline: Biochemical
+  tier: 2
+  cost: 7000
+  recipeUnlocks:
+  - AdvancedChip
+
+# Tier 4
 - type: technology
   id: BlueSpaceСhemistry
   name: technologies-cheam
