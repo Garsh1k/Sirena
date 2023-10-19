@@ -44,6 +44,6 @@
     underwearb: ClothingUnderwearBottomBoxersCE # Sirena-Underwear
   underweart: ClothingUnderwearTopBraCE # Sirena-Underwear
   underwearb: ClothingUnderwearBottomPantiesCE # Sirena-Underwear
-  innerclothingskirt: ClothingUniformJumpskirtChiefEngineer
+  innerClothingSkirt: ClothingUniformJumpskirtChiefEngineer
   satchel: ClothingBackpackSatchelChiefEngineerFilled
   duffelbag: ClothingBackpackDuffelChiefEngineerFilled
