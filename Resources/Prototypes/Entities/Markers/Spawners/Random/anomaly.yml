@@ -13,7 +13,7 @@
     - AnomalyPyroclastic
     - AnomalyGravity
     - AnomalyElectricity
-    #- AnomalyFlesh # Sirena-Gamemodes
+    # - AnomalyFlesh # Sirena rework in progress
     - AnomalyBluespace
     - AnomalyIce
     - AnomalyRock

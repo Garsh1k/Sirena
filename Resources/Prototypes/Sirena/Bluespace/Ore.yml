@@ -9,8 +9,8 @@
 - type: entity
   parent: OreBase
   id: BlueSpaceCrystalOre
-  name: "crude bluespace crystal"
-  description: "Very expensive and rare material used for bluespace technology."
+  name: crude bluespace crystal
+  description: Very expensive and rare material used for bluespace technology.
   suffix: Full
   components:
   - type: Stack
@@ -30,8 +30,11 @@
   components:
   - type: Stack
     count: 1
+  - type: Item
+    size: 2
 
-- type: entity #Cut crystal
+# Cut crystal
+- type: entity 
   parent: IngotBase
   id: BlueSpaceCrystalCut
   name: "bluespace crystal"

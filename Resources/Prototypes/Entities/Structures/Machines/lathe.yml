@@ -831,9 +831,6 @@
       - ClothingOuterWinterSci
       - ClothingOuterWinterRobo
       - ClothingOuterWinterSec
-      - ClothingBackpackSatchelHolding # Sirena Bluespace add
-      - ClothingBackpackDuffelHolding # Sirena Bluespace add
-      - ClothingBackpackHolding # Sirena Bluespace add
   - type: MaterialStorage
     whitelist:
       tags:
@@ -879,7 +876,7 @@
         - SheetPGlass30
         - SheetRPGlass30
       dynamicRecipes:
-        - BlueSpaceCrystal1 # Sirena Bluespace add
+        - BlueSpaceCrystal # Sirena Bluespace add
         - SheetUranium30
         - IngotGold30
         - IngotSilver30

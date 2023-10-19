@@ -1,4 +1,20 @@
-﻿# Tier 3
+﻿# Tier 2
+- type: technology
+  id: AdvOreProcessing
+  name: technologies-adv-ore-processing
+  icon:
+    sprite: Objects/Misc/eggspider.rsi # lol
+    state: icon
+  discipline: Industrial
+  tier: 2
+  cost: 4500
+  recipeUnlocks:
+  - SheetUranium30
+  - IngotGold30
+  - IngotSilver30
+  - MaterialBananium10
+
+# Tier 3
 - type: technology
   id: BluespaceProcessing
   name: technologies-bluespace-processing
@@ -10,7 +26,6 @@
   cost: 6000
   recipeUnlocks:
   - BlueSpaceCrystal
-  - BlueSpaceCrystal1
 
 # Tier 4
 - type: technology

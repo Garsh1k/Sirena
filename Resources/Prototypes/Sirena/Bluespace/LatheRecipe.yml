@@ -1,13 +1,7 @@
-- type: latheRecipe # Ore into cut crystal
-  id: BlueSpaceCrystal
-  result: BlueSpaceCrystalCut1
-  applyMaterialDiscount: false  # Abuse ban 
-  completetime: 1
-  materials:
-    BlueSpaceCrystal: 100
+# Ore into cut crystal
 
 - type: latheRecipe 
-  id: BlueSpaceCrystal1
+  id: BlueSpaceCrystal
   result: BlueSpaceCrystalCut1
   completetime: 1
   materials:
