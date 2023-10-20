@@ -28,49 +28,34 @@ public sealed class HardsuitIdentificationSystem : EntitySystem
 
     public void OnEquip(EntityUid uid, HardsuitIdentificationComponent component, GotEquippedEvent args)
     {
-        var factionComp = EnsureComp<NpcFactionMemberComponent>(args.Equipee);
+        if (component.Activated == true)
+            return;
 
+        var factionComp = EnsureComp<NpcFactionMemberComponent>(args.Equipee);
         foreach (var faction in new List<string>(factionComp.Factions))
         {
             if (faction == component.Faction)
-            {
                 return;
-            }
-        }
-
-        if (component.Activated == true)
-        {
-            return;
         }
 
         component.Activated = true;
-
         _adminLogger.Add(LogType.Trigger, LogImpact.Medium,
             $"{ToPrettyString(args.Equipee):user} activated hardsuit self destruction system of {ToPrettyString(args.Equipment):target}");
 
         Timer.Spawn(500,
-            () => _chat.TrySendInGameICMessage(args.Equipment, Loc.GetString("hardsuit-identification-error"), InGameICChatType.Speak, true));
-
-        Timer.Spawn(1500,
-            () => _chat.TrySendInGameICMessage(args.Equipment, "3", InGameICChatType.Speak, true));
-        Timer.Spawn(2500,
-            () => _chat.TrySendInGameICMessage(args.Equipment, "2", InGameICChatType.Speak, true));
-        Timer.Spawn(3500,
-            () => _chat.TrySendInGameICMessage(args.Equipment, "1", InGameICChatType.Speak, true));
-
-        Timer.Spawn(4500,
             () =>
             {
+                _chat.TrySendInGameICMessage(args.Equipment, Loc.GetString("hardsuit-identification-error"), InGameICChatType.Speak, false);
+
                 if (!EntityManager.EntityExists(args.Equipment))
-                {
                     return;
-                }
+
                 _explosionSystem.QueueExplosion(Transform(args.Equipment).MapPosition, ExplosionSystem.DefaultExplosionPrototypeId,
                     4, 1, 2, maxTileBreak: 0);
+
                 if (_inventory.TryGetSlotEntity(args.Equipee, "outerClothing", out var hardsuitEntity) && hardsuitEntity == args.Equipment)
-                {
                     _bodySystem.GibBody(args.Equipee);
-                }
+
                 EntityManager.DeleteEntity(args.Equipment);
             });
     }

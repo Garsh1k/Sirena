@@ -30,27 +30,37 @@ public sealed class BSAHitCommand : IConsoleCommand
     public void Execute(IConsoleShell shell, string argStr, string[] args)
     {
         var player = shell.Player as IPlayerSession;
-        if (player?.AttachedEntity == null) { shell.WriteLine(Loc.GetString("shell-only-players-can-run-this-command")); return; }
+        if (player?.AttachedEntity == null)
+        {
+            shell.WriteLine(Loc.GetString("shell-only-players-can-run-this-command"));
+            return;
+        }
+
 
         Filter filter = Filter.Empty().AddAllPlayers(_playerManager);
         var audioOption = AudioParams.Default; audioOption = audioOption.WithVolume(0);
-
         _entManager.System<ServerGlobalSoundSystem>().PlayAdminGlobal(filter, "/Audio/Corvax/Adminbuse/artillery.ogg", audioOption, true); //Play audio
         _system.GetEntitySystem<ChatSystem>().DispatchGlobalAnnouncement(
             Loc.GetString($"bsa-hit-announcement"),
             Loc.GetString($"bsa-hit-announcer"),
             playSound: false, colorOverride: Color.Gold); // Write announcement
 
+
         MapCoordinates coords;
         if (!_entManager.TryGetComponent(shell.Player?.AttachedEntity, out TransformComponent? xform))
-        { shell.WriteError(Loc.GetString($"bsa-hit-coords-error")); return; }
+        {
+            shell.WriteError(Loc.GetString($"bsa-hit-coords-error"));
+            return;
+        }
         coords = xform.MapPosition; // Get coords
 
-        Timer.Spawn(4500, () =>
+
+        Timer.Spawn(500, () =>
         {
             ExplosionPrototype explosionType = _prototypeManager.Index<ExplosionPrototype>("MicroBomb");
             _system.GetEntitySystem<ExplosionSystem>().QueueExplosion(coords, explosionType.ID, 20000, 5, 50);
         }); //EXPLOSIOOOON!
+
 
         _adminLogger.Add(LogType.Action, LogImpact.High, $"{player} use BSA. Coords - {coords}"); //Add log
     }
