@@ -5,3 +5,7 @@
 - type: lobbyBackground
   id: NekoAndHOS
   background: /Textures/Sirena/LobbyScreens/nekoandhos.png
+
+- type: lobbyBackground
+  id: Milashka_VETA
+  background: /Textures/Sirena/LobbyScreens/Milashka_VETA.png
