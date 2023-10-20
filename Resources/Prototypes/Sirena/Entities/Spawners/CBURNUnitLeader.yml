@@ -4,6 +4,8 @@
   randomizeName: false
   components:
     - type: GhostRole
+      name: ghost-role-information-cburnunitleadersirena-name
+      description: ghost-role-information-cburnunitleadersirena-description
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [ CBURNLeaderGear ]

@@ -4,6 +4,8 @@
   randomizeName: false
   components:
     - type: GhostRole
+      name: ghost-role-information-ertjanitorsirena-name
+      description: ghost-role-information-ertjanitorsirena-description
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [ ERTJanitorGearEVA ]

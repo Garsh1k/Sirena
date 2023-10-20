@@ -4,6 +4,8 @@
   randomizeName: false
   components:
     - type: GhostRole
+      name: ghost-role-information-deadsquadsirena-name
+      description: ghost-role-information-deadsquadsirena-description
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [ DeathSquadGear ]

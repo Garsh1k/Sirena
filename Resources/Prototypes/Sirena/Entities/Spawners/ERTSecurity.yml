@@ -4,6 +4,8 @@
   randomizeName: false
   components:
     - type: GhostRole
+      name: ghost-role-information-ertsecuritysirena-name
+      description: ghost-role-information-ertsecuritysirena-description
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [ ERTSecurityGearEVA ]
