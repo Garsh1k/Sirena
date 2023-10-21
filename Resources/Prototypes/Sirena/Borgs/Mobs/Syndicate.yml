@@ -100,5 +100,6 @@
     hasMindState: synd_medical_e
     noMindState: synd_medical_e_r
   - type: MovementIgnoreGravity
+  - type: SolutionScanner
   - type: NameIdentifier
     group: SMBG

@@ -181,6 +181,7 @@
     - Binary
     - Service
     - Common
+  - type: SolutionScanner
   - type: NameIdentifier
     group: JS
   - type: Construction
@@ -231,6 +232,7 @@
     - Binary
     - Medical
     - Common
+  - type: SolutionScanner
   - type: NameIdentifier
     group: MBG
   - type: MovementIgnoreGravity
@@ -282,6 +284,8 @@
     - Binary
     - Service
     - Common
+  - type: ShowHungerIcons
+  - type: ShowThirstIcons
   - type: NameIdentifier
     group: ANYA
   - type: Construction

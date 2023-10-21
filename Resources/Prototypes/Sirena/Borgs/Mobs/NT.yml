@@ -32,6 +32,8 @@
     hasMindState: ERT_e
     noMindState: ERT_e_r
   - type: MovementIgnoreGravity
+  - type: ShowSecurityIcons
+  - type: SolutionScanner 
   - type: NameIdentifier
     group: ERT
 
@@ -75,6 +77,7 @@
     - Science
     - Common
   - type: MovementIgnoreGravity
+  - type: SolutionScanner
   - type: NameIdentifier
     group: SIN
   - type: Construction
@@ -127,6 +130,7 @@
     - Binary
     - Security
     - Common
+  - type: ShowSecurityIcons
   - type: NameIdentifier
     group: SEC
   - type: Construction
