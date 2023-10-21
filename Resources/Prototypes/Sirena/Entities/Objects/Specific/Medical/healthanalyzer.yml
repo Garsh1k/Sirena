@@ -7,20 +7,12 @@
     state: icon
   - type: Tag
     tags:
-    - AdvancedChip
+      - AdvancedChip
 
 - type: entity
-  id: HandheldHealthAnalyzerAdv
-  parent: [ HandheldHealthAnalyzerUnpowered, PowerCellSlotSmallItem, HandheldHealthAnalyzer]
-  suffix: Powered
+  id: HandheldHealthAnalyzerAdvUnpowered
+  parent: HandheldHealthAnalyzerUnpowered
   components:
-  - type: HealthAnalyzer
-    isAdvanced: true
-    scanDelay: 0.6
-  - type: PowerCellDraw
-    drawRate: 0
-    useRate: 15
-  - type: ActivatableUIRequiresPowerCell
   - type: Sprite
     sprite: Objects/Specific/Medical/healthanalyzer.rsi
     state: icon-adv
@@ -30,9 +22,21 @@
         shader: unshaded
         visible: true
         map: [ "enum.PowerDeviceVisualLayers.Powered" ]
-  - type: Construction
-    graph: advancedchip
-    node: start
+  - type: HealthAnalyzer
+    isAdvanced: true
+    scanDelay: 0.6
+    scanningEndSound:
+      path: "/Audio/Items/Medical/healthscanner.ogg"
+
+- type: entity
+  id: HandheldHealthAnalyzerAdv
+  parent: [ HandheldHealthAnalyzerAdvUnpowered, PowerCellSlotSmallItem]
+  suffix: Powered
+  components:
+  - type: PowerCellDraw
+    drawRate: 0
+    useRate: 15
+  - type: ActivatableUIRequiresPowerCell
 
 - type: entity
   id: HandheldHealthAnalyzerAdvEmpty

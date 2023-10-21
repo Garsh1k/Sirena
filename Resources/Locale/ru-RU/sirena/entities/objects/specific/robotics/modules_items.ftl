@@ -72,5 +72,7 @@ ent-PortableSodaDispenser = портативный раздатчик безал
 
 
 #Syndicate
+ent-EnergyShieldBorg = { ent-EnergyShield }
+    .desc = { ent-EnergyShield.desc }
 
 #UIC

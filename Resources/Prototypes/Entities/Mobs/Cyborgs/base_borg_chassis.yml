@@ -185,6 +185,8 @@
   - type: NpcFactionMember
     factions:
     - NanoTrasen
+  - type: SiliconLawProvider
+    laws: [ Corporate1, Corporate2, Corporate3, Corporate4 ] 
   - type: Access
     enabled: false
     groups:

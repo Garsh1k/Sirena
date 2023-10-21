@@ -36,7 +36,7 @@
     - state: icon-treatment-adv
   - type: ItemBorgModule
     items:
-    - HandheldHealthAnalyzerUnpowered
+    - HandheldHealthAnalyzerAdvUnpowered
     - RegenerativeMesh10Lingering
     - MedicatedSuture10Lingering
     - Bloodpack10Lingering
@@ -51,7 +51,7 @@
     - state: icon-treatment-hypo
   - type: ItemBorgModule
     items:
-    - HandheldHealthAnalyzerUnpowered
+    - HandheldHealthAnalyzerAdvUnpowered
     - HyposprayBicaridineSirena 
     - HyposprayDexalinPlusSirena
     - HyposprayDermalineSirena
@@ -68,7 +68,7 @@
     - state: icon-defib
   - type: ItemBorgModule
     items:
-    - HandheldHealthAnalyzerUnpowered
+    - HandheldHealthAnalyzerAdvUnpowered
     - DefibrillatorOneHandedUnpowered
     - EmergencyMedipenSirena
     - DexalinPlusMedipenSirena
