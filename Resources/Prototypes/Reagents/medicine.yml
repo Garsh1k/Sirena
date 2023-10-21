@@ -26,6 +26,7 @@
   physicalDesc: reagent-physical-desc-translucent
   flavor: medicine
   color: "#3a1d8a"
+  overdose: 20
   metabolisms:
     Medicine:
       effects:
@@ -138,6 +139,7 @@
   physicalDesc: reagent-physical-desc-opaque
   flavor: medicine
   color: "#ffaa00"
+  overdose: 15
   metabolisms:
     Medicine:
       effects:
@@ -223,6 +225,7 @@
   physicalDesc: reagent-physical-desc-translucent
   flavor: medicine
   color: "#215263"
+  overdose: 10
   metabolisms:
     Medicine:
       effects:
@@ -255,6 +258,7 @@
   physicalDesc: reagent-physical-desc-opaque
   flavor: medicine
   color: "#0041a8"
+  overdose: 20
   metabolisms:
     Medicine:
       effects:
@@ -280,6 +284,7 @@
   physicalDesc: reagent-physical-desc-cloudy
   flavor: medicine
   color: "#4da0bd"
+  overdose: 25
   metabolisms:
     Medicine:
       effects:
@@ -313,6 +318,7 @@
   physicalDesc: reagent-physical-desc-odorless
   flavor: medicine
   color: "#d2fffa"
+  overdose: 20
   metabolisms:
     Medicine:
       effects:
@@ -374,6 +380,7 @@
   physicalDesc: reagent-physical-desc-cloudy
   flavor: medicine
   color: "#4cb580"
+  overdose: 30
   metabolisms:
     Medicine:
       effects:
@@ -503,6 +510,7 @@
   physicalDesc: reagent-physical-desc-viscous
   flavor: medicine
   color: "#ff867d"
+  overdose: 30
   metabolisms:
     Medicine:
       effects:
@@ -703,6 +711,7 @@
   physicalDesc: reagent-physical-desc-viscous
   flavor: medicine
   color: "#ba7d7d"
+  overdose: 15
   metabolisms:
     Medicine:
       effects:
@@ -785,6 +794,7 @@
   physicalDesc: reagent-physical-desc-thick-and-grainy
   flavor: medicine
   color: "#520e30"
+  overdose: 30
   metabolisms:
     Medicine:
       effects:
@@ -903,6 +913,7 @@
   physicalDesc: reagent-physical-desc-thick
   flavor: sweet
   color: "#e0a5b9"
+  overdose: 16
   metabolisms:
     Medicine:
       effects:

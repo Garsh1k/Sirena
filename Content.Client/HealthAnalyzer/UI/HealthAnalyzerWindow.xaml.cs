@@ -1,5 +1,3 @@
-using System.Numerics;
-using System.Text;
 using Content.Shared.Chemistry.Reagent;
 using Content.Shared.Damage;
 using Content.Shared.Damage.Prototypes;
@@ -11,6 +9,7 @@ using Robust.Client.UserInterface.CustomControls;
 using Robust.Client.UserInterface.XAML;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
+using System.Numerics;
 
 namespace Content.Client.HealthAnalyzer.UI
 {
@@ -56,10 +55,13 @@ namespace Content.Client.HealthAnalyzer.UI
                         foreach (var content in msg.ChemStream.Contents)
                         {
                             var reagent = protos.Index<ReagentPrototype>(content.Reagent.Prototype);
-                            if (!reagent.IsScanned) { continue; }
-                            var contentName = reagent.LocalizedName;
-                            text.AddMarkup($"[color = {reagent.SubstanceColor.ToHex()}]{contentName}[/color]: {content.Quantity}\n");
 
+                            if (!reagent.IsScanned)
+                                continue;
+
+                            var contentName = reagent.LocalizedName;
+                            text.AddMarkup($"[color = {reagent.SubstanceColor.ToHex()}]{contentName}[/color]: {content.Quantity} " +
+                                $"{(reagent.Overdose.HasValue && content.Quantity >= reagent.Overdose ? Loc.GetString("health-analyzer-window-reagent-overdos") : string.Empty)}\n");
                         }
                     }
                     else

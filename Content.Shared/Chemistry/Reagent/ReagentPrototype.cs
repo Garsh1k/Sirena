@@ -105,6 +105,9 @@ namespace Content.Shared.Chemistry.Reagent
         [DataField("isScanned")]
         public bool IsScanned = true;
 
+        [DataField("overdose")]
+        public float? Overdose;
+
         [DataField("metabolisms", serverOnly: true, customTypeSerializer: typeof(PrototypeIdDictionarySerializer<ReagentEffectsEntry, MetabolismGroupPrototype>))]
         public Dictionary<string, ReagentEffectsEntry>? Metabolisms = null;
 
