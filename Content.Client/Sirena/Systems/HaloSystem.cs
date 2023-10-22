@@ -35,7 +35,7 @@ public sealed class HaloSystem : EntitySystem
         if (comp.TexturePath == string.Empty)
             return;
 
-        var adj = sprite.Bounds.Height / 2 + (1.0f / 32 * 4.5f);
+        var adj = sprite.Bounds.Height / 2 + 1.0f / 32 * 4.5f;
 
         var layer = sprite.AddLayer(new SpriteSpecifier.Rsi(new ResPath(comp.TexturePath), comp.TextureState));
         sprite.LayerMapSet(HaloKey.Key, layer);

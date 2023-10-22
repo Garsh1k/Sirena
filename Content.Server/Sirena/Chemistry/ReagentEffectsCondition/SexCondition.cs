@@ -14,11 +14,14 @@ public sealed partial class SexCondition : ReagentEffectCondition
 
     public override bool Condition(ReagentEffectArgs args)
     {
-        var entSex = args.EntityManager.GetComponent<HumanoidAppearanceComponent>(args.SolutionEntity).Sex;
-        if (entSex == Sex)
+        if (args.EntityManager.GetComponent<HumanoidAppearanceComponent>(args.SolutionEntity).Sex == Sex)
+        {
             return ShouldHave;
+        }
         else
+        {
             return !ShouldHave;
+        }
     }
     public override string GuidebookExplanation(IPrototypeManager prototype)
     {

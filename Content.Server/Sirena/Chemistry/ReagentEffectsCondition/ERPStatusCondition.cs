@@ -15,18 +15,17 @@ public sealed partial class ERPStatusCondition : ReagentEffectCondition
 
     public override bool Condition(ReagentEffectArgs args)
     {
-
-        EnumERPStatus enterp;
-        var hasCom = args.EntityManager.HasComponent<DetailExaminableComponent>(args.SolutionEntity);
-        if (hasCom == true)
-        enterp = args.EntityManager.GetComponent<DetailExaminableComponent>(args.SolutionEntity).ERPStatus;
-        else
+        if (!(args.EntityManager.HasComponent<DetailExaminableComponent>(args.SolutionEntity)))
             return false;
-        if (enterp == ERP)
-            return ShouldHave;
-        else
-            return !ShouldHave;
 
+        if (args.EntityManager.GetComponent<DetailExaminableComponent>(args.SolutionEntity).ERPStatus == ERP)
+        {
+            return ShouldHave;
+        }
+        else
+        {
+            return !ShouldHave;
+        }
     }
     public override string GuidebookExplanation(IPrototypeManager prototype)
     {

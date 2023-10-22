@@ -11,6 +11,8 @@ namespace Content.Server.Sirena.Chemistry.ReagentEffects;
 
 public sealed partial class PolymorphEffect : ReagentEffect
 {
+    [Dependency] private readonly IEntitySystemManager _system = default!;
+
     [DataField("polymorphId", required: true)]
     public ProtoId<PolymorphPrototype> PolymorphId = default!;
 
@@ -22,16 +24,20 @@ public sealed partial class PolymorphEffect : ReagentEffect
 
     public override void Effect(ReagentEffectArgs args)
     {
-        EntityUid? polyUid = EntitySystem.Get<PolymorphSystem>().PolymorphEntity(args.SolutionEntity, PolymorphId);
+        EntityUid? polyUid = _system.GetEntitySystem<PolymorphSystem>().PolymorphEntity(args.SolutionEntity, PolymorphId);
 
         if (PolymorphSound != null && polyUid != null)
             SoundSystem.Play(PolymorphSound.GetSound(), Filter.Pvs(polyUid.Value), polyUid.Value, AudioHelpers.WithVariation(0.2f));
 
         if (PolymorphMessage != null && polyUid != null)
-            EntitySystem.Get<SharedPopupSystem>().PopupEntity(Loc.GetString(PolymorphMessage), polyUid.Value, polyUid.Value, PopupType.Large);
+            _system.GetEntitySystem<SharedPopupSystem>().PopupEntity(Loc.GetString(PolymorphMessage), polyUid.Value, polyUid.Value, PopupType.Large);
     }
     protected override string? ReagentEffectGuidebookText(IPrototypeManager prototype, IEntitySystemManager entSys)
-        => Loc.GetString("reagent-effect-guidebook-create-polymorph-reaction-effect",
-            ("chance", Probability));
-            //("entname", IoCManager.Resolve<IPrototypeManager>().Index<EntityPrototype>(PolymorphId).Name)); //TODO: починить
+    {
+        var polymorphPrototype = prototype.Index(PolymorphId);
+
+        return Loc.GetString("reagent-effect-guidebook-create-polymorph-reaction-effect",
+            ("chance", Probability),
+            ("entname", polymorphPrototype.Entity));
+    }
 }
