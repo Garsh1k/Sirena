@@ -102858,7 +102858,6 @@ entities:
           - 39655
           - 39663
           - 39664
-          - 39656
           - 39658
           - 39661
           - 39659
@@ -107324,17 +107323,6 @@ entities:
     - pos: -25.485296,54.53175
       parent: 13307
       type: Transform
-- proto: ClothingHandsGlovesLeatherHoS
-  entities:
-  - uid: 39656
-    components:
-    - flags: InContainer
-      type: MetaData
-    - parent: 39654
-      type: Transform
-    - canCollide: False
-      type: Physics
-    - type: InsideEntityStorage
   - uid: 39667
     components:
     - flags: InContainer
@@ -109748,17 +109736,6 @@ entities:
     - pos: 87.932465,-23.404425
       parent: 13307
       type: Transform
-- proto: ClothingUniformJumpsuitHoSOld
-  entities:
-  - uid: 36596
-    components:
-    - flags: InContainer
-      type: MetaData
-    - parent: 5594
-      type: Transform
-    - canCollide: False
-      type: Physics
-    - type: InsideEntityStorage
 - proto: ClothingUniformJumpsuitHoSParadeMale
   entities:
   - uid: 43215
@@ -196327,7 +196304,6 @@ entities:
           showEnts: False
           occludes: True
           ents:
-          - 36596
           - 43214
           - 43215
         paper_label: !type:ContainerSlot
