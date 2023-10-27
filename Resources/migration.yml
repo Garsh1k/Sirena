@@ -91,3 +91,37 @@ GeneratorPlasma: PortableGeneratorPacman
 GeneratorUranium: PortableGeneratorSuperPacman
 GeneratorPlasmaMachineCircuitboard: PortableGeneratorPacmanMachineCircuitboard
 GeneratorUraniumMachineCircuitboard: PortableGeneratorSuperPacmanMachineCircuitboard
+
+# 2023-10-27 Sirena
+# generic modules
+BorgModuleCable: CableModuleEngineeringSirena
+BorgModuleFireExtinguisher: null
+BorgModuleGPS: SearchModuleGenericSirena
+BorgModuleRadiationDetection: null
+# cargo modules
+BorgModuleAppraisal: null
+BorgModuleMining: MiningModuleCargoSirena
+BorgModuleGrapplingGun: null
+# engineering modules
+BorgModuleAdvancedTool: AdvInstrumentalModuleEngineeringSirena
+BorgModuleGasAnalyzer: null
+BorgModuleConstruction: ResourceModuleEngineeringSirena
+BorgModuleRCD: RCDModuleEngineeringSirena
+# janitorial modules
+BorgModuleLightReplacer: null
+BorgModuleCleaning: CleanerModuleJanitorSirena
+BorgModuleTrashCollection: null
+# medical modules
+BorgModuleDiagnosis: null
+BorgModuleTreatment: BaseAidModuleMedicalSirena
+BorgModuleDefibrillator: ReanimationModuleMedicalSirena
+BorgModuleAdvancedTreatment: AdvAidModuleMedicalSirena
+# science modules
+BorgModuleArtifact: null
+BorgModuleAnomaly: AnomalyModuleScienceSirena
+# service modules
+BorgModuleLiteracy: null
+BorgModuleMusique: MusicalModuleServiceSirena
+BorgModuleGardening: HydroponicsModuleServiceSirena
+BorgModuleHarvesting: HydroponicsModuleServiceSirena
+BorgModuleClowning: ClownModuleServiceSirena
