@@ -278,6 +278,7 @@
       - ClothingBackpackHolding # Sirena Bluespace add
       - BlueSpaceOreBag # Sirena Bluespace add
       - ClothingEyesHudOmni # Sirena Bluespace add
+      - AdvancedChip # Sirena Advanced HandheldHealthAnalyzer
   - type: EmagLatheRecipes
     emagDynamicRecipes:
       - ExplosivePayload

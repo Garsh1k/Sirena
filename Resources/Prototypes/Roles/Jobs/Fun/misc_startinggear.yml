@@ -270,14 +270,21 @@
   duffelbag: ClothingBackpackDuffelSecurityFilled
 
 #CBURN Unit Gear - Full Kit
+- type: statusIcon
+  parent: JobIcon
+  id: IconCBURN
+  icon:
+    sprite: Interface/Misc/job_icons.rsi
+    state: cburn
+
 - type: job #Sirena Add
   id: CBURN
   name: job-name-cburn
-  description: job-description-cburn
   playTimeTracker: JobCBURN
+  description: job-description-cburn
   setPreference: false
   startingGear: CBURNGear
-  icon: "CBURN"
+  icon: "IconCBURN"
   supervisors: job-supervisors-centcom
   canBeAntag: false
   accessGroups:

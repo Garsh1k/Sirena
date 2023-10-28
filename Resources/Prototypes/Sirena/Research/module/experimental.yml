@@ -45,6 +45,5 @@
   - AdvStorageModuleGenericSirena
   - AdvMiningModuleCargoSirena
   technologyPrerequisites:
-  - AdvInstrumentalModuleEngineeringSirena
   - BluespaceProcessing
   - BasicRoboticsSystemsSirena

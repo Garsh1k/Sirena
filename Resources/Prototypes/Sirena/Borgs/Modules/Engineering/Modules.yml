@@ -51,11 +51,11 @@
     - state: icon-resources
   - type: ItemBorgModule
     items:
-    - SheetSteelLingering10
-    - PartRodMetalLingering10
-    - SheetGlassLingering10
-    - SheetRGlassLingering10
-    - SheetPlasticLingering10
+    - SheetSteelLingering30
+    - PartRodMetalLingering30
+    - SheetGlassLingering30
+    - SheetRGlassLingering30
+    - SheetPlasticLingering30
 
 - type: entity
   id: AdvResourceModuleEngineeringSirena
@@ -67,11 +67,11 @@
     - state: icon-resources-adv
   - type: ItemBorgModule
     items:
-    - SheetPlasteelLingering10
-    - SheetPGlassLingering10
-    - SheetRPGlassLingering10
-    - SheetUGlassLingering10
-    - SheetRUGlassLingering10
+    - SheetPlasteelLingering30
+    - SheetPGlassLingering30
+    - SheetRPGlassLingering30
+    - SheetUGlassLingering30
+    - SheetRUGlassLingering30
 
 - type: entity
   id: RCDModuleEngineeringSirena

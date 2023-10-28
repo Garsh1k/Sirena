@@ -17,7 +17,7 @@
   - type: Sprite
     sprite: Sirena/Objects/afro.rsi
   - type: Produce
-    seedId: AfroFruitSeed
+    seedId: AfroFruitPlant
   - type: Extractable
     juiceSolution:
       reagents:
