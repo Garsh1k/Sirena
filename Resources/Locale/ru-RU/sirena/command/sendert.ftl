@@ -10,37 +10,33 @@ sent-ert-invalid-grid = Вы находитесь не на станции. Дл
 # Map name
 sent-ert-map-name = Сектор патруля
 
+
+ert-send-default-announcer = Центральное командование
+
 # ERT type: default
 ert-send-default-announcement = Внимание! Мы получили запрос на отряд быстрого реагирования. Запрос одобрен. Отряд будет подготовлен и отправлен в кротчайшие сроки.
-ert-send-default-announcer = Центральное командование
 
 # ERT type: security
 ert-send-security-announcement = Внимание! Мы получили запрос на отряд быстрого реагирования. Запрос одобрен. Отряд будет подготовлен и отправлен в кротчайшие сроки.
-ert-send-security-announcer = Центральное командование
 
 # ERT type: engineer
 ert-send-engineer-announcement = Внимание! Мы получили запрос на отряд быстрого реагирования. Запрос одобрен. Отряд будет подготовлен и отправлен в кротчайшие сроки.
-ert-send-engineer-announcer = Центральное командование
 
 # ERT type: medical
 ert-send-medical-announcement = Внимание! Мы получили запрос на отряд быстрого реагирования. Запрос одобрен. Отряд будет подготовлен и отправлен в кротчайшие сроки.
-ert-send-medical-announcer = Центральное командование
 
 # ERT type: janitor
 ert-send-janitor-announcement = Внимание! Мы получили запрос на отряд быстрого реагирования. Запрос одобрен. Отряд будет подготовлен и отправлен в кротчайшие сроки.
-ert-send-janitor-announcer = Центральное командование
 
 # ERT type: cbrn
 ert-send-cbrn-announcement = Внимание! Мы получили запрос на отряд быстрого реагирования. Запрос одобрен. Отряд будет подготовлен и отправлен в кротчайшие сроки.
-ert-send-cbrn-announcer = Центральное командование
 
 # ERT type: deathsquad
 ert-send-deathsquad-announcement = Последняя команда Центральное командование. Просьба экипаж станции оставаться на своих местах. Ожидайте шаттл эвакуации.
-ert-send-deathsquad-announcer = Центральное командование
 
 # ERT type: denial
 ert-send-denial-announcement = Внимание! Мы получили запрос на отряд быстрого реагирования. Запрос отклонён. Попытайтесь решить проблемы своими силами.
-ert-send-denial-announcer = Центральное командование
+
 
 # Hints
 send-ert-hint-type = Тип ОБР

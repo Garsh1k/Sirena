@@ -1,0 +1,71 @@
+# - type: ertType
+  # id:
+  # defaultIsAnnounce:
+  # forsedAnnounce:
+  # announceColor:
+  # isPlayAuidoFromAnnouncement:
+  # announcementText:
+  # announcerText:
+  # isPlayAudio:
+  # audioPath:
+  # volume: 0
+  # isLoadGrid:
+  # gridPath:
+  # isSetAlertLevel:
+  # alertLevelCode:
+  # hintText:
+
+- type: ertType
+  id: default
+  announcementText: ert-send-default-announcement
+  gridPath: /Maps/Sirena/Shuttles/default.yml
+  hintText: send-ert-hint-type-default
+
+- type: ertType
+  id: security
+  announcementText: ert-send-security-announcement
+  gridPath: /Maps/Sirena/Shuttles/security.yml
+  hintText: send-ert-hint-type-security
+
+- type: ertType
+  id: engineer
+  announcementText: ert-send-engineer-announcement
+  gridPath: /Maps/Sirena/Shuttles/engineer.yml
+  hintText: send-ert-hint-type-engineer
+
+- type: ertType
+  id: medical
+  announcementText: ert-send-medical-announcement
+  gridPath: /Maps/Sirena/Shuttles/medical.yml
+  hintText: send-ert-hint-type-medical
+
+- type: ertType
+  id: janitor
+  announcementText: ert-send-janitor-announcement
+  gridPath: /Maps/Sirena/Shuttles/janitor.yml
+  hintText: send-ert-hint-type-janitor
+
+- type: ertType
+  id: cbrn
+  announcementText: ert-send-cbrn-announcement
+  gridPath: /Maps/Sirena/Shuttles/cbrn.yml
+  hintText: send-ert-hint-type-cbrn
+
+- type: ertType
+  id: deathsquad
+  announceColor: white
+  announcementText: ert-send-deathsquad-announcement
+  isPlayAudio: false
+  gridPath: /Maps/Sirena/Shuttles/deathsquad.yml
+  isSetAlertLevel: true
+  alertLevelCode: epsilon
+  hintText: send-ert-hint-type-deathsquad
+
+- type: ertType
+  id: denial
+  defaultIsAnnounce: true
+  forsedAnnounce: true
+  announcementText: ert-send-denial-announcement
+  audioPath: /Audio/Sirena/Announcements/ertno.ogg
+  isLoadGrid: false
+  hintText: send-ert-hint-type-denial

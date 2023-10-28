@@ -3,6 +3,7 @@ using Content.Server.Administration.Logs;
 using Content.Server.AlertLevel;
 using Content.Server.Audio;
 using Content.Server.Chat.Systems;
+using Content.Shared.Sirena.Prototypes;
 using Content.Server.Station.Systems;
 using Content.Shared.Administration;
 using Content.Shared.Database;
@@ -13,6 +14,8 @@ using Robust.Shared.Audio;
 using Robust.Shared.Console;
 using Robust.Shared.Map;
 using Robust.Shared.Player;
+using Robust.Shared.Prototypes;
+using System.Linq;
 using System.Numerics;
 
 namespace Content.Server.Sirena.Commands;
@@ -31,148 +34,117 @@ public sealed class SendERTCommand : IConsoleCommand
     public string Help => Loc.GetString("send-ert-help");
     public void Execute(IConsoleShell shell, string argStr, string[] args)
     {
-        #region Setup vars
-        string audioPath = "";
-        string defaultGridPath = "/Maps/Sirena/Shuttles", defaultAudioPath = "/Audio/Sirena/Announcements";
-        string alertLevelCode = "green";
-        int volume = 0;
-        bool isLoadGrid = true, isAnnounce = true, isPlayAudio = true, isSetAlertLevel = false, playAuidoFromAnnouncement = false;
-        Color announceColor = Color.Gold;
-        #endregion
-
+        bool playAnnounce;
+        var protos = IoCManager.Resolve<IPrototypeManager>();
         var player = shell.Player;
-        if (player?.AttachedEntity == null) // Are we the server's console?
-        { shell.WriteLine(Loc.GetString("shell-only-players-can-run-this-command")); return; }
 
-        #region Set isAnnounce
+        if (player?.AttachedEntity == null) // Are we the server's console?
+        {
+            shell.WriteLine(Loc.GetString("shell-only-players-can-run-this-command"));
+            return;
+        }
+
+        var ertType = protos.Index<ERTTypePrototype>(args[0]);
+
         switch (args.Length)
         {
             case 0:
                 shell.WriteLine(Loc.GetString("send-ert-help"));
                 return;
-			
-			case 1:
-				isAnnounce = true;
-				break;
-			
-            default:
-                if (bool.TryParse(args[1].ToLower(), out var temp)) { isAnnounce = temp; }
-                else { shell.WriteError(Loc.GetString($"send-ert-truefalse-error")); return; }
-                break;
-        }
-        #endregion
 
-        #region ERT type check
-        switch (args[0].ToLower())
-        {
-            case "default":
-                audioPath = $"{defaultAudioPath}/ertyes.ogg";
-                break;
-
-            case "security":
-                audioPath = $"{defaultAudioPath}/ertyes.ogg";
-                break;
-
-            case "engineer":
-                audioPath = $"{defaultAudioPath}/ertyes.ogg";
-                break;
-
-            case "medical":
-                audioPath = $"{defaultAudioPath}/ertyes.ogg";
-                break;
-
-            case "janitor":
-                audioPath = $"{defaultAudioPath}/ertyes.ogg";
-                break;
-
-            case "cbrn":
-                audioPath = $"{defaultAudioPath}/ertyes.ogg";
-                break;
-
-            case "deathsquad":
-                isSetAlertLevel = true;
-                isPlayAudio = false;
-                alertLevelCode = "epsilon";
-                announceColor = Color.White;
-                break;
-
-            case "denial":
-                audioPath = $"{defaultAudioPath}/ertno.ogg";
-                isAnnounce = true;
-				isLoadGrid = false;
+            case 1:
+                playAnnounce = ertType.DefaultIsAnnounce;
                 break;
 
             default:
-                shell.WriteError(Loc.GetString("send-ert-erttype-error"));
-                return;
+                if (bool.TryParse(args[1].ToLower(), out var temp))
+                {
+                    playAnnounce = temp;
+                }
+                else
+                {
+                    shell.WriteError(Loc.GetString($"send-ert-truefalse-error"));
+                    return;
+                }
+                break;
         }
-        #endregion
+        if (ertType.ForsedAnnounce)
+            playAnnounce = ertType.DefaultIsAnnounce;
 
         #region Command's body
-        if (isLoadGrid) // Create grid & map
+        if (ertType.IsLoadGrid) // Create grid & map
         {
             var mapId = _mapManager.CreateMap();
-            _system.GetEntitySystem<MetaDataSystem>().SetEntityName(_mapManager.GetMapEntityId(mapId), Loc.GetString("sent-ert-map-name"));
+            _system.GetEntitySystem<MetaDataSystem>().SetEntityName(
+                _mapManager.GetMapEntityId(mapId),
+                Loc.GetString("sent-ert-map-name")
+            );
 
-            var gridPath = $"{defaultGridPath}/{args[0].ToLower()}.yml";
-            var girdOptions = new MapLoadOptions();
-            girdOptions.Offset = new Vector2(0, 0);
-            girdOptions.Rotation = Angle.FromDegrees(0);
-            _system.GetEntitySystem<MapLoaderSystem>().Load(mapId, gridPath, girdOptions);
+            var girdOptions = new MapLoadOptions
+            {
+                Offset = new Vector2(0, 0),
+                Rotation = Angle.FromDegrees(0)
+            };
+            _system.GetEntitySystem<MapLoaderSystem>().Load(mapId, ertType.GridPath, girdOptions);
         }
 
-        if (isAnnounce) // Write announce & play audio
+        if (playAnnounce) // Write announce & play audio
         {
-            if (isSetAlertLevel)
+            if (ertType.IsSetAlertLevel)
             {
                 var stationUid = _system.GetEntitySystem<StationSystem>().GetOwningStation(player.AttachedEntity.Value);
-                if (stationUid == null) { shell.WriteLine(Loc.GetString("sent-ert-invalid-grid")); return; } //We are on station? 
-                _system.GetEntitySystem<AlertLevelSystem>().SetLevel(stationUid.Value, alertLevelCode, false, true, true, true);
+                if (stationUid == null) //We are on station? 
+                {
+                    shell.WriteLine(Loc.GetString("sent-ert-invalid-grid"));
+                    return;
+                }
+                _system.GetEntitySystem<AlertLevelSystem>().SetLevel(
+                    stationUid.Value,
+                    ertType.AlertLevelCode,
+                    false, true, true, true
+                );
             }
 
-            if (isPlayAudio)
+            if (ertType.IsPlayAudio)
             {
-                Filter filter = Filter.Empty().AddAllPlayers(_playerManager);
+                var filter = Filter.Empty().AddAllPlayers(_playerManager);
 
                 var audioOption = AudioParams.Default;
-                audioOption = audioOption.WithVolume(volume);
+                audioOption = audioOption.WithVolume(ertType.Volume);
 
-                _entManager.System<ServerGlobalSoundSystem>().PlayAdminGlobal(filter, audioPath, audioOption, true);
+                _entManager.System<ServerGlobalSoundSystem>().PlayAdminGlobal(filter, ertType.AudioPath, audioOption, true);
             }
 
-            _system.GetEntitySystem<ChatSystem>().DispatchGlobalAnnouncement(Loc.GetString($"ert-send-{args[0].ToLower()}-announcement"), Loc.GetString($"ert-send-{args[0].ToLower()}-announcer"), playSound: playAuidoFromAnnouncement, colorOverride: announceColor);
+            _system.GetEntitySystem<ChatSystem>().DispatchGlobalAnnouncement(
+                Loc.GetString($"{ertType.AnnouncementText}"),
+                Loc.GetString($"{ertType.AnnouncerText}"),
+                playSound: ertType.IsPlayAuidoFromAnnouncement,
+                colorOverride: ertType.AnnounceColor
+            );
         }
         #endregion
 
-        _adminLogger.Add(LogType.Action, LogImpact.High, $"{player} send ERT. Type: {args[0]}. Is announce: {isAnnounce}");
+        _adminLogger.Add(LogType.Action, LogImpact.High, $"{player} send ERT. Type: {ertType.ToString()}");
     }
 
     public CompletionResult GetCompletion(IConsoleShell shell, string[] args)
     {
         if (args.Length == 1)
         {
-            var type = new CompletionOption[]
-            {
-                new("Default", Loc.GetString("send-ert-hint-type-default")),
-                new("Security", Loc.GetString("send-ert-hint-type-security")),
-                new("Engineer", Loc.GetString("send-ert-hint-type-engineer")),
-                new("Medical", Loc.GetString("send-ert-hint-type-medical")),
-                new("Janitor", Loc.GetString("send-ert-hint-type-janitor")),
-                new("CBRN", Loc.GetString("send-ert-hint-type-cbrn")),
-                new("DeathSquad", Loc.GetString("send-ert-hint-type-deathsquad")),
-                new("Denial", Loc.GetString("send-ert-hint-type-denial")),
-            };
-            return CompletionResult.FromHintOptions(type, Loc.GetString("send-ert-hint-type"));
+            var options = IoCManager.Resolve<IPrototypeManager>()
+                .EnumeratePrototypes<ERTTypePrototype>()
+                .Select(proto => new CompletionOption(proto.ID, Loc.GetString(proto.HintText)));
+            return CompletionResult.FromHintOptions(options, Loc.GetString("send-ert-hint-type"));
         }
 
         if (args.Length == 2)
         {
-            var isAnnounce = new CompletionOption[]
+            var options = new CompletionOption[]
             {
                 new("true", Loc.GetString("send-ert-hint-isannounce-true")),
                 new("false", Loc.GetString("send-ert-hint-isannounce-false")),
             };
-            return CompletionResult.FromHintOptions(isAnnounce, Loc.GetString("send-ert-hint-isannounce"));
+            return CompletionResult.FromHintOptions(options, Loc.GetString("send-ert-hint-isannounce"));
         }
 
         return CompletionResult.Empty;
