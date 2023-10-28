@@ -10,6 +10,7 @@ using Robust.Client.Graphics;
 using Robust.Client.ResourceManagement;
 using Robust.Client.UserInterface.Controls;
 using Robust.Client.UserInterface.CustomControls;
+using Robust.Client.UserInterface.RichText;
 using Robust.Client.UserInterface.XAML;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
@@ -28,6 +29,15 @@ namespace Content.Client.HealthAnalyzer.UI
 
         private const int AnalyzerHeight = 430;
         private const int AnalyzerWidth = 300;
+
+        private readonly Type[] _allowedTags = new Type[] {
+            typeof(BoldItalicTag),
+            typeof(BoldTag),
+            typeof(BulletTag),
+            typeof(ColorTag),
+            typeof(HeadingTag),
+            typeof(ItalicTag)
+        };
 
         public HealthAnalyzerWindow()
         {
@@ -78,7 +88,8 @@ namespace Content.Client.HealthAnalyzer.UI
             {
                 var protos = IoCManager.Resolve<IPrototypeManager>();
 
-                Reagents.Text = $"{Loc.GetString("blood-analyzer-window-entity-chems-text")}\n";
+                var reagText = new FormattedMessage();
+                reagText.AddMarkupPermissive($"{Loc.GetString("blood-analyzer-window-entity-chems-text")}\n");
                 if (msg.ChemStream != null && msg.ChemStream.Contents.Count > 0)
                 {
                     foreach (var content in msg.ChemStream.Contents)
@@ -89,16 +100,18 @@ namespace Content.Client.HealthAnalyzer.UI
                             continue;
 
                         var contentName = reagent.LocalizedName;
-                        Reagents.Text += $"[color = {reagent.SubstanceColor.ToHex()}]{contentName}[/color]: {content.Quantity} " +
-                            $"{(reagent.Overdose.HasValue && content.Quantity >= reagent.Overdose ? Loc.GetString("health-analyzer-window-reagent-overdos") : string.Empty)}\n";
+                        reagText.AddMarkupPermissive($"[color = {reagent.SubstanceColor.ToHex()}]{contentName}[/color]: {content.Quantity} " +
+                        $"{(reagent.Overdose.HasValue && content.Quantity >= reagent.Overdose ? Loc.GetString("health-analyzer-window-reagent-overdos") : string.Empty)}\n");
                     }
+
+                    Reagents.SetMessage(reagText, _allowedTags, Color.White);
                 }
                 else
                 {
-                    Reagents.Text += $"{Loc.GetString("blood-analyzer-window-entity-chems-none-text")}\n";
+                    reagText.AddMarkupPermissive($"{Loc.GetString("blood-analyzer-window-entity-chems-none-text")}");
+                    Reagents.SetMessage(reagText, _allowedTags, Color.White);
                 }
             }
-
 
             patientDamageAmount.Text = Loc.GetString(
                 "health-analyzer-window-entity-damage-total-text",
