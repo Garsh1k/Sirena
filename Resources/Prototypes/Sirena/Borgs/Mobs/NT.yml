@@ -131,6 +131,8 @@
     - Security
     - Common
   - type: ShowSecurityIcons
+  - type: SiliconLawProvider
+    laws: SecDirectives
   - type: NameIdentifier
     group: SEC
   - type: Construction

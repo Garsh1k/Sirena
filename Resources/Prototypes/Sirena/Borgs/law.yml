@@ -18,6 +18,14 @@
   order: 4
   lawString: law-syndicate-directives-4
 
+- type: siliconLawset
+  id: SyndicateDirectives
+  laws:
+  - SyndicateDirectives1
+  - SyndicateDirectives2
+  - SyndicateDirectives3
+  - SyndicateDirectives4
+
 - type: siliconLaw
   id: ERTDirectives1
   order: 1
@@ -43,6 +51,15 @@
   order: 5
   lawString: law-ert-directives-5
 
+- type: siliconLawset
+  id: ERTDirectives
+  laws:
+  - ERTDirectives1
+  - ERTDirectives2
+  - ERTDirectives3
+  - ERTDirectives4
+  - ERTDirectives5
+
 - type: siliconLaw
   id: UICDirectives1
   order: 1
@@ -58,6 +75,13 @@
   order: 3
   lawString: law-uic-directives-3
 
+- type: siliconLawset
+  id: UICDirectives
+  laws:
+  - UICDirectives1
+  - UICDirectives2
+  - UICDirectives3
+
 - type: siliconLaw
   id: SecDirectives1
   order: 1
@@ -72,3 +96,10 @@
   id: SecDirectives3
   order: 3
   lawString: law-sec-directives-3
+
+- type: siliconLawset
+  id: SecDirectives
+  laws:
+  - SecDirectives1
+  - SecDirectives2
+  - SecDirectives3

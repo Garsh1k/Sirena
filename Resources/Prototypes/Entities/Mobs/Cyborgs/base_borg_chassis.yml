@@ -183,7 +183,7 @@
     factions:
     - NanoTrasen
   - type: SiliconLawProvider
-    laws: [ Corporate1, Corporate2, Corporate3, Corporate4 ] 
+    laws: Corporate
   - type: Access
     enabled: false
     groups:
