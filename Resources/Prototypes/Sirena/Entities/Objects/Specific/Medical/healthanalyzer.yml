@@ -5,9 +5,6 @@
   - type: Sprite
     sprite: Sirena/Objects/advancedchip.rsi
     state: icon
-  - type: Tag
-    tags:
-      - AdvancedChip
 
 - type: entity
   id: HandheldHealthAnalyzerAdvUnpowered
@@ -47,3 +44,6 @@
     slots:
       cell_slot:
         name: power-cell-slot-component-slot-name-default
+  - type: Construction
+    graph: AdvancedHealthAnalyzer
+    node: item

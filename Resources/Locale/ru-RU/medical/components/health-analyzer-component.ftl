@@ -1,4 +1,5 @@
 health-analyzer-window-no-patient-data-text = Нет данных о пациенте.
+health-analyzer-window-entity-unknown-text = unknown
 health-analyzer-window-entity-health-text = Состояние { $entityName }:
 health-analyzer-window-entity-temperature-text = Температура: { $temperature }
 health-analyzer-window-entity-blood-level-text = Уровень крови: { $bloodLevel }
@@ -28,7 +29,3 @@ health-analyzer-window-damage-type-Radiation = Радиация
 
 health-analyzer-window-damage-group-Genetic = Генетические
 health-analyzer-window-damage-type-Cellular = Клеточные
-
-blood-analyzer-window-entity-chems-text = Реагенты:
-blood-analyzer-window-entity-chems-none-text = Не найдено
-health-analyzer-window-reagent-overdos = [color=red]ПЕРЕДОЗ[/color]

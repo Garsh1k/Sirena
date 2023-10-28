@@ -113473,16 +113473,6 @@ entities:
     - pos: 6.7113476,-60.37866
       parent: 2
       type: Transform
-- proto: FoodDoughBun
-  entities:
-  - uid: 15303
-    components:
-    - desc: Эта булачка сделала больше, чем ты за весь контракт на NanoTrasen.
-      name: булачка
-      type: MetaData
-    - pos: 25.870161,-4.4310775
-      parent: 2
-      type: Transform
 - proto: FoodFrozenPopsicleBerry
   entities:
   - uid: 14102

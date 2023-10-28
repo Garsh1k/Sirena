@@ -40,7 +40,7 @@ public sealed class SendERTCommand : IConsoleCommand
         Color announceColor = Color.Gold;
         #endregion
 
-        var player = shell.Player as IPlayerSession;
+        var player = shell.Player;
         if (player?.AttachedEntity == null) // Are we the server's console?
         { shell.WriteLine(Loc.GetString("shell-only-players-can-run-this-command")); return; }
 

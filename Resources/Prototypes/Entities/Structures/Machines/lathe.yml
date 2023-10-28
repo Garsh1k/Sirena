@@ -278,6 +278,7 @@
       - ClothingBackpackHolding # Sirena Bluespace add
       - BlueSpaceOreBag # Sirena Bluespace add
       - ClothingEyesHudOmni # Sirena Bluespace add
+      - AdvancedChip # Sirena Advanced HandheldHealthAnalyzer
   - type: EmagLatheRecipes
     emagDynamicRecipes:
       - ExplosivePayload
@@ -526,6 +527,7 @@
     layers:
     - state: icon
       map: ["enum.LatheVisualLayers.IsRunning"]
+    - state: sec
     - state: unlit
       shader: unshaded
       map: ["enum.PowerDeviceVisualLayers.Powered"]

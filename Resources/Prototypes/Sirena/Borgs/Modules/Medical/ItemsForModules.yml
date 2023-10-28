@@ -35,10 +35,17 @@
         Quantity: 0.2
 
 - type: entity
+  parent: BaseItem
   id: DexalinPlusMedipenSirena
-  parent: ChemicalMedipen
-  noSpawn: true
   components:
+  - type: Sprite
+    sprite: Objects/Specific/Medical/medipen.rsi
+    layers:
+    - state: medipen
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: Item
+    sprite: Objects/Specific/Medical/medipen.rsi
+    size: 3
   - type: SolutionContainerManager
     solutions:
       pen:
@@ -46,6 +53,16 @@
         reagents:
         - ReagentId: DexalinPlus
           Quantity: 15
+  - type: ExaminableSolution
+    solution: pen
+  - type: Hypospray
+    solutionName: pen
+    transferAmount: 15
+  - type: Appearance
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: medipen_empty
   - type: SolutionRegeneration
     solution: pen
     generated:

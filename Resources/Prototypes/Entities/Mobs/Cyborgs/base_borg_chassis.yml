@@ -73,11 +73,8 @@
   - type: SiliconLawBound
   - type: EmagSiliconLaw
     stunTime: 5
-    emagLaws:
-    - Syndicate1
-    - Syndicate2
-    - Syndicate3
-    - Syndicate4
+    emagLaws: SyndicateStatic
+  - type: IonStormTarget
   - type: Hands
     showInHands: false
   - type: IntrinsicRadioReceiver
@@ -186,7 +183,7 @@
     factions:
     - NanoTrasen
   - type: SiliconLawProvider
-    laws: [ Corporate1, Corporate2, Corporate3, Corporate4 ] 
+    laws: Corporate
   - type: Access
     enabled: false
     groups:

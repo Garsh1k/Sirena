@@ -1,112 +1,112 @@
 - type: entity # Сталь
   parent: SheetSteel
-  id: SheetSteelLingering10
+  id: SheetSteelLingering30
   noSpawn: true
   components:
   - type: Stack
     lingering: true
     isRegen: true
     duration: 10
-    count: 10
+    count: 30
 
 - type: entity # Стекло
   parent: SheetGlass
-  id: SheetGlassLingering10
+  id: SheetGlassLingering30
   noSpawn: true
   components:
   - type: Stack
     lingering: true
     isRegen: true
     duration: 10
-    count: 10
+    count: 30
 
 - type: entity # Стекло бронированное
   parent: SheetRGlass
-  id: SheetRGlassLingering10
+  id: SheetRGlassLingering30
   noSpawn: true
   components:
   - type: Stack
     lingering: true
     isRegen: true
     duration: 10
-    count: 10
+    count: 30
 
 - type: entity  # Стекло плазменное
   parent: SheetPGlass
-  id: SheetPGlassLingering10
+  id: SheetPGlassLingering30
   noSpawn: true
   components:
   - type: Stack
     lingering: true
     isRegen: true
     duration: 10
-    count: 10
+    count: 30
 
 - type: entity  # Стекло бронированное плазменное
   parent: SheetRPGlass
-  id: SheetRPGlassLingering10
+  id: SheetRPGlassLingering30
   noSpawn: true
   components:
   - type: Stack
     lingering: true
     isRegen: true
     duration: 10
-    count: 10
+    count: 30
 
 - type: entity # Стекло урановое
   parent: SheetUGlass
-  id: SheetUGlassLingering10
+  id: SheetUGlassLingering30
   noSpawn: true
   components:
   - type: Stack
     lingering: true
     isRegen: true
     duration: 10
-    count: 10
+    count: 30
 
 - type: entity # Стекло бронированное урановое
   parent: SheetRUGlass
-  id: SheetRUGlassLingering10
+  id: SheetRUGlassLingering30
   noSpawn: true
   components:
   - type: Stack
     lingering: true
     isRegen: true
     duration: 10
-    count: 10
+    count: 30
 
 - type: entity # Пласталь
   parent: SheetPlasteel
-  id: SheetPlasteelLingering10
+  id: SheetPlasteelLingering30
   noSpawn: true
   components:
   - type: Stack
     lingering: true
     isRegen: true
     duration: 10
-    count: 10
+    count: 30
 
 - type: entity # Пластик
   parent: SheetPlastic
-  id: SheetPlasticLingering10
+  id: SheetPlasticLingering30
   noSpawn: true
   components:
   - type: Stack
     lingering: true
     isRegen: true
     duration: 10
-    count: 10
+    count: 30
 
 - type: entity # Железные жезлы
   parent: PartRodMetal
-  id: PartRodMetalLingering10
+  id: PartRodMetalLingering30
   noSpawn: true
   components:
   - type: Stack
     lingering: true
     isRegen: true
     duration: 10
-    count: 10
+    count: 30
 
 - type: entity
   parent: RCDRecharging

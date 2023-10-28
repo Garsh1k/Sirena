@@ -29,7 +29,7 @@ public sealed class BSAHitCommand : IConsoleCommand
     public string Help => Loc.GetString("bsa-hit-help");
     public void Execute(IConsoleShell shell, string argStr, string[] args)
     {
-        var player = shell.Player as IPlayerSession;
+        var player = shell.Player;
         if (player?.AttachedEntity == null)
         {
             shell.WriteLine(Loc.GetString("shell-only-players-can-run-this-command"));

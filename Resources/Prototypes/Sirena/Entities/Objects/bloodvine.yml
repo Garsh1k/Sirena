@@ -17,7 +17,7 @@
     sprite: Sirena/Objects/bloodvine.rsi
     scale: 0.75, 0.75
   - type: Produce
-    seedId: BloodVineSeed
+    seedId: BloodVinePlant
   - type: Extractable
     juiceSolution:
       reagents:

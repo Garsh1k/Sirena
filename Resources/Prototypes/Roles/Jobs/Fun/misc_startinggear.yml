@@ -56,6 +56,7 @@
     shoes: ClothingShoesBootsMagAdv
     id: DeathsquadPDA
     pocket1: EnergySword
+    pocket2: EnergyShield
     belt: ClothingBeltChiefEngineerFilled
     underwearb: ClothingUnderwearBottomBoxersWhite # Sirena-Underwear
   underweart: ClothingUnderwearTopBraWhite # Sirena-Underwear
@@ -113,7 +114,7 @@
     jumpsuit: ClothingUniformJumpsuitOperative
     back: ClothingBackpackDuffelSyndicateOperative
     mask: ClothingMaskGasSyndicate
-  # eyes: Night Vision Goggles whenever they're made
+    # eyes: Night Vision Goggles whenever they're made
     eyes: ClothingEyesGlassesMeson
     ears: ClothingHeadsetAltSyndicate
     gloves: ClothingHandsGlovesCombat
@@ -137,7 +138,7 @@
     jumpsuit: ClothingUniformJumpsuitOperative
     back: ClothingBackpackDuffelSyndicateOperative
     mask: ClothingMaskGasSyndicate
-  # eyes: Night Vision Goggles whenever they're made
+    # eyes: Night Vision Goggles whenever they're made
     eyes: ClothingEyesGlassesMeson
     ears: ClothingHeadsetAltSyndicate
     gloves: ClothingHandsGlovesCombat
@@ -269,14 +270,21 @@
   duffelbag: ClothingBackpackDuffelSecurityFilled
 
 #CBURN Unit Gear - Full Kit
+- type: statusIcon
+  parent: JobIcon
+  id: IconCBURN
+  icon:
+    sprite: Interface/Misc/job_icons.rsi
+    state: cburn
+
 - type: job #Sirena Add
   id: CBURN
   name: job-name-cburn
-  description: job-description-cburn
   playTimeTracker: JobCBURN
+  description: job-description-cburn
   setPreference: false
   startingGear: CBURNGear
-  icon: "CBURN"
+  icon: "IconCBURN"
   supervisors: job-supervisors-centcom
   canBeAntag: false
   accessGroups:
@@ -287,7 +295,7 @@
   equipment:
     jumpsuit: ClothingUniformJumpsuitColorBrown
     back: CBURNFlamethrowerPackfilld
-    mask: ClothingMaskGasExplorer
+    mask: ClothingMaskGasERT
     eyes: ClothingEyesGlassesSecurity
     ears: ClothingHeadsetAltCentCom
     gloves: ClothingHandsGlovesCombat

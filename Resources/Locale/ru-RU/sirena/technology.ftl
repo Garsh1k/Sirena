@@ -19,6 +19,7 @@ research-technology-advancedtoolscyborgengineers = Продвинутые инс
 esearch-technology-ubsinspacecompression = Использование блюспейс в сжатии пространства для модулей
 research-technology-generationresourcesfromenergy = Генерация ресурсов из энергии
 research-technology-sophisticatedresourcegenerationalgorithms = Усложёные алгоритмы генерации ресурсов
+research-technology-ubsinspacecompression = использование блюспейс для модулей хранения
 
 # biochemical
 research-technology-applicationroboticsmedicine = Применение робототехники в медицине

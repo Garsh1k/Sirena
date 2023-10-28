@@ -10,7 +10,7 @@
   - type: ActiveRadio
     channels: [ Common, CentCom, Command, Engineering, Medical, Science, Security, Service, Supply, Binary ] 
   - type: SiliconLawProvider
-    laws: [ ERTDirectives1, ERTDirectives2, ERTDirectives3, ERTDirectives4, ERTDirectives5 ]
+    laws: ERTDirectives
   - type: Access
     enabled: false
     groups: [ AllAccess ]
@@ -23,7 +23,7 @@
   - type: NpcFactionMember
     factions: [ NanoTrasen ] # TODO: faction UIC
   - type: SiliconLawProvider
-    laws: [ UICDirectives1, UICDirectives2, UICDirectives3 ] 
+    laws: UICDirectives
   - type: Access
     enabled: false
     groups: [ AllAccess ] # TODO: Access UIC
@@ -41,7 +41,7 @@
   - type: ActiveRadio
     channels: [ Syndicate ]
   - type: SiliconLawProvider
-    laws: [ SyndicateDirectives1, SyndicateDirectives2, SyndicateDirectives3, SyndicateDirectives4 ]
+    laws: SyndicateDirectives
   - type: Access
     tags:
     - NuclearOperative
