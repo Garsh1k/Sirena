@@ -1,7 +1,6 @@
 using Content.Server.Administration.Logs;
 using Content.Server.Administration.Managers;
 using Content.Shared.Administration;
-using Content.Shared.Database;
 using JetBrains.Annotations;
 using Robust.Shared.Console;
 
@@ -28,8 +27,6 @@ namespace Content.Server.Administration.Commands
 
             var mgr = IoCManager.Resolve<IAdminManager>();
             mgr.DeAdmin(player);
-
-            _adminLogger.Add(LogType.Action, LogImpact.Low, $"{player.Name} is now not an admin");
         }
     }
 }
