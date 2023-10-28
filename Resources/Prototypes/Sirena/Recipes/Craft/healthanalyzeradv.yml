@@ -1,9 +1,9 @@
 - type: construction
   name: advanced health analyzer
   id: advancedchip
-  graph: AdvancedChip
+  graph: AdvancedHealthAnalyzer
   startNode: start
-  targetNode: end
+  targetNode: item
   category: construction-category-misc
   objectType: Item
   description: This bot can help supply basic healing.
@@ -12,12 +12,12 @@
     state: icon-adv
 
 - type: constructionGraph
-  id: AdvancedChip
+  id: AdvancedHealthAnalyzer
   start: start
   graph:
   - node: start
     edges:
-    - to: end
+    - to: item
       steps:
       - tag: DiscreteHealthAnalyzer
         icon:
@@ -30,5 +30,5 @@
           state: icon
         name: advanced chip
         doAfter: 2
-  - node: end
+  - node: item
     entity: HandheldHealthAnalyzerAdvEmpty
