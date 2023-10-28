@@ -1,8 +1,7 @@
-using Content.Shared.Sirena.EntityHealthBar;
 using Content.Shared.GameTicking;
-using Robust.Client.Player;
+using Content.Shared.Sirena.EntityHealthBar;
 using Robust.Client.Graphics;
-using Robust.Client.GameObjects;
+using Robust.Client.Player;
 using Robust.Shared.Prototypes;
 
 namespace Content.Client.Sirena.EntityHealthBar
@@ -20,8 +19,8 @@ namespace Content.Client.Sirena.EntityHealthBar
 
             SubscribeLocalEvent<ShowHealthBarsComponent, ComponentInit>(OnInit);
             SubscribeLocalEvent<ShowHealthBarsComponent, ComponentRemove>(OnRemove);
-            SubscribeLocalEvent<ShowHealthBarsComponent, PlayerAttachedEvent>(OnPlayerAttached);
-            SubscribeLocalEvent<ShowHealthBarsComponent, PlayerDetachedEvent>(OnPlayerDetached);
+            SubscribeLocalEvent<ShowHealthBarsComponent, LocalPlayerAttachedEvent>(OnPlayerAttached);
+            SubscribeLocalEvent<ShowHealthBarsComponent, LocalPlayerDetachedEvent>(OnPlayerDetached);
             SubscribeLocalEvent<RoundRestartCleanupEvent>(OnRoundRestart);
 
             _overlay = new(EntityManager, _protoMan);
@@ -45,13 +44,13 @@ namespace Content.Client.Sirena.EntityHealthBar
             }
         }
 
-        private void OnPlayerAttached(EntityUid uid, ShowHealthBarsComponent component, PlayerAttachedEvent args)
+        private void OnPlayerAttached(EntityUid uid, ShowHealthBarsComponent component, LocalPlayerAttachedEvent args)
         {
             _overlayMan.AddOverlay(_overlay);
             _overlay.DamageContainer = component.DamageContainer;
         }
 
-        private void OnPlayerDetached(EntityUid uid, ShowHealthBarsComponent component, PlayerDetachedEvent args)
+        private void OnPlayerDetached(EntityUid uid, ShowHealthBarsComponent component, LocalPlayerDetachedEvent args)
         {
             _overlayMan.RemoveOverlay(_overlay);
         }
