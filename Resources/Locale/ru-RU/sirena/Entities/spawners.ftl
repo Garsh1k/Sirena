@@ -33,13 +33,13 @@ ent-SpawnerERTJanitorSirena = { ent-RandomHumanoidSpawnerERTJanitorSirena }
    .desc = { ent-MarkerBase.desc }
    .suffix = Только люди, EVA, Сетка
 
-ent-RandomHumanoidSpawnerCBURNUnitLeaderSirena = Лидер РХБЗЗ
+ent-RandomHumanoidSpawnerCBURNUnitLeaderSirena = Лидер ОБХАЗ
    .desc = { ent-MarkerBase.desc }
 ent-SpawnerCBURNUnitLeaderSirena = { ent-RandomHumanoidSpawnerCBURNUnitLeaderSirena }
    .desc = { ent-MarkerBase.desc }
    .suffix = Только люди, Сетка
 
-ent-RandomHumanoidSpawnerCBURNUnitSirena = Агент РХБЗЗ
+ent-RandomHumanoidSpawnerCBURNUnitSirena = Агент ОБХАЗ
    .desc = { ent-MarkerBase.desc }
 ent-SpawnerCBURNUnitSirena = { ent-RandomHumanoidSpawnerCBURNUnitSirena }
    .desc = { ent-MarkerBase.desc }

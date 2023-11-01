@@ -90,7 +90,7 @@ ent-ERTSecurityPDA = КПК СБ ОБР
 ent-ERTJanitorPDA = КПК уборщика ОБР
     .desc = { ent-ERTLeaderPDA.desc }
 ## Sirena fix locale end
-ent-CBURNPDA = КПК РХБЗЗ
+ent-CBURNPDA = КПК ОБХАЗ
     .desc = Пахнет гнилой плотью.
 ent-PsychologistPDA = КПК психолога
     .desc = Выглядит безупречно чистым.

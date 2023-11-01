@@ -49,7 +49,7 @@ job-name-senior-researcher = ведущий учёный
 job-name-senior-physician = ведущий врач
 job-name-senior-officer = инструктор СБ
 ## Sirena add
-job-name-cburn = РХБЗЗ 
+job-name-cburn = ОБХАЗ 
 # Role timers - Make these alphabetical or I cut you
 JobAtmosphericTechnician = атмосферный техник
 JobBartender = бармен
@@ -57,7 +57,7 @@ JobBorg = киборг
 JobBotanist = ботаник
 JobBoxer = боксёр
 JobBrigmedic = бригмедик
-JobCBURN = РХБЗЗ
+JobCBURN = ОБХАЗ
 JobCaptain = капитан
 JobCargoTechnician = грузчик
 JobCentralCommandOfficial = представитель Центком

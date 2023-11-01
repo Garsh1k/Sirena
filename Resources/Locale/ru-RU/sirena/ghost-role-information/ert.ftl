@@ -1,7 +1,7 @@
-ghost-role-information-cburnunitleadersirena-name = лидер отряда РХБЗЗ
-ghost-role-information-cburnunitleadersirena-description = Лидер отряда РХБЗЗ. Повенуется приказам с ЦК.
+ghost-role-information-cburnunitleadersirena-name = лидер отряда ОБХАЗ
+ghost-role-information-cburnunitleadersirena-description = Лидер отряда ОБХАЗ. Повенуется приказам с ЦК.
 
-ghost-role-information-cburnunitsirena-name = член отряда РХБЗЗ
+ghost-role-information-cburnunitsirena-name = член отряда ОБХАЗ
 ghost-role-information-cburnunitsirena-description = Выполняйте приказы вашего лидера!
 
 
