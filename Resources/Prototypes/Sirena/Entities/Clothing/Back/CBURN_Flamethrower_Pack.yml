@@ -11,7 +11,7 @@
     sprite: Sirena/Clothing/Back/Backpacks/flamethrowertank.rsi
     state: icon
   - type: Item
-    size: 9999
+    size: Huge
   - type: Clothing
     slots: BACK
     sprite: Sirena/Clothing/Back/Backpacks/flamethrowertank.rsi
@@ -37,7 +37,8 @@
     - key: enum.StorageUiKey.Key
       type: StorageBoundUserInterface
   - type: Storage
-    capacity: 260
+    maxItemSize: Huge
+    maxTotalWeight: 42
   - type: ContainerContainer
     containers:
       storagebase: !type:Container
@@ -64,5 +65,4 @@
       amount: 2
     - id: MedkitCombatFilled
     - id: MedkitAdvancedFilled
-    - id: PillAmbuzolPlus
-      amount: 5
+    - id: PillCanisterAmbuzolPlus

@@ -3,3 +3,6 @@ ent-CBURNFlamethrower = огнемет ОБХАЗ
 
 ent-CBURNFlamethrowerPack = огнеметный комплект ОБХАЗ
     .desc = Вместительный ранец с топливным баллоном для огнемёта. Лучшая продукция коллаборации NT&SKFC.
+
+ent-CBURNFlamethrowerPackfilld = { ent-CBURNFlamethrowerPack }
+    .desc = { ent-CBURNFlamethrowerPack.desc }

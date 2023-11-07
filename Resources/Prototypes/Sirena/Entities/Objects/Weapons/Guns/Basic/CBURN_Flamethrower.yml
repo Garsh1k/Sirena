@@ -9,7 +9,7 @@
     state: icon
   - type: Item
     sprite: Sirena/Objects/Weapons/Guns/Basic/flamethrower.rsi
-    size: 50
+    size: Normal
   - type: Gun
     cameraRecoilScalar: 0 #no recoil
     fireRate: 2

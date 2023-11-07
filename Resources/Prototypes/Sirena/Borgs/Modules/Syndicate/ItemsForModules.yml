@@ -21,7 +21,7 @@
           shader: unshaded
           map: [ "shield" ]
     - type: Item
-      size: 5
+      size: Normal
       sprite: Objects/Weapons/Melee/e_shield.rsi
       heldPrefix: eshield
     - type: UseDelay
