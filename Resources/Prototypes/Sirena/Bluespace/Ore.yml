@@ -30,8 +30,6 @@
   components:
   - type: Stack
     count: 1
-  - type: Item
-    size: 2
 
 # Cut crystal
 - type: entity 

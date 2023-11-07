@@ -12,7 +12,7 @@
     sound:
       path: /Audio/Sirena/Items/pillow_hit.ogg
   - type: Item
-    size: 30
+    size: Normal
   - type: MeleeWeapon
     soundHit:
       path: /Audio/Sirena/Items/pillow_hit.ogg
