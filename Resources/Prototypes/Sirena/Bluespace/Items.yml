@@ -1,34 +1,48 @@
 - type: entity
+  parent: AirTank
+  id: BluespaceAirTank
+  name: bluespace air tank
+  description: "Are you sure that's enough for you?"
+  components:
+    - type: Clothing
+      sprite: Sirena/Objects/Tools/Tanks/BluespaceAirTank.rsi
+    - type: Sprite
+      sprite: Sirena/Objects/Tools/Tanks/BluespaceAirTank.rsi
+      state: icon
+    - type: GasTank
+      outputPressure: 101.325
+      air:
+        volume: 10000
+        moles:
+          - 2100 # oxygen
+          - 7900 # nitrogen
+        temperature: 293.15
+
+
+- type: entity
   name: bluespace ore bag
   id: BlueSpaceOreBag
-  parent: BaseStorageItem
+  parent: OreBag
   description: "Special ore storage. Bluespace technology was used to increase the capacity"
   components:
   - type: Sprite
-    netsync: false
     sprite: Sirena/Bluespace/BluespaceOreBag.rsi
     state: bluespace_ore_bag
-  - type: Clothing 
-    sprite: Objects/Specific/Mining/ore_bag.rsi
-    quickEquip: false
-    slots:
-    - belt
-  - type: Item
-    size: 50
   - type: Storage
-    capacity: 9999
+    maxSlots: 200
+    maxItemSize: Normal
     quickInsert: true
     areaInsert: true
     whitelist:
       tags:
+        - ArtifactFragment
         - Ore
-  - type: Dumpable
-    
+
 - type: entity
   name: bluespace pill canister
   id: BlueSpacePillCanister
   parent: BaseStorageItem
-  description: "Holds up to 9999 pills."
+  description: "Holds up to 200 pills."
   components:
   - type: Sprite
     sprite: Sirena/Bluespace/BluespacePillCanister.rsi
@@ -39,7 +53,7 @@
     tags:
       - PillCanister
   - type: Storage
-    capacity: 9999
+    maxSlots: 200
     quickInsert: true
     areaInsert: true
     areaInsertRadius: 2
