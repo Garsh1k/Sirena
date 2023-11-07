@@ -1,0 +1,9 @@
+- type: entity
+  parent: PillCanister
+  id: PillCanisterAmbuzolPlus
+  suffix: AmbuzolPlus, 10
+  components:
+  - type: StorageFill
+    contents:
+    - id: PillAmbuzolPlus
+      amount: 10
