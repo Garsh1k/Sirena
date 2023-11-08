@@ -3,6 +3,10 @@
   name: job-name-intern
   description: job-description-intern
   playTimeTracker: JobMedicalIntern
+    requirements:
+    - !type:RoleTimeRequirement
+      role: JobMedicalIntern
+      time: 7200
   startingGear: MedicalInternGear
   icon: "JobIconMedicalIntern"
   supervisors: job-supervisors-medicine

@@ -3,6 +3,10 @@
   name: job-name-technical-assistant
   description: job-description-technical-assistant
   playTimeTracker: JobTechnicalAssistant
+    requirements:
+    - !type:RoleTimeRequirement
+      role: JobTechnicalAssistant
+      time: 7200
   startingGear: TechnicalAssistantGear
   icon: "JobIconTechnicalAssistant"
   supervisors: job-supervisors-engineering
