@@ -224713,8 +224713,6 @@ entities:
     - pos: 46.495182,-55.38947
       parent: 13307
       type: Transform
-    - size: 20
-      type: Item
     - count: 20
       type: Stack
   - uid: 22132
@@ -224722,8 +224720,6 @@ entities:
     - pos: 21.294878,8.624659
       parent: 13307
       type: Transform
-    - size: 20
-      type: Item
     - count: 20
       type: Stack
   - uid: 37962

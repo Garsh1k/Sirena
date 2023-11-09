@@ -172899,8 +172899,6 @@ entities:
       type: Transform
     - count: 3
       type: Stack
-    - size: 3
-      type: Item
     - canCollide: False
       type: Physics
   - uid: 9351
