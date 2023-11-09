@@ -4,9 +4,8 @@
   description: job-description-research-assistant
   playTimeTracker: JobResearchAssistant
     requirements:
-    - !type:RoleTimeRequirement
-      role: JobResearchAssistant
-      time: 7200
+    - !type:OverallPlaytimeRequirement
+      time: 7200 #2 hrs
   startingGear: ResearchAssistantGear
   icon: "JobIconResearchAssistant"
   supervisors: job-supervisors-science

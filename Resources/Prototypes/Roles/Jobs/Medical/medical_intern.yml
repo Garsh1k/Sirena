@@ -4,9 +4,8 @@
   description: job-description-intern
   playTimeTracker: JobMedicalIntern
     requirements:
-    - !type:RoleTimeRequirement
-      role: JobMedicalIntern
-      time: 7200
+    - !type:OverallPlaytimeRequirement
+      time: 7200 #2 hrs
   startingGear: MedicalInternGear
   icon: "JobIconMedicalIntern"
   supervisors: job-supervisors-medicine
