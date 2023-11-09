@@ -3,7 +3,7 @@
   name: job-name-technical-assistant
   description: job-description-technical-assistant
   playTimeTracker: JobTechnicalAssistant
-    requirements:
+  requirements:
     - !type:OverallPlaytimeRequirement
       time: 7200 #2 hrs
   startingGear: TechnicalAssistantGear

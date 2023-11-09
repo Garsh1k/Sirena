@@ -159453,8 +159453,6 @@ entities:
       type: Transform
     - count: 10
       type: Stack
-    - size: 20
-      type: Item
     - canCollide: False
       type: Physics
     - type: InsideEntityStorage
@@ -169461,8 +169459,6 @@ entities:
       type: Transform
     - count: 5
       type: Stack
-    - size: 25
-      type: Item
   - uid: 34617
     components:
     - pos: 42.46634,38.536983
@@ -169475,8 +169471,6 @@ entities:
       type: Transform
     - count: 5
       type: Stack
-    - size: 25
-      type: Item
 - proto: LeftArmBorgMining
   entities:
   - uid: 9308
@@ -175303,8 +175297,6 @@ entities:
       type: Transform
     - count: 20
       type: Stack
-    - size: 20
-      type: Item
   - uid: 7744
     components:
     - flags: InContainer
@@ -176428,8 +176420,6 @@ entities:
       type: Transform
     - color: '#5FC4F1FF'
       type: PointLight
-    - size: 18
-      type: Item
     - clearPortalsSound: !type:SoundPathSpecifier
         path: /Audio/Machines/button.ogg
       newPortalSound: !type:SoundPathSpecifier
@@ -195960,8 +195950,6 @@ entities:
       type: Transform
     - count: 3
       type: Stack
-    - size: 3
-      type: Item
     - canCollide: False
       type: Physics
     - type: InsideEntityStorage
@@ -195992,8 +195980,6 @@ entities:
       type: Transform
     - count: 10
       type: Stack
-    - size: 10
-      type: Item
 - proto: SheetPlasteel
   entities:
   - uid: 1216
@@ -196372,8 +196358,6 @@ entities:
     - pos: 67.48784,65.46123
       parent: 2
       type: Transform
-    - size: 11
-      type: Item
     - count: 11
       type: Stack
   - uid: 12487
@@ -196381,8 +196365,6 @@ entities:
     - pos: 116.52092,49.5034
       parent: 2
       type: Transform
-    - size: 20
-      type: Item
     - count: 20
       type: Stack
   - uid: 12860
@@ -196450,8 +196432,6 @@ entities:
       type: Transform
     - count: 3
       type: Stack
-    - size: 3
-      type: Item
     - canCollide: False
       type: Physics
     - type: InsideEntityStorage
@@ -196465,8 +196445,6 @@ entities:
       type: Transform
     - count: 4
       type: Stack
-    - size: 4
-      type: Item
     - canCollide: False
       type: Physics
 - proto: ShellShotgunBeanbag
@@ -199369,8 +199347,6 @@ entities:
       type: Transform
     - count: 6
       type: Stack
-    - size: 12
-      type: Item
     - canCollide: False
       type: Physics
     - type: InsideEntityStorage
@@ -203090,8 +203066,6 @@ entities:
       type: Transform
     - count: 15
       type: Stack
-    - size: 30
-      type: Item
     - canCollide: False
       type: Physics
     - type: InsideEntityStorage
