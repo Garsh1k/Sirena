@@ -9,3 +9,7 @@
 - type: lobbyBackground
   id: Milashka_VETA
   background: /Textures/Sirena/LobbyScreens/milashkaveta.png
+
+- type: lobbyBackground
+  id: Server
+  background: /Textures/Sirena/LobbyScreens/server.png
