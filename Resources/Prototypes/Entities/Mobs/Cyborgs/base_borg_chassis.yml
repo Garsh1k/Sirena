@@ -155,10 +155,8 @@
     netsync: false
   - type: Pullable
   - type: Puller
-    needsHands: false
   - type: StandingState
   - type: Climbing
-  - type: NoSlip
   - type: Stripping
   - type: Strippable
   - type: Examiner

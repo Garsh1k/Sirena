@@ -85,18 +85,6 @@
     - part-container
     - cell_slot
     node: mining
-  - type: IntrinsicRadioTransmitter
-    channels:
-    - Supply
-    - Binary
-    - Common
-    - Science
-  - type: ActiveRadio
-    channels:
-    - Supply
-    - Binary
-    - Common
-    - Science
 
 - type: entity
   id: BorgChassisEngineer
@@ -151,18 +139,6 @@
     - part-container
     - cell_slot
     node: engineer
-  - type: IntrinsicRadioTransmitter
-    channels:
-    - Engineering
-    - Binary
-    - Common
-    - Science
-  - type: ActiveRadio
-    channels:
-    - Engineering
-    - Binary
-    - Common
-    - Science
 
 - type: entity
   id: BorgChassisJanitor
@@ -214,18 +190,6 @@
     - part-container
     - cell_slot
     node: janitor
-  - type: IntrinsicRadioTransmitter
-    channels:
-    - Service
-    - Binary
-    - Common
-    - Science
-  - type: ActiveRadio
-    channels:
-    - Service
-    - Binary
-    - Common
-    - Science
 
 - type: entity
   id: BorgChassisMedical
