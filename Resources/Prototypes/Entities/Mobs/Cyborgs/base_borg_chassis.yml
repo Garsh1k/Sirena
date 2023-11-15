@@ -1,4 +1,5 @@
 ﻿- type: entity
+  parent: BaseMob
   id: BaseBorgChassis
   name: cyborg
   description: A man-machine hybrid that assists in station activity. They love being asked to state their laws over and over.
@@ -8,22 +9,16 @@
   - type: Reactive
     groups:
       Acidic: [Touch]
-  - type: Input
-    context: "human"
-  - type: InputMover
   - type: DamageOnHighSpeedImpact
     damage:
       types:
         Blunt: 5
     soundHit:
       path: /Audio/Effects/hit_kick.ogg
-  - type: Clickable
   - type: CombatMode
+  - type: NoSlip
   - type: StaticPrice
     price: 1250
-  - type: InteractionOutline
-  - type: Physics
-    bodyType: KinematicController
   - type: Fixtures
     fixtures:
       fix1:
@@ -40,8 +35,8 @@
     baseSprintSpeed : 4.5
   - type: Sprite
     sprite: Mobs/Silicon/chassis.rsi
-    noRot: true
-    drawdepth: Mobs
+  - type: RotationVisuals
+    horizontalRotation: 90
   - type: MobState
     allowedStates:
     - Alive
@@ -52,8 +47,10 @@
       500: Critical
     stateAlertDict:
       Alive: BorgHealth
-      Critical: BorgHealth
+      Critical: BorgCrit
+      Dead: BorgDead
     showOverlays: false
+    allowRevives: true
   - type: HealthExaminable
     examinableTypes:
       - Blunt
@@ -113,8 +110,6 @@
     slots:
       cell_slot:
         name: power-cell-slot-component-slot-name-default
-  - type: DoAfter
-  - type: Eye
   - type: Body
     prototype: BorgArmSirena
   - type: StatusEffects
@@ -122,7 +117,6 @@
     - Stun
     - KnockedDown
     - SlowedDown
-  - type: Actions
   - type: TypingIndicator
     proto: robot
   - type: Speech
@@ -161,14 +155,11 @@
     netsync: false
   - type: Pullable
   - type: Puller
-  - type: Examiner
-  - type: Appearance
   - type: StandingState
-  - type: Alerts
   - type: Climbing
-  - type: NoSlip
   - type: Stripping
   - type: Strippable
+  - type: Examiner
   - type: Tag
     tags:
     - ShoesRequiredStepTriggerImmune
@@ -188,3 +179,7 @@
     enabled: false
     groups:
     - AllAccess
+  - type: Lock
+    locked: true
+  - type: AccessReader
+    access: [["Command"], ["Research"]]

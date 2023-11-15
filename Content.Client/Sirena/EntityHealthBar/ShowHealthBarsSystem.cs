@@ -2,6 +2,7 @@ using Content.Shared.GameTicking;
 using Content.Shared.Sirena.EntityHealthBar;
 using Robust.Client.Graphics;
 using Robust.Client.Player;
+using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 
 namespace Content.Client.Sirena.EntityHealthBar

@@ -21,7 +21,7 @@
       Critical:
         base: gibdown-robot
   - type: BorgChassis
-    maxModules: 5
+    maxModules: 6
     moduleWhitelist:
       tags:
       - BorgModuleGeneric
