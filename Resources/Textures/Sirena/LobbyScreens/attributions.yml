@@ -6,4 +6,9 @@
 - files: ["nekoandhos.png, milashkaveta.png"]
   license: "CC-BY-SA-3.0"
   copyright: "By discord user werkas(684260199015514125)"
+  source: "https://boosty.to/werkas"
+
+- files: ["server.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "By discord user lotofanger(532126876471132163)"
   source: "https://codeberg.org/Sirena/SS14-Sirena"
