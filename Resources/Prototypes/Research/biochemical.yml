@@ -47,7 +47,7 @@
   - CryostasisBeaker
   - StasisBedMachineCircuitboard
 
-# - type: technology # Sirena module reworck
+# - type: technology
   # id: MechanizedTreatment
   # name: research-technology-mechanized-treatment
   # icon:
@@ -58,7 +58,6 @@
   # cost: 7500
   # recipeUnlocks:
   # - BorgModuleDiagnosis
-  # - BorgModuleTreatment
   # - BorgModuleDefibrillator
 
 - type: technology
