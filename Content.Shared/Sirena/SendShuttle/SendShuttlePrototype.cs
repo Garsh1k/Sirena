@@ -1,9 +1,9 @@
 using Robust.Shared.Prototypes;
 
-namespace Content.Shared.Sirena.Prototypes;
+namespace Content.Shared.Sirena.SendShuttlePrototype;
 
-[Prototype("ertType")]
-public sealed class ERTTypePrototype : IPrototype
+[Prototype("shuttleType")]
+public sealed class SendShuttlePrototype : IPrototype
 {
     [ViewVariables]
     [IdDataField]
@@ -26,7 +26,7 @@ public sealed class ERTTypePrototype : IPrototype
     public string AnnouncementText = string.Empty;
 
     [DataField]
-    public string AnnouncerText = "ert-send-default-announcer";
+    public string AnnouncerText = "shuttle-send-default-announcer";
 
 
     [DataField]
