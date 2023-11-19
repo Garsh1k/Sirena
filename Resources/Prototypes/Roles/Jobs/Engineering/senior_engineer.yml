@@ -33,9 +33,9 @@
     eyes: ClothingEyesGlassesMeson
     belt: ClothingBeltUtilityEngineering
     ears: ClothingHeadsetEngineering
-    underwearb: ClothingUnderwearBottomBoxersWhite # Sirena-Underwear
-  underweart: ClothingUnderwearTopBraWhite # Sirena-Underwear
-  underwearb: ClothingUnderwearBottomPantiesWhite # Sirena-Underwear
+    underwearb: ClothingUnderwearBottomBoxersSeniorEnginer # Sirena-Underwear
+  underweart: ClothingUnderwearTopSeniorEnginer # Sirena-Underwear
+  underwearb: ClothingUnderwearBottomPantiesSeniorEnginer # Sirena-Underwear
   innerClothingSkirt: ClothingUniformJumpskirtSeniorEngineer
   satchel: ClothingBackpackSatchelEngineeringFilled
   duffelbag: ClothingBackpackDuffelEngineeringFilled

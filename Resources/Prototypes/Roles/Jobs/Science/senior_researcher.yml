@@ -24,6 +24,9 @@
     outerClothing: ClothingOuterCoatLabSeniorResearcher
     id: SeniorResearcherPDA
     ears: ClothingHeadsetScience
+    underwearb: ClothingUnderwearBottomBoxersSeniorScience # Sirena-Underwear
+  underweart: ClothingUnderwearTopSeniorScience # Sirena-Underwear
+  underwearb: ClothingUnderwearBottomPantiesSeniorScience # Sirena-Underwear
   innerClothingSkirt: ClothingUniformJumpskirtSeniorResearcher
   satchel: ClothingBackpackSatchelScienceFilled
   duffelbag: ClothingBackpackDuffelScienceFilled

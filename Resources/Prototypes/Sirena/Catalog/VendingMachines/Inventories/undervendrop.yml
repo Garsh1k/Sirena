@@ -1,0 +1,14 @@
+- type: vendingMachineInventory
+  id: UndervendropInventory
+  startingInventory:
+    ClothingUnderwearBottomPantiesWhite: 10
+    ClothingUnderwearBottomBoxersWhite: 10
+    ClothingUnderwearTopBraWhite: 10
+    ClothingUnderwearTopBraSports: 10
+    ClothingUnderwearTopBraSportsAlternative: 10
+    ClothingUnderwearSocksHigh: 5
+    ClothingUnderSocksBee: 5
+    ClothingUnderSocksCoder: 5
+    ClothingUnderwearSocksNormal: 5
+    ClothingUnderwearSocksShort: 5
+    ClothingUnderwearSocksThigh: 5

@@ -1,0 +1,28 @@
+- type: entity
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomBoxersWhite
+  name: boxers
+  description: Standard Nanotrasen underwear for station employees. Dyed white.
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/boxers.rsi
+
+# BlueShild
+- type: entity
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomBoxersBlueShild
+  name: Blue Shild Boxers
+  description:
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/BlueShild/boxers.rsi
+
+# SpaceNinja
+- type: entity
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomBoxersSpaceNinja
+  name: Space Ninja Boxers
+  description:
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Bottom/SpaceNinja/boxers.rsi

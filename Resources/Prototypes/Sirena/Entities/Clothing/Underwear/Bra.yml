@@ -1,0 +1,46 @@
+- type: entity
+  parent: ClothingUnderwearTopBase
+  id: ClothingUnderwearTopBraWhite
+  name: bra
+  description: Standard Nanotrasen bra for station staff. Painted white.
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Top/bra.rsi
+
+- type: entity
+  parent: ClothingUnderwearTopBase
+  id: ClothingUnderwearTopBraSports
+  name: sports bra
+  description: Sports bra. Painted white.
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Top/sportsbra.rsi
+
+- type: entity
+  parent: ClothingUnderwearTopBase
+  id: ClothingUnderwearTopBraSportsAlternative
+  name: alternative sports bra
+  description: Sports bra. Alternate version. Painted white.
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Top/sportsbraalt.rsi
+
+# BlueShild
+- type: entity
+  parent: ClothingUnderwearTopBase
+  id: ClothingUnderwearTopBlueShild
+  name: Blue Shild bra
+  description: 
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Top/BlueShild/bra.rsi
+
+# SpaceNinja
+- type: entity
+  parent: ClothingUnderwearTopBase
+  id: ClothingUnderwearTopSpaceNinja
+  name: Space Ninja bra
+  description: 
+  components:
+  - type: Sprite
+    sprite: Sirena/Clothing/Underwear/Top/SpaceNinja/bra.rsi
