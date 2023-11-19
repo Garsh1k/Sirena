@@ -41,6 +41,7 @@
     id: CMOPDA
     ears: ClothingHeadsetCMO
     belt: ClothingBeltMedicalFilled
+    pocket1: HandheldHealthAnalyzerAdv
     underwearb: ClothingUnderwearBottomBoxersCMO # Sirena-Underwear
   underweart: ClothingUnderwearTopBraCMO # Sirena-Underwear
   underwearb: ClothingUnderwearBottomPantiesCMO # Sirena-Underwear
