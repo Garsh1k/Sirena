@@ -11,9 +11,19 @@
           state: crystal_cyan
     - type: RandomSpawner
       prototypes:
-        - CrystalGreen
-        - CrystalPink
+        - CrystalGreen 
+        - CrystalGreenSmall
+        - CrystalGreenMedium
+        - CrystalPink 
+        - CrystalPinkSmall
+        - CrystalPinkMedium
         - CrystalOrange
+        - CrystalOrangeSmall
+        - CrystalOrangeMedium
         - CrystalBlue
+        - CrystalBlueSmall
+        - CrystalBlueMedium
         - CrystalCyan
+        - CrystalCyanSmall
+        - CrystalCyanMedium
       chance: 0.7

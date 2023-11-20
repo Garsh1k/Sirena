@@ -10,25 +10,3 @@
   icon:
     sprite: Objects/Specific/Medical/healthanalyzer.rsi
     state: icon-adv
-
-- type: constructionGraph
-  id: AdvancedHealthAnalyzer
-  start: start
-  graph:
-  - node: start
-    edges:
-    - to: item
-      steps:
-      - tag: DiscreteHealthAnalyzer
-        icon:
-          sprite: Objects/Specific/Medical/healthanalyzer.rsi
-          state: icon
-        name: health analyzer
-      - tag: AdvancedChip
-        icon:
-          sprite: Sirena/Objects/advancedchip.rsi
-          state: icon
-        name: advanced chip
-        doAfter: 2
-  - node: item
-    entity: HandheldHealthAnalyzerAdvEmpty
