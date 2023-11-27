@@ -267,6 +267,7 @@
     - Pacified
     - StaminaModifier
   - type: Blindable
+  - type: NightVision
   # Other
   - type: Temperature
     heatDamageThreshold: 360
