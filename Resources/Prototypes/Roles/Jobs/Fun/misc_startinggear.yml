@@ -61,9 +61,9 @@
     pocket1: EnergySword
     pocket2: EnergyShield
     belt: ClothingBeltChiefEngineerFilled
-    underwearb: ClothingUnderwearBottomBoxersWhite # Sirena-Underwear
-  underweart: ClothingUnderwearTopBraWhite # Sirena-Underwear
-  underwearb: ClothingUnderwearBottomPantiesWhite # Sirena-Underwear
+    underwearb: ClothingUnderwearBottomBoxersDeathSquad # Sirena-Underwear
+  underweart: ClothingUnderwearTopDeathBra # Sirena-Underwear
+  underwearb: ClothingUnderwearBottomPantiesDeathSquad # Sirena-Underwear
   innerClothingSkirt: ClothingUniformJumpskirtColorBlack
   satchel: ClothingDeathSquadronBackpackFilled
   duffelbag: ClothingDeathSquadronBackpackFilled

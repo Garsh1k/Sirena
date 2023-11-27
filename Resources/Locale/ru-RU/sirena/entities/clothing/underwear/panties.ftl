@@ -8,6 +8,18 @@ ent-ClothingUnderwearBottomPantiesBlueShild = трусики синего щит
 ent-ClothingUnderwearBottomPantiesSpaceNinja = повязка на пах
     .desc = Кусок обычной ткани. Вроде бы сделано только для девушек.
 
+ent-ClothingUnderwearBottomPantiesNeko = неко трусики
+    .desc = Для "кошко" девочек
+
+ent-ClothingUnderwearBottomPantiesThong = стринги
+    .desc = Для рисковых девушек
+
+ent-ClothingUnderwearBottomPantiesLace = кружевные трусики
+    .desc = Для серьезных леди
+
+ent-ClothingUnderwearBottomPantiesDeathSquad = трусики эскадрона смерти
+    .desc = самые технологичные трусики в галактике.
+
 # for heads
 ent-ClothingUnderwearBottomPantiesCap = трусики капитана
     .desc = В них еще больше золота, чем в боксерах капитана.

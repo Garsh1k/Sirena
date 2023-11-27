@@ -25,6 +25,25 @@
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Top/sportsbraalt.rsi
 
+#etc
+- type: entity
+  parent: ClothingUnderwearTopBase
+  id: ClothingUnderwearTopNekoBra
+  name: neko bra
+  description: for those who love "cats"
+  components:
+  - type: Sprite
+    sprite: Sirena\Clothing\Underwear\Top\nekobra.rsi
+
+- type: entity
+  parent: ClothingUnderwearTopBase
+  id: ClothingUnderwearToplaceBra
+  name: Lace bra
+  description: for your massive documents
+  components:
+  - type: Sprite
+    sprite: Sirena\Clothing\Underwear\Top\lacebra.rsi
+
 # BlueShild
 - type: entity
   parent: ClothingUnderwearTopBase
@@ -44,3 +63,13 @@
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Top/SpaceNinja/bra.rsi
+
+# Deathsquad
+- type: entity
+  parent: ClothingUnderwearTopBase
+  id: ClothingUnderwearTopDeathBra
+  name: deathsquad bra
+  description: the most technolohically advanced bra in the galaxy
+  components:
+  - type: Sprite
+    sprite: Sirena\Clothing\Underwear\Top\deathbra.rsi

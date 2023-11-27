@@ -5,8 +5,11 @@ ent-ClothingUnderwearBottomBoxersWhite = боксеры
 ent-ClothingUnderwearBottomBoxersBlueShild = боксеры синего щита
     .desc = Ваш тыл надёжно защищён!
 
-ent-ClothingUnderwearBottomPantiesSpaceNinja = повязка на пах
+ent-ClothingUnderwearBottomBoxersSpaceNinja = повязка на пах
     .desc = Кусок обычной ткани. Вроде бы сделано только для парней.
+
+ent-ClothingUnderwearBottomBoxersDeathSquad = боксеры эскадрона смерти
+    .desc = Самые технологичные боксеры в галактике
 
 # for heads
 ent-ClothingUnderwearBottomBoxersCap = боксеры капитана

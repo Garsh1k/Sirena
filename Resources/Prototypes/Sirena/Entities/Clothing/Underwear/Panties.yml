@@ -7,6 +7,34 @@
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/panties.rsi
 
+#etc
+- type: entity
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomPantiesThong
+  name: thong
+  description: for a risky girl
+  components:
+  - type: Sprite
+    sprite: Sirena\Clothing\Underwear\Bottom\thong.rsi
+
+- type: entity
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomPantiesNeko
+  name: neko panties
+  description: for a "cat" girl
+  components:
+  - type: Sprite
+    sprite: Sirena\Clothing\Underwear\Bottom\nekopanties.rsi
+
+- type: entity
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomPantiesLace
+  name: lace panties
+  description: for a serios lady
+  components:
+  - type: Sprite
+    sprite: Sirena\Clothing\Underwear\Bottom\lacepanties.rsi
+
 # BlueShild
 - type: entity
   parent: ClothingUnderwearBottomBase
@@ -26,3 +54,13 @@
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/SpaceNinja/panties.rsi
+
+# DeathSquad
+- type: entity
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomPantiesDeathSquad
+  name: DeathSquad Panties
+  description: the most technolohically advanced panties in the galaxy
+  components:
+  - type: Sprite
+    sprite: Sirena\Clothing\Underwear\Bottom\deathpanties.rsi

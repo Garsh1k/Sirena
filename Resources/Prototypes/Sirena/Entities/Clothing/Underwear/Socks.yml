@@ -51,3 +51,39 @@
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Socks/socksthigh.rsi
+
+- type: entity
+  parent: ClothingUnderwearSocksBase
+  id: ClothingUnderwearSocksFishnettights
+  name: fishnet tights
+  description: you can cleary see your legs
+  components:
+  - type: Sprite
+    sprite: Sirena\Clothing\Underwear\Socks\fishnettights.rsi
+
+- type: entity
+  parent: ClothingUnderwearSocksBase
+  id: ClothingUnderwearSocksPantyhose
+  name: pantyhose
+  description: for relly serious work
+  components:
+  - type: Sprite
+    sprite: Sirena\Clothing\Underwear\Socks\pantyhose.rsi
+
+- type: entity
+  parent: ClothingUnderwearSocksBase
+  id: ClothingUnderwearSocksGarters
+  name: stocking with garters
+  description: if just stockings aren't enough for you
+  components:
+  - type: Sprite
+    sprite: Sirena\Clothing\Underwear\Socks\garters.rsi
+
+- type: entity
+  parent: ClothingUnderwearSocksBase
+  id: ClothingUnderwearSocksRich
+  name: Rich stockings #idea from werkas
+  description: Those same stockings that will show that you are a rich bitch
+  components:
+  - type: Sprite
+    sprite: Sirena\Clothing\Underwear\Socks\richsocksthigh.rsi

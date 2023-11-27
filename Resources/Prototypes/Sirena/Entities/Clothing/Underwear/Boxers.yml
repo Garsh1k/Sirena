@@ -26,3 +26,13 @@
   components:
   - type: Sprite
     sprite: Sirena/Clothing/Underwear/Bottom/SpaceNinja/boxers.rsi
+
+# DeathSquad
+- type: entity
+  parent: ClothingUnderwearBottomBase
+  id: ClothingUnderwearBottomBoxersDeathSquad
+  name: DeathSquad boxers
+  description: the most technolohically advanced boxers in the galaxy
+  components:
+  - type: Sprite
+    sprite: Sirena\Clothing\Underwear\Bottom\deathboxers.rsi

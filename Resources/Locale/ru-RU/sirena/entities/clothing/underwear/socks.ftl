@@ -9,3 +9,15 @@ ent-ClothingUnderwearSocksShort = короткие носки
 
 ent-ClothingUnderwearSocksThigh = чулки
     .desc = Мы получим ваш труд, а вы получите условно бесплатный товар.
+
+ent-ClothingUnderwearSocksFishnettights = чулки в сетку
+    .desc = Теперь вы можете видеть свои ноги.
+
+ent-ClothingUnderwearSocksPantyhose = колготки
+    .desc = Для понастоящему серьезной работы.
+
+ent-ClothingUnderwearSocksGarters = чулки с подвязкой
+    .desc = Если вам мало просто чулков.
+
+ent-ClothingUnderwearSocksRich = богатые чулки
+    .desc = Те самые чулки, которые покажут что вы богатая сучка.

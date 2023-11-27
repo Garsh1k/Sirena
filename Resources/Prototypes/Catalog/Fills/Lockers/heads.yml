@@ -62,6 +62,16 @@
       - id: JetpackCaptainFilled
       - id: MedalCase
       - id: ClothingHeadHatCapcap
+      # Corvax-Resprite-Start
+      - id: ClothingHeadCaptainHat
+      - id: ClothingOuterCoatCaptain
+      # Corvax-Resprite-End
+      # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersCap
+      - id: ClothingUnderwearBottomPantiesCap
+      - id: ClothingUnderwearTopBraCap
+      - id: ClothingUnderwearSocksRich
+      # Sirena-Underwear-End
 
 - type: entity
   id: LockerCaptainFilled
@@ -103,6 +113,7 @@
       - id: ClothingUnderwearBottomBoxersCap
       - id: ClothingUnderwearBottomPantiesCap
       - id: ClothingUnderwearTopBraCap
+      - id: ClothingUnderwearSocksRich
       # Sirena-Underwear-End
 
 - type: entity

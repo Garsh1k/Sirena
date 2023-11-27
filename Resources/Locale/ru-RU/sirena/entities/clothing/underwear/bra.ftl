@@ -14,6 +14,15 @@ ent-ClothingUnderwearTopBlueShild = бра синего щита
 ent-ClothingUnderwearTopSpaceNinja = повязка на грудь
     .desc = Кусок обычной ткани.
 
+ent-ClothingUnderwearTopNekoBra = неко бра
+    .desc = Для тех кто любит "кошек"
+
+ent-ClothingUnderwearToplaceBra = кружевное бра
+    .desc = Для ваших массивных документов
+
+ent-ClothingUnderwearTopDeathBra = бра эскадрона смерти
+    .desc = Самые технологичные бра в галактике
+
 # for heads
 ent-ClothingUnderwearTopBraCap = бра капитана
     .desc = Вам мало золота на трусах? Мы добавим вам еще, чтобы ваш вес явно увеличился на 1-2 килограмма.

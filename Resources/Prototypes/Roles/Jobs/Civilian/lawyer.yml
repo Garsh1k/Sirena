@@ -26,8 +26,8 @@
     ears: ClothingHeadsetSecurity
     # TODO add copy of space law
     underwearb: ClothingUnderwearBottomBoxersWhite # Sirena-Underwear
-  underweart: ClothingUnderwearTopBraWhite # Sirena-Underwear
-  underwearb: ClothingUnderwearBottomPantiesWhite # Sirena-Underwear
+  underweart: ClothingUnderwearToplaceBra # Sirena-Underwear
+  underwearb: ClothingUnderwearBottomPantiesLace # Sirena-Underwear
   inhand:
     - BriefcaseBrownFilled
   innerClothingSkirt: ClothingUniformJumpskirtLawyerBlack

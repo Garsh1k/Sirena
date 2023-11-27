@@ -50,8 +50,8 @@
     ears: ClothingHeadsetIAA
     neck: ClothingNeckLawyerbadge
     underwearb: ClothingUnderwearBottomBoxersWhite # Sirena-Underwear
-  underweart: ClothingUnderwearTopBraWhite # Sirena-Underwear
-  underwearb: ClothingUnderwearBottomPantiesWhite # Sirena-Underwear
+  underweart: ClothingUnderwearToplaceBra # Sirena-Underwear
+  underwearb: ClothingUnderwearBottomPantiesLace # Sirena-Underwear
   innerClothingSkirt: ClothingUniformJumpskirtLawyerBlack
   satchel: ClothingBackpackSatchelIAAFilled
   duffelbag: ClothingBackpackDuffelIAAFilled
