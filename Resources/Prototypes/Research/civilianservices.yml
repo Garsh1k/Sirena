@@ -115,7 +115,7 @@
     - MassMediaCircuitboard
 
 # Tier 2
-# - type: technology # Sirena module reworck
+# - type: technology
   # id: RoboticCleanliness
   # name: research-technology-robotic-cleanliness
   # icon:
@@ -127,7 +127,6 @@
   # recipeUnlocks:
   # - BorgModuleLightReplacer
   # - BorgModuleAdvancedCleaning
-  # - BorgModuleTrashCollection
 
 - type: technology
   id: AdvancedCleaning

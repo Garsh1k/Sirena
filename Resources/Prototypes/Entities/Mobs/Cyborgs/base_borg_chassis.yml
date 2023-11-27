@@ -124,7 +124,7 @@
     speechSounds: Pai
   - type: Flashable
   - type: Damageable
-    damageContainer: Inorganic
+    damageContainer: Silicon
   - type: HandheldLight
     toggleOnInteract: false
     wattage: 0.2
@@ -164,6 +164,7 @@
     tags:
     - ShoesRequiredStepTriggerImmune
     - DoorBumpOpener
+  - type: Emoting
 
 - type: entity
   id: BaseBorgChassisNT
@@ -181,5 +182,6 @@
     - AllAccess
   - type: Lock
     locked: true
+  - type: ActivatableUIRequiresLock
   - type: AccessReader
     access: [["Command"], ["Research"]]
