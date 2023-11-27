@@ -14,7 +14,7 @@ public sealed partial class NightVisionComponent : Component
 
 
     [Access(Other = AccessPermissions.ReadWriteExecute)]
-    public bool DrawShadows = false; // shitty code btw
+    public bool DrawShadows = false;
 
 
     [Access(Other = AccessPermissions.ReadWriteExecute)]
