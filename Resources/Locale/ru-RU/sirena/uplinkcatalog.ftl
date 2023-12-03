@@ -1,1 +1,1 @@
-store-category-borgsandmodule = киборги
+store-category-borgsandmodule = Киборги
