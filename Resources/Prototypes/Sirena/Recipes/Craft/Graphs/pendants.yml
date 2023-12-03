@@ -70,7 +70,7 @@
       - tag: CrystalShardCyan
         name: A shard of cyan crystal
         icon:
-          sprite: Sirena/Czeshuika/Structures/Decoration/crystal.rsi
+          sprite: Sirena/Structures/Decoration/crystal.rsi
           state: crystalshard_cyan
         doAfter: 1
       - material: Cable

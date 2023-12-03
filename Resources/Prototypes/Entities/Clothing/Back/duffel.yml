@@ -163,6 +163,9 @@
   components:
   - type: Sprite
     sprite: Clothing/Back/Duffels/syndicate.rsi
+  - type: Storage
+    maxItemSize: Ginormous
+    maxTotalWeight: 40
 
 - type: entity
   parent: ClothingBackpackDuffelSyndicate

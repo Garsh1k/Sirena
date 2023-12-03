@@ -9,7 +9,7 @@
   tier: 2
   cost: 7000
   recipeUnlocks:
-  - AdvancedChip
+  - HandheldHealthAnalyzerAdvEmpty
 
 # Tier 4
 - type: technology

@@ -280,7 +280,7 @@
       - ClothingBackpackHolding # Sirena Bluespace add
       - BlueSpaceOreBag # Sirena Bluespace add
       - ClothingEyesHudOmni # Sirena Bluespace add
-      - AdvancedChip # Sirena Advanced HandheldHealthAnalyzer
+      - HandheldHealthAnalyzerAdvEmpty # Sirena Advanced HandheldHealthAnalyzer
   - type: EmagLatheRecipes
     emagDynamicRecipes:
       - ExplosivePayload
@@ -721,7 +721,7 @@
       - BluespaceBeaker
       - SyringeBluespace
       - BlueSpacePillCanister # Sirena Bluespace add
-      - AdvancedChip # Sirena Advanced HandheldHealthAnalyzer
+      - HandheldHealthAnalyzerAdvEmpty # Sirena Advanced HandheldHealthAnalyzer
       - Jug
   - type: Machine
     board: MedicalTechFabCircuitboard

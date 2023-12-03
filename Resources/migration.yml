@@ -125,3 +125,6 @@ BorgModuleMusique: MusicalModuleServiceSirena
 BorgModuleGardening: HydroponicsModuleServiceSirena
 BorgModuleHarvesting: HydroponicsModuleServiceSirena
 BorgModuleClowning: ClownModuleServiceSirena
+
+# 03.12.2023 Sirena
+AmbientOfNature: null

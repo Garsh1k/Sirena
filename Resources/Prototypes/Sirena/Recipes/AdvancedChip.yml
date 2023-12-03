@@ -1,8 +1,0 @@
-- type: latheRecipe
-  id: AdvancedChip
-  result: AdvancedChip
-  completetime: 15
-  materials:
-    Steel: 300
-    Glass: 200
-    Gold: 100
