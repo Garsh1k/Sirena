@@ -13,6 +13,10 @@
     },
 	{
 		"name": "icon"
-	}
+	},
+  {
+    "name": "equipped-SOCKS-digi",
+    "directions": 4
+  }
   ]
 }
