@@ -291,7 +291,7 @@
   id: IconCBURN
   icon:
     sprite: Interface/Misc/job_icons.rsi
-    state: cburn
+    state: CBURN
 
 - type: job #Sirena Add
   id: CBURN
