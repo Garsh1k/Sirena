@@ -334,7 +334,7 @@
   equipment:
     jumpsuit: ClothingUniformJumpsuitColorBrown
     back: CBURNFlamethrowerPackfilld
-    mask: ClothingMaskGasExplorer
+    mask: ClothingMaskGasERT
     eyes: ClothingEyesGlassesSecurity
     ears: ClothingHeadsetAltCentCom
     gloves: ClothingHandsGlovesCombat

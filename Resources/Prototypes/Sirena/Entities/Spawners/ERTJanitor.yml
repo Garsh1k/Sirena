@@ -13,6 +13,8 @@
       nameSegments:
       - NamesFirstMilitaryCorvax
       - NamesLastERTCallsign
+    - type: RandomHumanoidAppearance
+      randomizeName: false
 
 - type: entity
   id: RandomHumanoidSpawnerERTJanitorSirena
