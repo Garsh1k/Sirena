@@ -10,6 +10,7 @@
     { "name": "treatment" },
     { "name": "synd_engineer" },
     { "name": "synd_sec" },
-    { "name": "synd_medical" }
+    { "name": "synd_medical" },
+    { "name": "syndi_NVG" }
   ]
 }

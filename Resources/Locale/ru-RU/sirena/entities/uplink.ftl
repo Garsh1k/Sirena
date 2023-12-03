@@ -26,3 +26,6 @@ uplink-syndie-elite-desc = Элитная версия кроваво-красн
 
 uplink-lmg-ammo-name = короб патронов для L6 SAW
 uplink-lmg-ammo-desc = Дополнительный короб для вашей ОГРОМНОЙ ПУШКИ. Покупайте сейчас, всего за 4.99! 
+
+uplink-syndie-nightvison-name = Прибор ночного видения
+uplink-syndie-nightvison-desc = Прибор ночного видения для вас и вашей ночной штурмовой группы.

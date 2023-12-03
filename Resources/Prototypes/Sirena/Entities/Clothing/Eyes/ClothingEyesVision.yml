@@ -16,3 +16,22 @@
   - type: UseDelay
     delay: 4
   - type: PNV
+
+- type: entity
+  name: NVS
+  id: ClothingEyesVisionSyndicate
+  description: Night vision device. Use by syndicate
+  components:
+  - type: Item
+  - type: Sprite
+    sprite: Sirena\Clothing\Eyes\nvgsynd.rsi
+    state: icon
+  - type: Clickable
+  - type: Clothing
+    sprite: Sirena\Clothing\Eyes\nvgsynd.rsi
+    quickEquip: true
+    slots: [ Eyes ]
+  - type: GroupExamine
+  - type: UseDelay
+    delay: 4
+  - type: PNV
