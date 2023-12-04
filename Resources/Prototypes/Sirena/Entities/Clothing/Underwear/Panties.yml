@@ -15,7 +15,7 @@
   description: for a risky girl
   components:
   - type: Sprite
-    sprite: Sirena\Clothing\Underwear\Bottom\thong.rsi
+    sprite: Sirena/Clothing/Underwear/Bottom/thong.rsi
 
 - type: entity
   parent: ClothingUnderwearBottomBase
@@ -24,7 +24,7 @@
   description: for a "cat" girl
   components:
   - type: Sprite
-    sprite: Sirena\Clothing\Underwear\Bottom\nekopanties.rsi
+    sprite: Sirena/Clothing/Underwear/Bottom/nekopanties.rsi
 
 - type: entity
   parent: ClothingUnderwearBottomBase
@@ -33,7 +33,7 @@
   description: for a serios lady
   components:
   - type: Sprite
-    sprite: Sirena\Clothing\Underwear\Bottom\lacepanties.rsi
+    sprite: Sirena/Clothing/Underwear/Bottom/lacepanties.rsi
 
 # BlueShild
 - type: entity
@@ -63,4 +63,4 @@
   description: the most technolohically advanced panties in the galaxy
   components:
   - type: Sprite
-    sprite: Sirena\Clothing\Underwear\Bottom\deathpanties.rsi
+    sprite: Sirena/Clothing/Underwear/Bottom/deathpanties.rsi

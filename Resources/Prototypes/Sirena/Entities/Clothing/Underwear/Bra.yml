@@ -33,7 +33,7 @@
   description: for those who love "cats"
   components:
   - type: Sprite
-    sprite: Sirena\Clothing\Underwear\Top\nekobra.rsi
+    sprite: Sirena/Clothing/Underwear/Top/nekobra.rsi
 
 - type: entity
   parent: ClothingUnderwearTopBase
@@ -42,7 +42,7 @@
   description: for your massive documents
   components:
   - type: Sprite
-    sprite: Sirena\Clothing\Underwear\Top\lacebra.rsi
+    sprite: Sirena/Clothing/Underwear/Top/lacebra.rsi
 
 # BlueShild
 - type: entity
@@ -72,4 +72,4 @@
   description: the most technolohically advanced bra in the galaxy
   components:
   - type: Sprite
-    sprite: Sirena\Clothing\Underwear\Top\deathbra.rsi
+    sprite: Sirena/Clothing/Underwear/Top/deathbra.rsi

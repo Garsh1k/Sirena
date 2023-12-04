@@ -35,4 +35,4 @@
   description: the most technolohically advanced boxers in the galaxy
   components:
   - type: Sprite
-    sprite: Sirena\Clothing\Underwear\Bottom\deathboxers.rsi
+    sprite: Sirena/Clothing/Underwear/Bottom/deathboxers.rsi

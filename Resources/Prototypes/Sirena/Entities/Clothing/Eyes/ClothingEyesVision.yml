@@ -3,7 +3,6 @@
   id: ClothingEyesVision
   description: Night vision device. Provides an image of the terrain in low-light conditions.
   components:
-  - type: Item
   - type: Sprite
     sprite: Clothing/Eyes/Glasses/ninjavisor.rsi
     state: icon
@@ -12,26 +11,19 @@
     sprite: Clothing/Eyes/Glasses/ninjavisor.rsi
     quickEquip: true
     slots: [ Eyes ]
+  - type: Item
   - type: GroupExamine
-  - type: UseDelay
-    delay: 4
   - type: PNV
 
 - type: entity
   name: NVS
   id: ClothingEyesVisionSyndicate
+  parent: ClothingEyesVision
   description: Night vision device. Use by syndicate
   components:
-  - type: Item
   - type: Sprite
-    sprite: Sirena\Clothing\Eyes\nvgsynd.rsi
+    sprite: Sirena/Clothing/Eyes/nvgsynd.rsi
     state: icon
-  - type: Clickable
   - type: Clothing
-    sprite: Sirena\Clothing\Eyes\nvgsynd.rsi
-    quickEquip: true
-    slots: [ Eyes ]
-  - type: GroupExamine
-  - type: UseDelay
-    delay: 4
-  - type: PNV
+    sprite: Sirena/Clothing/Eyes/nvgsynd.rsi
+
