@@ -82,3 +82,6 @@
     - RevenantTheme
   - type: Speech
     speechVerb: Ghost
+  - type: NightVision
+    isToggle: true
+    color: "#808080"

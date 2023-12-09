@@ -120,6 +120,9 @@
       - Door
       tags:
       - Wall
+  - type: NightVision
+    isToggle: true
+    color: "#808080"
   - type: Tag
     tags:
     - CannotSuicide

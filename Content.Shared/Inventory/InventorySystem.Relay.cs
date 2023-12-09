@@ -6,9 +6,9 @@ using Content.Shared.Eye.Blinding.Systems;
 using Content.Shared.IdentityManagement.Components;
 using Content.Shared.Inventory.Events;
 using Content.Shared.Movement.Systems;
-using Content.Shared.GG.Eye.NightVision.Systems; // GG
 using Content.Shared.Overlays;
 using Content.Shared.Radio;
+using Content.Shared.Sirena.NightVision.Systems; // GG
 using Content.Shared.Slippery;
 using Content.Shared.Strip.Components;
 using Content.Shared.Temperature;
