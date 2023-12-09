@@ -192055,17 +192055,6 @@ entities:
         behaviors:
         - !type:PlaySoundBehavior
           sound: !type:SoundCollectionSpecifier
-            params:
-              variation: null
-              playoffset: 0
-              loop: False
-              referenceDistance: 1
-              rolloffFactor: 1
-              maxdistance: 25
-              busname: Master
-              pitchscale: 1
-              volume: 0
-              attenuation: Default
             collection: GlassBreak
         - !type:DoActsBehavior
           acts: Breakage
@@ -192076,17 +192065,6 @@ entities:
         behaviors:
         - !type:PlaySoundBehavior
           sound: !type:SoundCollectionSpecifier
-            params:
-              variation: null
-              playoffset: 0
-              loop: False
-              referenceDistance: 1
-              rolloffFactor: 1
-              maxdistance: 25
-              busname: Master
-              pitchscale: 1
-              volume: 0
-              attenuation: Default
             collection: GlassBreak
         - !type:SpawnEntitiesBehavior
           offset: 0.5
@@ -192121,17 +192099,6 @@ entities:
         behaviors:
         - !type:PlaySoundBehavior
           sound: !type:SoundCollectionSpecifier
-            params:
-              variation: null
-              playoffset: 0
-              loop: False
-              referenceDistance: 1
-              rolloffFactor: 1
-              maxdistance: 25
-              busname: Master
-              pitchscale: 1
-              volume: 0
-              attenuation: Default
             collection: GlassBreak
         - !type:DoActsBehavior
           acts: Breakage
@@ -192142,17 +192109,6 @@ entities:
         behaviors:
         - !type:PlaySoundBehavior
           sound: !type:SoundCollectionSpecifier
-            params:
-              variation: null
-              playoffset: 0
-              loop: False
-              referenceDistance: 1
-              rolloffFactor: 1
-              maxdistance: 25
-              busname: Master
-              pitchscale: 1
-              volume: 0
-              attenuation: Default
             collection: GlassBreak
         - !type:SpawnEntitiesBehavior
           offset: 0.5
@@ -192187,17 +192143,6 @@ entities:
         behaviors:
         - !type:PlaySoundBehavior
           sound: !type:SoundCollectionSpecifier
-            params:
-              variation: null
-              playoffset: 0
-              loop: False
-              referenceDistance: 1
-              rolloffFactor: 1
-              maxdistance: 25
-              busname: Master
-              pitchscale: 1
-              volume: 0
-              attenuation: Default
             collection: GlassBreak
         - !type:DoActsBehavior
           acts: Breakage
@@ -192208,17 +192153,6 @@ entities:
         behaviors:
         - !type:PlaySoundBehavior
           sound: !type:SoundCollectionSpecifier
-            params:
-              variation: null
-              playoffset: 0
-              loop: False
-              referenceDistance: 1
-              rolloffFactor: 1
-              maxdistance: 25
-              busname: Master
-              pitchscale: 1
-              volume: 0
-              attenuation: Default
             collection: GlassBreak
         - !type:SpawnEntitiesBehavior
           offset: 0.5

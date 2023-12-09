@@ -57,11 +57,11 @@
       - gold
       - gold_2
       - gold_3
-  - type: Extractable #Sirena: Gold and Silver Processing
-    grindableSolutionName: plasma
+  - type: Extractable
+    grindableSolutionName: gold
   - type: SolutionContainerManager
     solutions:
-      plasma:
+      gold:
         reagents:
         - ReagentId: Gold
           Quantity: 10
@@ -108,11 +108,11 @@
       - silver
       - silver_2
       - silver_3
-  - type: Extractable #Sirena: Gold and Silver Processing
-    grindableSolutionName: plasma
+  - type: Extractable
+    grindableSolutionName: silver
   - type: SolutionContainerManager
     solutions:
-      plasma:
+      silver:
         reagents:
         - ReagentId: Silver
           Quantity: 10
