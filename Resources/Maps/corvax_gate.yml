@@ -103532,17 +103532,6 @@ entities:
       boltType: CannonBall
       type: Emitter
     - soundGunshot: !type:SoundPathSpecifier
-        params:
-          variation: null
-          playoffset: 0
-          loop: False
-          referenceDistance: 1
-          rolloffFactor: 1
-          maxdistance: 25
-          busname: Master
-          pitchscale: 1
-          volume: 0
-          attenuation: Default
         path: /Audio/Weapons/Guns/Gunshots/laser_cannon2.ogg
       type: Gun
     - drawRate: 1
@@ -146225,17 +146214,6 @@ entities:
       - 20943
       - 825
       portalSound: !type:SoundPathSpecifier
-        params:
-          variation: null
-          playoffset: 0
-          loop: False
-          referenceDistance: 1
-          rolloffFactor: 1
-          maxdistance: 25
-          busname: Master
-          pitchscale: 1
-          volume: 0
-          attenuation: Default
         path: /Audio/Effects/PowerSink/charge_fire.ogg
       type: Gateway
     - accessKeys: []
@@ -146255,17 +146233,6 @@ entities:
       - 20943
       - 825
       portalSound: !type:SoundPathSpecifier
-        params:
-          variation: null
-          playoffset: 0
-          loop: False
-          referenceDistance: 1
-          rolloffFactor: 1
-          maxdistance: 25
-          busname: Master
-          pitchscale: 1
-          volume: 0
-          attenuation: Default
         path: /Audio/Effects/PowerSink/charge_fire.ogg
       type: Gateway
     - accessKeys: []
@@ -146285,17 +146252,6 @@ entities:
       - 20943
       - 825
       portalSound: !type:SoundPathSpecifier
-        params:
-          variation: null
-          playoffset: 0
-          loop: False
-          referenceDistance: 1
-          rolloffFactor: 1
-          maxdistance: 25
-          busname: Master
-          pitchscale: 1
-          volume: 0
-          attenuation: Default
         path: /Audio/Effects/PowerSink/charge_fire.ogg
       type: Gateway
     - accessKeys: []
@@ -146315,17 +146271,6 @@ entities:
       - 20943
       - 825
       portalSound: !type:SoundPathSpecifier
-        params:
-          variation: null
-          playoffset: 0
-          loop: False
-          referenceDistance: 1
-          rolloffFactor: 1
-          maxdistance: 25
-          busname: Master
-          pitchscale: 1
-          volume: 0
-          attenuation: Default
         path: /Audio/Effects/PowerSink/charge_fire.ogg
       type: Gateway
     - accessKeys: []
@@ -146345,17 +146290,6 @@ entities:
       - 20943
       - 825
       portalSound: !type:SoundPathSpecifier
-        params:
-          variation: null
-          playoffset: 0
-          loop: False
-          referenceDistance: 1
-          rolloffFactor: 1
-          maxdistance: 25
-          busname: Master
-          pitchscale: 1
-          volume: 0
-          attenuation: Default
         path: /Audio/Effects/PowerSink/charge_fire.ogg
       type: Gateway
     - accessKeys: []

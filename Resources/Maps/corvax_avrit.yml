@@ -161324,17 +161324,6 @@ entities:
       parent: 2
       type: Transform
     - soundSwitchMode: !type:SoundPathSpecifier
-        params:
-          variation: null
-          playoffset: 0
-          loop: False
-          referenceDistance: 1
-          rolloffFactor: 1
-          maxdistance: 25
-          busname: Master
-          pitchscale: 1
-          volume: 0
-          attenuation: Default
         path: /Audio/Machines/beep.ogg
       devices:
         'UID: 60665': 15125
@@ -162942,7 +162931,7 @@ entities:
 
         [color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
 
-        [color=#1b487e]░░░░██░░██░██░██░[/color] 
+        [color=#1b487e]░░░░██░░██░██░██░[/color]
 
         [color=#1b487e]░░░░██░░░████░███[/color]
 
