@@ -1,10 +1,11 @@
 using Content.Shared.GameTicking;
-using Content.Shared.GG.Eye.NightVision.Components;
+using Content.Shared.Sirena.NightVision.Components;
 using Robust.Client.Graphics;
 using Robust.Client.Player;
 using Robust.Shared.Player;
 
-namespace Content.Client.GG.Eye.NightVision;
+
+namespace Content.Client.Sirena.NightVision;
 
 public sealed class NightVisionSystem : EntitySystem
 {
@@ -26,30 +27,31 @@ public sealed class NightVisionSystem : EntitySystem
         SubscribeLocalEvent<NightVisionComponent, LocalPlayerDetachedEvent>(OnPlayerDetached);
 
         SubscribeNetworkEvent<RoundRestartCleanupEvent>(RoundRestartCleanup);
-
-        _overlay = new();
     }
 
     private void OnPlayerAttached(EntityUid uid, NightVisionComponent component, LocalPlayerAttachedEvent args)
     {
+        _overlay = new(component.NightVisionColor);
         _overlayMan.AddOverlay(_overlay);
     }
 
     private void OnPlayerDetached(EntityUid uid, NightVisionComponent component, LocalPlayerDetachedEvent args)
     {
+        _overlay = new(component.NightVisionColor);
         _overlayMan.RemoveOverlay(_overlay);
         _lightManager.DrawLighting = true;
     }
 
     private void OnNightVisionInit(EntityUid uid, NightVisionComponent component, ComponentInit args)
     {
+        _overlay = new(component.NightVisionColor);
         if (_player.LocalPlayer?.ControlledEntity == uid)
             _overlayMan.AddOverlay(_overlay);
     }
 
     private void OnNightVisionShutdown(EntityUid uid, NightVisionComponent component, ComponentShutdown args)
     {
-
+        _overlay = new(component.NightVisionColor);
         if (_player.LocalPlayer?.ControlledEntity == uid)
         {
             _lightManager.DrawLighting = true;

@@ -284,6 +284,7 @@
       - BlueSpaceOreBag # Sirena Bluespace add
       - ClothingEyesHudOmni # Sirena Bluespace add
       - HandheldHealthAnalyzerAdvEmpty # Sirena Advanced HandheldHealthAnalyzer
+      - ClothingBeltIndustial #Sirena add tool
   - type: EmagLatheRecipes
     emagDynamicRecipes:
       - ExplosivePayload

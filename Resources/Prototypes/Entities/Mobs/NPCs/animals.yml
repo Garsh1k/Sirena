@@ -60,6 +60,9 @@
         Piercing: 5
   - type: Puller
     needsHands: true
+  - type: NightVision
+    isToggle: true
+    color: "#808080"
   - type: Tag
     tags:
     - VimPilot
@@ -1901,6 +1904,9 @@
     bloodReagent: CopperBlood
   - type: Speech
     speechVerb: Arachnid
+  - type: NightVision
+    isToggle: true
+    color: "#808080"
   - type: Tag
     tags:
     - DoorBumpOpener
@@ -2775,4 +2781,3 @@
   - type: NpcFactionMember
     factions:
     - Passive
-
