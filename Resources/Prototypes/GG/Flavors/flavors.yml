@@ -1,0 +1,29 @@
+- type: flavor
+  id: applecider
+  flavorType: Complex
+  description: flavor-complex-applecider
+
+- type: flavor
+  id: kuantro
+  flavorType: Complex
+  description: flavor-complex-kuantro
+
+- type: flavor
+  id: lebovsky
+  flavorType: Complex
+  description: flavor-complex-lebovksy
+
+- type: flavor
+  id: medovuha
+  flavorType: Complex
+  description: flavor-complex-medovuha
+
+- type: flavor
+  id: suidream
+  flavorType: Complex
+  description: flavor-complex-suidream
+
+- type: flavor
+  id: homeland
+  flavorType: Complex
+  description: flavor-complex-homeland
