@@ -38,7 +38,8 @@
       type: StorageBoundUserInterface
   - type: Storage
     maxItemSize: Huge
-    maxTotalWeight: 42
+    grid:
+    - 0,0,9,7
   - type: ContainerContainer
     containers:
       storagebase: !type:Container

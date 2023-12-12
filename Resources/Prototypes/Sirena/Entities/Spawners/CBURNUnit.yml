@@ -1,6 +1,6 @@
 - type: randomHumanoidSettings
   id: CBURNUnitSirena
-  speciesBlacklist: [ Arachnid, Diona, Dwarf, Moth, Reptilian, SlimePerson]
+  speciesBlacklist: [ Arachnid, Diona, Dwarf, Moth, Reptilian, SlimePerson, Vulpkanin ]
   randomizeName: false
   components:
     - type: GhostRole
@@ -11,7 +11,7 @@
       prototypes: [ CBURNGear ]
     - type: RandomMetadata
       nameSegments:
-      - NamesFirstMilitaryCorvax
+      - NamesFirstMilitary
       - NamesLastERTCallsign
     - type: RandomHumanoidAppearance
       randomizeName: false
@@ -24,7 +24,7 @@
       state: cburn
     - type: RandomMetadata
       nameSegments:
-      - NamesFirstMilitaryCorvax
+      - NamesFirstMilitary
       - NamesLastERTCallsign
     - type: RandomHumanoidSpawner
       settings: CBURNUnitSirena

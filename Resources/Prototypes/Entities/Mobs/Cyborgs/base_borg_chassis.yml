@@ -117,11 +117,6 @@
   - type: Speech
     speechVerb: Robotic
     speechSounds: Pai
-  - type: Construction
-    graph: Cyborg
-    containers:
-    - part-container
-    - cell_slot
   - type: Flashable
   - type: Damageable
     damageContainer: Silicon

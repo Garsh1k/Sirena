@@ -18,7 +18,9 @@
   - type: Sprite
     sprite: Corvax/Back/Backpacks/deathsquad-backpack.rsi
   - type: Storage
-    maxTotalWeight: 84
+    maxItemSize: Ginormous
+    grid:
+    - 0,0,14,9
 
 - type: entity
   parent: ClothingBackpack

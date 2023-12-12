@@ -1,6 +1,6 @@
 - type: randomHumanoidSettings
   id: DeadsquadSirena
-  speciesBlacklist: [ Arachnid, Diona, Dwarf, Moth, Reptilian, SlimePerson]
+  speciesBlacklist: [ Arachnid, Diona, Dwarf, Moth, Reptilian, SlimePerson, Vulpkanin ]
   randomizeName: false
   components:
     - type: GhostRole
@@ -12,6 +12,7 @@
     - type: RandomMetadata
       nameSegments:
       - NamesFirstDeadsquadSirena
+      - NamesSecondDeadsquadSirena
 
 - type: entity
   id: RandomHumanoidSpawnerDeadsquadSirena

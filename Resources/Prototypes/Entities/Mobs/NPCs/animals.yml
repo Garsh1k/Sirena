@@ -2653,7 +2653,7 @@
         Base: splat-0
   - type: Food
   - type: Hunger
-    baseDecayRate: 0.003
+    baseDecayRate: 0.3
   - type: Extractable
     grindableSolutionName: food
   - type: SolutionContainerManager
