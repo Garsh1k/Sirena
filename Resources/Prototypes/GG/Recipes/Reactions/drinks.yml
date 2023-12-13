@@ -121,19 +121,6 @@
     Kamikadze: 2
 
 - type: reaction
-  id: sursa
-  reactants:
-    Manhattan:
-      amount: 1
-    DemonsBlood:
-      amount: 1
-    SuiDream:
-      amount: 1
-  products:
-    sursa: 3
-
-
-- type: reaction
   id: BahamaMama
   reactants:
     Rum:

@@ -165,6 +165,10 @@
   components:
   - type: Sprite
     sprite: Clothing/Back/Duffels/syndicate.rsi
+  - type: Storage
+    maxItemSize: Ginormous
+    grid:
+    - 0,0,9,5
   - type: ExplosionResistance
     damageCoefficient: 0.1
 
