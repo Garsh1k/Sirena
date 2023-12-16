@@ -61,7 +61,7 @@
         - ReagentId: Iron
           Quantity: 3
         - ReagentId: Copper
-          Quantity: 3
+          Quantity: 2
         - ReagentId: Carbon #steel-reinforced
           Quantity: 1
 
@@ -131,7 +131,7 @@
         - ReagentId: Iron
           Quantity: 3
         - ReagentId: Copper
-          Quantity: 3
+          Quantity: 2
 
 - type: entity
   parent: CableMVStack
@@ -198,7 +198,7 @@
         - ReagentId: Iron
           Quantity: 3
         - ReagentId: Copper
-          Quantity: 3
+          Quantity: 2
 
 - type: entity
   parent: CableApcStack
