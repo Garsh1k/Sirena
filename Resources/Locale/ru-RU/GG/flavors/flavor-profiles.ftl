@@ -6,7 +6,6 @@ flavor-complex-suidream = как мечта
 flavor-complex-homeland = словно вы чувствуете себя дома
 flavor-complex-enthralling = увлекательно
 flavor-complex-sublime = как возвышение
-flavor-complex-holy = свято
 flavor-complex-cotton = как сахараная вата
 flavor-complex-vanilla = как ваниль
 flavor-complex-jail = как срок
