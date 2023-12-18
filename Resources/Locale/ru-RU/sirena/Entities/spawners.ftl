@@ -54,3 +54,55 @@ ent-SpawnerDeadsquadSirena = { ent-RandomHumanoidSpawnerDeadsquadSirena }
 ent-SpawnerBorgChassisERTSirena = Киборг ОБР
    .desc = { ent-MarkerBase.desc }
    .suffix = Сетка
+
+ent-BorgRandomSpawnSirena = Спавнер киборгов рандомный
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
+
+ent-SpawnerBorgChassisSyndSecSirena = Киборг Охраны Синдиката
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
+
+ent-SpawnerBorgChassisSyndMedSirena = Киборг Медик Синдиката
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
+
+ent-SpawnerBorgChassisSyndEngSirena = Киборг Инженер Синдиката
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
+
+ent-SpawnerBorgChassisServiceSirena = Киборг Сервиса
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
+
+ent-SpawnerBorgChassisMiningSirena = Киборг Шахтерский
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
+
+ent-SpawnerBorgChassisMedicalSirena = Киборг Медицинксий
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
+
+ent-SpawnerBorgChassisJanitorSirena = Киборг Уборщик
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
+
+ent-SpawnerBorgChassisEngineerSirena = Киборг Инженер
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
+
+ent-SpawnerBorgChassisGenericSirena = Киборг базовый
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
+
+ent-SpawnerBorgChassisScienceSirena = Киборг научный
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
+
+ent-SpawnerBorgChassisSecSirena = Киборг СБ
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
+
+ent-SpawnerBorgChassisUICSirena = Киборг СНК
+   .desc = { ent-MarkerBase.desc }
+   .suffix = Сетка
