@@ -13,3 +13,9 @@ ent-ClothingOuterHardsuitSyndieCommanderNoIdentification = { ent-ClothingOuterHa
 ent-ClothingOuterHardsuitJuggernautNoIdentification = { ent-ClothingOuterHardsuitJuggernaut }
     .desc = { ent-ClothingOuterHardsuitJuggernaut.desc }
     .suffix = Без системы идентификации
+
+ent-ClothingOuterHardsuitCentCom = Скафандр центрального командования
+    .desc = Специальный скафандр для сотрудников центрального командования, легкий но также и прочный.
+
+ent-ClothingHeadHelmetHardsuitCentCom = Шлем скафандра центрального командования
+    .desc = Армированый шлем скафандра для сотрудников центрального командованияю
