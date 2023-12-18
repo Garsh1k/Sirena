@@ -47,7 +47,6 @@
         layer:
         - MachineLayer
   - type: EntityStorage
-    capacity: 40
   - type: ContainerContainer
     containers:
       entity_storage: !type:Container
