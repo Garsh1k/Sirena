@@ -311,7 +311,7 @@
   name: captain's fountain pen
   parent: Pen
   id: PenCap
-  description: "A luxurious fountain pen for the captain of the station."
+  description: 'A luxurious fountain pen for the captain of the station.'
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -321,7 +321,7 @@
   name: Centcom pen
   parent: CyberPen
   id: PenCentcom
-  description: "In an attempt to keep up with the power of the cybersun bureaucracy, NT made a replica of cyber pen, in their corporate style."
+  description: In an attempt to keep up with the "power" of the cybersun bureaucracy, NT made a replica of cyber pen, in their corporate style.
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -334,7 +334,7 @@
   name: hop's fountain pen
   parent: Pen
   id: PenHop
-  description: "A luxurious fountain pen for the hop of the station."
+  description: 'A luxurious fountain pen for the hop of the station.'
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -344,7 +344,7 @@
   id: BoxFolderBase
   parent: BoxBase
   name: folder
-  description: "A folder filled with top secret paperwork."
+  description: A folder filled with top secret paperwork.
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
