@@ -170,47 +170,11 @@
         },
         {
             "name": "emergency_unlit",
-            "directions": 4,
-			"delays": [
-				[
-					1.2, 
-					1.2
-				],
-				[
-					1.2, 
-					1.2
-				],
-				[
-					1.2, 
-					1.2
-				],
-				[
-					1.2, 
-					1.2
-				]
-			]
+            "directions": 4
         },
         {
             "name": "emergency_open_unlit",
-            "directions": 4,
-			"delays": [
-				[
-					1.2, 
-					1.2
-				],
-				[
-					1.2, 
-					1.2
-				],
-				[
-					1.2, 
-					1.2
-				],
-				[
-					1.2, 
-					1.2
-				]
-			]
-		}
+            "directions": 4
+        }
     ]
 }
