@@ -53,7 +53,7 @@
     - BasicStationEventScheduler
 
 - type: gamePreset
-  id: Suspicion
+  id: Deathmatch
   alias:
     - deathmatch
     - dm
