@@ -1,5 +1,4 @@
-using Content.Shared.Mobs;
-using Content.Shared.Mobs.Systems;
+﻿using Content.Shared.Mobs;
 using Content.Shared.Silicons.Borgs;
 using Content.Shared.Silicons.Borgs.Components;
 using Robust.Client.GameObjects;
@@ -11,7 +10,6 @@ namespace Content.Client.Silicons.Borgs;
 public sealed class BorgSystem : SharedBorgSystem
 {
     [Dependency] private readonly AppearanceSystem _appearance = default!;
-    [Dependency] private readonly IEntityManager _entities = default!;
 
     public override void Initialize()
     {
@@ -51,8 +49,6 @@ public sealed class BorgSystem : SharedBorgSystem
         AppearanceComponent? appearance = null,
         SpriteComponent? sprite = null)
     {
-        var mobStateSystem = _entities.EntitySysManager.GetEntitySystem<MobStateSystem>();
-
         if (!Resolve(uid, ref component, ref appearance, ref sprite))
             return;
 
