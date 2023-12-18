@@ -1,4 +1,3 @@
-using Content.Server.Administration.Logs;
 using Content.Server.Administration.Managers;
 using Content.Shared.Administration;
 using JetBrains.Annotations;
@@ -10,8 +9,6 @@ namespace Content.Server.Administration.Commands
     [AdminCommand(AdminFlags.None)]
     public sealed class DeAdminCommand : IConsoleCommand
     {
-        [Dependency] private readonly IAdminLogManager _adminLogger = default!;
-
         public string Command => "deadmin";
         public string Description => "Temporarily de-admins you so you can experience the round as a normal player.";
         public string Help => "Usage: deadmin\nUse readmin to re-admin after using this.";

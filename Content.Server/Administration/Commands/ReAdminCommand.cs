@@ -1,4 +1,3 @@
-using Content.Server.Administration.Logs;
 using Content.Server.Administration.Managers;
 using Content.Shared.Administration;
 using Robust.Shared.Console;
@@ -8,8 +7,6 @@ namespace Content.Server.Administration.Commands
     [AnyCommand]
     public sealed class ReAdminCommand : IConsoleCommand
     {
-        [Dependency] private readonly IAdminLogManager _adminLogger = default!;
-
         public string Command => "readmin";
         public string Description => "Re-admins you if you previously de-adminned.";
         public string Help => "Usage: readmin";
