@@ -50,9 +50,15 @@
       reagents:
       - ReagentId: FlamethrowerFuel
         Quantity: 1.0
+  - type: DrawableSolution
+    solution: tank
+  - type: RefillableSolution
+    solution: tank
+  - type: DrainableSolution
+    solution: tank
   - type: ExaminableSolution
     solution: tank
-    
+
 - type: entity
   noSpawn: True
   parent: CBURNFlamethrowerPack
