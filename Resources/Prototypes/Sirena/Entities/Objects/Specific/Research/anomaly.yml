@@ -1,38 +1,20 @@
-
 - type: entity
-  parent: BaseItem
+  parent: PinpointerBase
   id: AnomalyPinpointer
   name: M.A.F.
   description: Manual Anomaly Finder. Shows where this freaking anomaly is. Amazing!
   components:
-  - type: Transform
-    noRot: True
   - type: Sprite
-    netsync: false
-    noRot: True
-    sprite: Objects/Devices/pinpointer.rsi
     layers:
-    - state: pinpointer_crew
+    - state: pinpointer-crew
       map: ["enum.PinpointerLayers.Base"]
     - state: pinonnull
       map: ["enum.PinpointerLayers.Screen"]
+      shader: unshaded
+      visible: false
+  - type: Icon
+    state: pinpointer-crew
   - type: Item
-    sprite: Objects/Devices/pinpointer.rsi
+    state: pinpointer-crew
   - type: Pinpointer
     component: Anomaly
-  - type: Appearance
-  - type: GenericVisualizer
-    visuals:
-      enum.PinpointerVisuals.IsActive:
-        enum.PinpointerLayers.Screen:
-          True: { visible: True }
-          False: { visible: False }
-      enum.PinpointerVisuals.TargetDistance:
-        enum.PinpointerLayers.Screen:
-          Unknown: { state: pinonnull }
-          Reached: { state: pinondirect }
-          Close: { state: pinonclose }
-          Medium: { state: pinonmedium }
-          Far: { state: pinonfar }
-  - type: AnimationPlayer
-  

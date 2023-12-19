@@ -1,5 +1,5 @@
 - type: marking
-  id: FoxTail
+  id: FoxTailSirena
   bodyPart: Tail
   markingCategory: Tail
   speciesRestriction: [ Human ]

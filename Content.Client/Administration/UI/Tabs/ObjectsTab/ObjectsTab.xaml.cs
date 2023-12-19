@@ -30,8 +30,8 @@ public sealed partial class ObjectsTab : Control
 
         foreach (var type in Enum.GetValues(typeof(ObjectsTabSelection)))
         {
-            _selections.Add((ObjectsTabSelection)type!);
-            ObjectTypeOptions.AddItem(Enum.GetName((ObjectsTabSelection)type)!);
+            _selections.Add((ObjectsTabSelection) type!);
+            ObjectTypeOptions.AddItem(Enum.GetName((ObjectsTabSelection) type)!);
         }
 
         RefreshObjectList(_selections[ObjectTypeOptions.SelectedId]);
@@ -46,24 +46,24 @@ public sealed partial class ObjectsTab : Control
                 entities.AddRange(_entityManager.EntitySysManager.GetEntitySystem<StationSystem>().Stations);
                 break;
             case ObjectsTabSelection.Grids:
-            {
-                var query = _entityManager.AllEntityQueryEnumerator<MapGridComponent>();
-                while (query.MoveNext(out var uid, out _))
                 {
-                    entities.Add(uid);
-                }
+                    var query = _entityManager.AllEntityQueryEnumerator<MapGridComponent>();
+                    while (query.MoveNext(out var uid, out _))
+                    {
+                        entities.Add(uid);
+                    }
 
-                break;
-            }
-            case ObjectsTabSelection.Maps:
-            {
-                var query = _entityManager.AllEntityQueryEnumerator<MapComponent>();
-                while (query.MoveNext(out var uid, out _))
-                {
-                    entities.Add(uid);
+                    break;
                 }
-                break;
-            }
+            case ObjectsTabSelection.Maps:
+                {
+                    var query = _entityManager.AllEntityQueryEnumerator<MapComponent>();
+                    while (query.MoveNext(out var uid, out _))
+                    {
+                        entities.Add(uid);
+                    }
+                    break;
+                }
             default:
                 throw new ArgumentOutOfRangeException(nameof(selection), selection, null);
         }
@@ -79,7 +79,8 @@ public sealed partial class ObjectsTab : Control
         {
             // TODO the server eitehr needs to send the entity's name, or it needs to ensure the client knows about the entity.
             var name = _entityManager.GetComponentOrNull<MetaDataComponent>(entity)?.EntityName ?? "Unknown Entity"; // this should be fixed, so I CBF localizing.
-            var ctrl = new ObjectsTabEntry(name, entity);
+            var netId = IoCManager.Resolve<IEntityManager>().GetNetEntity(entity);
+            var ctrl = new ObjectsTabEntry(name, netId);
             _objects.Add(ctrl);
             ObjectList.AddChild(ctrl);
             ctrl.OnPressed += args => OnEntryPressed?.Invoke(args);

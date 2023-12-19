@@ -18,9 +18,7 @@ entities:
     components:
     - name: UNKNOW
       type: MetaData
-    - pos: -0.5293026,-0.4609375
-      parent: invalid
-      type: Transform
+    - type: Transform
     - chunks:
         0,0:
           ind: 0,0

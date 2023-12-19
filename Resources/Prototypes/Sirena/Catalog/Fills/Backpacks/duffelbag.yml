@@ -4,6 +4,10 @@
   name: syndicate elite hardsuit bundle
   description: "Contains the Syndicate's elite hardsuit. Burning plasma not included."
   components:
+  - type: Storage
+    grid:
+    - 0,0,9,7
+    maxItemSize: Ginormous
   - type: StorageFill
     contents:
       - id: ClothingOuterHardsuitSyndieElite

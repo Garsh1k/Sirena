@@ -19,9 +19,7 @@ entities:
     components:
     - name: NT-CBURN BlazeSavior
       type: MetaData
-    - pos: -0.49023247,-0.5
-      parent: invalid
-      type: Transform
+    - type: Transform
     - chunks:
         0,0:
           ind: 0,0
