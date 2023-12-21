@@ -1,0 +1,68 @@
+- type: entity
+  id: BaseIPCOrgan
+  parent: BaseItem
+  abstract: true
+  components:
+    - type: Sprite
+      netsync: false
+      sprite: _FTL/Mobs/Species/IPCs/organs.rsi
+    - type: Organ
+    - type: Extractable
+      grindableSolutionName: organ
+    - type: SolutionContainerManager
+      solutions:
+        organ:
+          maxVol: 10
+          reagents:
+            - ReagentId: Oil
+              Quantity: 10
+
+- type: entity
+  id: OrganIPCCPU
+  parent: BaseIPCOrgan
+  name: печатный позитронный мозг
+  description: Центральный процессор КПБ. На поверхности видны только соединительные пины.
+  noSpawn: true
+  components:
+    - type: Sprite
+      state: posibrain
+    - type: Organ
+    - type: Metabolizer
+      updateFrequency: 1.5
+      maxReagents: 2
+      metabolizerTypes: [IPC]
+      removeEmpty: true
+
+- type: entity
+  id: OrganIPCGPU
+  parent: BaseIPCOrgan
+  name: графический адаптер КПБ
+  description: Видеокарта, сделанная крупным техноузлом; но несмотря на это, выглядит дороже целых шаттлов. Отрисовывает изображения пози-мозгу КПБ.
+  components:
+    - type: Sprite
+      state: posibrain
+    - type: Organ
+
+- type: entity
+  id: OrganIPCFan
+  parent: BaseIPCOrgan
+  name: микровентилятор
+  description: Вентилятор, который циркулирует воздух сквозь КПБ.
+  components:
+    - type: Sprite
+      state: posibrain
+    - type: Organ
+    - type: Lung
+    - type: Metabolizer
+      removeEmpty: true
+      solutionOnBody: false
+      solution: "Lung"
+      metabolizerTypes: [ Animal ]
+      groups:
+        - id: Gas
+          rateModifier: 100.0
+    - type: SolutionContainerManager
+      solutions:
+        Lung:
+          maxVol: 100.0
+          canReact: false

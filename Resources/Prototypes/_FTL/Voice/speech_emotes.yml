@@ -1,0 +1,52 @@
+# IPC emotes
+- type: emote
+  id: Whirr
+  category: Vocal
+  chatMessages: [жужжит.]
+  chatTriggers:
+    - whirr
+    - whirrs
+    - whirrs.
+    - whirrs!
+    - жужжит
+    - жужжит.
+    - жужжит!
+    - трещит
+    - трещит.
+    - трещит!
+
+- type: emote
+  id: Beep
+  category: Vocal
+  chatMessages: [пикает!]
+  chatTriggers:
+    - beep
+    - beeps
+    - beeps.
+    - beeps!
+    - пикает!
+
+- type: emote
+  id: Boop
+  category: Vocal
+  chatMessages: [пикает.]
+  chatTriggers:
+    - boop
+    - boops
+    - boops.
+    - boops!
+    - пикает
+    - пикает.
+
+- type: emote
+  id: Ping
+  category: Vocal
+  chatMessages: [визжит.]
+  chatTriggers:
+    - ping
+    - pings
+    - pings.
+    - pings!
+    - визжит # any other suggestions? no? thought so
+    - визжит.
+    - визжит!
