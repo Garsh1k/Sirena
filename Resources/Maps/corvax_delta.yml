@@ -226218,111 +226218,155 @@ entities:
   entities:
   - uid: 232
     components:
+    - name: солнечные панели СЗ 2
+      type: MetaData
     - pos: -57.5,61.5
       parent: 13307
       type: Transform
   - uid: 407
     components:
+    - name: инженерный 2
+      type: MetaData
     - pos: -44.5,1.5
       parent: 13307
       type: Transform
   - uid: 1125
     components:
+    - name: солнечные панели СЗ 1
+      type: MetaData
     - pos: -59.5,60.5
       parent: 13307
       type: Transform
   - uid: 1598
     components:
+    - name: инженерный 3
+      type: MetaData
     - pos: -44.5,0.5
       parent: 13307
       type: Transform
   - uid: 3542
     components:
+    - name: тюрьма
+      type: MetaData
     - pos: 77.5,-0.5
       parent: 13307
       type: Transform
   - uid: 9559
     components:
+    - name: служба безопасности
+      type: MetaData
     - pos: 73.5,-2.5
       parent: 13307
       type: Transform
   - uid: 11527
     components:
+    - name: ДАМ
+      type: MetaData
     - pos: -60.5,-9.5
       parent: 13307
       type: Transform
   - uid: 12026
     components:
+    - name: солнечные панели ЮЗ
+      type: MetaData
     - pos: -42.5,-73.5
       parent: 13307
       type: Transform
   - uid: 13653
     components:
+    - name: научный
+      type: MetaData
     - pos: -18.5,-29.5
       parent: 13307
       type: Transform
   - uid: 13738
     components:
+    - name: комната доп. питания 1
+      type: MetaData
     - pos: -59.5,-28.5
       parent: 13307
       type: Transform
   - uid: 14168
     components:
+    - name: комната доп. питания 1
+      type: MetaData
     - pos: -63.5,-28.5
       parent: 13307
       type: Transform
   - uid: 14259
     components:
+    - name: медицинский
+      type: MetaData
     - pos: 6.5,-40.5
       parent: 13307
       type: Transform
   - uid: 14286
     components:
+    - name: инженерный 1
+      type: MetaData
     - pos: -44.5,2.5
       parent: 13307
       type: Transform
   - uid: 16627
     components:
+    - name: инженерный 4
+      type: MetaData
     - pos: -44.5,-0.5
       parent: 13307
       type: Transform
   - uid: 17603
     components:
+    - name: ТЭГ 2
+      type: MetaData
     - pos: -43.5,45.5
       parent: 13307
       type: Transform
   - uid: 18153
     components:
+    - name: УЧ
+      type: MetaData
     - pos: -80.5,-11.5
       parent: 13307
       type: Transform
   - uid: 18556
     components:
+    - name: ТЭГ 1
+      type: MetaData
     - pos: -59.5,45.5
       parent: 13307
       type: Transform
   - uid: 25551
     components:
+    - name: генератор гравитации
+      type: MetaData
     - pos: -73.5,12.5
       parent: 13307
       type: Transform
   - uid: 27615
     components:
+    - name: солнечные панели СВ
+      type: MetaData
     - pos: 14.5,88.5
       parent: 13307
       type: Transform
   - uid: 31024
     components:
+    - name: утилизаторная
+      type: MetaData
     - pos: 25.5,32.5
       parent: 13307
       type: Transform
   - uid: 36796
     components:
+    - name: солнечные панели ЮВ
+      type: MetaData
     - pos: 79.5,-44.5
       parent: 13307
       type: Transform
   - uid: 37618
     components:
+    - name: ИИ
+      type: MetaData
     - pos: -121.5,24.5
       parent: 13307
       type: Transform
@@ -229625,61 +229669,85 @@ entities:
   entities:
   - uid: 1486
     components:
+    - name: тюрьма и доки
+      type: MetaData
     - pos: 77.5,-1.5
       parent: 13307
       type: Transform
   - uid: 3522
     components:
+    - name: инженерный Ю
+      type: MetaData
     - pos: -48.5,6.5
       parent: 13307
       type: Transform
   - uid: 8924
     components:
+    - name: атмосферная С 2
+      type: MetaData
     - pos: -49.5,42.5
       parent: 13307
       type: Transform
   - uid: 9856
     components:
+    - name: атмосферная Ю
+      type: MetaData
     - pos: -46.5,34.5
       parent: 13307
       type: Transform
   - uid: 11152
     components:
+    - name: тех. тоннели ЮЗ
+      type: MetaData
     - pos: -76.5,-23.5
       parent: 13307
       type: Transform
   - uid: 11632
     components:
+    - name: зал брифинга сб и обсерватория
+      type: MetaData
     - pos: 61.5,21.5
       parent: 13307
       type: Transform
   - uid: 11715
     components:
+    - name: суд, офисы АВД и детектива
+      type: MetaData
     - pos: 53.5,-6.5
       parent: 13307
       type: Transform
   - uid: 11818
     components:
+    - name: коридор и утилизаторная З
+      type: MetaData
     - pos: 25.5,24.5
       parent: 13307
       type: Transform
   - uid: 11890
     components:
+    - name: служба безопасности
+      type: MetaData
     - pos: 74.5,-2.5
       parent: 13307
       type: Transform
   - uid: 11913
     components:
+    - name: солнечные панели ЮЗ
+      type: MetaData
     - pos: -41.5,-73.5
       parent: 13307
       type: Transform
   - uid: 12621
     components:
+    - name: отбытие и церковь
+      type: MetaData
     - pos: -26.5,-78.5
       parent: 13307
       type: Transform
   - uid: 13256
     components:
+    - name: мостик
+      type: MetaData
     - pos: 14.5,-1.5
       parent: 13307
       type: Transform
@@ -229689,26 +229757,28 @@ entities:
       type: PowerNetworkBattery
   - uid: 13556
     components:
-    - name: 'подстанция научного отдела '
+    - name: научный
       type: MetaData
     - pos: -17.5,-29.5
       parent: 13307
       type: Transform
   - uid: 13776
     components:
-    - name: 'подстанция медицинского отдела '
+    - name: медицинский З
       type: MetaData
     - pos: 3.5,-37.5
       parent: 13307
       type: Transform
   - uid: 15106
     components:
+    - name: генератор гравитации
+      type: MetaData
     - pos: -73.5,10.5
       parent: 13307
       type: Transform
   - uid: 15846
     components:
-    - name: подстанция сервисного отдела
+    - name: сервисный З
       type: MetaData
     - pos: -26.5,27.5
       parent: 13307
@@ -229717,11 +229787,15 @@ entities:
       type: PowerNetworkBattery
   - uid: 15851
     components:
+    - name: тех. тоннели СЗ нижняя часть
+      type: MetaData
     - pos: -40.5,40.5
       parent: 13307
       type: Transform
   - uid: 16074
     components:
+    - name: медицинский В
+      type: MetaData
     - pos: 26.5,-22.5
       parent: 13307
       type: Transform
@@ -229731,26 +229805,36 @@ entities:
       type: PowerNetworkBattery
   - uid: 18224
     components:
+    - name: прибытие
+      type: MetaData
     - pos: 9.5,88.5
       parent: 13307
       type: Transform
   - uid: 18502
     components:
+    - name: тех. тоннели СВ
+      type: MetaData
     - pos: 7.5,60.5
       parent: 13307
       type: Transform
   - uid: 19156
     components:
+    - name: библиотека
+      type: MetaData
     - pos: -39.5,-6.5
       parent: 13307
       type: Transform
   - uid: 21072
     components:
+    - name: дормитории
+      type: MetaData
     - pos: 55.5,-42.5
       parent: 13307
       type: Transform
   - uid: 21824
     components:
+    - name: атмосферная С 1
+      type: MetaData
     - pos: -57.5,60.5
       parent: 13307
       type: Transform
@@ -229760,6 +229844,8 @@ entities:
       type: PowerNetworkBattery
   - uid: 24013
     components:
+    - name: тех. тоннели СЗ верхняя часть
+      type: MetaData
     - pos: -37.5,40.5
       parent: 13307
       type: Transform
@@ -229767,6 +229853,8 @@ entities:
       type: PowerNetworkBattery
   - uid: 24261
     components:
+    - name: снабжение
+      type: MetaData
     - pos: 9.5,40.5
       parent: 13307
       type: Transform
@@ -229777,41 +229865,57 @@ entities:
       type: Transform
   - uid: 25451
     components:
+    - name: сервисный В
+      type: MetaData
     - pos: -1.5,34.5
       parent: 13307
       type: Transform
   - uid: 25789
     components:
+    - name: инженерный С
+      type: MetaData
     - pos: -44.5,6.5
       parent: 13307
       type: Transform
   - uid: 25802
     components:
+    - name: хранилище
+      type: MetaData
     - pos: 22.5,20.5
       parent: 13307
       type: Transform
   - uid: 26243
     components:
+    - name: токсины
+      type: MetaData
     - pos: -31.5,-55.5
       parent: 13307
       type: Transform
   - uid: 27510
     components:
+    - name: ДАМ и УЧ
+      type: MetaData
     - pos: -56.5,-9.5
       parent: 13307
       type: Transform
   - uid: 31694
     components:
+    - name: утилизаторная В
+      type: MetaData
     - pos: 27.5,26.5
       parent: 13307
       type: Transform
   - uid: 32635
     components:
+    - name: комната доп. питания
+      type: MetaData
     - pos: -63.5,-22.5
       parent: 13307
       type: Transform
   - uid: 34544
     components:
+    - name: солнечные панели СВ
+      type: MetaData
     - pos: 13.5,88.5
       parent: 13307
       type: Transform
@@ -229822,16 +229926,22 @@ entities:
       type: Transform
   - uid: 36288
     components:
+    - name: сингулярность
+      type: MetaData
     - pos: -80.5,-3.5
       parent: 13307
       type: Transform
   - uid: 36797
     components:
+    - name: пристройка
+      type: MetaData
     - pos: 79.5,-42.5
       parent: 13307
       type: Transform
   - uid: 37619
     components:
+    - name: ИИ
+      type: MetaData
     - pos: -123.5,24.5
       parent: 13307
       type: Transform
