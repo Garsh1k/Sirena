@@ -13,7 +13,7 @@
   - MiningDrill
   # - BorgModuleMining # Sirena module reworck
   - OreProcessorMachineCircuitboard
-  - OreBagOfHolding
+  # - OreBagOfHolding
 
 - type: technology
   id: AdvancedPowercells
