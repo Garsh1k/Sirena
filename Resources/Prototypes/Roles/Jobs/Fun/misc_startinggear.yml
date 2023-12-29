@@ -51,7 +51,7 @@
     back: ClothingDeathSquadronBackpackFilled
     jumpsuit: ClothingUniformJumpsuitDeathSquad
     mask: ClothingMaskGasDeathSquad
-    eyes: ClothingEyesHudSecurity
+    eyes: ClothingEyesVisionDeathSquadron
     ears: ClothingHeadsetAltCentCom
     gloves: ClothingHandsGlovesCombat
     outerClothing: ClothingOuterHardsuitDeathsquad
@@ -312,7 +312,7 @@
     jumpsuit: ClothingUniformJumpsuitColorBrown
     back: CBURNFlamethrowerPackfilld
     mask: ClothingMaskGasERT
-    eyes: ClothingEyesGlassesSecurity
+    eyes: ClothingEyesVisionERT
     ears: ClothingHeadsetAltCentCom
     gloves: ClothingHandsGlovesCombat
     outerClothing: ClothingOuterHardsuitCBURN
@@ -335,7 +335,7 @@
     jumpsuit: ClothingUniformJumpsuitColorBrown
     back: CBURNFlamethrowerPackfilld
     mask: ClothingMaskGasERT
-    eyes: ClothingEyesGlassesSecurity
+    eyes: ClothingEyesVisionERT
     ears: ClothingHeadsetAltCentCom
     gloves: ClothingHandsGlovesCombat
     outerClothing: ClothingOuterHardsuitCBURNLeader

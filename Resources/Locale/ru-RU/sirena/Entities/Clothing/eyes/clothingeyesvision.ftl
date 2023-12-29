@@ -3,3 +3,9 @@ ent-ClothingEyesVision = ПНВ
 
 ent-ClothingEyesVisionSyndicate = Прибор ночного виденения синдиката
     .desc = Прибор ночного видения, разработаный под нужды синдиката, отлично помогает в местности с недостаточным количеством света.
+
+ent-ClothingEyesVisionERT = Прибор ночного видения ОБР.
+    .desc = ПНВ и визор в одном предмете!
+
+ent-ClothingEyesVisionDeathSquadron = Визор эскадрона смерти
+    .desc = Визор смерти.
