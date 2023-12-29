@@ -143,10 +143,6 @@
   background: /Textures/Corvax/LobbyScreens/new-year-pine.png
 
 - type: lobbyBackground
-  id: NewYearExplosion
-  background: /Textures/Corvax/LobbyScreens/new-year-explosion.png
-
-- type: lobbyBackground
   id: SpaceNuke
   background: /Textures/Corvax/LobbyScreens/space-nuke.png
 
