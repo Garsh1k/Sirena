@@ -115,10 +115,6 @@
   background: /Textures/Corvax/LobbyScreens/singulord-cage.png
 
 - type: lobbyBackground
-  id: YouLookLonely
-  background: /Textures/Corvax/LobbyScreens/you-look-lonely.png
-
-- type: lobbyBackground
   id: NewYearBar
   background: /Textures/Corvax/LobbyScreens/new-year-bar.png
 
