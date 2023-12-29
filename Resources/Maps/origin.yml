@@ -10159,9 +10159,6 @@ entities:
     - pos: -2.5,-13.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 15231
-      type: DeviceNetwork
     - devices:
       - 19847
       - 19577
@@ -11257,19 +11254,6 @@ entities:
       pos: -11.5,57.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 19996
-      - 19752
-      - 862
-      - 15173
-      - 15174
-      - 15178
-      - 15175
-      - 15176
-      - 15213
-      - 15170
-      - 15148
-      type: DeviceNetwork
     - devices:
       - 19996
       - 19752
@@ -11354,14 +11338,6 @@ entities:
     - pos: 26.5,-33.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 15227
-      - 15228
-      - 15230
-      - 19791
-      - 20034
-      - 938
-      type: DeviceNetwork
     - devices:
       - 15227
       - 15228
@@ -11603,15 +11579,6 @@ entities:
     - pos: -7.5,20.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 931
-      - 20030
-      - 19789
-      - 14872
-      - 14792
-      - 14818
-      - 14871
-      type: DeviceNetwork
     - devices:
       - 931
       - 20030
@@ -11626,10 +11593,6 @@ entities:
     - pos: -68.5,-36.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 14873
-      - 14877
-      type: DeviceNetwork
     - devices:
       - 932
       - 19563
@@ -11645,12 +11608,7 @@ entities:
       pos: -74.5,-39.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 20031
-      - 933
-      type: DeviceNetwork
     - devices:
-      - 20031
       - 933
       type: DeviceList
   - uid: 98
@@ -11659,10 +11617,6 @@ entities:
       pos: -45.5,-38.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 934
-      - 19946
-      type: DeviceNetwork
     - devices:
       - 934
       - 19946
@@ -11672,14 +11626,6 @@ entities:
     - pos: 5.5,-3.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 936
-      - 19798
-      - 19561
-      - 15221
-      - 15223
-      - 15224
-      type: DeviceNetwork
     - devices:
       - 936
       - 19798
@@ -11694,13 +11640,6 @@ entities:
       pos: -0.5,-7.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 935
-      - 20032
-      - 19560
-      - 15223
-      - 15222
-      type: DeviceNetwork
     - devices:
       - 935
       - 20032
@@ -11713,13 +11652,6 @@ entities:
     - pos: -1.5,-18.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 937
-      - 19790
-      - 20033
-      - 15225
-      - 15226
-      type: DeviceNetwork
     - devices:
       - 937
       - 19790
@@ -16309,9 +16241,6 @@ entities:
     - pos: -10.5,6.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 14720
-      type: DeviceNetwork
   - uid: 848
     components:
     - pos: 7.5,19.5
@@ -16393,9 +16322,6 @@ entities:
     - pos: -13.5,63.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 74
-      type: DeviceNetwork
   - uid: 863
     components:
     - pos: -2.5,59.5
@@ -16759,10 +16685,6 @@ entities:
     - pos: -5.5,15.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 95
-      - 14719
-      type: DeviceNetwork
   - uid: 932
     components:
     - rot: 3.141592653589793 rad
@@ -16775,55 +16697,33 @@ entities:
       pos: -77.5,-41.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 97
-      type: DeviceNetwork
   - uid: 934
     components:
     - rot: 1.5707963267948966 rad
       pos: -44.5,-34.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 98
-      type: DeviceNetwork
   - uid: 935
     components:
     - pos: -1.5,-4.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 100
-      - 14723
-      type: DeviceNetwork
   - uid: 936
     components:
     - pos: 1.5,-7.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 14722
-      - 99
-      type: DeviceNetwork
   - uid: 937
     components:
     - rot: -1.5707963267948966 rad
       pos: -1.5,-19.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 101
-      - 14724
-      type: DeviceNetwork
   - uid: 938
     components:
     - pos: 25.5,-37.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 79
-      - 14725
-      type: DeviceNetwork
 - proto: AltarConvertRed
   entities:
   - uid: 939
@@ -57625,6 +57525,11 @@ entities:
     - pos: -0.5,-14.5
       parent: 2
       type: Transform
+  - uid: 19538
+    components:
+    - pos: -70.5,-35.5
+      parent: 2
+      type: Transform
 - proto: CableHVStack
   entities:
   - uid: 8964
@@ -92530,9 +92435,6 @@ entities:
       pos: -2.5,-10.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 15231
-      type: DeviceNetwork
     - devices:
       - 840
       - 15008
@@ -92961,13 +92863,6 @@ entities:
       pos: -9.5,16.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 931
-      - 14872
-      - 14792
-      - 14818
-      - 14871
-      type: DeviceNetwork
     - devices:
       - 931
       - 14872
@@ -92980,16 +92875,6 @@ entities:
     - pos: -10.5,13.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 847
-      - 15128
-      - 14921
-      - 14957
-      - 14908
-      - 14984
-      - 14872
-      - 14792
-      type: DeviceNetwork
     - devices:
       - 847
       - 15128
@@ -93005,10 +92890,6 @@ entities:
     - pos: -71.5,-36.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 14873
-      - 14877
-      type: DeviceNetwork
     - devices:
       - 932
       - 15219
@@ -93022,12 +92903,6 @@ entities:
       pos: 6.5,-6.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 15224
-      - 15223
-      - 15221
-      - 936
-      type: DeviceNetwork
     - devices:
       - 936
       - 15221
@@ -93040,11 +92915,6 @@ entities:
       pos: 0.5,-4.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 935
-      - 15223
-      - 15222
-      type: DeviceNetwork
     - devices:
       - 935
       - 15223
@@ -93056,11 +92926,6 @@ entities:
       pos: -2.5,-22.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 937
-      - 15225
-      - 15226
-      type: DeviceNetwork
     - devices:
       - 937
       - 15225
@@ -93072,12 +92937,6 @@ entities:
       pos: 20.5,-37.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 15227
-      - 15228
-      - 15230
-      - 938
-      type: DeviceNetwork
     - devices:
       - 15227
       - 15228
@@ -93440,11 +93299,6 @@ entities:
     - pos: -3.5,13.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 95
-      - 14719
-      - 14720
-      type: DeviceNetwork
   - uid: 14793
     components:
     - pos: -31.5,-30.5
@@ -93576,10 +93430,6 @@ entities:
     - pos: -1.5,14.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 95
-      - 14719
-      type: DeviceNetwork
   - uid: 14819
     components:
     - pos: -45.5,17.5
@@ -93860,30 +93710,17 @@ entities:
     - pos: -9.5,15.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 95
-      - 14719
-      type: DeviceNetwork
   - uid: 14872
     components:
     - pos: -6.5,13.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 95
-      - 14719
-      - 14720
-      type: DeviceNetwork
   - uid: 14873
     components:
     - rot: -1.5707963267948966 rad
       pos: -64.5,-36.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 96
-      - 14721
-      type: DeviceNetwork
   - uid: 14874
     components:
     - pos: -49.5,-16.5
@@ -93906,10 +93743,6 @@ entities:
       pos: -64.5,-37.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 96
-      - 14721
-      type: DeviceNetwork
   - uid: 14878
     components:
     - rot: -1.5707963267948966 rad
@@ -94085,9 +93918,6 @@ entities:
     - pos: -6.5,4.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 14720
-      type: DeviceNetwork
   - uid: 14909
     components:
     - rot: -1.5707963267948966 rad
@@ -94156,9 +93986,6 @@ entities:
     - pos: -8.5,4.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 14720
-      type: DeviceNetwork
   - uid: 14922
     components:
     - pos: -1.5,3.5
@@ -94344,9 +94171,6 @@ entities:
     - pos: -7.5,4.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 14720
-      type: DeviceNetwork
   - uid: 14958
     components:
     - pos: -1.5,-1.5
@@ -94482,9 +94306,6 @@ entities:
     - pos: -1.5,7.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 14720
-      type: DeviceNetwork
   - uid: 14985
     components:
     - rot: 3.141592653589793 rad
@@ -95218,9 +95039,6 @@ entities:
     - pos: -10.5,4.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 14720
-      type: DeviceNetwork
   - uid: 15129
     components:
     - pos: 3.5,-58.5
@@ -95321,9 +95139,6 @@ entities:
     - pos: -12.5,68.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 74
-      type: DeviceNetwork
   - uid: 15149
     components:
     - rot: 1.5707963267948966 rad
@@ -95435,9 +95250,6 @@ entities:
     - pos: -13.5,68.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 74
-      type: DeviceNetwork
   - uid: 15171
     components:
     - pos: -21.5,68.5
@@ -95453,33 +95265,21 @@ entities:
     - pos: -11.5,59.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 74
-      type: DeviceNetwork
   - uid: 15174
     components:
     - pos: -11.5,58.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 74
-      type: DeviceNetwork
   - uid: 15175
     components:
     - pos: -15.5,51.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 74
-      type: DeviceNetwork
   - uid: 15176
     components:
     - pos: -15.5,50.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 74
-      type: DeviceNetwork
   - uid: 15177
     components:
     - rot: 3.141592653589793 rad
@@ -95492,9 +95292,6 @@ entities:
       pos: -11.5,52.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 74
-      type: DeviceNetwork
   - uid: 15179
     components:
     - rot: 3.141592653589793 rad
@@ -95688,9 +95485,6 @@ entities:
       pos: -14.5,66.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 74
-      type: DeviceNetwork
   - uid: 15214
     components:
     - rot: 3.141592653589793 rad
@@ -95732,76 +95526,42 @@ entities:
     - pos: 6.5,-7.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 14722
-      - 99
-      type: DeviceNetwork
   - uid: 15222
     components:
     - pos: -2.5,-5.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 100
-      - 14723
-      type: DeviceNetwork
   - uid: 15223
     components:
     - pos: 0.5,-5.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 14722
-      - 99
-      - 100
-      - 14723
-      type: DeviceNetwork
   - uid: 15224
     components:
     - rot: 1.5707963267948966 rad
       pos: 1.5,-8.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 14722
-      - 99
-      type: DeviceNetwork
   - uid: 15225
     components:
     - pos: 0.5,-18.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 101
-      - 14724
-      type: DeviceNetwork
   - uid: 15226
     components:
     - pos: -1.5,-24.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 101
-      - 14724
-      type: DeviceNetwork
   - uid: 15227
     components:
     - pos: 22.5,-33.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 79
-      - 14725
-      type: DeviceNetwork
   - uid: 15228
     components:
     - pos: 28.5,-33.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 79
-      - 14725
-      type: DeviceNetwork
   - uid: 15229
     components:
     - pos: 7.5,-11.5
@@ -95812,20 +95572,12 @@ entities:
     - pos: 25.5,-40.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 79
-      - 14725
-      type: DeviceNetwork
   - uid: 15231
     components:
     - rot: 1.5707963267948966 rad
       pos: -6.5,-18.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 6
-      - 14691
-      type: DeviceNetwork
 - proto: Fireplace
   entities:
   - uid: 15232
@@ -99451,6 +99203,22 @@ entities:
       type: Transform
     - color: '#990000FF'
       type: AtmosPipeColor
+  - uid: 15766
+    components:
+    - rot: -1.5707963267948966 rad
+      pos: -70.5,-42.5
+      parent: 2
+      type: Transform
+    - color: '#0055CCFF'
+      type: AtmosPipeColor
+  - uid: 15791
+    components:
+    - rot: 1.5707963267948966 rad
+      pos: -70.5,-42.5
+      parent: 2
+      type: Transform
+    - color: '#0055CCFF'
+      type: AtmosPipeColor
 - proto: GasPipeFourway
   entities:
   - uid: 15736
@@ -99663,13 +99431,6 @@ entities:
       type: Transform
     - color: '#0055CCFF'
       type: AtmosPipeColor
-  - uid: 15766
-    components:
-    - pos: -70.5,-42.5
-      parent: 2
-      type: Transform
-    - color: '#0055CCFF'
-      type: AtmosPipeColor
   - uid: 15767
     components:
     - pos: -3.5,11.5
@@ -99850,14 +99611,6 @@ entities:
       type: Transform
     - color: '#0055CCFF'
       type: AtmosPipeColor
-  - uid: 15791
-    components:
-    - rot: 3.141592653589793 rad
-      pos: -62.5,-40.5
-      parent: 2
-      type: Transform
-    - color: '#0055CCFF'
-      type: AtmosPipeColor
   - uid: 15792
     components:
     - pos: -68.5,-41.5
@@ -100020,14 +99773,6 @@ entities:
     components:
     - rot: 1.5707963267948966 rad
       pos: -64.5,-42.5
-      parent: 2
-      type: Transform
-    - color: '#0055CCFF'
-      type: AtmosPipeColor
-  - uid: 15815
-    components:
-    - rot: 3.141592653589793 rad
-      pos: -62.5,-41.5
       parent: 2
       type: Transform
     - color: '#0055CCFF'
@@ -128353,6 +128098,13 @@ entities:
       type: Transform
 - proto: GasThermoMachineFreezer
   entities:
+  - uid: 15815
+    components:
+    - pos: -66.5,-38.5
+      parent: 2
+      type: Transform
+    - color: '#0055CCFF'
+      type: AtmosPipeColor
   - uid: 19526
     components:
     - pos: 51.5,-57.5
@@ -128408,30 +128160,21 @@ entities:
       type: Transform
     - color: '#97C3FCCC'
       type: AtmosPipeColor
-- proto: GasThermoMachineFreezerEnabled
-  entities:
   - uid: 19535
-    components:
-    - pos: -66.5,-38.5
-      parent: 2
-      type: Transform
-    - color: '#0055CCFF'
-      type: AtmosPipeColor
-  - uid: 19536
     components:
     - pos: -69.5,-38.5
       parent: 2
       type: Transform
     - color: '#0055CCFF'
       type: AtmosPipeColor
-  - uid: 19537
+  - uid: 19536
     components:
     - pos: -67.5,-38.5
       parent: 2
       type: Transform
     - color: '#0055CCFF'
       type: AtmosPipeColor
-  - uid: 19538
+  - uid: 19537
     components:
     - pos: -68.5,-38.5
       parent: 2
@@ -128626,9 +128369,6 @@ entities:
       pos: -0.5,-4.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 100
-      type: DeviceNetwork
     - color: '#0055CCFF'
       type: AtmosPipeColor
   - uid: 19561
@@ -128637,9 +128377,6 @@ entities:
       pos: 1.5,-5.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 99
-      type: DeviceNetwork
     - color: '#0055CCFF'
       type: AtmosPipeColor
   - uid: 19562
@@ -130114,9 +129851,6 @@ entities:
       pos: -13.5,60.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 74
-      type: DeviceNetwork
     - color: '#0055CCFF'
       type: AtmosPipeColor
   - uid: 19753
@@ -130402,9 +130136,6 @@ entities:
       pos: -5.5,16.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 95
-      type: DeviceNetwork
     - color: '#0055CCFF'
       type: AtmosPipeColor
   - uid: 19790
@@ -130413,9 +130144,6 @@ entities:
       pos: -1.5,-21.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 101
-      type: DeviceNetwork
     - color: '#0055CCFF'
       type: AtmosPipeColor
   - uid: 19791
@@ -130424,9 +130152,6 @@ entities:
       pos: 22.5,-37.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 79
-      type: DeviceNetwork
     - color: '#0055CCFF'
       type: AtmosPipeColor
   - uid: 19792
@@ -130483,9 +130208,6 @@ entities:
       pos: 1.5,-6.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 99
-      type: DeviceNetwork
     - color: '#990000FF'
       type: AtmosPipeColor
   - uid: 19799
@@ -131631,9 +131353,6 @@ entities:
       pos: -43.5,-34.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 98
-      type: DeviceNetwork
     - color: '#990000FF'
       type: AtmosPipeColor
   - uid: 19947
@@ -132019,9 +131738,6 @@ entities:
       pos: -12.5,57.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 74
-      type: DeviceNetwork
     - color: '#990000FF'
       type: AtmosPipeColor
   - uid: 19997
@@ -132283,29 +131999,14 @@ entities:
       pos: -4.5,16.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 95
-      type: DeviceNetwork
     - color: '#990000FF'
       type: AtmosPipeColor
-  - uid: 20031
-    components:
-    - rot: 1.5707963267948966 rad
-      pos: -75.5,-41.5
-      parent: 2
-      type: Transform
-    - ShutdownSubscribers:
-      - 97
-      type: DeviceNetwork
   - uid: 20032
     components:
     - rot: 3.141592653589793 rad
       pos: -1.5,-3.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 100
-      type: DeviceNetwork
     - color: '#990000FF'
       type: AtmosPipeColor
   - uid: 20033
@@ -132313,9 +132014,6 @@ entities:
     - pos: -1.5,-22.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 101
-      type: DeviceNetwork
     - color: '#990000FF'
       type: AtmosPipeColor
   - uid: 20034
@@ -132324,9 +132022,6 @@ entities:
       pos: 28.5,-38.5
       parent: 2
       type: Transform
-    - ShutdownSubscribers:
-      - 79
-      type: DeviceNetwork
     - color: '#990000FF'
       type: AtmosPipeColor
   - uid: 20035
