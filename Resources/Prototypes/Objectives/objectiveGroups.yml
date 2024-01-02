@@ -13,6 +13,7 @@
     CaptainIDStealObjective: 1
     CMOHyposprayStealObjective: 1
     RDHardsuitStealObjective: 1
+    AnomalyPinpointerStealObjective: 1 # Sirena add
     NukeDiskStealObjective: 1
     MagbootsStealObjective: 1
     CorgiMeatStealObjective: 1
