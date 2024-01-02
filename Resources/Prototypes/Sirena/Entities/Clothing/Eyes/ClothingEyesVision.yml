@@ -26,3 +26,37 @@
     state: icon
   - type: Clothing
     sprite: Sirena/Clothing/Eyes/nvgsynd.rsi
+
+- type: entity
+  name: NV Ert
+  id: ClothingEyesVisionERT
+  parent: ClothingEyesVision
+  description: Visor and NightVision in one item.
+  components:
+  - type: Item
+  - type: Sprite
+    sprite: Sirena/Clothing/Eyes/nvgert.rsi
+    state: icon
+  - type: Clothing
+    sprite: Sirena/Clothing/Eyes/nvgert.rsi
+  - type: ShowSecurityIcons
+  - type: FlashImmunity
+
+- type: entity
+  name: DeathSquad Visor
+  id: ClothingEyesVisionDeathSquadron
+  parent: ClothingEyesVision
+  description: Death visor
+  components:
+  - type: Item
+  - type: Sprite
+    sprite: Sirena/Clothing/Eyes/squadronvisor.rsi
+    state: icon
+  - type: Clothing
+    sprite: Sirena/Clothing/Eyes/squadronvisor.rsi
+  - type: ShowSecurityIcons
+  - type: ClothingGrantComponent  
+    component:
+    - type: ShowHealthBars
+      damageContainer: Biological
+  - type: FlashImmunity

@@ -28,15 +28,13 @@
   - type: Sprite
     sprite: Sirena/Bluespace/BluespaceOreBag.rsi
     state: bluespace_ore_bag
+  - type: Clothing
+    sprite: Objects/Specific/Mining/ore_bag_holding.rsi
+  - type: MagnetPickup
+    range: 2
   - type: Storage
-    maxSlots: 200
-    maxItemSize: Normal
-    quickInsert: true
-    areaInsert: true
-    whitelist:
-      tags:
-        - ArtifactFragment
-        - Ore
+    grid:
+    - 0,0,19,9
 
 - type: entity
   name: bluespace pill canister
@@ -53,7 +51,8 @@
     tags:
       - PillCanister
   - type: Storage
-    maxSlots: 200
+    grid:
+    - 0,0,19,9
     quickInsert: true
     areaInsert: true
     areaInsertRadius: 2

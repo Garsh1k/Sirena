@@ -43,8 +43,8 @@
   components:
   - type: Sprite
     layers:
-    - map: ["enum.DamageStateVisualLayers.Base"]
-      state: miner
+    - state: miner
+      map: ["movement"]
     - state: miner_e_r
       map: ["enum.BorgVisualLayers.Light"]
       shader: unshaded
@@ -53,12 +53,13 @@
       shader: unshaded
       map: ["light"]
       visible: false
-  - type: DamageStateVisuals
-    states:
-      Alive:
-        base: miner
-      Critical:
-        base: gibdown-miner
+  - type: SpriteMovement
+    movementLayers:
+      movement:
+        state: miner_moving
+    noMovementLayers:
+      movement:
+        state: miner
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
@@ -147,8 +148,8 @@
   components:
   - type: Sprite
     layers:
-    - map: ["enum.DamageStateVisualLayers.Base"]
-      state: janitor
+    - state: janitor
+      map: ["movement"]
     - state: janitor_e_r
       map: ["enum.BorgVisualLayers.Light"]
       shader: unshaded
@@ -163,6 +164,13 @@
         base: janitor
       Critical:
         base: gibdown-janitor
+  - type: SpriteMovement
+    movementLayers:
+      movement:
+        state: janitor_moving
+    noMovementLayers:
+      movement:
+        state: janitor
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
@@ -198,8 +206,8 @@
   components:
   - type: Sprite
     layers:
-    - map: ["enum.DamageStateVisualLayers.Base"]
-      state: medical
+    - state: medical
+      map: ["movement"]
     - state: medical_e_r
       map: ["enum.BorgVisualLayers.Light"]
       shader: unshaded
@@ -214,6 +222,13 @@
         base: medical
       Critical:
         base: gibdown-medical
+  - type: SpriteMovement
+    movementLayers:
+      movement:
+        state: medical_moving
+    noMovementLayers:
+      movement:
+        state: medical
   - type: BorgChassis
     maxModules: 8
     moduleWhitelist:
