@@ -93,6 +93,7 @@ namespace Content.Server.Medical
                 GetNetEntity(target),
                 bodyTemperature,
                 bloodAmount,
+                null,
                 healthAnalyzer.IsAdvanced
             ));
         }
