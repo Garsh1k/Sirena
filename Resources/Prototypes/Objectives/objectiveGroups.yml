@@ -13,7 +13,6 @@
     CaptainIDStealObjective: 1
     CMOHyposprayStealObjective: 1
     RDHardsuitStealObjective: 1
-    AnomalyPinpointerStealObjective: 1 # Sirena add
     NukeDiskStealObjective: 1
     MagbootsStealObjective: 1
     CorgiMeatStealObjective: 1
@@ -21,6 +20,7 @@
     CaptainGunStealObjective: 0.5
     CaptainJetpackStealObjective: 0.5
     HandTeleporterStealObjective: 0.5
+    AnomalyPinpointerStealObjective: 0.5 # Sirena add
     SecretDocumentsStealObjective: 0.5
 
 - type: weightedRandom

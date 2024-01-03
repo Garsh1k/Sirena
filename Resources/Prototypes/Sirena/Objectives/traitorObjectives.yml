@@ -1,6 +1,8 @@
-- type: stealTargetGroup
-  id: AnomalyPinpointer
-  name: M.A.F.
-  sprite: 
-    sprite: Objects/Devices/pinpointer.rsi
-    state: pinpointer-crew
+- type: entity
+  noSpawn: true
+  parent: BaseTraitorStealObjective
+  id: AnomalyPinpointerStealObjective
+  components:
+  - type: StealCondition
+    stealGroup: AnomalyPinpointer
+    owner: job-name-rd
