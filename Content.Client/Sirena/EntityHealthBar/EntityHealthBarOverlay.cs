@@ -1,14 +1,15 @@
+using Content.Client.StatusIcon;
 using Content.Shared.Damage;
+using Content.Shared.FixedPoint;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Mobs.Systems;
-using Content.Shared.FixedPoint;
 using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
 using Robust.Shared.Enums;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Utility;
 using Robust.Shared.Timing;
+using Robust.Shared.Utility;
 using System.Numerics;
 
 namespace Content.Client.Sirena.EntityHealthBar;
@@ -25,6 +26,7 @@ public sealed class EntityHealthBarOverlay : Overlay
     private readonly MobThresholdSystem _mobThresholdSystem;
     private readonly Texture _barTexture;
     private readonly ShaderInstance _shader;
+    private readonly StatusIconSystem _statusIcon;
     public override OverlaySpace Space => OverlaySpace.WorldSpaceBelowFOV;
     public string? DamageContainer;
     // for icon frame change timer
@@ -37,12 +39,14 @@ public sealed class EntityHealthBarOverlay : Overlay
         _transform = _entManager.EntitySysManager.GetEntitySystem<SharedTransformSystem>();
         _mobStateSystem = _entManager.EntitySysManager.GetEntitySystem<MobStateSystem>();
         _mobThresholdSystem = _entManager.EntitySysManager.GetEntitySystem<MobThresholdSystem>();
+        _statusIcon = _entManager.System<StatusIconSystem>();
 
         var sprite = new SpriteSpecifier.Rsi(new ResPath("/Textures/Interface/Misc/health_status.rsi"), "background");
         _barTexture = _entManager.EntitySysManager.GetEntitySystem<SpriteSystem>().Frame0(sprite);
 
         _shader = protoManager.Index<ShaderPrototype>("unshaded").Instance();
-        Timer.SpawnRepeating(TimeSpan.FromSeconds(delayTime), () => {
+        Timer.SpawnRepeating(TimeSpan.FromSeconds(delayTime), () =>
+        {
             if (iconFrame < 8)
                 iconFrame++;
             else
@@ -57,22 +61,26 @@ public sealed class EntityHealthBarOverlay : Overlay
         var spriteQuery = _entManager.GetEntityQuery<SpriteComponent>();
         var xformQuery = _entManager.GetEntityQuery<TransformComponent>();
 
-        var _spriteSys = _entManager.EntitySysManager.GetEntitySystem<SpriteSystem>();
+        var spriteSystem = _entManager.EntitySysManager.GetEntitySystem<SpriteSystem>();
 
         const float scale = 1f;
         var scaleMatrix = Matrix3.CreateScale(new Vector2(scale, scale));
         var rotationMatrix = Matrix3.CreateRotation(-rotation);
         handle.UseShader(_shader);
 
-        foreach (var (mob, dmg) in _entManager.EntityQuery<MobStateComponent, DamageableComponent>(true))
+        var query = _entManager.AllEntityQueryEnumerator<MobStateComponent, DamageableComponent>();
+        while (query.MoveNext(out var uid, out var mob, out var dmg))
         {
-            if (!xformQuery.TryGetComponent(mob.Owner, out var xform) ||
+            if (!xformQuery.TryGetComponent(uid, out var xform) ||
                 xform.MapID != args.MapId)
             {
                 continue;
             }
 
             if (DamageContainer != null && dmg.DamageContainerID != DamageContainer)
+                continue;
+
+            if (!_statusIcon.IsVisible(uid))
                 continue;
 
             var worldPosition = _transform.GetWorldPosition(xform);
@@ -88,7 +96,7 @@ public sealed class EntityHealthBarOverlay : Overlay
             float yOffset;
             float xIconOffset;
             float yIconOffset;
-            if (spriteQuery.TryGetComponent(mob.Owner, out var sprite))
+            if (spriteQuery.TryGetComponent(uid, out var sprite))
             {
                 yOffset = sprite.Bounds.Height + 12f;
                 yIconOffset = sprite.Bounds.Height + 7f;
@@ -114,20 +122,20 @@ public sealed class EntityHealthBarOverlay : Overlay
 
             // Draw state icon
             string current_state;
-            if (_mobStateSystem.IsAlive(mob.Owner, mob))
+            if (_mobStateSystem.IsAlive(uid, mob))
             {
                 current_state = "life_state";
             }
             else
             {
-                if (_mobStateSystem.IsCritical(mob.Owner, mob) && _mobThresholdSystem.TryGetThresholdForState(mob.Owner, MobState.Critical, out var critThreshold))
+                if (_mobStateSystem.IsCritical(uid, mob) && _mobThresholdSystem.TryGetThresholdForState(uid, MobState.Critical, out _))
                     current_state = "defib_state";
                 else
                     current_state = "dead_state";
             }
 
             var icon_sprite = new SpriteSpecifier.Rsi(new ResPath("/Textures/Interface/Misc/health_state.rsi"), current_state);
-            Texture _stateIcon = _spriteSys.RsiStateLike(icon_sprite).GetFrame(0, GetIconFrame(_spriteSys.RsiStateLike(icon_sprite)));
+            Texture _stateIcon = spriteSystem.RsiStateLike(icon_sprite).GetFrame(0, GetIconFrame(spriteSystem.RsiStateLike(icon_sprite)));
 
             var icon_position = new Vector2(xIconOffset / EyeManager.PixelsPerMeter,
                 yIconOffset / EyeManager.PixelsPerMeter);
@@ -135,15 +143,15 @@ public sealed class EntityHealthBarOverlay : Overlay
             handle.DrawTexture(_stateIcon, icon_position);
 
             // we are all progressing towards death every day
-            (float ratio, bool inCrit) deathProgress = CalcProgress(mob.Owner, mob, dmg);
+            (float ratio, bool inCrit) = CalcProgress(uid, mob, dmg);
 
-            var color = GetProgressColor(deathProgress.ratio, deathProgress.inCrit);
+            var color = GetProgressColor(ratio, inCrit);
 
             // Hardcoded width of the progress bar because it doesn't match the texture.
             const float startX = 1f;
             const float endX = 15f;
 
-            var xProgress = (endX - startX) * deathProgress.ratio + startX;
+            var xProgress = (endX - startX) * ratio + startX;
 
             var box = new Box2(new Vector2(startX, 0f) / EyeManager.PixelsPerMeter, new Vector2(xProgress, 2f) / EyeManager.PixelsPerMeter);
             box = box.Translated(position);
@@ -156,13 +164,11 @@ public sealed class EntityHealthBarOverlay : Overlay
 
     private int GetIconFrame(IRsiStateLike sprite)
     {
-        var _spriteSys = _entManager.EntitySysManager.GetEntitySystem<SpriteSystem>();
-
         if (sprite.AnimationFrameCount <= 1)
             return 0;
 
         var currentFrame = iconFrame;
-        var result = 0;
+        int result;
         while (true)
         {
             if (currentFrame > 0 && currentFrame > sprite.AnimationFrameCount)
