@@ -101,9 +101,22 @@ namespace Content.Shared.Chemistry.Reagent
         [DataField]
         public float Viscosity;
 
+        /// <summary>
+        /// If this reagent will still metabolise if the body is dead.
+        /// </summary>
+        [DataField("metaboliseWhileDead")]
+        public bool MetaboliseWhileDead = false;
+
+        /// <summary>
+        /// Does the reagnet show up on advanced scanners.
+        /// </summary>
         [DataField("isScanned")]
         public bool IsScanned = true;
 
+        /// <summary>
+        /// Necessary to display overdose on advanced scanners.
+        /// null = no overdose
+        /// </summary>
         [DataField("overdose")]
         public float? Overdose;
 

@@ -129,6 +129,13 @@ BorgModuleClowning: ClownModuleServiceSirena
 # 03.12.2023 Sirena
 AmbientOfNature: null
 
+# 04.12.2023 Sirena
+Artecalcet_sirena_ChemistryBottle: null
+Arteicog_sirena_ChemistryBottle: null
+Gadoiprinim_sirena_ChemistryBottle: null
+Vinikefastatin_sirena_ChemistryBottle: null
+Aphrodisiac_sirena_ChemistryBottle: Aphrodisiac_ChemistryBottle
+
 # 2023-12-10
 SpawnPointSeniorResearcher: null
 SpawnPointSeniorOfficer: null
