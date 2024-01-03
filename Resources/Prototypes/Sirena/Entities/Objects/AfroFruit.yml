@@ -5,14 +5,13 @@
   description: "According to our geneticist, this is a genetically modified version of breeding crops such as cherry and peach. Due to the special mutation, it has received, in addition to its excellent taste and nutritional qualities, also a side chemical composition."
   components:
   - type: FlavorProfile
-    flavors: 
-       - afrofruit
+    flavors: [ afrofruitpulp ]
   - type: SolutionContainerManager
     solutions:
       food:
         maxVol: 30
         reagents:
-        - ReagentId: Aphrofruct_juice
+        - ReagentId: AfrofruitPulp
           Quantity: 15
   - type: Sprite
     sprite: Sirena/Objects/afro.rsi
@@ -21,7 +20,7 @@
   - type: Extractable
     juiceSolution:
       reagents:
-      - ReagentId: Aphrofruct_juice
+      - ReagentId: AfrofruitPulp
         Quantity: 20
 
 - type: seed
@@ -41,7 +40,7 @@
   potency: 10
   idealLight: 6
   chemicals:
-    Aphrofruct_juice:
+    AfrofruitPulp:
       Min: 15
       Max: 15
       PotencyDivisor: 100
