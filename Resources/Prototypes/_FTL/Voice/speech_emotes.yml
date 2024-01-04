@@ -2,7 +2,7 @@
 - type: emote
   id: Whirr
   category: Vocal
-  chatMessages: [жужжит.]
+  chatMessages: [жужжит]
   chatTriggers:
     - whirr
     - whirrs
@@ -18,7 +18,7 @@
 - type: emote
   id: Beep
   category: Vocal
-  chatMessages: [пикает!]
+  chatMessages: [пикает]
   chatTriggers:
     - beep
     - beeps
@@ -29,7 +29,7 @@
 - type: emote
   id: Boop
   category: Vocal
-  chatMessages: [пикает.]
+  chatMessages: [пикает]
   chatTriggers:
     - boop
     - boops
@@ -41,12 +41,12 @@
 - type: emote
   id: Ping
   category: Vocal
-  chatMessages: [визжит.]
+  chatMessages: [пиликает]
   chatTriggers:
     - ping
     - pings
     - pings.
     - pings!
-    - визжит # any other suggestions? no? thought so
-    - визжит.
-    - визжит!
+    - пиликает
+    - пиликает.
+    - пиликает!

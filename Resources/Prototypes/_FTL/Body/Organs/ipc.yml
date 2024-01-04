@@ -20,8 +20,8 @@
 - type: entity
   id: OrganIPCCPU
   parent: BaseIPCOrgan
-  name: печатный позитронный мозг
-  description: Центральный процессор КПБ. На поверхности видны только соединительные пины.
+  name: integrated posibrain
+  description: It seems to be a machine of sorts?
   noSpawn: true
   components:
     - type: Sprite
@@ -32,12 +32,15 @@
       maxReagents: 2
       metabolizerTypes: [IPC]
       removeEmpty: true
+      groups:
+        - id: Medicine
+          rateModifier: 500 # fuck you
 
 - type: entity
   id: OrganIPCGPU
   parent: BaseIPCOrgan
-  name: графический адаптер КПБ
-  description: Видеокарта, сделанная крупным техноузлом; но несмотря на это, выглядит дороже целых шаттлов. Отрисовывает изображения пози-мозгу КПБ.
+  name: ipc gpu
+  description: A low-tech GPU. Albeit, it looks super expensive. It is used to render images to the posibrain.
   components:
     - type: Sprite
       state: posibrain
@@ -46,8 +49,8 @@
 - type: entity
   id: OrganIPCFan
   parent: BaseIPCOrgan
-  name: микровентилятор
-  description: Вентилятор, который циркулирует воздух сквозь КПБ.
+  name: ipc fan
+  description: A low-tech fan that circulates air to cool down the IPC.
   components:
     - type: Sprite
       state: posibrain

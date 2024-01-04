@@ -26,11 +26,20 @@
         conditions:
         - !type:OrganType
           type: Plant
+      # FTL-IPC
+      - !type:Oxygenate
+        conditions:
+        - !type:OrganType
+          type: IPC
       # Convert Oxygen into CO2.
       - !type:ModifyLungGas
         conditions:
         - !type:OrganType
           type: Vox
+          shouldHave: false
+        # FTL-IPC
+        - !type:OrganType
+          type: IPC
           shouldHave: false
         ratios:
           CarbonDioxide: 1.0
@@ -61,6 +70,11 @@
         amount: -2.0
     Gas:
       effects:
+      # FTL-IPC
+      - !type:Oxygenate
+        conditions:
+        - !type:OrganType
+          type: IPC
       - !type:HealthChange
         scaleByQuantity: true
         ignoreResistances: true
@@ -96,6 +110,11 @@
             Radiation: 3
     Gas:
       effects:
+      # FTL-IPC
+      - !type:Oxygenate
+        conditions:
+        - !type:OrganType
+          type: IPC
       - !type:HealthChange
         scaleByQuantity: true
         ignoreResistances: true
@@ -121,6 +140,11 @@
         conditions:
         - !type:OrganType
           type: Plant
+      # FTL-IPC
+      - !type:Oxygenate
+        conditions:
+        - !type:OrganType
+          type: IPC
       - !type:HealthChange
         conditions:
         - !type:OrganType
@@ -172,6 +196,11 @@
         conditions:
         - !type:OrganType
           type: Slime
+      # FTL-IPC
+      - !type:Oxygenate
+        conditions:
+        - !type:OrganType
+          type: IPC
       # Converts Nitrogen into CO2
       - !type:ModifyLungGas
         conditions:
@@ -208,6 +237,10 @@
         - !type:OrganType
           type: Slime
           shouldHave: false
+        # FTL-IPC
+        - !type:OrganType
+          type: IPC
+          shouldHave: false
         emote: Laugh
         showInChat: true
         probability: 0.1
@@ -219,6 +252,10 @@
         - !type:OrganType
           type: Slime
           shouldHave: false
+        # FTL-IPC
+        - !type:OrganType
+          type: IPC
+          shouldHave: false
         emote: Scream
         showInChat: true
         probability: 0.01
@@ -229,6 +266,10 @@
           min: 0.5
         - !type:OrganType
           type: Slime
+          shouldHave: false
+        # FTL-IPC
+        - !type:OrganType
+          type: IPC
           shouldHave: false
         type: Local
         visualType: Medium
@@ -242,6 +283,10 @@
         - !type:OrganType
           type: Slime
           shouldHave: false
+        # FTL-IPC
+        - !type:OrganType
+          type: IPC
+          shouldHave: false
         walkSpeedModifier: 0.65
         sprintSpeedModifier: 0.65
       - !type:GenericStatusEffect
@@ -251,6 +296,10 @@
           min: 1.8
         - !type:OrganType
           type: Slime
+          shouldHave: false
+        # FTL-IPC
+        - !type:OrganType
+          type: IPC
           shouldHave: false
         key: ForcedSleep
         component: ForcedSleeping
@@ -263,6 +312,10 @@
           min: 3.5
         - !type:OrganType
           type: Slime
+          shouldHave: false
+        # FTL-IPC
+        - !type:OrganType
+          type: IPC
           shouldHave: false
         ignoreResistances: true
         damage:
@@ -281,11 +334,19 @@
   metabolisms:
     Gas:
       effects:
+      - !type:Oxygenate
+        conditions:
+        - !type:OrganType
+          type: IPC
       - !type:HealthChange
         conditions:
         - !type:ReagentThreshold
           reagent: Frezon
           min: 0.5
+        # FTL-IPC
+        - !type:OrganType
+          type: IPC
+          shouldHave: false
         scaleByQuantity: true
         ignoreResistances: true
         damage:
@@ -307,6 +368,9 @@
         - !type:ReagentThreshold
           reagent: Frezon
           min: 1
+        - !type:OrganType
+          type: IPC
+          shouldHave: false
       - !type:PopupMessage
         type: Local
         messages: [ "frezon-lungs-cold" ]

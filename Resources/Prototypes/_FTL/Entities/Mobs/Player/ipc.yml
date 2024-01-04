@@ -1,6 +1,6 @@
 - type: entity
   save: false
-  name: Урист МакКПБ
+  name: Urist McIPC
   parent: BaseMobIPC
   id: MobIPC
   components:

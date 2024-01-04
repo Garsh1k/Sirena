@@ -1,6 +1,6 @@
 - type: randomHumanoidSettings
   id: ERTMedicalSirena
-  speciesBlacklist: [ Arachnid, Diona, Dwarf, Moth, Reptilian, SlimePerson, Vulpkanin ]
+  speciesBlacklist: [ Arachnid, Diona, Dwarf, Moth, Reptilian, SlimePerson, Vulpkanin, IPC ]
   randomizeName: false
   components:
     - type: GhostRole

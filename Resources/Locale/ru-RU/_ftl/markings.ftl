@@ -1,140 +1,140 @@
 marking-IPCScreenStatic = Static
-marking-IPCScreenStatic-static = Screen
+marking-IPCScreenStatic-static = экрана
 
 marking-IPCScreenBlue = Blue
-marking-IPCScreenBlue-blue = Screen
+marking-IPCScreenBlue-blue = экрана
 
 marking-IPCScreenBreakout = Breakout
-marking-IPCScreenBreakout-breakout = Screen
+marking-IPCScreenBreakout-breakout = экрана
 
 marking-IPCScreenEight = Eight
-marking-IPCScreenEight-eight = Screen
+marking-IPCScreenEight-eight = экрана
 
 marking-IPCScreenGoggles = Goggles
-marking-IPCScreenGoggles-goggles = Screen
+marking-IPCScreenGoggles-goggles = экрана
 
 marking-IPCScreenExcla = Excla
-marking-IPCScreenExcla-excla = Screen
+marking-IPCScreenExcla-excla = экрана
 
 marking-IPCScreenHeart = Heart
-marking-IPCScreenHeart-heart = Screen
+marking-IPCScreenHeart-heart = экрана
 
 marking-IPCScreenMonoeye = Monoeye
-marking-IPCScreenMonoeye-monoeye = Screen
+marking-IPCScreenMonoeye-monoeye = экрана
 
 marking-IPCScreenNature = Nature
-marking-IPCScreenNature-nature = Screen
+marking-IPCScreenNature-nature = экрана
 
 marking-IPCScreenOrange = Orange
-marking-IPCScreenOrange-orange = Screen
+marking-IPCScreenOrange-orange = экрана
 
 marking-IPCScreenPink = Pink
-marking-IPCScreenPink-pink = Screen
+marking-IPCScreenPink-pink = экрана
 
 marking-IPCScreenQuestion = Question
-marking-IPCScreenQuestion-question = Screen
+marking-IPCScreenQuestion-question = экрана
 
 marking-IPCScreenShower = Shower
-marking-IPCScreenShower-shower = Screen
+marking-IPCScreenShower-shower = экрана
 
 marking-IPCScreenYellow = Yellow
-marking-IPCScreenYellow-yellow = Screen
+marking-IPCScreenYellow-yellow = экрана
 
 marking-IPCScreenScroll = Scroll
-marking-IPCScreenScroll-scroll = Screen
+marking-IPCScreenScroll-scroll = экрана
 
 marking-IPCScreenConsole = Console
-marking-IPCScreenConsole-console = Screen
+marking-IPCScreenConsole-console = экрана
 
 marking-IPCScreenRgb = Rgb
-marking-IPCScreenRgb-rgb = Screen
+marking-IPCScreenRgb-rgb = экрана
 
 marking-IPCScreenGlider = Glider
-marking-IPCScreenGlider-glider = Screen
+marking-IPCScreenGlider-glider = экрана
 
 marking-IPCScreenRainbow = Rainbow
-marking-IPCScreenRainbow-rainbow = Screen
+marking-IPCScreenRainbow-rainbow = экрана
 
 marking-IPCScreenBsod = Bsod
-marking-IPCScreenBsod-bsod = Screen
+marking-IPCScreenBsod-bsod = экрана
 
 marking-IPCScreenRedtext = Redtext
-marking-IPCScreenRedtext-redtext = Screen
+marking-IPCScreenRedtext-redtext = экрана
 
 marking-IPCScreenSinewave = Sinewave
-marking-IPCScreenSinewave-sinewave = Screen
+marking-IPCScreenSinewave-sinewave = экрана
 
 marking-IPCScreenScreenwave = Screenwave
-marking-IPCScreenScreenwave-screenwave = Screen
+marking-IPCScreenScreenwave-screenwave = экрана
 
 marking-IPCScreenEcgwave = Ecgwave
-marking-IPCScreenEcgwave-ecgwave = Screen
+marking-IPCScreenEcgwave-ecgwave = экрана
 
 marking-IPCScreenEyes = Eyes
-marking-IPCScreenEyes-eyes = Screen
+marking-IPCScreenEyes-eyes = экрана
 
 marking-IPCScreenEyesstall = Eyesstall
-marking-IPCScreenEyesstall-eyesstall = Screen
+marking-IPCScreenEyesstall-eyesstall = экрана
 
 marking-IPCScreenEyesangry = Eyesangry
-marking-IPCScreenEyesangry-eyesangry = Screen
+marking-IPCScreenEyesangry-eyesangry = экрана
 
 marking-IPCScreenLoading = Loading
-marking-IPCScreenLoading-loading = Screen
+marking-IPCScreenLoading-loading = экрана
 
 marking-IPCScreenWindowsxp = Windowsxp
-marking-IPCScreenWindowsxp-windowsxp = Screen
+marking-IPCScreenWindowsxp-windowsxp = экрана
 
 marking-IPCScreenTetris = Tetris
-marking-IPCScreenTetris-tetris = Screen
+marking-IPCScreenTetris-tetris = экрана
 
 marking-IPCScreenTv = TV
-marking-IPCScreenTv-tv = Screen
+marking-IPCScreenTv-tv = экрана
 
 marking-IPCScreenTextdrop = Textdrop
-marking-IPCScreenTextdrop-textdrop = Screen
+marking-IPCScreenTextdrop-textdrop = экрана
 
 marking-IPCScreenStars = Stars
-marking-IPCScreenStars-stars = Screen
+marking-IPCScreenStars-stars = экрана
 
 marking-IPCScreenRainbowdiag = Rainbowdiag
-marking-IPCScreenRainbowdiag-rainbowdiag = Screen
+marking-IPCScreenRainbowdiag-rainbowdiag = экрана
 
 marking-IPCScreenBlank = Blank
-marking-IPCScreenBlank-blank = Screen
+marking-IPCScreenBlank-blank = экрана
 
 marking-IPCScreenSmile = Smile
-marking-IPCScreenSmile-smile = Screen
+marking-IPCScreenSmile-smile = экрана
 
 marking-IPCScreenSad = Sad
-marking-IPCScreenSad-sad = Screen
+marking-IPCScreenSad-sad = экрана
 
 marking-IPCScreenRing = Ring
-marking-IPCScreenRing-ring = Screen
+marking-IPCScreenRing-ring = экрана
 
 marking-IPCScreenL = L
-marking-IPCScreenL-l = Screen
+marking-IPCScreenL-l = экрана
 
-marking-IPCScreenSidelights = Sidelights
-marking-IPCScreenSidelights-sidelights = Screen
+marking-IPCScreenSidelights = Фары
+marking-IPCScreenSidelights-sidelights = фар
 
 marking-IPCScreenAntlers = Рожки
-marking-IPCScreenAntlers-antlers = Screen
+marking-IPCScreenAntlers-antlers = экрана
 
 marking-IPCScreenDrone = Дрон
-marking-IPCScreenDrone-drone = Screen
+marking-IPCScreenDrone-drone = экрана
 
 marking-IPCScreenCrowned = Учетверённые антенны
-marking-IPCScreenCrowned-crowned = Screen
+marking-IPCScreenCrowned-crowned = экрана
 
 marking-IPCScreenAntennae = Обычные антенны
-marking-IPCScreenAntennae-antennae = Screen
+marking-IPCScreenAntennae-antennae = экрана
 
 marking-IPCScreenTvAntenna = Телевидение
-marking-IPCScreenTvAntenna-tvantenna = Screen
+marking-IPCScreenTvAntenna-tvantenna = экрана
 
 marking-IPCScreenTesla = Тесла
-marking-IPCScreenTesla-tesla = Screen
+marking-IPCScreenTesla-tesla = экрана
 
 marking-IPCScreenCyberheadantenna = Укреплённая антенна
-marking-IPCScreenCyberheadantenna-cyberheadantenna = Screen
+marking-IPCScreenCyberheadantenna-cyberheadantenna = экрана

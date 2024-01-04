@@ -16,7 +16,7 @@
 
 - type: entity
   id: HeadIPC
-  name: голова кпб
+  name: ipc head
   parent: PartIPC
   components:
     - type: Sprite
@@ -42,7 +42,7 @@
 
 - type: entity
   id: TorsoIPC
-  name: торс кпб
+  name: ipc torso
   parent: PartIPC
   components:
     - type: Sprite
@@ -56,7 +56,7 @@
 
 - type: entity
   id: LeftArmIPC
-  name: левая рука кпб
+  name: left ipc arm
   parent: PartIPC
   components:
     - type: Sprite
@@ -71,7 +71,7 @@
 
 - type: entity
   id: RightArmIPC
-  name: правая рука кпб
+  name: right ipc arm
   parent: PartIPC
   components:
     - type: Sprite
@@ -86,7 +86,7 @@
 
 - type: entity
   id: LeftHandIPC
-  name: левая кисть кпб
+  name: left ipc hand
   parent: PartIPC
   components:
     - type: Sprite
@@ -101,7 +101,7 @@
 
 - type: entity
   id: RightHandIPC
-  name: правая кисть кпб
+  name: right ipc hand
   parent: PartIPC
   components:
     - type: Sprite
@@ -116,7 +116,7 @@
 
 - type: entity
   id: LeftLegIPC
-  name: левая нога кпб
+  name: left ipc leg
   parent: PartIPC
   components:
     - type: Sprite
@@ -132,7 +132,7 @@
 
 - type: entity
   id: RightLegIPC
-  name: правая нога кпб
+  name: right ipc leg
   parent: PartIPC
   components:
     - type: Sprite
@@ -148,7 +148,7 @@
 
 - type: entity
   id: LeftFootIPC
-  name: левая стопа кпб
+  name: left ipc foot
   parent: PartIPC
   components:
     - type: Sprite
@@ -163,7 +163,7 @@
 
 - type: entity
   id: RightFootIPC
-  name: правая стопа кпб
+  name: right ipc foot
   parent: PartIPC
   components:
     - type: Sprite

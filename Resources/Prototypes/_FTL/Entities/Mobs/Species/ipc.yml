@@ -1,10 +1,60 @@
 - type: entity
   save: false
-  name: Урист МакКПБ
-  parent: BaseMobSpeciesOrganic
+  name: Urist McIPC
+  parent: # we technically require multiple parents due to reimplementing BaseMobSpeciesOrganic but without the organics
+  - MobBloodstream
+  - MobRespirator
+  - MobAtmosStandard
+  - MobFlammable
+  - BaseMobSpecies
   id: BaseMobIPC
   abstract: true
   components:
+    # beginregion Organic
+    - type: Flashable
+    - type: PassiveDamage # Slight passive regen. Assuming one damage type, comes out to about 4 damage a minute.
+      allowedStates:
+      - Alive
+      damageCap: 20
+      damage:
+        types:
+          Heat: -0.07
+        groups:
+          Brute: -0.07
+    - type: StatusEffects
+      allowed:
+      - Stun
+      - KnockedDown
+      - SlowedDown
+      - Stutter
+      - SeeingRainbows
+      - Electrocution
+      - ForcedSleep
+      - TemporaryBlindness
+      - Drunk
+      - SlurredSpeech
+      - RatvarianLanguage
+      - PressureImmunity
+      - Muted
+      - Pacified
+      - StaminaModifier
+    - type: NightVision
+    - type: ThermalRegulator
+      metabolismHeat: 0
+      radiatedHeat: 100
+      implicitHeatRegulation: 500
+      sweatHeatRegulation: 2000
+      shiveringHeatRegulation: 2000
+      normalBodyTemperature: 313.15
+      thermalRegulationTemperatureThreshold: 25
+    - type: FireVisuals
+      alternateState: Standing
+    - type: DamageVisuals
+      damageOverlayGroups:
+        Brute:
+          sprite: Mobs/Effects/brute_damage.rsi
+          color: "#a76b1c"
+    # endregion Organic
     # The important nessessities
     - type: MovementSpeedModifier
     - type: Body
@@ -70,12 +120,15 @@
       speechSounds: IPC
     - type: Vocal
       sounds:
+        Male: UnisexIPC
+        Female: UnisexIPC
         Unsexed: UnisexIPC
       wilhelm:
         path: /Audio/_FTL/Voice/IPC/wilhelm.ogg
       wilhelmProbability: 0.001
     - type: Inventory
       templateId: ipc
+    - type: ZombieImmune
 
 - type: entity
   name: Urist McIPC
