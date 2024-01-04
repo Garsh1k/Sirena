@@ -15,6 +15,10 @@
   - type: SolutionContainerVisuals
     maxFillLevels: 6
     fillBaseName: LoveBottle-
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 50
     
 - type: entity
   name: TreuBottleI
@@ -33,7 +37,11 @@
   - type: SolutionContainerVisuals
     maxFillLevels: 6
     fillBaseName: TreuBottle-
-    
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 50
+
 - type: entity
   name: ReagentBottleI
   parent: BaseChemistryEmptyBottle
@@ -51,77 +59,13 @@
   - type: SolutionContainerVisuals
     maxFillLevels: 6
     fillBaseName: ReagentBottle-
-    
-- type: entity
-  id: Artecalcet_sirena_ChemistryBottle
-  name: jar of artecalcet
-  description: Silver-based drug. Used in all mind-altering drugs. In its pure form it causes poisoning.
-  parent: ChemistryEmptyBottle04
-  components:
   - type: SolutionContainerManager
     solutions:
       drink:
         maxVol: 50
-        reagents:
-        - ReagentId: Artecalcet_sirena
-          Quantity: 50
-  - type: Tag
-    tags:
-    - Bottle
 
 - type: entity
-  id: Arteicog_sirena_ChemistryBottle
-  name: jar of arteicog
-  description: Artecalcet-based drug. Causes a sedative effect when exposed to a reasonable person. When overdosed, it puts the target to sleep.
-  parent: TreuBottleI
-  components:
-  - type: SolutionContainerManager
-    solutions:
-      drink:
-        maxVol: 50
-        reagents:
-        - ReagentId: Arteicog_sirena
-          Quantity: 50
-  - type: Tag
-    tags:
-    - Bottle
-
-- type: entity
-  id: Gadoiprinim_sirena_ChemistryBottle
-  name: jar of gadoiprinim
-  description: Artecalcet-based drug. Stimulates sexual arousal.
-  parent: ReagentBottleI
-  components:
-  - type: SolutionContainerManager
-    solutions:
-      drink:
-        maxVol: 50
-        reagents:
-        - ReagentId: Gadoiprinim_sirena
-          Quantity: 50
-  - type: Tag
-    tags:
-    - Bottle
-
-- type: entity
-  id: Vinikefastatin_sirena_ChemistryBottle
-  name: jar of vinikefastatin
-  description: Artecalcet-based drug. A drug that activates certain parts of the brain.
-  parent: ChemistryEmptyBottle04
-  components:
-  - type: SolutionContainerManager
-    solutions:
-      drink:
-        maxVol: 50
-        reagents:
-        - ReagentId: Vinikefastatin_sirena
-          Quantity: 50
-  - type: Tag
-    tags:
-    - Bottle
-
-- type: entity
-  id: Aphrodisiac_sirena_ChemistryBottle
+  id: Aphrodisiac_ChemistryBottle
   name: jar of aphrodisiac
   description: Artecalcet-based drug. Stimulates sexual arousal.
   parent: LoveBottleI
@@ -131,7 +75,7 @@
       drink:
         maxVol: 50
         reagents:
-        - ReagentId: Aphrodisiac_sirena
+        - ReagentId: Aphrodisiac
           Quantity: 50
   - type: Tag
     tags:

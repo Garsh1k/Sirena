@@ -6,23 +6,19 @@ namespace Content.Server.Sirena.Chemistry.ReagentEffectsCondition;
 
 public sealed partial class SexCondition : ReagentEffectCondition
 {
-    [DataField("sex")]
+    [DataField]
     public Sex Sex = default!;
 
-    [DataField("shouldHave")]
+    [DataField]
     public bool ShouldHave = true;
 
     public override bool Condition(ReagentEffectArgs args)
     {
-        if (args.EntityManager.GetComponent<HumanoidAppearanceComponent>(args.SolutionEntity).Sex == Sex)
-        {
-            return ShouldHave;
-        }
-        else
-        {
-            return !ShouldHave;
-        }
+        return args.EntityManager.GetComponent<HumanoidAppearanceComponent>(args.SolutionEntity).Sex == Sex
+            ? ShouldHave
+            : !ShouldHave;
     }
+
     public override string GuidebookExplanation(IPrototypeManager prototype)
     {
         return Loc.GetString("reagent-effect-condition-guidebook-sex", ("sex", Sex), ("shouldHave", ShouldHave));
