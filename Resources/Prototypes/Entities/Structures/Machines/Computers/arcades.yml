@@ -86,6 +86,7 @@
     - PlushieMoth
     - PlushieHampter
     - PlushiePenguin
+    - PlushieHuman
     - PlushieRouter #Sirena Router
   - type: WiresPanel
   - type: Wires

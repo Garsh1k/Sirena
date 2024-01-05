@@ -37510,7 +37510,7 @@ entities:
     - pos: 59.510033,-9.480142
       parent: 13307
       type: Transform
-    - type: ItemCooldown
+    - type: UseDelay
 - proto: BoxSechud
   entities:
   - uid: 33264
@@ -105759,7 +105759,7 @@ entities:
     - pos: 48.53298,-13.428202
       parent: 13307
       type: Transform
-    - type: ItemCooldown
+    - type: UseDelay
 - proto: ClothingBackpackDuffelBrigmedic
   entities:
   - uid: 1842
@@ -224891,7 +224891,7 @@ entities:
         3530:
         - Pressed: Toggle
       type: DeviceLinkSource
-    - type: ItemCooldown
+    - type: UseDelay
   - uid: 8305
     components:
     - rot: 1.5707963267948966 rad
