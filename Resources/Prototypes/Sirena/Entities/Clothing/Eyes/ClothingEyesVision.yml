@@ -55,8 +55,10 @@
   - type: Clothing
     sprite: Sirena/Clothing/Eyes/squadronvisor.rsi
   - type: ShowSecurityIcons
-  - type: ClothingGrantComponent  
-    component:
-    - type: ShowHealthBars
-      damageContainer: Biological
   - type: FlashImmunity
+  - type: ShowHealthBars
+    damageContainers: 
+    - Biological
+  - type: ShowHealthIcons
+    damageContainers: 
+    - Biological

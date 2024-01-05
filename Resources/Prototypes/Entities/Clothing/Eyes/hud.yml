@@ -183,11 +183,13 @@
   - type: ShowHungerIcons
   - type: ShowThirstIcons
   - type: ShowSyndicateIcons
-  - type: SolutionScanner # Sirena-Edit's-Start
-  - type: ClothingGrantComponent  
-    component:
-    - type: ShowHealthBars
-      damageContainer: Biological # Sirena-Edit's-End
+  - type: SolutionScanner
+  - type: ShowHealthBars
+    damageContainers: 
+    - Biological
+  - type: ShowHealthIcons
+    damageContainers: 
+    - Biological
 
 - type: entity
   parent: ClothingEyesBase
