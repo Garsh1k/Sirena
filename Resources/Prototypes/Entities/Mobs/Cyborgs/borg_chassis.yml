@@ -248,6 +248,12 @@
     - Medical
     - Common
   - type: SolutionScanner
+  - type: ShowHealthBars
+    damageContainers: 
+    - Biological
+  - type: ShowHealthIcons
+    damageContainers: 
+    - Biological
   - type: NameIdentifier
     group: MBG
   - type: MovementIgnoreGravity
