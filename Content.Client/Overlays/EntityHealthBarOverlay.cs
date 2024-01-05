@@ -155,7 +155,7 @@ public sealed class EntityHealthBarOverlay : Overlay
     {
         if (progress >= 1.0f)
         {
-            return SeaBlue;
+            return Lime;
         }
 
         if (!crit)
@@ -163,14 +163,14 @@ public sealed class EntityHealthBarOverlay : Overlay
             switch (progress)
             {
                 case > 0.90F:
-                    return SeaBlue;
+                    return Lime;
                 case > 0.50F:
-                    return Violet;
+                    return Yellow;
                 case > 0.15F:
-                    return Ruber;
+                    return Orange;
             }
         }
 
-        return VividGamboge;
+        return Red;
     }
 }
