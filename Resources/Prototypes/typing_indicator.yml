@@ -37,7 +37,6 @@
   idleState: spider3 # Corvax-TypingIndicator
   offset: 0, 0.125
 
-
 #Sirena: adding unused typingIndicators - Start
 
 - type: typingIndicator

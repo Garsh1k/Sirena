@@ -11236,8 +11236,7 @@ entities:
           2,-14:
             0: 65535
           2,-13:
-            0: 65023
-            2: 512
+            0: 65535
           3,-15:
             0: 65535
           3,-14:
@@ -11660,19 +11659,19 @@ entities:
             0: 65535
           -19,6:
             0: 30719
-            3: 34816
+            2: 34816
           -19,7:
             0: 30711
-            3: 34824
+            2: 34824
           -18,4:
             0: 65535
           -18,5:
             0: 65535
           -18,6:
             0: 52479
-            3: 13056
+            2: 13056
           -18,7:
-            3: 13059
+            2: 13059
             0: 52476
           -17,4:
             0: 65535
@@ -11754,24 +11753,26 @@ entities:
             1: 3276
           -19,8:
             0: 30711
-            3: 34824
+            2: 2056
+            3: 32768
           -19,9:
             0: 65527
-            3: 8
+            2: 8
           -19,10:
             0: 63351
-            3: 2184
+            2: 2184
           -19,11:
             0: 63351
             4: 2184
           -18,8:
-            3: 13059
+            2: 4867
+            3: 8192
             0: 52476
           -18,9:
-            3: 3
+            2: 3
             0: 65532
           -18,10:
-            3: 819
+            2: 819
             0: 64716
           -18,11:
             4: 819
@@ -12581,8 +12582,7 @@ entities:
           8,-3:
             0: 65535
           8,-2:
-            0: 65407
-            6: 128
+            0: 65535
           8,-1:
             0: 65535
           9,-4:
@@ -12672,8 +12672,7 @@ entities:
           15,-2:
             0: 65521
           15,-1:
-            7: 1
-            0: 65534
+            0: 65535
           16,-4:
             0: 62943
           16,-3:
@@ -14116,10 +14115,10 @@ entities:
           - 0
           - 0
         - volume: 2500
-          temperature: 293.14975
+          temperature: 293.15
           moles:
-          - 20.078888
-          - 75.53487
+          - 0
+          - 0
           - 0
           - 0
           - 0
@@ -14136,7 +14135,7 @@ entities:
           - 0
           - 0
           - 0
-          - 0
+          - 6666.982
           - 0
           - 0
           - 0
@@ -14165,36 +14164,6 @@ entities:
           moles:
           - 6666.982
           - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-        - volume: 2500
-          temperature: 293.15
-          moles:
-          - 24.320364
-          - 91.49089
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-        - volume: 2500
-          temperature: 293.15
-          moles:
-          - 21.813705
-          - 82.06108
           - 0
           - 0
           - 0
@@ -21979,6 +21948,9 @@ entities:
     - pos: 52.5,-1.5
       parent: 13307
       type: Transform
+    - links:
+      - 28131
+      type: DeviceLinkSink
   - uid: 35715
     components:
     - rot: 1.5707963267948966 rad
@@ -22654,34 +22626,46 @@ entities:
   entities:
   - uid: 114
     components:
+    - name: вспомогательная хирургия
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 43.5,-36.5
       parent: 13307
       type: Transform
   - uid: 132
     components:
+    - name: Коридор отбытия
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 1.5,-47.5
       parent: 13307
       type: Transform
   - uid: 567
     components:
+    - name: Тех помещения отбытия
+      type: MetaData
     - pos: -26.5,-77.5
       parent: 13307
       type: Transform
   - uid: 642
     components:
+    - name: Атмос 2
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -45.5,30.5
       parent: 13307
       type: Transform
   - uid: 724
     components:
+    - name: Каюта священника
+      type: MetaData
     - pos: -21.5,-78.5
       parent: 13307
       type: Transform
   - uid: 1299
     components:
+    - name: Комната казни
+      type: MetaData
     - pos: 78.5,24.5
       parent: 13307
       type: Transform
@@ -22693,17 +22677,31 @@ entities:
       type: Transform
   - uid: 1576
     components:
+    - name: Мед кабинет Сб
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 59.5,-3.5
       parent: 13307
       type: Transform
+  - uid: 1945
+    components:
+    - name: Конференц зал
+      type: MetaData
+    - rot: 1.5707963267948966 rad
+      pos: -6.5,-14.5
+      parent: 13307
+      type: Transform
   - uid: 2029
     components:
+    - name: Офис ГСБ
+      type: MetaData
     - pos: 39.5,24.5
       parent: 13307
       type: Transform
   - uid: 2052
     components:
+    - name: Служба безопасности Ю
+      type: MetaData
     - pos: 56.5,2.5
       parent: 13307
       type: Transform
@@ -22714,11 +22712,15 @@ entities:
       type: Transform
   - uid: 2303
     components:
+    - name: Тех помещения меда
+      type: MetaData
     - pos: 6.5,-53.5
       parent: 13307
       type: Transform
   - uid: 2451
     components:
+    - name: Доки Сб
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 84.5,9.5
       parent: 13307
@@ -22729,81 +22731,101 @@ entities:
       pos: -51.5,-45.5
       parent: 13307
       type: Transform
-  - uid: 3329
-    components:
-    - rot: 3.141592653589793 rad
-      pos: 57.5,14.5
-      parent: 13307
-      type: Transform
   - uid: 4423
     components:
+    - name: Мед комната брига
+      type: MetaData
     - pos: 69.5,17.5
       parent: 13307
       type: Transform
   - uid: 4446
     components:
+    - name: Служба безопасности В
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 75.5,8.5
       parent: 13307
       type: Transform
   - uid: 4497
     components:
+    - name: Прибытие З
+      type: MetaData
     - pos: -31.5,70.5
       parent: 13307
       type: Transform
   - uid: 4946
     components:
+    - name: Комната отдыха РнД
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: -45.5,-38.5
       parent: 13307
       type: Transform
   - uid: 5295
     components:
+    - name: Офис смотрителя
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 49.5,6.5
       parent: 13307
       type: Transform
   - uid: 5345
     components:
+    - name: Зал брига
+      type: MetaData
     - pos: 53.5,30.5
       parent: 13307
       type: Transform
   - uid: 6316
     components:
+    - name: Оружейная
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 56.5,7.5
       parent: 13307
       type: Transform
   - uid: 7651
     components:
+    - name: Раздевалка охраны
+      type: MetaData
     - pos: 55.5,14.5
       parent: 13307
       type: Transform
   - uid: 7693
     components:
+    - name: Атмос 3
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -67.5,47.5
       parent: 13307
       type: Transform
   - uid: 7894
     components:
+    - name: Допросная
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 57.5,-5.5
       parent: 13307
       type: Transform
   - uid: 8535
     components:
+    - name: Тех помещение утилизаторной
+      type: MetaData
     - pos: 23.5,25.5
       parent: 13307
       type: Transform
   - uid: 9177
     components:
+    - name: Офис капитана
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 12.5,7.5
       parent: 13307
       type: Transform
   - uid: 9225
     components:
+    - name: Комната совещаний
+      type: MetaData
     - pos: -11.5,12.5
       parent: 13307
       type: Transform
@@ -22812,35 +22834,47 @@ entities:
       type: PowerNetworkBattery
   - uid: 9361
     components:
+    - name: Офис ГП
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -8.5,1.5
       parent: 13307
       type: Transform
   - uid: 9448
     components:
+    - name: Мостик
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: -7.5,12.5
       parent: 13307
       type: Transform
   - uid: 9638
     components:
+    - name: Карго почта
+      type: MetaData
     - pos: 13.5,33.5
       parent: 13307
       type: Transform
   - uid: 9882
     components:
+    - name: Служба безопасности З
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 44.5,-1.5
       parent: 13307
       type: Transform
   - uid: 9907
     components:
+    - name: Кабинет АВД
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 32.5,-0.5
       parent: 13307
       type: Transform
   - uid: 9955
     components:
+    - name: Приёмная РнД
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -20.5,-27.5
       parent: 13307
@@ -22852,51 +22886,69 @@ entities:
       type: Transform
   - uid: 10803
     components:
+    - name: Прибытие В
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 4.5,71.5
       parent: 13307
       type: Transform
   - uid: 11110
     components:
+    - name: Сервис 1
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -28.5,42.5
       parent: 13307
       type: Transform
   - uid: 11211
     components:
+    - name: Столовая основной
+      type: MetaData
     - pos: -24.5,40.5
       parent: 13307
       type: Transform
   - uid: 11357
     components:
+    - name: Подстанция Сб
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 72.5,-4.5
       parent: 13307
       type: Transform
   - uid: 12020
     components:
+    - name: солнечные панели ЮЗ
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: -41.5,-76.5
       parent: 13307
       type: Transform
   - uid: 12147
     components:
+    - name: Тех помещения СЗ
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -39.5,39.5
       parent: 13307
       type: Transform
   - uid: 12386
     components:
+    - name: склад вещей театра
+      type: MetaData
     - pos: 11.5,71.5
       parent: 13307
       type: Transform
   - uid: 12647
     components:
+    - name: Коридор мостика З
+      type: MetaData
     - pos: -20.5,-13.5
       parent: 13307
       type: Transform
   - uid: 12919
     components:
+    - name: Химия
+      type: MetaData
     - pos: 3.5,-28.5
       parent: 13307
       type: Transform
@@ -22905,23 +22957,31 @@ entities:
       type: PowerNetworkBattery
   - uid: 12950
     components:
+    - name: Офис комнаты осмотра
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 19.5,-28.5
       parent: 13307
       type: Transform
   - uid: 13065
     components:
+    - name: Прибытие Ц
+      type: MetaData
     - pos: -13.5,70.5
       parent: 13307
       type: Transform
   - uid: 13069
     components:
+    - name: Холодильник
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: -31.5,24.5
       parent: 13307
       type: Transform
   - uid: 13288
     components:
+    - name: Комната механики
+      type: MetaData
     - pos: -4.5,-36.5
       parent: 13307
       type: Transform
@@ -22930,12 +22990,16 @@ entities:
       type: PowerNetworkBattery
   - uid: 13289
     components:
+    - name: Офис НР
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -21.5,-40.5
       parent: 13307
       type: Transform
   - uid: 13490
     components:
+    - name: Криокапсулы
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 25.5,-37.5
       parent: 13307
@@ -22947,12 +23011,16 @@ entities:
       type: Transform
   - uid: 13806
     components:
+    - name: Кабинет психолога
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 18.5,-53.5
       parent: 13307
       type: Transform
   - uid: 14039
     components:
+    - name: Кабинет СИ
+      type: MetaData
     - pos: -62.5,12.5
       parent: 13307
       type: Transform
@@ -22961,24 +23029,32 @@ entities:
       type: PowerNetworkBattery
   - uid: 14144
     components:
+    - name: Атмос 5
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -56.5,56.5
       parent: 13307
       type: Transform
   - uid: 14146
     components:
+    - name: Ботаника
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -35.5,52.5
       parent: 13307
       type: Transform
   - uid: 14327
     components:
+    - name: обсерватория
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 68.5,26.5
       parent: 13307
       type: Transform
   - uid: 14735
     components:
+    - name: Инженерный 5
+      type: MetaData
     - pos: -77.5,12.5
       parent: 13307
       type: Transform
@@ -22987,6 +23063,8 @@ entities:
       type: PowerNetworkBattery
   - uid: 15077
     components:
+    - name: Медицинский З
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 15.5,-41.5
       parent: 13307
@@ -22999,23 +23077,31 @@ entities:
       type: Transform
   - uid: 15560
     components:
+    - name: Карго вспомогательный
+      type: MetaData
     - pos: 10.5,47.5
       parent: 13307
       type: Transform
   - uid: 15671
     components:
+    - name: Утилизаторная стыковка
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 34.5,33.5
       parent: 13307
       type: Transform
   - uid: 15678
     components:
+    - name: Общественный сад
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -2.5,53.5
       parent: 13307
       type: Transform
   - uid: 15938
     components:
+    - name: Каюты сервиса
+      type: MetaData
     - pos: -4.5,52.5
       parent: 13307
       type: Transform
@@ -23027,40 +23113,54 @@ entities:
       type: PowerNetworkBattery
   - uid: 16005
     components:
+    - name: Охранный КПП прибития
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 4.5,62.5
       parent: 13307
       type: Transform
   - uid: 16034
     components:
+    - name: Карго служебный
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 3.5,42.5
       parent: 13307
       type: Transform
   - uid: 16110
     components:
+    - name: Карго склад 1
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 12.5,38.5
       parent: 13307
       type: Transform
   - uid: 16220
     components:
+    - name: Медицинский КПП прибития
+      type: MetaData
     - pos: 5.5,66.5
       parent: 13307
       type: Transform
   - uid: 16229
     components:
+    - name: раздевалка дормитория
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 42.5,-12.5
       parent: 13307
       type: Transform
   - uid: 16267
     components:
+    - name: Отбытие
+      type: MetaData
     - pos: -3.5,-62.5
       parent: 13307
       type: Transform
   - uid: 16886
     components:
+    - name: Коридор мостика Ю
+      type: MetaData
     - pos: -3.5,-6.5
       parent: 13307
       type: Transform
@@ -23072,16 +23172,22 @@ entities:
       type: Transform
   - uid: 17178
     components:
+    - name: Карго приёмная
+      type: MetaData
     - pos: 8.5,38.5
       parent: 13307
       type: Transform
   - uid: 17311
     components:
+    - name: Тех помещения сервиса В
+      type: MetaData
     - pos: -0.5,28.5
       parent: 13307
       type: Transform
   - uid: 17561
     components:
+    - name: Сад тех помещений
+      type: MetaData
     - pos: -38.5,36.5
       parent: 13307
       type: Transform
@@ -23090,12 +23196,16 @@ entities:
       type: PowerNetworkBattery
   - uid: 17599
     components:
+    - name: Атмос 4
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: -64.5,53.5
       parent: 13307
       type: Transform
   - uid: 17705
     components:
+    - name: Медицинский кпп эвакуации
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -8.5,-59.5
       parent: 13307
@@ -23114,18 +23224,24 @@ entities:
       type: Transform
   - uid: 18144
     components:
+    - name: комната доп питания
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -56.5,-23.5
       parent: 13307
       type: Transform
   - uid: 18179
     components:
+    - name: Мед склад
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 27.5,-22.5
       parent: 13307
       type: Transform
   - uid: 18197
     components:
+    - name: Инженерный
+      type: MetaData
     - pos: -55.5,-10.5
       parent: 13307
       type: Transform
@@ -23134,29 +23250,39 @@ entities:
       type: PowerNetworkBattery
   - uid: 18277
     components:
+    - name: Церковь
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -21.5,-71.5
       parent: 13307
       type: Transform
   - uid: 18539
     components:
+    - name: Театр
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -7.5,28.5
       parent: 13307
       type: Transform
   - uid: 18663
     components:
+    - name: Каюта капитана
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 12.5,3.5
       parent: 13307
       type: Transform
   - uid: 18944
     components:
+    - name: Хирургия и палаты
+      type: MetaData
     - pos: 36.5,-42.5
       parent: 13307
       type: Transform
   - uid: 18952
     components:
+    - name: Старый бар
+      type: MetaData
     - pos: -65.5,-32.5
       parent: 13307
       type: Transform
@@ -23165,24 +23291,32 @@ entities:
       type: PowerNetworkBattery
   - uid: 18953
     components:
+    - name: Токсины
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: -25.5,-48.5
       parent: 13307
       type: Transform
   - uid: 19418
     components:
+    - name: дормиторий
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 46.5,-21.5
       parent: 13307
       type: Transform
   - uid: 20353
     components:
+    - name: Офис старого театра
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 48.5,-51.5
       parent: 13307
       type: Transform
   - uid: 20422
     components:
+    - name: вторичное хранилище EVA
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: -32.5,-79.5
       parent: 13307
@@ -23195,12 +23329,16 @@ entities:
       type: Transform
   - uid: 20846
     components:
+    - name: Хранилище
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 27.5,18.5
       parent: 13307
       type: Transform
   - uid: 20992
     components:
+    - name: Инженерный 2
+      type: MetaData
     - pos: -44.5,7.5
       parent: 13307
       type: Transform
@@ -23209,41 +23347,55 @@ entities:
       type: PowerNetworkBattery
   - uid: 21195
     components:
+    - name: Подстанция сервисной В
+      type: MetaData
     - pos: -2.5,35.5
       parent: 13307
       type: Transform
   - uid: 21258
     components:
+    - name: Утилизаторная
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 18.5,26.5
       parent: 13307
       type: Transform
   - uid: 21401
     components:
+    - name: Хранилище плат
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -39.5,12.5
       parent: 13307
       type: Transform
   - uid: 21453
     components:
+    - name: Туалет прибытия
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: -26.5,59.5
       parent: 13307
       type: Transform
   - uid: 21605
     components:
+    - name: солнечные панели СЗ
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -56.5,61.5
       parent: 13307
       type: Transform
   - uid: 21757
     components:
+    - name: свободный офис
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -39.5,26.5
       parent: 13307
       type: Transform
   - uid: 21802
     components:
+    - name: Склад инструментов
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -29.5,14.5
       parent: 13307
@@ -23256,48 +23408,64 @@ entities:
       type: Transform
   - uid: 21851
     components:
+    - name: Ксенобиология
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -24.5,-30.5
       parent: 13307
       type: Transform
   - uid: 21902
     components:
+    - name: Коридор инженерного отдела
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -39.5,21.5
       parent: 13307
       type: Transform
   - uid: 22150
     components:
+    - name: Атмос 1
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: -55.5,24.5
       parent: 13307
       type: Transform
   - uid: 23039
     components:
+    - name: Атмос приёмная
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -44.5,22.5
       parent: 13307
       type: Transform
   - uid: 23364
     components:
+    - name: комната тестов атмоса
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -72.5,-25.5
       parent: 13307
       type: Transform
   - uid: 23593
     components:
+    - name: Морг
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 4.5,-53.5
       parent: 13307
       type: Transform
   - uid: 23596
     components:
+    - name: Медицинский В
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 29.5,-37.5
       parent: 13307
       type: Transform
   - uid: 23867
     components:
+    - name: Ксеноархеология
+      type: MetaData
     - pos: -36.5,-34.5
       parent: 13307
       type: Transform
@@ -23306,48 +23474,64 @@ entities:
       type: PowerNetworkBattery
   - uid: 24106
     components:
+    - name: Коридор Сб
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 31.5,3.5
       parent: 13307
       type: Transform
   - uid: 25222
     components:
+    - name: Карго склад 2
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 8.5,53.5
       parent: 13307
       type: Transform
   - uid: 25280
     components:
+    - name: Комната снаряжения атмоса
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -57.5,32.5
       parent: 13307
       type: Transform
   - uid: 25383
     components:
+    - name: ТЭГ
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -50.5,39.5
       parent: 13307
       type: Transform
   - uid: 25611
     components:
+    - name: Кухня
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -31.5,31.5
       parent: 13307
       type: Transform
   - uid: 25746
     components:
+    - name: Комната снаряжения инжа
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -44.5,-15.5
       parent: 13307
       type: Transform
   - uid: 26657
     components:
+    - name: Коридор Меда и РнД
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 16.5,-22.5
       parent: 13307
       type: Transform
   - uid: 26671
     components:
+    - name: Медицинский 2
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 7.5,-43.5
       parent: 13307
@@ -23359,6 +23543,8 @@ entities:
       type: Transform
   - uid: 27603
     components:
+    - name: Репортёр
+      type: MetaData
     - pos: -27.5,22.5
       parent: 13307
       type: Transform
@@ -23368,8 +23554,18 @@ entities:
       pos: -9.5,-80.5
       parent: 13307
       type: Transform
+  - uid: 28298
+    components:
+    - name: Библиотека
+      type: MetaData
+    - rot: 1.5707963267948966 rad
+      pos: -35.5,-5.5
+      parent: 13307
+      type: Transform
   - uid: 28412
     components:
+    - name: Бар 1
+      type: MetaData
     - pos: -13.5,47.5
       parent: 13307
       type: Transform
@@ -23378,12 +23574,16 @@ entities:
       type: PowerNetworkBattery
   - uid: 28440
     components:
+    - name: Спортзал
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 54.5,-26.5
       parent: 13307
       type: Transform
   - uid: 28549
     components:
+    - name: Уборщики
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: -13.5,51.5
       parent: 13307
@@ -23397,12 +23597,16 @@ entities:
       type: Battery
   - uid: 28714
     components:
+    - name: Генератор гравитации
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -74.5,5.5
       parent: 13307
       type: Transform
   - uid: 29049
     components:
+    - name: Мастерская
+      type: MetaData
     - pos: 10.5,-2.5
       parent: 13307
       type: Transform
@@ -23411,6 +23615,8 @@ entities:
       type: PowerNetworkBattery
   - uid: 29193
     components:
+    - name: Хранилище зап частей
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: -44.5,-10.5
       parent: 13307
@@ -23422,24 +23628,32 @@ entities:
       type: Transform
   - uid: 29378
     components:
+    - name: Суд
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 32.5,-5.5
       parent: 13307
       type: Transform
   - uid: 29414
     components:
+    - name: Тех помещения СЗ
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -40.5,56.5
       parent: 13307
       type: Transform
   - uid: 29504
     components:
+    - name: Инженерный основная 2
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -47.5,-2.5
       parent: 13307
       type: Transform
   - uid: 29568
     components:
+    - name: Офис ГВ
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 25.5,-45.5
       parent: 13307
@@ -23452,11 +23666,15 @@ entities:
       type: Transform
   - uid: 29797
     components:
+    - name: Офис детектива
+      type: MetaData
     - pos: 31.5,13.5
       parent: 13307
       type: Transform
   - uid: 29859
     components:
+    - name: Инженерный 3
+      type: MetaData
     - pos: -50.5,16.5
       parent: 13307
       type: Transform
@@ -23465,12 +23683,16 @@ entities:
       type: PowerNetworkBattery
   - uid: 29895
     components:
+    - name: Инженерный 4
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -66.5,14.5
       parent: 13307
       type: Transform
   - uid: 30085
     components:
+    - name: Бар 2
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -4.5,43.5
       parent: 13307
@@ -23498,12 +23720,16 @@ entities:
       type: Transform
   - uid: 31495
     components:
+    - name: РнД 1
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -10.5,-32.5
       parent: 13307
       type: Transform
   - uid: 31524
     components:
+    - name: Гараж
+      type: MetaData
     - pos: 7.5,-9.5
       parent: 13307
       type: Transform
@@ -23518,12 +23744,16 @@ entities:
       type: Transform
   - uid: 31961
     components:
+    - name: Отходы
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 31.5,55.5
       parent: 13307
       type: Transform
   - uid: 32118
     components:
+    - name: Комната осмотра
+      type: MetaData
     - pos: 25.5,-23.5
       parent: 13307
       type: Transform
@@ -23533,27 +23763,25 @@ entities:
       pos: 42.5,-44.5
       parent: 13307
       type: Transform
-  - uid: 32617
-    components:
-    - pos: -35.5,-5.5
-      parent: 13307
-      type: Transform
-    - loadingNetworkDemand: 60
-      supplyRampPosition: 32.116783
-      type: PowerNetworkBattery
   - uid: 32774
     components:
+    - name: туалет дормитария
+      type: MetaData
     - pos: 26.5,-12.5
       parent: 13307
       type: Transform
   - uid: 32790
     components:
+    - name: Верфь
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: 9.5,78.5
       parent: 13307
       type: Transform
   - uid: 33036
     components:
+    - name: Питание медотсека
+      type: MetaData
     - pos: 4.5,-36.5
       parent: 13307
       type: Transform
@@ -23562,6 +23790,8 @@ entities:
       type: PowerNetworkBattery
   - uid: 33129
     components:
+    - name: Вирусология
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: 37.5,-64.5
       parent: 13307
@@ -23574,6 +23804,8 @@ entities:
       type: Transform
   - uid: 33177
     components:
+    - name: EVA хранилище
+      type: MetaData
     - pos: -11.5,-9.5
       parent: 13307
       type: Transform
@@ -23582,12 +23814,16 @@ entities:
       type: PowerNetworkBattery
   - uid: 33321
     components:
+    - name: Старая кухня
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: 19.5,64.5
       parent: 13307
       type: Transform
   - uid: 33518
     components:
+    - name: Комната клонирования
+      type: MetaData
     - pos: 14.5,-36.5
       parent: 13307
       type: Transform
@@ -23596,25 +23832,23 @@ entities:
       type: PowerNetworkBattery
   - uid: 33619
     components:
+    - name: Коридор дормитория
+      type: MetaData
     - pos: 25.5,-8.5
       parent: 13307
       type: Transform
   - uid: 33705
     components:
+    - name: Старая библиотека
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -41.5,-63.5
       parent: 13307
       type: Transform
-  - uid: 33867
-    components:
-    - pos: -6.5,-14.5
-      parent: 13307
-      type: Transform
-    - loadingNetworkDemand: 35
-      supplyRampPosition: 18.303307
-      type: PowerNetworkBattery
   - uid: 34008
     components:
+    - name: Офис КМ
+      type: MetaData
     - pos: 26.5,39.5
       parent: 13307
       type: Transform
@@ -23625,11 +23859,15 @@ entities:
       type: Transform
   - uid: 34541
     components:
+    - name: Коридор мостика СВ
+      type: MetaData
     - pos: 17.5,25.5
       parent: 13307
       type: Transform
   - uid: 35066
     components:
+    - name: Сервер РнД
+      type: MetaData
     - rot: 1.5707963267948966 rad
       pos: -21.5,-50.5
       parent: 13307
@@ -23642,37 +23880,51 @@ entities:
       type: Transform
   - uid: 35536
     components:
+    - name: КПП отбытия
+      type: MetaData
     - pos: 6.5,-72.5
       parent: 13307
       type: Transform
   - uid: 35607
     components:
+    - name: Аномалистика
+      type: MetaData
     - pos: -16.5,-54.5
       parent: 13307
       type: Transform
   - uid: 35741
     components:
+    - name: Робототехника
+      type: MetaData
     - pos: -3.5,-44.5
       parent: 13307
       type: Transform
   - uid: 35743
     components:
+    - name: РнД 2
+      type: MetaData
     - rot: -1.5707963267948966 rad
       pos: -11.5,-52.5
       parent: 13307
       type: Transform
   - uid: 36004
     components:
+    - name: Приёмная
+      type: MetaData
     - pos: 46.5,25.5
       parent: 13307
       type: Transform
   - uid: 36319
     components:
+    - name: ДАМ и сингулярность
+      type: MetaData
     - pos: -66.5,-4.5
       parent: 13307
       type: Transform
   - uid: 36647
     components:
+    - name: Пристройка
+      type: MetaData
     - pos: 77.5,-41.5
       parent: 13307
       type: Transform
@@ -23683,31 +23935,43 @@ entities:
       type: Transform
   - uid: 37279
     components:
+    - name: ИИ 2
+      type: MetaData
     - pos: -118.5,20.5
       parent: 13307
       type: Transform
   - uid: 37280
     components:
+    - name: Маршрутизаторы
+      type: MetaData
     - pos: -123.5,44.5
       parent: 13307
       type: Transform
   - uid: 37281
     components:
+    - name: Телекоммуникация
+      type: MetaData
     - pos: -113.5,44.5
       parent: 13307
       type: Transform
   - uid: 37294
     components:
+    - name: ИИ 1
+      type: MetaData
     - pos: -114.5,27.5
       parent: 13307
       type: Transform
   - uid: 37418
     components:
+    - name: Комната ИИ
+      type: MetaData
     - pos: -118.5,51.5
       parent: 13307
       type: Transform
   - uid: 37657
     components:
+    - name: ИИ 3
+      type: MetaData
     - pos: -122.5,27.5
       parent: 13307
       type: Transform
@@ -23781,6 +24045,8 @@ entities:
   entities:
   - uid: 42114
     components:
+    - name: Пермабриг
+      type: MetaData
     - pos: 91.5,4.5
       parent: 13307
       type: Transform
@@ -23788,6 +24054,8 @@ entities:
   entities:
   - uid: 2227
     components:
+    - name: Парк
+      type: MetaData
     - rot: 3.141592653589793 rad
       pos: -1.5,-6.5
       parent: 13307
@@ -33523,11 +33791,6 @@ entities:
     - pos: -71.5,35.5
       parent: 13307
       type: Transform
-  - uid: 440
-    components:
-    - pos: -70.5,35.5
-      parent: 13307
-      type: Transform
   - uid: 441
     components:
     - pos: -72.5,36.5
@@ -33551,11 +33814,6 @@ entities:
   - uid: 663
     components:
     - pos: -71.5,34.5
-      parent: 13307
-      type: Transform
-  - uid: 666
-    components:
-    - pos: -72.5,35.5
       parent: 13307
       type: Transform
   - uid: 9839
@@ -33942,6 +34200,18 @@ entities:
   - uid: 33921
     components:
     - pos: -71.5,49.5
+      parent: 13307
+      type: Transform
+- proto: AtmosFixPlasmaMarker
+  entities:
+  - uid: 440
+    components:
+    - pos: -70.5,35.5
+      parent: 13307
+      type: Transform
+  - uid: 666
+    components:
+    - pos: -72.5,35.5
       parent: 13307
       type: Transform
 - proto: Autolathe
@@ -37240,7 +37510,7 @@ entities:
     - pos: 59.510033,-9.480142
       parent: 13307
       type: Transform
-    - type: ItemCooldown
+    - type: UseDelay
 - proto: BoxSechud
   entities:
   - uid: 33264
@@ -37443,6 +37713,18 @@ entities:
       type: Transform
     - linkedPorts:
         7281:
+        - Start: Close
+        - Timer: AutoClose
+        - Timer: Open
+      type: DeviceLinkSource
+  - uid: 28131
+    components:
+    - rot: 3.141592653589793 rad
+      pos: 53.5,-1.5
+      parent: 13307
+      type: Transform
+    - linkedPorts:
+        24506:
         - Start: Close
         - Timer: AutoClose
         - Timer: Open
@@ -37771,6 +38053,11 @@ entities:
   - uid: 576
     components:
     - pos: 49.5,11.5
+      parent: 13307
+      type: Transform
+  - uid: 600
+    components:
+    - pos: -39.5,28.5
       parent: 13307
       type: Transform
   - uid: 608
@@ -38325,7 +38612,7 @@ entities:
       type: Transform
   - uid: 2348
     components:
-    - pos: 57.5,14.5
+    - pos: -38.5,28.5
       parent: 13307
       type: Transform
   - uid: 2387
@@ -39106,6 +39393,11 @@ entities:
   - uid: 4782
     components:
     - pos: -82.5,14.5
+      parent: 13307
+      type: Transform
+  - uid: 4792
+    components:
+    - pos: -39.5,26.5
       parent: 13307
       type: Transform
   - uid: 4794
@@ -57433,6 +57725,11 @@ entities:
     - pos: 25.5,-9.5
       parent: 13307
       type: Transform
+  - uid: 28290
+    components:
+    - pos: -39.5,27.5
+      parent: 13307
+      type: Transform
   - uid: 28296
     components:
     - pos: 22.5,-1.5
@@ -57453,6 +57750,16 @@ entities:
     - pos: 53.5,-6.5
       parent: 13307
       type: Transform
+  - uid: 28324
+    components:
+    - pos: -37.5,28.5
+      parent: 13307
+      type: Transform
+  - uid: 28326
+    components:
+    - pos: -37.5,27.5
+      parent: 13307
+      type: Transform
   - uid: 28332
     components:
     - pos: 74.5,-44.5
@@ -57461,6 +57768,11 @@ entities:
   - uid: 28338
     components:
     - pos: 22.5,-5.5
+      parent: 13307
+      type: Transform
+  - uid: 28342
+    components:
+    - pos: -37.5,26.5
       parent: 13307
       type: Transform
   - uid: 28343
@@ -57523,9 +57835,19 @@ entities:
     - pos: 35.5,-69.5
       parent: 13307
       type: Transform
+  - uid: 28372
+    components:
+    - pos: -38.5,33.5
+      parent: 13307
+      type: Transform
   - uid: 28377
     components:
     - pos: -9.5,28.5
+      parent: 13307
+      type: Transform
+  - uid: 28382
+    components:
+    - pos: -38.5,32.5
       parent: 13307
       type: Transform
   - uid: 28387
@@ -77287,11 +77609,6 @@ entities:
   - uid: 1944
     components:
     - pos: 50.5,8.5
-      parent: 13307
-      type: Transform
-  - uid: 1945
-    components:
-    - pos: 57.5,14.5
       parent: 13307
       type: Transform
   - uid: 1958
@@ -101149,32 +101466,13 @@ entities:
     - pos: 35.5,-6.5
       parent: 13307
       type: Transform
-    - fixtures:
-        fix1:
-          shape: !type:PolygonShape
-            radius: 0.01
-            vertices:
-            - -0.25,-0.48
-            - 0.25,-0.48
-            - 0.25,0.48
-            - -0.25,0.48
-          mask:
-          - Impassable
-          - TableLayer
-          - LowImpassable
-          layer:
-          - BulletImpassable
-          - Opaque
-          density: 75
-          hard: True
-          restitution: 0
-          friction: 0.4
-      type: Fixtures
     - air:
         volume: 200
         immutable: False
         temperature: 293.1496
         moles:
+        - 1.9456291
+        - 7.319271
         - 0
         - 0
         - 0
@@ -101185,13 +101483,7 @@ entities:
         - 0
         - 0
         - 0
-        - 0
-        - 0
-      open: True
-      removedMasks: 20
       type: EntityStorage
-    - isPlaceable: True
-      type: PlaceableSurface
   - uid: 9899
     components:
     - pos: 36.5,-6.5
@@ -105467,7 +105759,7 @@ entities:
     - pos: 48.53298,-13.428202
       parent: 13307
       type: Transform
-    - type: ItemCooldown
+    - type: UseDelay
 - proto: ClothingBackpackDuffelBrigmedic
   entities:
   - uid: 1842
@@ -105737,13 +106029,11 @@ entities:
     - canCollide: False
       type: Physics
     - type: InsideEntityStorage
-  - uid: 31196
+  - uid: 28469
     components:
-    - pos: 34.451492,0.53689444
+    - pos: 34.431522,0.096880555
       parent: 13307
       type: Transform
-    - canCollide: False
-      type: Physics
 - proto: ClothingEyesHudDiagnostic
   entities:
   - uid: 4391
@@ -121651,13 +121941,10 @@ entities:
     - type: ActiveEmergencyLight
   - uid: 2465
     components:
-    - rot: 1.5707963267948966 rad
-      pos: 20.5,9.5
+    - rot: -1.5707963267948966 rad
+      pos: 24.5,9.5
       parent: 13307
       type: Transform
-    - enabled: True
-      type: PointLight
-    - type: ActiveEmergencyLight
   - uid: 2466
     components:
     - pos: -11.5,16.5
@@ -121683,15 +121970,6 @@ entities:
   - uid: 2704
     components:
     - pos: 39.5,23.5
-      parent: 13307
-      type: Transform
-    - enabled: True
-      type: PointLight
-    - type: ActiveEmergencyLight
-  - uid: 2707
-    components:
-    - rot: 1.5707963267948966 rad
-      pos: -1.5,-28.5
       parent: 13307
       type: Transform
     - enabled: True
@@ -122351,14 +122629,6 @@ entities:
     - enabled: True
       type: PointLight
     - type: ActiveEmergencyLight
-  - uid: 6556
-    components:
-    - pos: -11.5,46.5
-      parent: 13307
-      type: Transform
-    - enabled: True
-      type: PointLight
-    - type: ActiveEmergencyLight
   - uid: 6714
     components:
     - pos: -65.5,60.5
@@ -122977,6 +123247,12 @@ entities:
     - pos: 27.5,2.5
       parent: 13307
       type: Transform
+  - uid: 20978
+    components:
+    - rot: -1.5707963267948966 rad
+      pos: -9.5,80.5
+      parent: 13307
+      type: Transform
   - uid: 21069
     components:
     - rot: 1.5707963267948966 rad
@@ -123001,15 +123277,6 @@ entities:
       pos: -30.5,-44.5
       parent: 13307
       type: Transform
-  - uid: 24073
-    components:
-    - rot: -1.5707963267948966 rad
-      pos: -9.5,81.5
-      parent: 13307
-      type: Transform
-    - enabled: True
-      type: PointLight
-    - type: ActiveEmergencyLight
   - uid: 25693
     components:
     - pos: 25.5,-24.5
@@ -123018,6 +123285,17 @@ entities:
     - enabled: True
       type: PointLight
     - type: ActiveEmergencyLight
+  - uid: 27512
+    components:
+    - rot: -1.5707963267948966 rad
+      pos: 0.5,-27.5
+      parent: 13307
+      type: Transform
+  - uid: 28413
+    components:
+    - pos: -12.5,46.5
+      parent: 13307
+      type: Transform
   - uid: 28558
     components:
     - rot: -1.5707963267948966 rad
@@ -124110,7 +124388,7 @@ entities:
     - pos: 51.5,7.5
       parent: 13307
       type: Transform
-    - name: Варден
+    - name: Офис вардена
       type: FaxMachine
   - uid: 28527
     components:
@@ -198744,6 +199022,11 @@ entities:
       type: Paper
 - proto: PaperBin10
   entities:
+  - uid: 6556
+    components:
+    - pos: 34.5,0.5
+      parent: 13307
+      type: Transform
   - uid: 19392
     components:
     - pos: -16.5,-40.5
@@ -199673,6 +199956,13 @@ entities:
   - uid: 19963
     components:
     - pos: -49.5,24.5
+      parent: 13307
+      type: Transform
+    - joinedGrid: 13307
+      type: AtmosDevice
+  - uid: 28059
+    components:
+    - pos: -59.5,61.5
       parent: 13307
       type: Transform
     - joinedGrid: 13307
@@ -203700,6 +203990,12 @@ entities:
       type: Transform
     - powerLoad: 0
       type: ApcPowerReceiver
+  - uid: 873
+    components:
+    - rot: 3.141592653589793 rad
+      pos: 9.5,-8.5
+      parent: 13307
+      type: Transform
   - uid: 874
     components:
     - rot: 1.5707963267948966 rad
@@ -203911,6 +204207,11 @@ entities:
     components:
     - rot: 1.5707963267948966 rad
       pos: 61.5,29.5
+      parent: 13307
+      type: Transform
+  - uid: 2707
+    components:
+    - pos: -10.5,24.5
       parent: 13307
       type: Transform
   - uid: 2782
@@ -204156,11 +204457,9 @@ entities:
       type: Transform
   - uid: 4787
     components:
-    - pos: -10.5,24.5
+    - pos: 7.5,-18.5
       parent: 13307
       type: Transform
-    - powerLoad: 0
-      type: ApcPowerReceiver
   - uid: 4797
     components:
     - rot: 3.141592653589793 rad
@@ -205954,14 +206253,6 @@ entities:
     - pos: 32.5,32.5
       parent: 13307
       type: Transform
-  - uid: 20978
-    components:
-    - rot: 3.141592653589793 rad
-      pos: 37.5,4.5
-      parent: 13307
-      type: Transform
-    - powerLoad: 0
-      type: ApcPowerReceiver
   - uid: 21149
     components:
     - rot: 3.141592653589793 rad
@@ -206338,6 +206629,12 @@ entities:
       type: Transform
     - powerLoad: 0
       type: ApcPowerReceiver
+  - uid: 24073
+    components:
+    - rot: -1.5707963267948966 rad
+      pos: 37.5,5.5
+      parent: 13307
+      type: Transform
   - uid: 24116
     components:
     - pos: 15.5,-48.5
@@ -206362,11 +206659,10 @@ entities:
       type: ApcPowerReceiver
   - uid: 24367
     components:
-    - pos: 7.5,-18.5
+    - rot: 1.5707963267948966 rad
+      pos: -1.5,-27.5
       parent: 13307
       type: Transform
-    - powerLoad: 0
-      type: ApcPowerReceiver
   - uid: 24379
     components:
     - rot: 3.141592653589793 rad
@@ -206774,14 +207070,6 @@ entities:
       pos: 33.5,-8.5
       parent: 13307
       type: Transform
-  - uid: 27512
-    components:
-    - rot: 1.5707963267948966 rad
-      pos: -1.5,-28.5
-      parent: 13307
-      type: Transform
-    - powerLoad: 0
-      type: ApcPowerReceiver
   - uid: 27532
     components:
     - rot: -1.5707963267948966 rad
@@ -207189,14 +207477,6 @@ entities:
     components:
     - rot: 1.5707963267948966 rad
       pos: 13.5,37.5
-      parent: 13307
-      type: Transform
-    - powerLoad: 0
-      type: ApcPowerReceiver
-  - uid: 30668
-    components:
-    - rot: 3.141592653589793 rad
-      pos: 10.5,-8.5
       parent: 13307
       type: Transform
     - powerLoad: 0
@@ -220702,11 +220982,6 @@ entities:
     - pos: 11.5,60.5
       parent: 13307
       type: Transform
-  - uid: 33473
-    components:
-    - pos: -32.5,-30.5
-      parent: 13307
-      type: Transform
   - uid: 33502
     components:
     - pos: -50.5,-16.5
@@ -224616,7 +224891,7 @@ entities:
         3530:
         - Pressed: Toggle
       type: DeviceLinkSource
-    - type: ItemCooldown
+    - type: UseDelay
   - uid: 8305
     components:
     - rot: 1.5707963267948966 rad
@@ -231208,6 +231483,8 @@ entities:
       type: Transform
   - uid: 18502
     components:
+    - name: тех помещения СВ
+      type: MetaData
     - pos: 7.5,60.5
       parent: 13307
       type: Transform
@@ -232275,17 +232552,6 @@ entities:
       nameSet: True
       id: север библиотеки
       type: SurveillanceCamera
-  - uid: 873
-    components:
-    - rot: 3.141592653589793 rad
-      pos: -10.5,24.5
-      parent: 13307
-      type: Transform
-    - setupAvailableNetworks:
-      - SurveillanceCameraGeneral
-      nameSet: True
-      id: Коридор (север)
-      type: SurveillanceCamera
   - uid: 915
     components:
     - pos: -2.5,-81.5
@@ -232352,15 +232618,10 @@ entities:
       type: SurveillanceCamera
   - uid: 1851
     components:
-    - rot: 1.5707963267948966 rad
-      pos: -17.5,17.5
+    - rot: 3.141592653589793 rad
+      pos: -9.5,24.5
       parent: 13307
       type: Transform
-    - setupAvailableNetworks:
-      - SurveillanceCameraGeneral
-      nameSet: True
-      id: Коридор (запад, мостик)
-      type: SurveillanceCamera
   - uid: 2035
     components:
     - rot: 3.141592653589793 rad
@@ -232529,15 +232790,10 @@ entities:
       type: SurveillanceCamera
   - uid: 4073
     components:
-    - rot: 3.141592653589793 rad
-      pos: 7.5,-18.5
+    - rot: -1.5707963267948966 rad
+      pos: -19.5,16.5
       parent: 13307
       type: Transform
-    - setupAvailableNetworks:
-      - SurveillanceCameraGeneral
-      nameSet: True
-      id: Коридор (юг, медбей)
-      type: SurveillanceCamera
   - uid: 4325
     components:
     - pos: 0.5,67.5
@@ -232749,6 +233005,12 @@ entities:
       nameSet: True
       id: Коридор (запад)
       type: SurveillanceCamera
+  - uid: 28134
+    components:
+    - rot: 3.141592653589793 rad
+      pos: 9.5,-18.5
+      parent: 13307
+      type: Transform
   - uid: 38158
     components:
     - rot: 3.141592653589793 rad
@@ -233546,16 +233808,6 @@ entities:
       nameSet: True
       id: Гидропоника
       type: SurveillanceCamera
-  - uid: 4792
-    components:
-    - pos: -11.5,36.5
-      parent: 13307
-      type: Transform
-    - setupAvailableNetworks:
-      - SurveillanceCameraService
-      nameSet: True
-      id: Бар
-      type: SurveillanceCamera
   - uid: 5282
     components:
     - rot: 1.5707963267948966 rad
@@ -233578,6 +233830,11 @@ entities:
       nameSet: True
       id: Театр
       type: SurveillanceCamera
+  - uid: 28276
+    components:
+    - pos: -10.5,36.5
+      parent: 13307
+      type: Transform
   - uid: 30789
     components:
     - rot: 1.5707963267948966 rad
@@ -242587,11 +242844,6 @@ entities:
       pos: 84.5,2.5
       parent: 13307
       type: Transform
-  - uid: 600
-    components:
-    - pos: 57.5,14.5
-      parent: 13307
-      type: Transform
   - uid: 634
     components:
     - pos: 71.5,-5.5
@@ -243359,6 +243611,12 @@ entities:
     components:
     - rot: 1.5707963267948966 rad
       pos: 68.5,24.5
+      parent: 13307
+      type: Transform
+  - uid: 3329
+    components:
+    - rot: 1.5707963267948966 rad
+      pos: 57.5,14.5
       parent: 13307
       type: Transform
   - uid: 3351

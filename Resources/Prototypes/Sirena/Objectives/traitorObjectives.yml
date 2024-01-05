@@ -3,8 +3,6 @@
   parent: BaseTraitorStealObjective
   id: AnomalyPinpointerStealObjective
   components:
-  - type: NotJobRequirement
-    job: ResearchDirector
   - type: StealCondition
-    prototype: AnomalyPinpointer
+    stealGroup: AnomalyPinpointer
     owner: job-name-rd
