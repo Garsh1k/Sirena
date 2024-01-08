@@ -12,7 +12,7 @@
     - type: RandomMetadata
       nameSegments:
       - NamesFirstMilitary
-      - NamesLastERTCallsign
+      - NamesLastMilitary
     - type: RandomHumanoidAppearance
       randomizeName: false
 
@@ -25,7 +25,7 @@
     - type: RandomMetadata
       nameSegments:
       - NamesFirstMilitary
-      - NamesLastERTCallsign
+      - NamesLastMilitary
     - type: RandomHumanoidSpawner
       settings: CBURNUnitSirena
 
