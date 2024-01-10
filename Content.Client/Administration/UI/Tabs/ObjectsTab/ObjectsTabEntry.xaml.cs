@@ -9,11 +9,11 @@ public sealed partial class ObjectsTabEntry : ContainerButton
 {
     public NetEntity AssocEntity;
 
-    public ObjectsTabEntry(string name, NetEntity euid)
+    public ObjectsTabEntry(string name, NetEntity nent)
     {
         RobustXamlLoader.Load(this);
-        AssocEntity = euid;
-        EIDLabel.Text = euid.ToString();
+        AssocEntity = nent;
+        EIDLabel.Text = nent.ToString();
         NameLabel.Text = name;
     }
 }
