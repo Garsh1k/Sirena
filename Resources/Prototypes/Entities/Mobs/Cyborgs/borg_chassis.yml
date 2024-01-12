@@ -181,12 +181,10 @@
     noMindState: janitor_e_r
   - type: IntrinsicRadioTransmitter
     channels:
-    - Binary
     - Service
     - Common
   - type: ActiveRadio
     channels:
-    - Binary
     - Service
     - Common
   - type: SolutionScanner
@@ -239,12 +237,10 @@
     noMindState: medical_e_r
   - type: IntrinsicRadioTransmitter
     channels:
-    - Binary
     - Medical
     - Common
   - type: ActiveRadio
     channels:
-    - Binary
     - Medical
     - Common
   - type: SolutionScanner
@@ -297,12 +293,10 @@
     noMindState: service_e_r
   - type: IntrinsicRadioTransmitter
     channels:
-    - Binary
     - Service
     - Common
   - type: ActiveRadio
     channels:
-    - Binary
     - Service
     - Common
   - type: ShowHungerIcons
