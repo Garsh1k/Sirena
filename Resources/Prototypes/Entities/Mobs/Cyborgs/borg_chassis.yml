@@ -309,3 +309,5 @@
     - part-container
     - cell_slot
     node: service
+  - type: Inventory
+    templateId: borgTall
