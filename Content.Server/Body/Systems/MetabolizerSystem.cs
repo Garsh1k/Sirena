@@ -171,7 +171,7 @@ namespace Content.Server.Body.Systems
                     // but should probably still remove reagents.
                     if (EntityManager.TryGetComponent<MobStateComponent>(solutionEntityUid.Value, out var state))
                     {
-                        if (_mobStateSystem.IsDead(solutionEntityUid.Value, state) && !proto.MetaboliseWhileDead)
+                        if (!proto.WorksOnTheDead && _mobStateSystem.IsDead(solutionEntityUid.Value, state))
                             continue;
                     }
 
