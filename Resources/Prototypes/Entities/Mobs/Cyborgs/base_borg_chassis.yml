@@ -122,11 +122,6 @@
   - type: Speech
     speechVerb: Robotic
     speechSounds: Pai
-  - type: Construction
-    graph: Cyborg
-    containers:
-    - part-container
-    - cell_slot
   - type: Lock
     locked: true
   - type: ActivatableUIRequiresLock
@@ -200,28 +195,28 @@
     access: [["Command"], ["Research"]]
   - type: ShowSecurityIcons
 
-- type: entity
-  id: BaseBorgChassisSyndicate
-  parent: BaseBorgChassis
-  abstract: true
-  components:
-    - type: NpcFactionMember
-      factions:
-        - Syndicate
-    - type: Access
-      tags:
-       - NuclearOperative
-       - SyndicateAgent
-    - type: AccessReader
-      access: [["SyndicateAgent"], ["NuclearOperative"]]
-    - type: SiliconLawProvider
-      laws: SyndicateStatic
-    - type: IntrinsicRadioTransmitter
-      channels:
-        - Binary
-        - Syndicate
-    - type: ActiveRadio
-      channels:
-        - Syndicate
-    - type: ShowSyndicateIcons
-    - type: MovementAlwaysTouching
+# - type: entity
+  # id: BaseBorgChassisSyndicate
+  # parent: BaseBorgChassis
+  # abstract: true
+  # components:
+    # - type: NpcFactionMember
+      # factions:
+        # - Syndicate
+    # - type: Access
+      # tags:
+       # - NuclearOperative
+       # - SyndicateAgent
+    # - type: AccessReader
+      # access: [["SyndicateAgent"], ["NuclearOperative"]]
+    # - type: SiliconLawProvider
+      # laws: SyndicateStatic
+    # - type: IntrinsicRadioTransmitter
+      # channels:
+        # - Binary
+        # - Syndicate
+    # - type: ActiveRadio
+      # channels:
+        # - Syndicate
+    # - type: ShowSyndicateIcons
+    # - type: MovementAlwaysTouching
