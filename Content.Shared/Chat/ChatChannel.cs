@@ -88,7 +88,7 @@ namespace Content.Shared.Chat
         /// <summary>
         ///     Collective mind channel for entities who have comp.
         /// </summary>
-        CollectiveMind = 1 << 14,
+        CollectiveMind = 1 << 15,
 
         /// <summary>
         ///     Channels considered to be IC.
