@@ -89,11 +89,16 @@
         /// </summary>
         EditNotes = 1 << 14,
 
+		/// <summary>
+        ///     Lets you Massban, on SS14.Admin
+        /// </summary>
+        MassBan = 1 << 15,
+
         /// <summary>
         ///		Sirena add. Uploading files to the server. 
         ///		GMs, learn how to work with git and don't break the server!
         /// </summary>
-        UploadFiles = 1 << 15,
+        UploadFiles = 1 << 16,
 
         /// <summary>
         ///     Dangerous host permissions like scsi.
