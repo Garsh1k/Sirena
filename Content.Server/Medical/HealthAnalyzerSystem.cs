@@ -189,14 +189,20 @@ public sealed class HealthAnalyzerSystem : EntitySystem
             bleeding = bloodstream.BleedAmount > 0;
         }
 
-
+        var isAdvansed = false;
+        if (TryComp<HealthAnalyzerComponent>(healthAnalyzer, out var healthComp))
+        {
+            isAdvansed = healthComp.IsAdvanced;
+        }
 
         _uiSystem.SendUiMessage(ui, new HealthAnalyzerScannedUserMessage(
             GetNetEntity(target),
             bodyTemperature,
             bloodAmount,
             scanMode,
-            bleeding
+            bleeding,
+            null,
+            isAdvansed
         ));
     }
 }
