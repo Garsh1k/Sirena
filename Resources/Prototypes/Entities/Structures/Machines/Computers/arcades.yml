@@ -72,6 +72,7 @@
     - PlushieRouny
     - PlushieBee
     - PlushieSlime
+    - BalloonNT
     - BalloonCorgi
     - ToySword
     - CrayonBox
@@ -88,6 +89,7 @@
     - PlushieHampter
     - PlushiePenguin
     - PlushieHuman
+    - ClothingHeadHatCowboyRed
     - PlushieRouter #Sirena Router
   - type: WiresPanel
   - type: Wires

@@ -30,8 +30,8 @@ public sealed class StatusIconSystem : SharedStatusIconSystem
         _ghostQuery = GetEntityQuery<GhostComponent>();
         _spriteQuery = GetEntityQuery<SpriteComponent>();
 
-        _configuration.OnValueChanged(CCVars.LocalStatusIconsEnabled, OnLocalStatusIconChanged, true);
-        _configuration.OnValueChanged(CCVars.GlobalStatusIconsEnabled, OnGlobalStatusIconChanged, true);
+        Subs.CVar(_configuration, CCVars.LocalStatusIconsEnabled, OnLocalStatusIconChanged, true);
+        Subs.CVar(_configuration, CCVars.GlobalStatusIconsEnabled, OnGlobalStatusIconChanged, true);
     }
 
     public override void Shutdown()
