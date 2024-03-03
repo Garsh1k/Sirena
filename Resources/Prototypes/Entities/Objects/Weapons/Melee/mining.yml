@@ -87,7 +87,6 @@
     speed: 0.75
     useSound:
       path: /Audio/Items/crowbar.ogg
-  - type: TilePrying
   - type: Tag
     tags:
     - Knife
