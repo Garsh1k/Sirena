@@ -68,12 +68,10 @@
     noMindState: science_e_r
   - type: IntrinsicRadioTransmitter
     channels:
-    - Binary
     - Science
     - Common
   - type: ActiveRadio
     channels:
-    - Binary
     - Science
     - Common
   - type: MovementIgnoreGravity
@@ -122,12 +120,10 @@
     noMindState: Sec_e_r
   - type: IntrinsicRadioTransmitter
     channels:
-    - Binary
     - Security
     - Common
   - type: ActiveRadio
     channels:
-    - Binary
     - Security
     - Common
   - type: ShowSecurityIcons

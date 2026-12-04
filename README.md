@@ -1,4 +1,4 @@
-<p align="center"> <img alt="Space Station 14" width="500" height="154" src="https://codeberg.org/Sirena/Sirena_website/raw/commit/2251dfb284b514df7adce6c558ca92f7c18cfa10/static/images/logo.png" /></p>
+<p align="center"> <img alt="Space Station 14" width="500" height="154" src="https://codeberg.org/Sirena/SS14-Sirena/raw/branch/master/Resources/Textures/Logo/logo.png" /></p>
 
 Space Station 14 это ремейк SS13, который работает на собственном движке [Robust Toolbox](https://github.com/space-wizards/RobustToolbox), написанном на C#.
 
@@ -6,7 +6,7 @@ Space Station 14 это ремейк SS13, который работает на 
 
 ## Ссылки
 
-[Наш Discord](https://discord.station14.ru) | [Наша Вики](https://wiki.station14.ru) | [Steam](https://store.steampowered.com/app/1255460/Space_Station_14/) | [Клиент без Steam](https://spacestation14.io/about/nightlies/) | [Основной репозиторий](https://github.com/space-wizards/space-station-14)
+[Наш Discord](https://discord.gg/fRxzJGFAsG) | [Наша Вики](https://sites.google.com/view/sirena-webs/главная-страница) | [Steam](https://store.steampowered.com/app/2585480/Space_Station_Multiverse/) | [Клиент без Steam](https://spacestationmultiverse.com/downloads/) | [Основной репозиторий](https://github.com/space-syndicate/space-station-14)
 
 ## Документация
 
@@ -14,7 +14,8 @@ Space Station 14 это ремейк SS13, который работает на 
 
 ## Контрибьют
 
-В случае если вы хотите добавить новый контент будет лучше, если сначала вы предложите его в [основной репозиторий](https://github.com/space-wizards/space-station-14) или обсудите его необходимость на нашем сервере [Discord](https://discord.station14.ru).
+Мы рады принять вклад от любого человека. Заходите в Discord, если хотите помочь. У нас есть [список проблем](https://codeberg.org/Sirena/SS14-Sirena/issues), которые нужно решить, и любой может за них взяться. Не бойтесь просить о помощи!
+Только убедитесь, что ваши изменения и PRы соответствуют [руководству по контрибьюту](https://docs.spacestation14.com/en/general-development/codebase-info/pull-request-guidelines.html).
 
 ## Сборка
 
@@ -36,6 +37,6 @@ Space Station 14 это ремейк SS13, который работает на 
 [![status-badge](https://ci.codeberg.org/api/badges/Sirena/SS14-Sirena/status.svg)](https://ci.codeberg.org/Sirena/SS14-Sirena)-->
 
 ## Feedback/обратная связь
-If you notice that any license is infringing, please report it immediately either on Neko Dar#8948 in discord, or at email sirena.server@mail.ru
+If you notice that any license is infringing, please report it immediately either on nekodar(783449596986785832) in discord, or at email sirena.server@mail.ru
 
-Если вы заметили, что какая либо лицензия нарушает права, просьба немедленно сообщить об этом или в дискорд Neko Dar#8948, или на почту sirena.server@mail.ru
+Если вы заметили, что какая либо лицензия нарушает права, просьба немедленно сообщить об этом или в дискорд nekodar(783449596986785832), или на почту sirena.server@mail.ru

@@ -46,6 +46,7 @@ job-name-boxer = боксёр
 job-name-zookeeper = зоотехник
 ## Sirena add
 job-name-cburn = ОБХАЗ 
+job-name-visitor = посетитель
 # Role timers - Make these alphabetical or I cut you
 JobAtmosphericTechnician = атмосферный техник
 JobBartender = бармен
@@ -92,5 +93,6 @@ JobServiceWorker = сервисный работник
 JobStationEngineer = инженер
 JobTechnicalAssistant = технический ассистент
 JobWarden = смотритель
+JobVisitor = посетитель
 JobBoxer = боксёр
 JobZookeeper = зоотехник

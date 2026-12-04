@@ -5,10 +5,10 @@
   description: Night vision device. Provides an image of the terrain in low-light conditions.
   components:
   - type: Sprite
-    sprite: Clothing/Eyes/Glasses/ninjavisor.rsi
+    sprite: Sirena/Clothing/Eyes/nvg.rsi
     state: icon
   - type: Clothing
-    sprite: Clothing/Eyes/Glasses/ninjavisor.rsi
+    sprite: Sirena/Clothing/Eyes/nvg.rsi
     quickEquip: true
     slots: [ Eyes ]
   - type: Item
@@ -55,8 +55,10 @@
   - type: Clothing
     sprite: Sirena/Clothing/Eyes/squadronvisor.rsi
   - type: ShowSecurityIcons
-  - type: ClothingGrantComponent  
-    component:
-    - type: ShowHealthBars
-      damageContainer: Biological
   - type: FlashImmunity
+  - type: ShowHealthBars
+    damageContainers: 
+    - Biological
+  - type: ShowHealthIcons
+    damageContainers: 
+    - Biological

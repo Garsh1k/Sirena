@@ -6,6 +6,8 @@
   description: A flying leviathan, loosely related to space carps.
   abstract: true
   components:
+  - type: Bloodstream
+    bloodMaxVolume: 650
   - type: GhostRole
     allowMovement: true
     allowSpeech: true
@@ -123,6 +125,10 @@
   - type: NightVision
     isToggle: true
     color: "#808080"
+  - type: CollectiveMind
+    channel: CarpCollectiveMind
+    showRank: true
+    rankName: collective-mind-dragon-rank
   - type: Tag
     tags:
     - CannotSuicide
