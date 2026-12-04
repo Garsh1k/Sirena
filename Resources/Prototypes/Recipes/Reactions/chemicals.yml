@@ -10,7 +10,6 @@
 
 - type: reaction
   id: CelluloseBreakdown
-  source: true
   requiredMixerCategories:
   - Electrolysis
   reactants:
@@ -218,7 +217,6 @@
 
 - type: reaction
   id: TableSaltBreakdown
-  source: true
   requiredMixerCategories:
   - Electrolysis
   reactants:
@@ -457,7 +455,6 @@
     SodiumHydroxide: 2
 
 - type: reaction
-  minTemp: 310
   id: Fersilicite
   reactants:
     Iron:

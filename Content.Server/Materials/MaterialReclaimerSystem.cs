@@ -1,5 +1,6 @@
-﻿using Content.Server.Chemistry.Containers.EntitySystems;
+﻿using System.Linq;
 using Content.Server.Chemistry.EntitySystems;
+using Content.Server.Construction;
 using Content.Server.Fluids.EntitySystems;
 using Content.Server.GameTicking;
 using Content.Server.Nutrition.EntitySystems;
@@ -10,6 +11,7 @@ using Content.Server.Wires;
 using Content.Shared.Body.Systems;
 using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.Components.SolutionManager;
+using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.IdentityManagement;
 using Content.Shared.Interaction;
 using Content.Shared.Interaction.Events;
@@ -18,7 +20,6 @@ using Content.Shared.Mind;
 using Robust.Server.GameObjects;
 using Robust.Shared.Player;
 using Robust.Shared.Utility;
-using System.Linq;
 
 namespace Content.Server.Materials;
 
@@ -42,34 +43,48 @@ public sealed class MaterialReclaimerSystem : SharedMaterialReclaimerSystem
         base.Initialize();
 
         SubscribeLocalEvent<MaterialReclaimerComponent, ComponentStartup>(OnStartup);
+        SubscribeLocalEvent<MaterialReclaimerComponent, RefreshPartsEvent>(OnRefreshParts);
+        SubscribeLocalEvent<MaterialReclaimerComponent, UpgradeExamineEvent>(OnUpgradeExamine);
         SubscribeLocalEvent<MaterialReclaimerComponent, PowerChangedEvent>(OnPowerChanged);
         SubscribeLocalEvent<MaterialReclaimerComponent, InteractUsingEvent>(OnInteractUsing,
             before: new []{typeof(WiresSystem), typeof(SolutionTransferSystem)});
         SubscribeLocalEvent<MaterialReclaimerComponent, SuicideEvent>(OnSuicide);
         SubscribeLocalEvent<ActiveMaterialReclaimerComponent, PowerChangedEvent>(OnActivePowerChanged);
     }
-    private void OnStartup(Entity<MaterialReclaimerComponent> entity, ref ComponentStartup args)
+    private void OnStartup(EntityUid uid, MaterialReclaimerComponent component, ComponentStartup args)
     {
-        _solutionContainer.EnsureSolution(entity.Owner, entity.Comp.SolutionContainerId);
+        component.OutputSolution = _solutionContainer.EnsureSolution(uid, component.SolutionContainerId);
     }
 
-    private void OnPowerChanged(Entity<MaterialReclaimerComponent> entity, ref PowerChangedEvent args)
+    private void OnUpgradeExamine(EntityUid uid, MaterialReclaimerComponent component, UpgradeExamineEvent args)
     {
-        AmbientSound.SetAmbience(entity.Owner, entity.Comp.Enabled && args.Powered);
-        entity.Comp.Powered = args.Powered;
-        Dirty(entity);
+        args.AddPercentageUpgrade(Loc.GetString("material-reclaimer-upgrade-process-rate"), component.MaterialProcessRate / component.BaseMaterialProcessRate);
     }
 
-    private void OnInteractUsing(Entity<MaterialReclaimerComponent> entity, ref InteractUsingEvent args)
+    private void OnRefreshParts(EntityUid uid, MaterialReclaimerComponent component, RefreshPartsEvent args)
+    {
+        var rating = args.PartRatings[component.MachinePartProcessRate] - 1;
+        component.MaterialProcessRate = component.BaseMaterialProcessRate * MathF.Pow(component.PartRatingProcessRateMultiplier, rating);
+        Dirty(component);
+    }
+
+    private void OnPowerChanged(EntityUid uid, MaterialReclaimerComponent component, ref PowerChangedEvent args)
+    {
+        AmbientSound.SetAmbience(uid, component.Enabled && args.Powered);
+        component.Powered = args.Powered;
+        Dirty(component);
+    }
+
+    private void OnInteractUsing(EntityUid uid, MaterialReclaimerComponent component, InteractUsingEvent args)
     {
         if (args.Handled)
             return;
 
         // if we're trying to get a solution out of the reclaimer, don't destroy it
-        if (_solutionContainer.TryGetSolution(entity.Owner, entity.Comp.SolutionContainerId, out _, out var outputSolution) && outputSolution.Contents.Any())
+        if (component.OutputSolution.Contents.Any())
         {
             if (TryComp<SolutionContainerManagerComponent>(args.Used, out var managerComponent) &&
-                _solutionContainer.EnumerateSolutions((args.Used, managerComponent)).Any(s => s.Solution.Comp.Solution.AvailableVolume > 0))
+                managerComponent.Solutions.Any(s => s.Value.AvailableVolume > 0))
             {
                 if (_openable.IsClosed(args.Used))
                     return;
@@ -80,10 +95,10 @@ public sealed class MaterialReclaimerSystem : SharedMaterialReclaimerSystem
             }
         }
 
-        args.Handled = TryStartProcessItem(entity.Owner, args.Used, entity.Comp, args.User);
+        args.Handled = TryStartProcessItem(uid, args.Used, component, args.User);
     }
 
-    private void OnSuicide(Entity<MaterialReclaimerComponent> entity, ref SuicideEvent args)
+    private void OnSuicide(EntityUid uid, MaterialReclaimerComponent component, SuicideEvent args)
     {
         if (args.Handled)
             return;
@@ -94,9 +109,9 @@ public sealed class MaterialReclaimerSystem : SharedMaterialReclaimerSystem
             _mind.TryGetMind(actor.PlayerSession, out var mindId, out var mind))
         {
             _ticker.OnGhostAttempt(mindId, false, mind: mind);
-            if (mind.OwnedEntity is { Valid: true } suicider)
+            if (mind.OwnedEntity is { Valid: true } entity)
             {
-                _popup.PopupEntity(Loc.GetString("recycler-component-suicide-message"), suicider);
+                _popup.PopupEntity(Loc.GetString("recycler-component-suicide-message"), entity);
             }
         }
 
@@ -105,13 +120,13 @@ public sealed class MaterialReclaimerSystem : SharedMaterialReclaimerSystem
             Filter.PvsExcept(victim, entityManager: EntityManager), true);
 
         _body.GibBody(victim, true);
-        _appearance.SetData(entity.Owner, RecyclerVisuals.Bloody, true);
+        _appearance.SetData(uid, RecyclerVisuals.Bloody, true);
     }
 
-    private void OnActivePowerChanged(Entity<ActiveMaterialReclaimerComponent> entity, ref PowerChangedEvent args)
+    private void OnActivePowerChanged(EntityUid uid, ActiveMaterialReclaimerComponent component, ref PowerChangedEvent args)
     {
         if (!args.Powered)
-            TryFinishProcessItem(entity, null, entity.Comp);
+            TryFinishProcessItem(uid, null, component);
     }
 
     /// <inheritdoc/>
@@ -126,7 +141,7 @@ public sealed class MaterialReclaimerSystem : SharedMaterialReclaimerSystem
         if (active.ReclaimingContainer.ContainedEntities.FirstOrNull() is not { } item)
             return false;
 
-        Container.Remove(item, active.ReclaimingContainer);
+        active.ReclaimingContainer.Remove(item);
         Dirty(component);
 
         // scales the output if the process was interrupted.
@@ -209,8 +224,6 @@ public sealed class MaterialReclaimerSystem : SharedMaterialReclaimerSystem
     {
         if (!Resolve(reclaimer, ref reclaimerComponent, ref xform))
             return;
-        if (!_solutionContainer.TryGetSolution(reclaimer, reclaimerComponent.SolutionContainerId, out var outputSolution))
-            return;
 
         efficiency *= reclaimerComponent.Efficiency;
 
@@ -228,9 +241,8 @@ public sealed class MaterialReclaimerSystem : SharedMaterialReclaimerSystem
         // if the item we inserted has reagents, add it in.
         if (TryComp<SolutionContainerManagerComponent>(item, out var solutionContainer))
         {
-            foreach (var (_, soln) in _solutionContainer.EnumerateSolutions((item, solutionContainer)))
+            foreach (var solution in solutionContainer.Solutions.Values)
             {
-                var solution = soln.Comp.Solution;
                 foreach (var quantity in solution.Contents)
                 {
                     totalChemicals.AddReagent(quantity.Reagent.Prototype, quantity.Quantity * efficiency, false);
@@ -238,7 +250,7 @@ public sealed class MaterialReclaimerSystem : SharedMaterialReclaimerSystem
             }
         }
 
-        _solutionContainer.TryTransferSolution(outputSolution.Value, totalChemicals, totalChemicals.Volume);
+        _solutionContainer.TryTransferSolution(reclaimer, reclaimerComponent.OutputSolution, totalChemicals, totalChemicals.Volume);
         if (totalChemicals.Volume > 0)
         {
             _puddle.TrySpillAt(reclaimer, totalChemicals, out _, sound, transformComponent: xform);

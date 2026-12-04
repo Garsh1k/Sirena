@@ -2,18 +2,14 @@ using System.Diagnostics.CodeAnalysis;
 using Content.Server.Cargo.Components;
 using Content.Server.Labels.Components;
 using Content.Server.Paper;
-using Content.Server.Station.Components;
 using Content.Shared.Cargo;
 using Content.Shared.Cargo.BUI;
-using Content.Shared.Cargo.Components;
 using Content.Shared.Cargo.Events;
 using Content.Shared.Cargo.Prototypes;
 using Content.Shared.Database;
-using Content.Shared.Interaction;
 using Robust.Shared.Map;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Random;
 using Robust.Shared.Utility;
 
 namespace Content.Server.Cargo.Systems
@@ -37,28 +33,7 @@ namespace Content.Server.Cargo.Systems
             SubscribeLocalEvent<CargoOrderConsoleComponent, CargoConsoleApproveOrderMessage>(OnApproveOrderMessage);
             SubscribeLocalEvent<CargoOrderConsoleComponent, BoundUIOpenedEvent>(OnOrderUIOpened);
             SubscribeLocalEvent<CargoOrderConsoleComponent, ComponentInit>(OnInit);
-            SubscribeLocalEvent<CargoOrderConsoleComponent, InteractUsingEvent>(OnInteractUsing);
             Reset();
-        }
-
-        private void OnInteractUsing(EntityUid uid, CargoOrderConsoleComponent component, ref InteractUsingEvent args)
-        {
-            if (!HasComp<CashComponent>(args.Used))
-                return;
-
-            var price = _pricing.GetPrice(args.Used);
-
-            if (price == 0)
-                return;
-
-            var stationUid = _station.GetOwningStation(args.Used);
-
-            if (!TryComp(stationUid, out StationBankAccountComponent? bank))
-                return;
-
-            _audio.PlayPvs(component.ConfirmSound, uid);
-            UpdateBankAccount(stationUid.Value, bank, (int) price);
-            QueueDel(args.Used);
         }
 
         private void OnInit(EntityUid uid, CargoOrderConsoleComponent orderConsole, ComponentInit args)
@@ -112,12 +87,10 @@ namespace Content.Server.Cargo.Systems
                 return;
             }
 
-            var station = _station.GetOwningStation(uid);
+            var bankAccount = GetBankAccount(uid, component);
 
             // No station to deduct from.
-            if (!TryComp(station, out StationBankAccountComponent? bank) ||
-                !TryComp(station, out StationDataComponent? stationData) ||
-                !TryGetOrderDatabase(station, out var orderDatabase))
+            if (!TryGetOrderDatabase(uid, out var dbUid, out var orderDatabase, component) || bankAccount == null)
             {
                 ConsolePopup(args.Session, Loc.GetString("cargo-console-station-not-found"));
                 PlayDenySound(uid, component);
@@ -163,18 +136,9 @@ namespace Content.Server.Cargo.Systems
             var cost = order.Price * order.OrderQuantity;
 
             // Not enough balance
-            if (cost > bank.Balance)
+            if (cost > bankAccount.Balance)
             {
                 ConsolePopup(args.Session, Loc.GetString("cargo-console-insufficient-funds", ("cost", cost)));
-                PlayDenySound(uid, component);
-                return;
-            }
-
-            var tradeDestination = TryFulfillOrder(stationData, order, orderDatabase);
-
-            if (tradeDestination == null)
-            {
-                ConsolePopup(args.Session, Loc.GetString("cargo-console-unfulfilled"));
                 PlayDenySound(uid, component);
                 return;
             }
@@ -182,75 +146,22 @@ namespace Content.Server.Cargo.Systems
             _idCardSystem.TryFindIdCard(player, out var idCard);
             // ReSharper disable once ConditionalAccessQualifierIsNonNullableAccordingToAPIContract
             order.SetApproverData(idCard.Comp?.FullName, idCard.Comp?.JobTitle);
-            _audio.PlayPvs(component.ConfirmSound, uid);
-
-            ConsolePopup(args.Session, Loc.GetString("cargo-console-trade-station", ("destination", MetaData(tradeDestination.Value).EntityName)));
+            _audio.PlayPvs(_audio.GetSound(component.ConfirmSound), uid);
 
             // Log order approval
             _adminLogger.Add(LogType.Action, LogImpact.Low,
-                $"{ToPrettyString(player):user} approved order [orderId:{order.OrderId}, quantity:{order.OrderQuantity}, product:{order.ProductId}, requester:{order.Requester}, reason:{order.Reason}] with balance at {bank.Balance}");
+                $"{ToPrettyString(player):user} approved order [orderId:{order.OrderId}, quantity:{order.OrderQuantity}, product:{order.ProductId}, requester:{order.Requester}, reason:{order.Reason}] with balance at {bankAccount.Balance}");
 
-            orderDatabase.Orders.Remove(order);
-            DeductFunds(bank, cost);
-            UpdateOrders(station.Value, orderDatabase);
-        }
-
-        private EntityUid? TryFulfillOrder(StationDataComponent stationData, CargoOrderData order, StationCargoOrderDatabaseComponent orderDatabase)
-        {
-            // No slots at the trade station
-            _listEnts.Clear();
-            GetTradeStations(stationData, ref _listEnts);
-            EntityUid? tradeDestination = null;
-
-            // Try to fulfill from any station where possible, if the pad is not occupied.
-            foreach (var trade in _listEnts)
-            {
-                var tradePads = GetCargoPallets(trade);
-                _random.Shuffle(tradePads);
-
-                var freePads = GetFreeCargoPallets(trade, tradePads);
-                if (freePads.Count >= order.OrderQuantity) //check if the station has enough free pallets
-                {
-                    foreach (var pad in freePads)
-                    {
-                        var coordinates = new EntityCoordinates(trade, pad.Transform.LocalPosition);
-
-                        if (FulfillOrder(order, coordinates, orderDatabase.PrinterOutput))
-                        {
-                            tradeDestination = trade;
-                            order.NumDispatched++;
-                            if (order.OrderQuantity <= order.NumDispatched) //Spawn a crate on free pellets until the order is fulfilled.
-                                break;
-                        }
-                    }
-                }
-
-                if (tradeDestination != null)
-                    break;
-            }
-
-            return tradeDestination;
-        }
-
-        private void GetTradeStations(StationDataComponent data, ref List<EntityUid> ents)
-        {
-            foreach (var gridUid in data.Grids)
-            {
-                if (!_tradeQuery.HasComponent(gridUid))
-                    continue;
-
-                ents.Add(gridUid);
-            }
+            DeductFunds(bankAccount, cost);
+            UpdateOrders(dbUid!.Value, orderDatabase);
         }
 
         private void OnRemoveOrderMessage(EntityUid uid, CargoOrderConsoleComponent component, CargoConsoleRemoveOrderMessage args)
         {
-            var station = _station.GetOwningStation(uid);
-
-            if (!TryGetOrderDatabase(station, out var orderDatabase))
+            if (!TryGetOrderDatabase(uid, out var dbUid, out var orderDatabase, component))
                 return;
 
-            RemoveOrder(station.Value, args.OrderId, orderDatabase);
+            RemoveOrder(dbUid!.Value, args.OrderId, orderDatabase);
         }
 
         private void OnAddOrderMessage(EntityUid uid, CargoOrderConsoleComponent component, CargoConsoleAddOrderMessage args)
@@ -261,9 +172,11 @@ namespace Content.Server.Cargo.Systems
             if (args.Amount <= 0)
                 return;
 
-            var stationUid = _station.GetOwningStation(uid);
+            var bank = GetBankAccount(uid, component);
+            if (bank == null)
+                return;
 
-            if (!TryGetOrderDatabase(stationUid, out var orderDatabase))
+            if (!TryGetOrderDatabase(uid, out var dbUid, out var orderDatabase, component))
                 return;
 
             if (!_protoMan.TryIndex<CargoProductPrototype>(args.CargoProductId, out var product))
@@ -272,12 +185,9 @@ namespace Content.Server.Cargo.Systems
                 return;
             }
 
-            if (!component.AllowedGroups.Contains(product.Group))
-                return;
-
             var data = GetOrderData(args, product, GenerateOrderId(orderDatabase));
 
-            if (!TryAddOrder(stationUid.Value, data, orderDatabase))
+            if (!TryAddOrder(dbUid!.Value, data, orderDatabase))
             {
                 PlayDenySound(uid, component);
                 return;
@@ -327,7 +237,7 @@ namespace Content.Server.Cargo.Systems
 
         private static CargoOrderData GetOrderData(CargoConsoleAddOrderMessage args, CargoProductPrototype cargoProduct, int id)
         {
-            return new CargoOrderData(id, cargoProduct.Product, cargoProduct.Cost, args.Amount, args.Requester, args.Reason);
+            return new CargoOrderData(id, cargoProduct.Product, cargoProduct.PointCost, args.Amount, args.Requester, args.Reason);
         }
 
         public static int GetOutstandingOrderCount(StationCargoOrderDatabaseComponent component)
@@ -381,8 +291,7 @@ namespace Content.Server.Cargo.Systems
             string sender,
             string description,
             string dest,
-            StationCargoOrderDatabaseComponent component,
-            StationDataComponent stationData
+            StationCargoOrderDatabaseComponent component
         )
         {
             DebugTools.Assert(_protoMan.HasIndex<EntityPrototype>(spawnId));
@@ -398,7 +307,7 @@ namespace Content.Server.Cargo.Systems
                 $"AddAndApproveOrder {description} added order [orderId:{order.OrderId}, quantity:{order.OrderQuantity}, product:{order.ProductId}, requester:{order.Requester}, reason:{order.Reason}]");
 
             // Add it to the list
-            return TryAddOrder(dbUid, order, component) && TryFulfillOrder(stationData, order, component).HasValue;
+            return TryAddOrder(dbUid, order, component);
         }
 
         private bool TryAddOrder(EntityUid dbUid, CargoOrderData data, StationCargoOrderDatabaseComponent component)
@@ -427,10 +336,10 @@ namespace Content.Server.Cargo.Systems
 
         public void ClearOrders(StationCargoOrderDatabaseComponent component)
         {
-            if (component.Orders.Count == 0)
-                return;
+            if (component.Orders.Count == 0) return;
 
             component.Orders.Clear();
+            Dirty(component);
         }
 
         private static bool PopFrontOrder(StationCargoOrderDatabaseComponent orderDB, [NotNullWhen(true)] out CargoOrderData? orderOut)
@@ -453,63 +362,64 @@ namespace Content.Server.Cargo.Systems
             return true;
         }
 
-        /// <summary>
-        /// Tries to fulfill the next outstanding order.
-        /// </summary>
-        private bool FulfillNextOrder(StationCargoOrderDatabaseComponent orderDB, EntityCoordinates spawn, string? paperProto)
+        private bool FulfillOrder(StationCargoOrderDatabaseComponent orderDB, EntityCoordinates whereToPutIt,
+                string? paperPrototypeToPrint)
         {
-            if (!PopFrontOrder(orderDB, out var order))
-                return false;
-
-            return FulfillOrder(order, spawn, paperProto);
-        }
-
-        /// <summary>
-        /// Fulfills the specified cargo order and spawns paper attached to it.
-        /// </summary>
-        private bool FulfillOrder(CargoOrderData order, EntityCoordinates spawn, string? paperProto)
-        {
-            // Create the item itself
-            var item = Spawn(order.ProductId, spawn);
-
-            // Create a sheet of paper to write the order details on
-            var printed = EntityManager.SpawnEntity(paperProto, spawn);
-            if (TryComp<PaperComponent>(printed, out var paper))
+            if (PopFrontOrder(orderDB, out var order))
             {
-                // fill in the order data
-                var val = Loc.GetString("cargo-console-paper-print-name", ("orderNumber", order.OrderId));
-                _metaSystem.SetEntityName(printed, val);
+                // Create the item itself
+                var item = Spawn(order.ProductId, whereToPutIt);
 
-                _paperSystem.SetContent(printed, Loc.GetString(
-                        "cargo-console-paper-print-text",
-                        ("orderNumber", order.OrderId),
-                        ("itemName", MetaData(item).EntityName),
-                        ("requester", order.Requester),
-                        ("reason", order.Reason),
-                        ("approver", order.Approver ?? string.Empty)),
-                    paper);
-
-                // attempt to attach the label to the item
-                if (TryComp<PaperLabelComponent>(item, out var label))
+                // Create a sheet of paper to write the order details on
+                var printed = EntityManager.SpawnEntity(paperPrototypeToPrint, whereToPutIt);
+                if (TryComp<PaperComponent>(printed, out var paper))
                 {
-                    _slots.TryInsert(item, label.LabelSlot, printed, null);
+                    // fill in the order data
+                    var val = Loc.GetString("cargo-console-paper-print-name", ("orderNumber", order.OrderId));
+                    _metaSystem.SetEntityName(printed, val);
+
+                    _paperSystem.SetContent(printed, Loc.GetString(
+                                "cargo-console-paper-print-text",
+                                ("orderNumber", order.OrderId),
+                                ("itemName", MetaData(item).EntityName),
+                                ("requester", order.Requester),
+                                ("reason", order.Reason),
+                                ("approver", order.Approver ?? string.Empty)),
+                            paper);
+
+                    // attempt to attach the label to the item
+                    if (TryComp<PaperLabelComponent>(item, out var label))
+                    {
+                        _slots.TryInsert(item, label.LabelSlot, printed, null);
+                    }
                 }
+
+                return true;
             }
 
-            return true;
-
+            return false;
         }
 
         private void DeductFunds(StationBankAccountComponent component, int amount)
         {
             component.Balance = Math.Max(0, component.Balance - amount);
+            Dirty(component);
         }
 
         #region Station
 
-        private bool TryGetOrderDatabase([NotNullWhen(true)] EntityUid? stationUid, [MaybeNullWhen(false)] out StationCargoOrderDatabaseComponent dbComp)
+        private StationBankAccountComponent? GetBankAccount(EntityUid uid, CargoOrderConsoleComponent _)
         {
-            return TryComp(stationUid, out dbComp);
+            var station = _station.GetOwningStation(uid);
+
+            TryComp<StationBankAccountComponent>(station, out var bankComponent);
+            return bankComponent;
+        }
+
+        private bool TryGetOrderDatabase(EntityUid uid, [MaybeNullWhen(false)] out EntityUid? dbUid, [MaybeNullWhen(false)] out StationCargoOrderDatabaseComponent dbComp, CargoOrderConsoleComponent _)
+        {
+            dbUid = _station.GetOwningStation(uid);
+            return TryComp(dbUid, out dbComp);
         }
 
         #endregion

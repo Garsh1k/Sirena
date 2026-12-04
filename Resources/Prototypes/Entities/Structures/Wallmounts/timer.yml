@@ -25,9 +25,6 @@
     ports:
       - Start
       - Timer
-  - type: DeviceLinkSink
-    ports:
-      - Trigger
   - type: ActivatableUI
     key: enum.SignalTimerUiKey.Key
   - type: UserInterface
@@ -58,7 +55,6 @@
     textOffset: 0,8
     timerOffset: 0,8
     textLength: 5
-    rows: 1
   - type: Sprite
     drawdepth: WallMountedItems
     sprite: Structures/Wallmounts/signalscreen.rsi

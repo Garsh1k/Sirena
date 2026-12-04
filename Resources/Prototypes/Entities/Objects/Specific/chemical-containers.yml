@@ -43,43 +43,10 @@
     - type: SolutionContainerVisuals
       maxFillLevels: 6
       fillBaseName: jug
-      inHandsMaxFillLevels: 5
-      inHandsFillBaseName: -fill-
     - type: StaticPrice
-      price: 60
-    - type: Damageable
-      damageContainer: Inorganic
-    - type: Destructible
-      thresholds:
-      - trigger:
-          !type:DamageTrigger
-          damage: 200
-        behaviors:
-          - !type:DoActsBehavior
-            acts: [ "Destruction" ]
-      - trigger:
-          !type:DamageTrigger
-          damage: 20
-        behaviors:
-        - !type:PlaySoundBehavior
-          sound:
-            collection: MetalBreak
-            params:
-              volume: -4
-        - !type:SpillBehavior { }
-        - !type:SpawnEntitiesBehavior
-          spawn:
-            SheetPlastic1:
-              min: 0
-              max: 1
-          transferForensics: true
-        - !type:DoActsBehavior
-          acts: [ "Destruction" ]
+      price: 80
     - type: Label
-      originalName: кувшин # Corvax-Localization
-    - type: Tag
-      tags:
-      - ChemDispensable
+      originalName: jug
 
 - type: entity
   parent: Jug
@@ -88,7 +55,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-carbon
+      currentLabel: carbon
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -103,7 +70,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-iodine
+      currentLabel: iodine
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -118,7 +85,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-fluorine
+      currentLabel: fluorine
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -133,7 +100,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-chlorine
+      currentLabel: chlorine
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -148,7 +115,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-aluminium
+      currentLabel: aluminium
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -163,7 +130,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-phosphorus
+      currentLabel: phosphorus
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -178,7 +145,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-sulfur
+      currentLabel: sulfur
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -193,7 +160,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-silicon
+      currentLabel: silicon
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -208,7 +175,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-hydrogen
+      currentLabel: hydrogen
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -223,7 +190,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-lithium
+      currentLabel: lithium
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -238,7 +205,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-sodium
+      currentLabel: sodium
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -253,7 +220,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-potassium
+      currentLabel: potassium
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -268,7 +235,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-radium
+      currentLabel: radium
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -283,7 +250,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-iron
+      currentLabel: iron
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -298,7 +265,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-copper
+      currentLabel: copper
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -313,7 +280,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-gold
+      currentLabel: gold
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -328,7 +295,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-mercury
+      currentLabel: mercury
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -343,7 +310,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-silver
+      currentLabel: silver
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -358,7 +325,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-ethanol
+      currentLabel: ethanol
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -373,7 +340,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-sugar
+      currentLabel: sugar
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -388,7 +355,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-nitrogen
+      currentLabel: nitrogen
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -403,7 +370,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-oxygen
+      currentLabel: oxygen
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -418,7 +385,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-plant-b-gone
+      currentLabel: Plant-B-Gone
     - type: SolutionContainerManager
       solutions:
         beaker:
@@ -433,7 +400,7 @@
   noSpawn: true
   components:
     - type: Label
-      currentLabel: reagent-name-welding-fuel
+      currentLabel: welding fuel
     - type: SolutionContainerManager
       solutions:
         beaker:

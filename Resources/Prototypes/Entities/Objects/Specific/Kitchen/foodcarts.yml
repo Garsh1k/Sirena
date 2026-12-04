@@ -40,7 +40,7 @@
               acts: ["Destruction"]
             - !type:PlaySoundBehavior
               sound:
-                collection: MetalBreak
+                path: /Audio/Effects/metalbreak.ogg
     - type: Appearance
     - type: UserInterface
       interfaces:
@@ -67,7 +67,7 @@
     #      startingItem: PowerCellMedium
 
 - type: entity
-  name: hot food cart
+  name: Hot Food Cart
   id: FoodCartHot
   parent: FoodCartBase
   description: Get out there and slang some dogs.
@@ -88,7 +88,7 @@
     - type: ItemSlots
       slots:
         coldsauce_slot:
-          name: foodcart-slot-component-slot-name-coldsauce
+          name: Cold Sauce
           insertSound: /Audio/Items/bottle_clunk.ogg
           ejectSound: /Audio/Items/bottle_clunk_2.ogg
           whitelist:
@@ -96,7 +96,7 @@
               - Coldsauce
           priority: 6
         hotsauce_slot:
-          name: foodcart-slot-component-slot-name-hotsauce
+          name: Hot Sauce
           insertSound: /Audio/Items/bottle_clunk.ogg
           ejectSound: /Audio/Items/bottle_clunk_2.ogg
           whitelist:
@@ -104,7 +104,7 @@
               - Hotsauce
           priority: 5
         bbqsauce_slot:
-          name: foodcart-slot-component-slot-name-bbqsauce
+          name: BBQ Sauce
           insertSound: /Audio/Items/bottle_clunk.ogg
           ejectSound: /Audio/Items/bottle_clunk_2.ogg
           whitelist:
@@ -112,7 +112,7 @@
               - BBQsauce
           priority: 4
         ketchup_slot:
-          name: foodcart-slot-component-slot-name-ketchup
+          name: Ketchup
           insertSound: /Audio/Items/bottle_clunk.ogg
           ejectSound: /Audio/Items/bottle_clunk_2.ogg
           whitelist:
@@ -148,7 +148,7 @@
         ketchup_slot: !type:ContainerSlot {}
 
 - type: entity
-  name: cold food cart
+  name: Cold Food Cart
   id: FoodCartCold
   parent: FoodCartBase
   description: It's the Ice Cream Man! It's the Ice Cream Man!

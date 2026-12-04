@@ -20,9 +20,9 @@ ent-ClothingOuterHardsuitCentCom = Скафандр центрального к�
 ent-ClothingHeadHelmetHardsuitCentCom = Шлем скафандра центрального командования
     .desc = Армированый шлем скафандра для сотрудников центрального командованияю
 
-ent-ClothingOuterHardsuitMiners = Шахтерский планетарный скафандр
+ent-ClothingOuterHardsuitMiners = Шахтерский скафандр
     .desc =  Скафандр для шахтеров НТ, больше подходит для планетарных миссий
 
-ent-ClothingHeadHelmetHardsuitMiners = Шлем шахтерского планетарного скафандра
+ent-ClothingHeadHelmetHardsuitMiners = Шлем шахтерского скафандра
     .desc = Шлем для скафандра шахтеров
 

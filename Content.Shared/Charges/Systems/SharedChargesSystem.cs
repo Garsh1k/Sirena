@@ -17,13 +17,11 @@ public abstract class SharedChargesSystem : EntitySystem
         if (!args.IsInDetailsRange)
             return;
 
-        using (args.PushGroup(nameof(LimitedChargesComponent)))
+        args.PushMarkup(Loc.GetString("limited-charges-charges-remaining", ("charges", comp.Charges)));
+        if (comp.Charges == comp.MaxCharges)
         {
-            args.PushMarkup(Loc.GetString("limited-charges-charges-remaining", ("charges", comp.Charges)));
-            if (comp.Charges == comp.MaxCharges)
-            {
-                args.PushMarkup(Loc.GetString("limited-charges-max-charges"));
-            }
+            args.PushMarkup(Loc.GetString("limited-charges-max-charges"));
+            return;
         }
     }
 
@@ -38,7 +36,7 @@ public abstract class SharedChargesSystem : EntitySystem
         var old = comp.Charges;
         comp.Charges = Math.Clamp(comp.Charges + change, 0, comp.MaxCharges);
         if (comp.Charges != old)
-            Dirty(uid, comp);
+            Dirty(comp);
     }
 
     /// <summary>

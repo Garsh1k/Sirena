@@ -1,5 +1,5 @@
 using Content.Server.Power.Components;
-using Content.Shared.UserInterface;
+using Content.Server.UserInterface;
 using Content.Shared.Arcade;
 using Robust.Server.GameObjects;
 using Robust.Shared.Player;
@@ -16,13 +16,9 @@ public sealed class BlockGameArcadeSystem : EntitySystem
 
         SubscribeLocalEvent<BlockGameArcadeComponent, ComponentInit>(OnComponentInit);
         SubscribeLocalEvent<BlockGameArcadeComponent, AfterActivatableUIOpenEvent>(OnAfterUIOpen);
+        SubscribeLocalEvent<BlockGameArcadeComponent, BoundUIClosedEvent>(OnAfterUiClose);
         SubscribeLocalEvent<BlockGameArcadeComponent, PowerChangedEvent>(OnBlockPowerChanged);
-
-        Subs.BuiEvents<BlockGameArcadeComponent>(BlockGameUiKey.Key, subs =>
-        {
-            subs.Event<BoundUIClosedEvent>(OnAfterUiClose);
-            subs.Event<BlockGameMessages.BlockGamePlayerActionMessage>(OnPlayerAction);
-        });
+        SubscribeLocalEvent<BlockGameArcadeComponent, BlockGameMessages.BlockGamePlayerActionMessage>(OnPlayerAction);
     }
 
     public override void Update(float frameTime)

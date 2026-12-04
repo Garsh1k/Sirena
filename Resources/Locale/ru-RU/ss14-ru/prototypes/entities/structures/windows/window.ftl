@@ -4,6 +4,6 @@ ent-WindowDirectional = направленное окно
     .desc = Смотри не заляпай.
 ent-WindowFrostedDirectional = направленное матовое окно
     .desc = Смотри не заляпай.
-ent-WindowDiagonal = { ent-Window }
+ent-WindowDiagonal = диагональное окно
     .suffix = Диагональ
     .desc = { ent-Window.desc }

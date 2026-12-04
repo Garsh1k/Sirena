@@ -43,6 +43,8 @@ ent-ClothingUnderwearBottomPantiesRD = трусики НР
     .desc = Может стать артефактом для изучения вашим любимым ученым.
 
 # for seniors
+ent-ClothingUnderwearBottomPantiesSeniorSec = трусики инструктора СБ
+    .desc = Стандартные трусики инструктора СБ
 
 ent-ClothingUnderwearBottomPantiesSeniorScience = трусики ведущего учёного
     .desc = Стандартные трусики ведущего учёного
@@ -50,10 +52,5 @@ ent-ClothingUnderwearBottomPantiesSeniorScience = трусики ведущег�
 ent-ClothingUnderwearBottomPantiesSeniorEnginer = трусики ведущего инженера
     .desc = Стандартные трусики ведущего инженера
 
-#for jobs
-
-ent-ClothingUnderwearBottomPantiesSeniorDoctor = трусики медецинского работника
-    .desc = От них пахнет спиртом, медицинским спиртом
-
-ent-ClothingUnderwearBottomPantiesSeniorSec = трусики служителя закона
-    .desc = Эти трусики явно теснее обычных 
+ent-ClothingUnderwearBottomPantiesSeniorDoctor = трусики ведущего врача
+    .desc = Стандартные трусики ведущего врача

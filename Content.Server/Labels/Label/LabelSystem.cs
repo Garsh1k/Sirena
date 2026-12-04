@@ -27,18 +27,11 @@ namespace Content.Server.Labels
             base.Initialize();
 
             SubscribeLocalEvent<LabelComponent, ExaminedEvent>(OnExamine);
-            SubscribeLocalEvent<LabelComponent, MapInitEvent>(OnLabelCompMapInit);
             SubscribeLocalEvent<PaperLabelComponent, ComponentInit>(OnComponentInit);
             SubscribeLocalEvent<PaperLabelComponent, ComponentRemove>(OnComponentRemove);
             SubscribeLocalEvent<PaperLabelComponent, EntInsertedIntoContainerMessage>(OnContainerModified);
             SubscribeLocalEvent<PaperLabelComponent, EntRemovedFromContainerMessage>(OnContainerModified);
             SubscribeLocalEvent<PaperLabelComponent, ExaminedEvent>(OnExamined);
-        }
-
-        private void OnLabelCompMapInit(EntityUid uid, LabelComponent component, MapInitEvent args)
-        {
-            if (!string.IsNullOrEmpty(component.CurrentLabel))
-                component.CurrentLabel = Loc.GetString(component.CurrentLabel);
         }
 
         /// <summary>
@@ -107,28 +100,25 @@ namespace Content.Server.Labels
             if (comp.LabelSlot.Item is not {Valid: true} item)
                 return;
 
-            using (args.PushGroup(nameof(PaperLabelComponent)))
+            if (!args.IsInDetailsRange)
             {
-                if (!args.IsInDetailsRange)
-                {
-                    args.PushMarkup(Loc.GetString("comp-paper-label-has-label-cant-read"));
-                    return;
-                }
-
-                if (!EntityManager.TryGetComponent(item, out PaperComponent? paper))
-                    // Assuming yaml has the correct entity whitelist, this should not happen.
-                    return;
-
-                if (string.IsNullOrWhiteSpace(paper.Content))
-                {
-                    args.PushMarkup(Loc.GetString("comp-paper-label-has-label-blank"));
-                    return;
-                }
-
-                args.PushMarkup(Loc.GetString("comp-paper-label-has-label"));
-                var text = paper.Content;
-                args.PushMarkup(text.TrimEnd());
+                args.PushMarkup(Loc.GetString("comp-paper-label-has-label-cant-read"));
+                return;
             }
+
+            if (!EntityManager.TryGetComponent(item, out PaperComponent? paper))
+                // Assuming yaml has the correct entity whitelist, this should not happen.
+                return;
+
+            if (string.IsNullOrWhiteSpace(paper.Content))
+            {
+                args.PushMarkup(Loc.GetString("comp-paper-label-has-label-blank"));
+                return;
+            }
+
+            args.PushMarkup(Loc.GetString("comp-paper-label-has-label"));
+            var text = paper.Content;
+            args.PushMarkup(text.TrimEnd());
         }
 
         private void OnContainerModified(EntityUid uid, PaperLabelComponent label, ContainerModifiedMessage args)

@@ -1,4 +1,4 @@
-#nullable enable
+﻿#nullable enable
 using System.IO;
 using System.Linq;
 using Content.Server.GameTicking;
@@ -189,7 +189,7 @@ public sealed partial class TestPair : IAsyncDisposable
         var sPlayer = Server.ResolveDependency<IPlayerManager>();
         Assert.That(sPlayer.Sessions.Count(), Is.EqualTo(1));
         var session = sPlayer.Sessions.Single();
-        Assert.That(cPlayer.LocalSession?.UserId, Is.EqualTo(session.UserId));
+        Assert.That(cPlayer.LocalPlayer?.Session.UserId, Is.EqualTo(session.UserId));
 
         if (ticker.DummyTicker)
             return;
@@ -203,17 +203,17 @@ public sealed partial class TestPair : IAsyncDisposable
 
         if (settings.InLobby)
         {
-            Assert.That(session.AttachedEntity, Is.Null);
+            Assert.Null(session.AttachedEntity);
             return;
         }
 
-        Assert.That(session.AttachedEntity, Is.Not.Null);
+        Assert.NotNull(session.AttachedEntity);
         Assert.That(entMan.EntityExists(session.AttachedEntity));
         Assert.That(entMan.HasComponent<MindContainerComponent>(session.AttachedEntity));
         var mindCont = entMan.GetComponent<MindContainerComponent>(session.AttachedEntity!.Value);
-        Assert.That(mindCont.Mind, Is.Not.Null);
-        Assert.That(entMan.TryGetComponent(mindCont.Mind, out MindComponent? mind));
-        Assert.That(mind!.VisitingEntity, Is.Null);
+        Assert.NotNull(mindCont.Mind);
+        Assert.True(entMan.TryGetComponent(mindCont.Mind, out MindComponent? mind));
+        Assert.Null(mind!.VisitingEntity);
         Assert.That(mind.OwnedEntity, Is.EqualTo(session.AttachedEntity!.Value));
         Assert.That(mind.UserId, Is.EqualTo(session.UserId));
     }

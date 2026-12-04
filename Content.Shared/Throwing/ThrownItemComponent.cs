@@ -1,48 +1,51 @@
-using System.Numerics;
 using Robust.Shared.GameStates;
 using Robust.Shared.Serialization;
 using Robust.Shared.Timing;
 
 namespace Content.Shared.Throwing
 {
-    [RegisterComponent, NetworkedComponent, AutoGenerateComponentState(true), AutoGenerateComponentPause]
+    [RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
     public sealed partial class ThrownItemComponent : Component
     {
         /// <summary>
         ///     The entity that threw this entity.
         /// </summary>
         [DataField, ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
-        public EntityUid? Thrower;
+        public EntityUid? Thrower { get; set; }
 
         /// <summary>
         ///     The <see cref="IGameTiming.CurTime"/> timestamp at which this entity was thrown.
         /// </summary>
         [DataField, ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
-        public TimeSpan? ThrownTime;
+        public TimeSpan? ThrownTime { get; set; }
 
         /// <summary>
         ///     Compared to <see cref="IGameTiming.CurTime"/> to land this entity, if any.
         /// </summary>
         [DataField, ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
-        [AutoPausedField]
-        public TimeSpan? LandTime;
+        public TimeSpan? LandTime { get; set; }
 
         /// <summary>
         ///     Whether or not this entity was already landed.
         /// </summary>
         [DataField, ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
-        public bool Landed;
+        public bool Landed { get; set; }
 
         /// <summary>
         ///     Whether or not to play a sound when the entity lands.
         /// </summary>
         [DataField, ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
-        public bool PlayLandSound;
+        public bool PlayLandSound { get; set; }
+    }
 
-        /// <summary>
-        ///     Used to restore state after the throwing scale animation is finished.
-        /// </summary>
-        [DataField]
-        public Vector2? OriginalScale = null;
+    [Serializable, NetSerializable]
+    public sealed class ThrownItemComponentState : ComponentState
+    {
+        public NetEntity? Thrower { get; }
+
+        public ThrownItemComponentState(NetEntity? thrower)
+        {
+            Thrower = thrower;
+        }
     }
 }

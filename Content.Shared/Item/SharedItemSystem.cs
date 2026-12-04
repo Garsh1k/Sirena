@@ -2,7 +2,6 @@ using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Interaction;
 using Content.Shared.Verbs;
 using Content.Shared.Examine;
-using Content.Shared.Item.ItemToggle.Components;
 using Content.Shared.Storage;
 using JetBrains.Annotations;
 using Robust.Shared.Containers;
@@ -22,17 +21,14 @@ public abstract class SharedItemSystem : EntitySystem
     {
         base.Initialize();
         SubscribeLocalEvent<ItemComponent, GetVerbsEvent<InteractionVerb>>(AddPickupVerb);
-        SubscribeLocalEvent<ItemComponent, InteractHandEvent>(OnHandInteract);
-        SubscribeLocalEvent<ItemComponent, AfterAutoHandleStateEvent>(OnItemAutoState);
+        SubscribeLocalEvent<ItemComponent, InteractHandEvent>(OnHandInteract, before: new []{typeof(SharedItemSystem)});
+
+        SubscribeLocalEvent<ItemComponent, ComponentGetState>(OnGetState);
+        SubscribeLocalEvent<ItemComponent, ComponentHandleState>(OnHandleState);
 
         SubscribeLocalEvent<ItemComponent, ExaminedEvent>(OnExamine);
 
-        SubscribeLocalEvent<ItemToggleSizeComponent, ItemToggledEvent>(OnItemToggle);
-    }
-
-    private void OnItemAutoState(EntityUid uid, ItemComponent component, ref AfterAutoHandleStateEvent args)
-    {
-        SetHeldPrefix(uid, component.HeldPrefix, force: true, component);
+        SubscribeLocalEvent<ItemToggleSizeComponent, ItemToggleSizeUpdateEvent>(OnItemToggle);
     }
 
     #region Public API
@@ -46,21 +42,12 @@ public abstract class SharedItemSystem : EntitySystem
         Dirty(uid, component);
     }
 
-    public void SetShape(EntityUid uid, List<Box2i>? shape, ItemComponent? component = null)
+    public void SetHeldPrefix(EntityUid uid, string? heldPrefix, ItemComponent? component = null)
     {
         if (!Resolve(uid, ref component, false))
             return;
 
-        component.Shape = shape;
-        Dirty(uid, component);
-    }
-
-    public void SetHeldPrefix(EntityUid uid, string? heldPrefix, bool force = false, ItemComponent? component = null)
-    {
-        if (!Resolve(uid, ref component, false))
-            return;
-
-        if (!force && component.HeldPrefix == heldPrefix)
+        if (component.HeldPrefix == heldPrefix)
             return;
 
         component.HeldPrefix = heldPrefix;
@@ -94,6 +81,20 @@ public abstract class SharedItemSystem : EntitySystem
         args.Handled = _handsSystem.TryPickup(args.User, uid, animateUser: false);
     }
 
+    private void OnHandleState(EntityUid uid, ItemComponent component, ref ComponentHandleState args)
+    {
+        if (args.Current is not ItemComponentState state)
+            return;
+
+        component.Size = state.Size;
+        SetHeldPrefix(uid, state.HeldPrefix, component);
+    }
+
+    private void OnGetState(EntityUid uid, ItemComponent component, ref ComponentGetState args)
+    {
+        args.State = new ItemComponentState(component.Size, component.HeldPrefix);
+    }
+
     private void AddPickupVerb(EntityUid uid, ItemComponent component, GetVerbsEvent<InteractionVerb> args)
     {
         if (args.Hands == null ||
@@ -121,9 +122,8 @@ public abstract class SharedItemSystem : EntitySystem
 
     private void OnExamine(EntityUid uid, ItemComponent component, ExaminedEvent args)
     {
-        // show at end of message generally
         args.PushMarkup(Loc.GetString("item-component-on-examine-size",
-            ("size", GetItemSizeLocale(component.Size))), priority: -1);
+            ("size", GetItemSizeLocale(component.Size))));
     }
 
     public ItemSizePrototype GetSizePrototype(ProtoId<ItemSizePrototype> id)
@@ -211,20 +211,13 @@ public abstract class SharedItemSystem : EntitySystem
     /// <summary>
     /// Used to update the Item component on item toggle (specifically size).
     /// </summary>
-    private void OnItemToggle(EntityUid uid, ItemToggleSizeComponent itemToggleSize, ItemToggledEvent args)
+    private void OnItemToggle(EntityUid uid, ItemToggleSizeComponent itemToggleSize, ItemToggleSizeUpdateEvent args)
     {
         if (!TryComp(uid, out ItemComponent? item))
             return;
 
         if (args.Activated)
         {
-            if (itemToggleSize.ActivatedShape != null)
-            {
-                // Set the deactivated shape to the default item's shape before it gets changed.
-                itemToggleSize.DeactivatedShape ??= new List<Box2i>(GetItemShape(item));
-                SetShape(uid, itemToggleSize.ActivatedShape, item);
-            }
-
             if (itemToggleSize.ActivatedSize != null)
             {
                 // Set the deactivated size to the default item's size before it gets changed.
@@ -234,11 +227,6 @@ public abstract class SharedItemSystem : EntitySystem
         }
         else
         {
-            if (itemToggleSize.DeactivatedShape != null)
-            {
-                SetShape(uid, itemToggleSize.DeactivatedShape, item);
-            }
-
             if (itemToggleSize.DeactivatedSize != null)
             {
                 SetSize(uid, (ProtoId<ItemSizePrototype>) itemToggleSize.DeactivatedSize, item);

@@ -40,8 +40,6 @@
   - type: Sprite
     sprite: Structures/Storage/Crates/freezer.rsi
   - type: AntiRottingContainer
-  - type: ExplosionResistance
-    damageCoefficient: 0.50
 
 - type: entity
   parent: CratePlastic
@@ -85,7 +83,7 @@
     sprite: Structures/Storage/Crates/o2.rsi
 
 - type: entity
-  parent: CrateGenericSteel
+  parent: CratePlastic
   id: CrateElectrical
   name: electrical crate
   components:
@@ -153,7 +151,7 @@
         acts: ["Destruction"]
       - !type:PlaySoundBehavior
         sound:
-          collection: WoodDestroy
+          path: /Audio/Effects/woodhit.ogg
       - !type:SpawnEntitiesBehavior
         spawn:
           MaterialWebSilk:
@@ -319,7 +317,7 @@
       behaviors:
       - !type:PlaySoundBehavior
         sound:
-          collection: WoodDestroyHeavy
+          path: /Audio/Effects/woodhit.ogg
       - !type:SpawnEntitiesBehavior
         spawn:
           MaterialWoodPlank1:
@@ -369,7 +367,7 @@
       behaviors:
       - !type:PlaySoundBehavior
         sound:
-          collection: MetalGlassBreak
+          path: /Audio/Effects/woodhit.ogg
       - !type:SpawnEntitiesBehavior
         spawn:
           SheetPlastic:
@@ -464,7 +462,7 @@
       behaviors:
       - !type:PlaySoundBehavior
         sound:
-          collection: WoodDestroy
+          path: /Audio/Effects/woodhit.ogg
       - !type:SpawnEntitiesBehavior
         spawn:
           MaterialWoodPlank1:
@@ -498,11 +496,11 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 200 # discourage just beating the grave to break it open
+        damage: 15
       behaviors:
       - !type:PlaySoundBehavior
         sound:
-          collection: WoodDestroy
+          path: /Audio/Effects/woodhit.ogg
       - !type:SpawnEntitiesBehavior
         spawn:
           MaterialWoodPlank1:
@@ -512,15 +510,6 @@
         acts: [ "Destruction" ]
   - type: Physics
     bodyType: Static
-  - type: Grave
-  - type: ProRottingContainer
-  - type: EntityStorage
-    airtight: true
-    isCollidableWhenOpen: false
-    closeSound:
-      path: /Audio/Items/shovel_dig.ogg
-    openSound:
-      path: /Audio/Items/shovel_dig.ogg
 
 - type: entity
   parent: CrateWoodenGrave
@@ -542,8 +531,6 @@
 - type: entity
   parent: CrateGenericSteel
   id: CrateSyndicate
-  name: Syndicate crate
-  description: A dark steel crate with red bands and a letter S embossed on the front.
   components:
   - type: Icon
     sprite: Structures/Storage/Crates/syndicate.rsi

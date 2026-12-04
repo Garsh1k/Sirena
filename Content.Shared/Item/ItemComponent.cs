@@ -12,10 +12,10 @@ namespace Content.Shared.Item;
 /// </summary>
 [RegisterComponent]
 [NetworkedComponent]
-[Access(typeof(SharedItemSystem)), AutoGenerateComponentState(true)]
+[Access(typeof(SharedItemSystem))]
 public sealed partial class ItemComponent : Component
 {
-    [DataField, ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
+    [DataField, ViewVariables(VVAccess.ReadWrite)]
     [Access(typeof(SharedItemSystem))]
     public ProtoId<ItemSizePrototype> Size = "Small";
 
@@ -25,7 +25,7 @@ public sealed partial class ItemComponent : Component
 
     [Access(typeof(SharedItemSystem))]
     [ViewVariables(VVAccess.ReadWrite)]
-    [DataField, AutoNetworkedField]
+    [DataField]
     public string? HeldPrefix;
 
     /// <summary>
@@ -54,12 +54,19 @@ public sealed partial class ItemComponent : Component
     /// </summary>
     [DataField, AutoNetworkedField]
     public float StoredRotation = 0;
+}
 
-    /// <summary>
-    /// An additional offset, in pixels, applied to the visual depiction of the item when displayed in the storage UI.
-    /// </summary>
-    [DataField, AutoNetworkedField]
-    public Vector2i StoredOffset;
+[Serializable, NetSerializable]
+public sealed class ItemComponentState : ComponentState
+{
+    public ProtoId<ItemSizePrototype> Size { get; }
+    public string? HeldPrefix { get; }
+
+    public ItemComponentState(ProtoId<ItemSizePrototype> size, string? heldPrefix)
+    {
+        Size = size;
+        HeldPrefix = heldPrefix;
+    }
 }
 
 /// <summary>

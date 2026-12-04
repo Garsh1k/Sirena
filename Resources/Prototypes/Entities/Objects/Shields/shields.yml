@@ -47,8 +47,7 @@
             - !type:DoActsBehavior
               acts: [ "Destruction" ]
             - !type:PlaySoundBehavior
-              sound:
-                collection: MetalBreak
+              sound: /Audio/Effects/metalbreak.ogg
             - !type:SpawnEntitiesBehavior
               spawn:
                 SheetSteel:
@@ -69,7 +68,7 @@
   description: A large tower shield. Good for controlling crowds.
   components:
     - type: StaticPrice
-      price: 90
+      price: 100
 
 - type: entity
   name: riot laser shield
@@ -161,8 +160,7 @@
             - !type:DoActsBehavior
               acts: [ "Destruction" ]
             - !type:PlaySoundBehavior
-              sound:
-                collection: WoodDestroy
+              sound: /Audio/Effects/metalbreak.ogg
             - !type:SpawnEntitiesBehavior
               spawn:
                 MaterialWoodPlank:
@@ -217,8 +215,7 @@
             - !type:DoActsBehavior
               acts: [ "Destruction" ]
             - !type:PlaySoundBehavior
-              sound:
-                collection: MetalBreak
+              sound: /Audio/Effects/metalbreak.ogg
             - !type:SpawnEntitiesBehavior
               spawn:
                 SheetSteel:
@@ -276,12 +273,12 @@
                   max: 1
             - !type:PlaySoundBehavior
               sound:
-                collection: WoodDestroy
+                path: /Audio/Effects/woodhit.ogg
 
 #Magic/Cult Shields (give these to wizard for now)
 
 - type: entity
-  name: clockwork shield
+  name: Clockwork Shield
   parent: BaseShield
   id: ClockworkShield
   description: Ratvar oyrffrf lbh jvgu uvf cebgrpgvba.
@@ -310,7 +307,7 @@
       #Have it break into brass when clock cult is in
 
 - type: entity
-  name: mirror shield
+  name: Mirror Shield
   parent: BaseShield
   id: MirrorShield
   description: Eerily glows red... you hear the geometer whispering
@@ -349,8 +346,7 @@
             - !type:DoActsBehavior
               acts: [ "Destruction" ]
             - !type:PlaySoundBehavior
-              sound:
-                collection: GlassBreak
+              sound: /Audio/Effects/glass_break1.ogg
             - !type:SpawnEntitiesBehavior
               spawn:
                 SheetGlass:
@@ -439,13 +435,12 @@
               acts: [ "Destruction" ]
         - trigger:
             !type:DamageTrigger
-            damage: 100
+            damage: 150
           behaviors:
             - !type:DoActsBehavior
               acts: [ "Destruction" ]
             - !type:PlaySoundBehavior
-              sound:
-                collection: GlassBreak
+              sound: /Audio/Effects/metalbreak.ogg
             - !type:SpawnEntitiesBehavior
               spawn:
                 BrokenEnergyShield:
@@ -523,8 +518,7 @@
             - !type:DoActsBehavior
               acts: [ "Destruction" ]
             - !type:PlaySoundBehavior
-              sound:
-                collection: MetalGlassBreak
+              sound: /Audio/Effects/metalbreak.ogg
             - !type:SpawnEntitiesBehavior
               spawn:
                 SheetSteel:

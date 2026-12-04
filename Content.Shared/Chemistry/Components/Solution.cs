@@ -71,7 +71,6 @@ namespace Content.Shared.Chemistry.Components
         /// <summary>
         ///     The name of this solution, if it is contained in some <see cref="SolutionContainerManagerComponent"/>
         /// </summary>
-        [DataField]
         public string? Name;
 
         /// <summary>
@@ -92,12 +91,6 @@ namespace Content.Shared.Chemistry.Components
         /// </summary>
         [ViewVariables] private bool _heatCapacityDirty = true;
 
-        [ViewVariables(VVAccess.ReadWrite)]
-        private int _heatCapacityUpdateCounter;
-
-        // This value is arbitrary btw.
-        private const int HeatCapacityUpdateInterval = 15;
-
         public void UpdateHeatCapacity(IPrototypeManager? protoMan)
         {
             IoCManager.Resolve(ref protoMan);
@@ -107,10 +100,8 @@ namespace Content.Shared.Chemistry.Components
             foreach (var (reagent, quantity) in Contents)
             {
                 _heatCapacity += (float) quantity *
-                                    protoMan.Index<ReagentPrototype>(reagent.Prototype).SpecificHeat;
+                                 protoMan.Index<ReagentPrototype>(reagent.Prototype).SpecificHeat;
             }
-
-            _heatCapacityUpdateCounter = 0;
         }
 
         public float GetHeatCapacity(IPrototypeManager? protoMan)
@@ -118,15 +109,6 @@ namespace Content.Shared.Chemistry.Components
             if (_heatCapacityDirty)
                 UpdateHeatCapacity(protoMan);
             return _heatCapacity;
-        }
-
-        public void CheckRecalculateHeatCapacity()
-        {
-            // For performance, we have a few ways for heat capacity to get modified without a full recalculation.
-            // To avoid these drifting too much due to float error, we mark it as dirty after N such operations,
-            // so it will be recalculated.
-            if (++_heatCapacityUpdateCounter >= HeatCapacityUpdateInterval)
-                _heatCapacityDirty = true;
         }
 
         public float GetThermalEnergy(IPrototypeManager? protoMan)
@@ -176,13 +158,10 @@ namespace Content.Shared.Chemistry.Components
 
         public Solution(Solution solution)
         {
-            Contents = solution.Contents.ShallowClone();
             Volume = solution.Volume;
-            MaxVolume = solution.MaxVolume;
-            Temperature = solution.Temperature;
             _heatCapacity = solution._heatCapacity;
             _heatCapacityDirty = solution._heatCapacityDirty;
-            _heatCapacityUpdateCounter = solution._heatCapacityUpdateCounter;
+            Contents = solution.Contents.ShallowClone();
             ValidateSolution();
         }
 
@@ -195,7 +174,7 @@ namespace Content.Shared.Chemistry.Components
         public void ValidateSolution()
         {
             // sandbox forbids: [Conditional("DEBUG")]
-    #if DEBUG
+#if DEBUG
             // Correct volume
             DebugTools.Assert(Contents.Select(x => x.Quantity).Sum() == Volume);
 
@@ -211,9 +190,9 @@ namespace Content.Shared.Chemistry.Components
                 var cur = _heatCapacity;
                 _heatCapacityDirty = true;
                 UpdateHeatCapacity(null);
-                DebugTools.Assert(MathHelper.CloseTo(_heatCapacity, cur, tolerance: 0.01));
+                DebugTools.Assert(MathHelper.CloseTo(_heatCapacity, cur));
             }
-    #endif
+#endif
         }
 
         void ISerializationHooks.AfterDeserialization()
@@ -398,9 +377,7 @@ namespace Content.Shared.Chemistry.Components
         public void AddReagent(ReagentPrototype proto, ReagentId reagentId, FixedPoint2 quantity)
         {
             AddReagent(reagentId, quantity, false);
-
             _heatCapacity += quantity.Float() * proto.SpecificHeat;
-            CheckRecalculateHeatCapacity();
         }
 
         public void AddReagent(ReagentQuantity reagentQuantity)
@@ -439,7 +416,6 @@ namespace Content.Shared.Chemistry.Components
 
             _heatCapacity *= scale;
             Volume *= scale;
-            CheckRecalculateHeatCapacity();
 
             for (int i = 0; i < Contents.Count; i++)
             {
@@ -487,7 +463,7 @@ namespace Content.Shared.Chemistry.Components
         /// </summary>
         /// <param name="toRemove">The reagent to be removed.</param>
         /// <returns>How much reagent was actually removed. Zero if the reagent is not present on the solution.</returns>
-        public FixedPoint2 RemoveReagent(ReagentQuantity toRemove, bool preserveOrder = false)
+        public FixedPoint2 RemoveReagent(ReagentQuantity toRemove)
         {
             if (toRemove.Quantity <= FixedPoint2.Zero)
                 return FixedPoint2.Zero;
@@ -504,11 +480,7 @@ namespace Content.Shared.Chemistry.Components
 
                 if (newQuantity <= 0)
                 {
-                    if (!preserveOrder)
-                        Contents.RemoveSwap(i);
-                    else
-                        Contents.RemoveAt(i);
-
+                    Contents.RemoveSwap(i);
                     Volume -= curQuantity;
                     ValidateSolution();
                     return curQuantity;
@@ -541,9 +513,9 @@ namespace Content.Shared.Chemistry.Components
         /// <param name="reagentId">The reagent to be removed.</param>
         /// <param name="quantity">The amount of reagent to remove.</param>
         /// <returns>How much reagent was actually removed. Zero if the reagent is not present on the solution.</returns>
-        public FixedPoint2 RemoveReagent(ReagentId reagentId, FixedPoint2 quantity, bool preserveOrder = false)
+        public FixedPoint2 RemoveReagent(ReagentId reagentId, FixedPoint2 quantity)
         {
-            return RemoveReagent(new ReagentQuantity(reagentId, quantity), preserveOrder);
+            return RemoveReagent(new ReagentQuantity(reagentId, quantity));
         }
 
         public void RemoveAllSolution()
@@ -773,7 +745,6 @@ namespace Content.Shared.Chemistry.Components
             }
 
             _heatCapacity += otherSolution._heatCapacity;
-            CheckRecalculateHeatCapacity();
             if (closeTemps)
                 _heatCapacityDirty |= otherSolution._heatCapacityDirty;
             else

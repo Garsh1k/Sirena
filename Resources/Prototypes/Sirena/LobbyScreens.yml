@@ -13,9 +13,3 @@
 - type: lobbyBackground
   id: Server
   background: /Textures/Sirena/LobbyScreens/server.png
-
-- type: lobbyBackground
-  id: Slimegirl
-  background: /Textures/Sirena/LobbyScreens/slimegirl.png
-
-

@@ -79,7 +79,7 @@
     tags:
     - HamsterWearable
     - WhitelistChameleon
-
+    
 - type: entity
   parent: ClothingEyesBase
   id: ClothingEyesGlassesJensen
@@ -125,7 +125,7 @@
 
 - type: entity
   parent: ClothingEyesBase
-  id: ClothingEyesGlassesSunglasses
+  id: ClothingEyesGlassesCosmeticSunglasses
   name: sun glasses
   description: A pair of black sunglasses.
   components:
@@ -133,15 +133,18 @@
     sprite: Clothing/Eyes/Glasses/sunglasses.rsi
   - type: Clothing
     sprite: Clothing/Eyes/Glasses/sunglasses.rsi
-  - type: FlashImmunity
-  - type: EyeProtection
-    protectionTime: 5
   - type: Tag
     tags:
     - HamsterWearable
     - WhitelistChameleon
-  - type: IdentityBlocker
-    coverage: EYES
+
+- type: entity
+  parent: ClothingEyesGlassesCosmeticSunglasses
+  id: ClothingEyesGlassesSunglasses
+  components:
+  - type: FlashImmunity
+  - type: EyeProtection
+    protectionTime: 5
 
 - type: entity
   parent: ClothingEyesBase
@@ -156,6 +159,7 @@
   - type: FlashImmunity
   - type: EyeProtection
     protectionTime: 5
+  - type: ShowSecurityIcons
   - type: Tag
     tags:
     - HamsterWearable
@@ -163,9 +167,6 @@
   - type: GuideHelp
     guides:
     - Security
-  - type: ShowSecurityIcons
-  - type: IdentityBlocker
-    coverage: EYES
 
 - type: entity
   parent: ClothingEyesBase
@@ -221,3 +222,4 @@
   - type: Clothing
     sprite: Clothing/Eyes/Glasses/ninjavisor.rsi
   - type: FlashImmunity
+  - type: PNV

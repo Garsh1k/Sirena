@@ -6,7 +6,7 @@
   components:
   - type: Item
     size: Large
-    shape:
+    shape: 
     - 0,0,2,2
   - type: Storage
     maxItemSize: Small
@@ -50,6 +50,9 @@
     whitelist:
       components:
       - LightBulb
+  - type: Tag
+    tags:
+      - DroneUsable
 
 - type: entity
   name: lighttube box
@@ -71,6 +74,9 @@
     whitelist:
       components:
       - LightBulb
+  - type: Tag
+    tags:
+      - DroneUsable
 
 - type: entity
   name: mixed lights box
@@ -94,6 +100,9 @@
     whitelist:
       components:
       - LightBulb
+  - type: Tag
+    tags:
+      - DroneUsable
 
 - type: entity
   name: PDA box
@@ -208,6 +217,9 @@
     layers:
       - state: box
       - state: inflatable
+  - type: Tag
+    tags:
+      - DroneUsable
 
 
 - type: entity
@@ -251,7 +263,7 @@
   - type: Storage
     grid:
     - 0,0,5,3
-    maxItemSize: Large
+    maxItemSize: Normal
     whitelist:
       tags:
         - TrashBag
@@ -259,6 +271,9 @@
     layers:
       - state: box
       - state: trashbag
+  - type: Tag
+    tags:
+      - DroneUsable
 
 - type: entity
   name: passenger encryption key box
@@ -398,7 +413,7 @@
 - type: entity
   name: lead-lined box
   parent: BoxCardboard
-  suffix: DEBUG
+  suffix: Debug
   id: BoxLeadLined
   description: This box stymies the transmission of harmful radiation.
   components:

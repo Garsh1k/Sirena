@@ -267,14 +267,16 @@ public sealed class StorageContainer : BaseWindow
 
                 var currentPosition = new Vector2i(x, y);
 
-                foreach (var (itemEnt, itemPos) in storageComp.StoredItems)
+                foreach (var item in storageComp.StoredItems)
                 {
-                    if (itemPos.Position != currentPosition)
+                    if (item.Value.Position != currentPosition)
                         continue;
+
+                    var itemEnt = _entity.GetEntity(item.Key);
 
                     if (_entity.TryGetComponent<ItemComponent>(itemEnt, out var itemEntComponent))
                     {
-                        var gridPiece = new ItemGridPiece((itemEnt, itemEntComponent), itemPos, _entity)
+                        var gridPiece = new ItemGridPiece((itemEnt, itemEntComponent), item.Value, _entity)
                         {
                             MinSize = size,
                             Marked = itemEnt == lastEntity

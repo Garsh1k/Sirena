@@ -82,10 +82,6 @@
     - type: NightVision
       isToggle: true
       color: "#808080"
-    - type: CollectiveMind
-      channel: CarpCollectiveMind
-      showRank: true
-      rankName: collective-mind-carp-rank
 
 - type: entity
   parent: BaseMobCarp
@@ -156,6 +152,13 @@
   parent: MobCarp
   suffix: "Salvage Ruleset"
   components:
+    - type: GhostRole
+      prob: 0.33
+      name: ghost-role-information-salvage-carp-name
+      allowMovement: true
+      allowSpeech: true
+      description: ghost-role-information-salvage-carp-description
+    - type: GhostTakeoverAvailable
     - type: SalvageMobRestrictions
 
 - type: entity
@@ -243,12 +246,17 @@
         types:
           Slash: 12
           Bloodloss: 5
-    - type: CollectiveMind
-      rankName: collective-mind-shark-rank
 
 - type: entity
   id: MobSharkSalvage
   parent: MobShark
   suffix: "Salvage Ruleset"
   components:
+    - type: GhostRole
+      prob: 0.2
+      name: ghost-role-information-salvage-shark-name
+      allowMovement: true
+      allowSpeech: true
+      description: ghost-role-information-salvage-shark-description
+    - type: GhostTakeoverAvailable
     - type: SalvageMobRestrictions

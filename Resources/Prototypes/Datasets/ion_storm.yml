@@ -811,15 +811,14 @@
   id: IonStormSpecies
   values:
   - АРАХНИДЫ
-  - ВУЛЬПЫ
-  - ДИОНЫ
   - КИБОРГИ
+  - ДИОНЫ
   - ЛЮДИ
-  - МОЛИ
-  - ОБЕЗЬЯНЫ
-  - ПЕРСОНАЛЬНЫЕ ИИ
-  - СЛАЙМОЛЮДЫ
   - УНАТХИ
+  - НИАНЫ
+  - ОБЕЗЬЯНЫ
+  - СЛАЙМОЛЮДЫ
+  - СКЕЛЕТЫ
 
 # Specific actions that either harm humans or must be done to not
 # harm humans. Make sure they're plural and "not" can be tacked

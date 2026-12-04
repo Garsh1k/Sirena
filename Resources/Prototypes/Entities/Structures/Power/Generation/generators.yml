@@ -54,7 +54,6 @@
   - type: Damageable
     damageContainer: Inorganic
     damageModifierSet: Metallic
-  - type: PacifismDangerousAttack
   - type: Destructible
     thresholds:
     - trigger:
@@ -71,7 +70,7 @@
         acts: ["Destruction"]
       - !type:PlaySoundBehavior
         sound:
-          collection: MetalBreak
+          path: /Audio/Effects/metalbreak.ogg
       - !type:ExplodeBehavior
   - type: Explosive
     explosionType: Default
@@ -247,10 +246,6 @@
     range: 5
     sound:
       path: /Audio/Ambience/Objects/buzzing.ogg
-  - type: GuideHelp
-    guides:
-    - RTG
-    - Power
   - type: Destructible
     thresholds:
       - trigger:
@@ -265,7 +260,7 @@
         behaviors:
           - !type:PlaySoundBehavior
             sound:
-              collection: MetalBreak
+              path: /Audio/Effects/metalbreak.ogg
           - !type:SpawnEntitiesBehavior
             spawn:
               GeneratorRTGDamaged:
@@ -309,7 +304,7 @@
       behaviors:
       - !type:PlaySoundBehavior
         sound:
-          collection: MetalBreak
+          path: /Audio/Effects/metalbreak.ogg
       - !type:SpawnEntitiesBehavior
         spawn:
           SheetSteel1:

@@ -37,6 +37,7 @@
     damage:
       types:
         Blunt: 0
+  - type: ItemCooldown
 
 - type: entity
   parent: DrinkBaseCup
@@ -175,7 +176,7 @@
 - type: entity
   parent: DrinkBaseCup
   id: DrinkHotCoco
-  name: hot chocolate
+  name: Hot chocolate
   description: A heated drink consisting melted chocolate and heated milk.
   components:
   - type: SolutionContainerManager
@@ -184,9 +185,6 @@
         reagents:
         - ReagentId: HotCocoa
           Quantity: 20
-  - type: Icon
-    sprite: Objects/Consumable/Drinks/hot_coco.rsi
-    state: icon-vend
   - type: Sprite
     sprite: Objects/Consumable/Drinks/hot_coco.rsi
     layers:
@@ -203,7 +201,7 @@
 - type: entity
   parent: DrinkBaseCup
   id: DrinkHotCoffee
-  name: coffee
+  name: Coffee
   description: Coffee is a brewed drink prepared from roasted seeds, commonly called coffee beans, of the coffee plant.
   components:
   - type: SolutionContainerManager
@@ -212,9 +210,6 @@
         reagents:
         - ReagentId: Coffee
           Quantity: 20
-  - type: Icon
-    sprite: Objects/Consumable/Drinks/hot_coffee.rsi
-    state: icon-vend
   - type: Sprite
     sprite: Objects/Consumable/Drinks/hot_coffee.rsi
     layers:
@@ -231,7 +226,7 @@
 - type: entity
   parent: DrinkBaseCup
   id: DrinkCafeLatte
-  name: cafe latte
+  name: Cafe latte
   description: A nice, strong and tasty beverage while you are reading.
   components:
   - type: SolutionContainerManager
@@ -242,22 +237,14 @@
           Quantity: 20
   - type: Sprite
     sprite: Objects/Consumable/Drinks/cafe_latte.rsi
-    layers:
-      - state: icon_empty
-      - state: fill-1
-        map: ["enum.SolutionContainerLayers.Fill"]
   - type: Appearance
-  - type: SolutionContainerVisuals
-    maxFillLevels: 1
-    fillBaseName: fill-
-    changeColor: false
   - type: TrashOnSolutionEmpty
     solution: drink
 
 - type: entity
   parent: DrinkBaseCup
   id: DrinkTeacup
-  name: teacup
+  name: Teacup
   description: A plain white porcelain teacup.
   components:
   - type: SolutionContainerManager
@@ -266,9 +253,6 @@
         reagents:
         - ReagentId: Tea
           Quantity: 20
-  - type: Icon
-    sprite: Objects/Consumable/Drinks/teacup.rsi
-    state: icon-vend-tea
   - type: Sprite
     sprite: Objects/Consumable/Drinks/teacup.rsi
     layers:
@@ -285,7 +269,7 @@
 - type: entity
   parent: DrinkBaseCup
   id: DrinkGreenTea
-  name: green tea
+  name: Green tea
   description: A plain white porcelain teacup.
   components:
   - type: SolutionContainerManager
@@ -294,9 +278,6 @@
         reagents:
         - ReagentId: GreenTea
           Quantity: 20
-  - type: Icon
-    sprite: Objects/Consumable/Drinks/teacup.rsi
-    state: icon-vend-green-tea
   - type: Sprite
     sprite: Objects/Consumable/Drinks/teacup.rsi
     layers:
@@ -313,7 +294,7 @@
 - type: entity
   parent: DrinkBaseCup
   id: DrinkLean
-  name: grape Juice
+  name: Grape Juice
   description: Damn, no fun allowed.
   components:
   - type: SolutionContainerManager
@@ -350,11 +331,5 @@
   - type: Tag
     tags:
     - Trash
-    - WhitelistChameleon
   - type: TrashOnSolutionEmpty
     solution: drink
-  - type: Clothing
-    slots:
-    - HEAD
-    quickEquip: false
-    sprite: Clothing/Head/Hats/party_water_cup.rsi

@@ -377,12 +377,12 @@
       food:
         reagents:
         - ReagentId: Ichor
-          Quantity: 10
+          Quantity: 2
   - type: Extractable
     juiceSolution:
       reagents:
       - ReagentId: Ichor
-        Quantity: 10
+        Quantity: 2
 
 - type: entity
   name: raw rat meat
@@ -452,7 +452,7 @@
         reagents:
         - ReagentId: UncookedAnimalProteins
           Quantity: 5
-        - ReagentId: GastroToxin
+        - ReagentId: Toxin
           Quantity: 4
         - ReagentId: Fat
           Quantity: 4
@@ -608,20 +608,9 @@
     - Raw
     - Meat
   - type: Sprite
-    sprite: Objects/Consumable/Food/salami.rsi
     state: salami
   - type: SliceableFood
     slice: FoodMeatSalamiSlice
-  - type: MeleeWeapon
-    wideAnimationRotation: 100
-    damage:
-      types:
-        Blunt: 6
-  - type: Wieldable
-  - type: IncreaseDamageOnWield
-    damage:
-      types:
-        Blunt: 2
 
 - type: entity
   name: meat clown
@@ -751,6 +740,7 @@
     available:
       - enum.DamageStateVisualLayers.Base:
           bacon-cooked: ""
+      - enum.DamageStateVisualLayers.Base:
           bacon2-cooked: ""
   - type: SolutionContainerManager
     solutions:
@@ -866,6 +856,7 @@
     available:
       - enum.DamageStateVisualLayers.Base:
           chicken-fried: ""
+      - enum.DamageStateVisualLayers.Base:
           chicken2-fried: ""
   - type: SolutionContainerManager
     solutions:

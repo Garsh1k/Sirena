@@ -27,7 +27,14 @@
         - proto: CloningPodMachineCircuitboard
           cost: 2
         - proto: CognizineChemistryBottle
-        - proto: FoodBoxDonkpocketCarp
+        - proto: CratePartsT3
+          cost: 2
+          prob: 0.5
+        - proto: CratePartsT3T4
+          cost: 5
+          prob: 0.5
+        - proto: CratePartsT4
+          cost: 5
           prob: 0.5
         - proto: CrateSalvageEquipment
           cost: 3
@@ -103,9 +110,6 @@
         - proto: WaterTankHighCapacity
         - proto: WeldingFuelTankHighCapacity
           cost: 3
-        - proto: WeaponTeslaGun
-          prob: 0.1
-          cost: 2
 
 # Mob loot table
 
@@ -115,11 +119,11 @@
 # Ores - these are guaranteed
 # - Low value
 - type: salvageLoot
-  id: OreIron
+  id: OreTin
   guaranteed: true
   loots:
     - !type:BiomeMarkerLoot
-      proto: OreIron
+      proto: OreTin
 
 - type: salvageLoot
   id: OreCoal
@@ -134,13 +138,6 @@
   loots:
     - !type:BiomeMarkerLoot
       proto: OreQuartz
-
-- type: salvageLoot
-  id: OreSalt
-  guaranteed: true
-  loots:
-    - !type:BiomeMarkerLoot
-      proto: OreSalt
 
 # - Medium value
 - type: salvageLoot

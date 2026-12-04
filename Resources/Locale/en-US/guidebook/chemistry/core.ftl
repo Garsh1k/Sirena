@@ -10,19 +10,17 @@
 guidebook-reagent-name = [bold][color={$color}]{CAPITALIZE($name)}[/color][/bold]
 guidebook-reagent-recipes-header = Recipe
 guidebook-reagent-recipes-reagent-display = [bold]{$reagent}[/bold] \[{$ratio}\]
-guidebook-reagent-sources-header = Sources
-guidebook-reagent-sources-ent-wrapper = [bold]{$name}[/bold] \[1\]
-guidebook-reagent-sources-gas-wrapper = [bold]{$name} (gas)[/bold] \[1\]
+guidebook-reagent-recipes-mix = Mix
 guidebook-reagent-effects-header = Effects
 guidebook-reagent-effects-metabolism-group-rate = [bold]{$group}[/bold] [color=gray]({$rate} units per second)[/color]
 guidebook-reagent-physical-description = [italic]Seems to be {$description}.[/italic]
 guidebook-reagent-recipes-mix-info = {$minTemp ->
     [0] {$hasMax ->
-            [true] {CAPITALIZE($verb)} below {NATURALFIXED($maxTemp, 2)}K
-            *[false] {CAPITALIZE($verb)}
+            [true] {$verb} below {$maxTemp}K
+            *[false] {$verb}
         }
-    *[other] {CAPITALIZE($verb)} {$hasMax ->
-            [true] between {NATURALFIXED($minTemp, 2)}K and {NATURALFIXED($maxTemp, 2)}K
-            *[false] above {NATURALFIXED($minTemp, 2)}K
+    *[other] {$verb} {$hasMax ->
+            [true] between {$minTemp}K and {$maxTemp}K
+            *[false] above {$minTemp}K
         }
 }

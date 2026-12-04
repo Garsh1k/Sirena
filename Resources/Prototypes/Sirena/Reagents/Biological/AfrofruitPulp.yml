@@ -22,7 +22,7 @@
         conditions:
         - !type:ReagentThreshold
           reagent: Aphrodisiac
-          max: 1
+          max: 0.05
 # ▬▬▬ Пол: М ▬▬▬ #
       - !type:PopupMessage
         type: Local
@@ -37,9 +37,6 @@
         probability: 0.3
       - !type:AddPushMarkup 
         conditions:
-        - !type:ReagentThreshold
-          reagent: Aphrodisiac
-          min: 1
         - !type:SexCondition
           sex: 0
         - !type:ERPStatusCondition
@@ -60,9 +57,6 @@
         probability: 0.3
       - !type:AddPushMarkup 
         conditions:
-        - !type:ReagentThreshold
-          reagent: Aphrodisiac
-          min: 1
         - !type:SexCondition
           sex: 1
         - !type:ERPStatusCondition
@@ -83,9 +77,6 @@
         probability: 0.3
       - !type:AddPushMarkup 
         conditions:
-        - !type:ReagentThreshold
-          reagent: Aphrodisiac
-          min: 1
         - !type:SexCondition
           sex: 2
         - !type:ERPStatusCondition
