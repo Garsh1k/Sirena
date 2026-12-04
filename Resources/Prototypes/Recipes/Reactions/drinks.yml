@@ -236,7 +236,6 @@
 
 - type: reaction
   id: EthanolBreakdown
-  source: true
   requiredMixerCategories:
   - Electrolysis
   reactants:
@@ -298,14 +297,14 @@
     GinTonic: 3
 
 - type: reaction
-  id: Gildlager
+  id: Goldschlager
   reactants:
     Gold:
       amount: 1
     Vodka:
       amount: 10
   products:
-    Gildlager: 10
+    Goldschlager: 10
 
 - type: reaction
   id: Grog
@@ -838,11 +837,11 @@
   minTemp: 323.15
   reactants:
     DryRamen:
-      amount: 5
+      amount: 3
     Water:
-      amount: 2
+      amount: 1
   products:
-    HotRamen: 6
+    HotRamen: 3
 
 - type: reaction
   id: Pilk
@@ -870,7 +869,6 @@
 
 - type: reaction
   id: WaterBreakdown
-  source: true
   requiredMixerCategories:
   - Electrolysis
   reactants:

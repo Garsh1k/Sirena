@@ -8,7 +8,8 @@
   - type: MeleeSound
     soundGroups:
       Brute:
-        collection: GlassSmash
+        path:
+          "/Audio/Effects/glass_hit.ogg"
   - type: Clickable
   - type: InteractionOutline
   - type: Transform
@@ -40,7 +41,7 @@
     loadNode: output
     sprite: Structures/Power/Generation/solar_panel.rsi
     state: static
-    collectionName: SolarPanel
+    collectionName: SolarPanel   
   - type: Anchorable
   - type: Pullable
   - type: Electrified
@@ -156,7 +157,6 @@
   - type: Construction
     graph: SolarPanel
     node: solarassembly
-    defaultTarget: solarpanel
 
 - type: entity
   id: SolarTracker

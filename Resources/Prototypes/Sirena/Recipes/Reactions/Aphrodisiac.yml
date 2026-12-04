@@ -28,11 +28,11 @@
   - Centrifuge
   reactants:
     AfrofruitPulp:
-      amount: 10
+      amount: 20
   products:
-    AphrodisiacComponent: 5
-    Nutriment: 3
-    Water: 2
+    AphrodisiacComponent: 11
+    Nutriment: 5
+    Water: 4
 
 - type: reaction
   id: AphrodisiacCreate

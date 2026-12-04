@@ -1,5 +1,9 @@
 using Content.Shared.Audio;
+using Content.Shared.CCVar;
 using Content.Shared.GameTicking;
+using Robust.Client.GameObjects;
+using Robust.Shared;
+using Robust.Shared.Audio;
 using AudioComponent = Robust.Shared.Audio.Components.AudioComponent;
 
 namespace Content.Client.Audio;
@@ -28,7 +32,6 @@ public sealed partial class ContentAudioSystem : SharedContentAudioSystem
     public const float AmbienceMultiplier = 3f;
     public const float AmbientMusicMultiplier = 3f;
     public const float LobbyMultiplier = 3f;
-    public const float InterfaceMultiplier = 2f;
 
     public override void Initialize()
     {
@@ -43,24 +46,15 @@ public sealed partial class ContentAudioSystem : SharedContentAudioSystem
         _fadingOut.Clear();
 
         // Preserve lobby music but everything else should get dumped.
-        var lobbyMusic = EntityManager.System<BackgroundAudioSystem>().LobbyMusicStream;
-        TryComp(lobbyMusic, out AudioComponent? lobbyMusicComp);
-        var oldMusicGain = lobbyMusicComp?.Gain;
-
-        var restartAudio = EntityManager.System<BackgroundAudioSystem>().LobbyRoundRestartAudioStream;
-        TryComp(restartAudio, out AudioComponent? restartComp);
-        var oldAudioGain = restartComp?.Gain;
+        var lobbyStream = EntityManager.System<BackgroundAudioSystem>().LobbyStream;
+        TryComp(lobbyStream, out AudioComponent? audioComp);
+        var oldGain = audioComp?.Gain;
 
         SilenceAudio();
 
-        if (oldMusicGain != null)
+        if (oldGain != null)
         {
-            Audio.SetGain(lobbyMusic, oldMusicGain.Value, lobbyMusicComp);
-        }
-
-        if (oldAudioGain != null)
-        {
-            Audio.SetGain(restartAudio, oldAudioGain.Value, restartComp);
+            Audio.SetGain(lobbyStream, oldGain.Value, audioComp);
         }
     }
 
@@ -120,8 +114,7 @@ public sealed partial class ContentAudioSystem : SharedContentAudioSystem
             }
 
             var volume = component.Volume - change * frameTime;
-            volume = MathF.Max(MinVolume, volume);
-            _audio.SetVolume(stream, volume, component);
+            component.Volume = MathF.Max(MinVolume, volume);
 
             if (component.Volume.Equals(MinVolume))
             {
@@ -147,8 +140,7 @@ public sealed partial class ContentAudioSystem : SharedContentAudioSystem
             }
 
             var volume = component.Volume + change * frameTime;
-            volume = MathF.Max(target, volume);
-            _audio.SetVolume(stream, volume, component);
+            component.Volume = MathF.Min(target, volume);
 
             if (component.Volume.Equals(target))
             {

@@ -46,15 +46,14 @@ ent-ClothingUnderwearTopBraRD = бра НР
     .desc = Аномально разных размеров для каждой научной руководительницы.
 
 # for seniors
+ent-ClothingUnderwearTopSeniorSec = бра инструктора СБ
+    .desc = Стандартное бра инструктора СБ
+
 ent-ClothingUnderwearTopSeniorScience = бра ведущего учёного
     .desc = Стандартное бра ведущего учёного
 
 ent-ClothingUnderwearTopSeniorEnginer = бра ведущего инженера
     .desc = Стандартное бра ведущего инженера
 
-#for jobs
-ent-ClothingUnderwearTopSeniorSec = бра служителя закона
-    .desc = Насамом деле они даже очень удобные для хранения дроби
-
-ent-ClothingUnderwearTopSeniorDoctor = бра медецинского работника
-    .desc = Господи! Да они почти вываливаются!
+ent-ClothingUnderwearTopSeniorDoctor = бра ведущего врача
+    .desc = Стандартное бра ведущего врача

@@ -1,7 +1,5 @@
-ent-ReinforcedUraniumWindow = урановое бронеокно
+ent-ReinforcedUraniumWindow = армированное урановое окно
     .desc = { ent-Window.desc }
-ent-UraniumReinforcedWindowDirectional = направленное урановое бронеокно
-    .desc = Смотри не заляпай.
-ent-ReinforcedUraniumWindowDiagonal = { ent-ReinforcedUraniumWindow }
+ent-ReinforcedUraniumWindowDiagonal = диагональное армированное урановое окно
     .suffix = Диагональ
     .desc = { ent-ReinforcedUraniumWindow.desc }

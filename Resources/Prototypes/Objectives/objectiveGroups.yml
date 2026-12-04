@@ -12,7 +12,6 @@
   weights:
     CaptainIDStealObjective: 1
     CMOHyposprayStealObjective: 1
-    CMOCrewMonitorStealObjective: 1
     RDHardsuitStealObjective: 1
     NukeDiskStealObjective: 1
     MagbootsStealObjective: 1
@@ -21,7 +20,6 @@
     CaptainGunStealObjective: 0.5
     CaptainJetpackStealObjective: 0.5
     HandTeleporterStealObjective: 0.5
-    AnomalyPinpointerStealObjective: 0.5 # Sirena add
     SecretDocumentsStealObjective: 0.5
 
 - type: weightedRandom
@@ -35,7 +33,7 @@
   weights:
     EscapeShuttleObjective: 1
     DieObjective: 0.05
-    #HijackShuttleObjective: 0.02
+    HijackShuttleObjective: 0.02
 
 - type: weightedRandom
   id: TraitorObjectiveGroupSocial
@@ -53,7 +51,7 @@
 - type: weightedRandom
   id: ThiefBigObjectiveGroups
   weights:
-    ThiefObjectiveGroupStructure: 0 #Temporarily disabled until obvious ways to steal structures are added
+    ThiefObjectiveGroupStructure: 1
     ThiefObjectiveGroupAnimal: 2
 
 - type: weightedRandom
@@ -73,6 +71,7 @@
     TechnologyDiskStealCollectionObjective: 1        #rnd
     FigurineStealCollectionObjective: 0.3          #service
     IDCardsStealCollectionObjective: 1
+    EncryptionKeyStealCollectionObjective: 1
     CannabisStealCollectionObjective: 1
     LAMPStealCollectionObjective: 2 #only for moth
 
@@ -80,13 +79,13 @@
   id: ThiefObjectiveGroupItem
   weights:
     ForensicScannerStealObjective: 1                    #sec
-    FlippoEngravedLighterStealObjective: 0.5
+    AmmoTechFabCircuitboardStealObjective: 1
     ClothingHeadHatWardenStealObjective: 1
     ClothingOuterHardsuitVoidParamedStealObjective: 1   #med
     MedicalTechFabCircuitboardStealObjective: 1
     ClothingHeadsetAltMedicalStealObjective: 1
     FireAxeStealObjective: 1                            #eng
-    AmePartFlatpackStealObjective: 1
+    AmePartStealObjective: 1
     ExpeditionsCircuitboardStealObjective: 1            #sup
     CargoShuttleCircuitboardStealObjective: 1
     SalvageShuttleCircuitboardStealObjective: 1
@@ -94,7 +93,7 @@
     BibleStealObjective: 1
     ClothingNeckGoldmedalStealObjective: 1              #other
     ClothingNeckClownmedalStealObjective: 0.5
-
+    
 - type: weightedRandom
   id: ThiefObjectiveGroupStructure
   weights:
@@ -122,8 +121,7 @@
     ShivaStealObjective: 1
     SmileStealObjective: 1
     PunPunStealObjective: 1
-    TropicoStealObjective: 1
-
+    
 - type: weightedRandom
   id: ThiefObjectiveGroupEscape
   weights:

@@ -557,15 +557,8 @@
     drawdepth: SmallMobs
     sprite: Mobs/Pets/hamlet.rsi
     layers:
-    - map: ["enum.DamageStateVisualLayers.Base", "movement"]
+    - map: ["enum.DamageStateVisualLayers.Base"]
       state: hamster-0
-  - type: SpriteMovement
-    movementLayers:
-      movement:
-        state: hamster-moving-0
-    noMovementLayers:
-      movement:
-        state: hamster-0
   - type: GhostRole
     makeSentient: true
     allowSpeech: true
@@ -615,26 +608,35 @@
   - type: Sprite
     drawdepth: Mobs
     layers:
-    - map: ["enum.DamageStateVisualLayers.Base", "movement"]
+    - map: ["enum.DamageStateVisualLayers.Base"]
       state: shiva
       sprite: Mobs/Pets/shiva.rsi
-  - type: SpriteMovement
-    movementLayers:
-      movement:
-        state: shiva-moving
-    noMovementLayers:
-      movement:
-        state: shiva
   - type: HTN
     rootTask:
       task: SimpleHostileCompound
   - type: Physics
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.35
+        density: 130
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
   - type: DamageStateVisuals
     states:
       Alive:
         Base: shiva
       Dead:
         Base: shiva_dead
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatSpider
+      amount: 2
+  - type: CombatMode
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -648,6 +650,11 @@
       types:
         Piercing: 8
         Poison: 8
+  - type: ReplacementAccent
+    accent: xeno
+  - type: NoSlip
+  - type: Spider
+  - type: IgnoreSpiderWeb
   - type: Grammar
     attributes:
       proper: true
@@ -656,8 +663,6 @@
     tags:
     - CannotSuicide
     - VimPilot
-    - DoorBumpOpener
-    - FootstepSound
   - type: StealTarget
     stealGroup: AnimalShiva
 
@@ -821,5 +826,3 @@
       proper: true
       gender: male
 #  - type: AlwaysRevolutionaryConvertible
-  - type: StealTarget
-    stealGroup: AnimalTropico

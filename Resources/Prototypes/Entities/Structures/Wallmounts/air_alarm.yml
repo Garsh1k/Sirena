@@ -30,10 +30,6 @@
     - AirDanger
     - AirWarning
     - AirNormal
-    lastSignals:
-      AirDanger: false
-      AirWarning: false
-      AirNormal: false
   - type: AtmosAlarmable
     syncWith:
     - AirAlarm
@@ -106,7 +102,7 @@
             acts: [ "Destruction" ]
           - !type:PlaySoundBehavior
             sound:
-              collection: MetalGlassBreak
+              path: /Audio/Effects/metalbreak.ogg
               params:
                 volume: -4
 

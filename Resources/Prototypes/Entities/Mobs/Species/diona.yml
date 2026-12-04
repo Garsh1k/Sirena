@@ -5,11 +5,12 @@
   id: BaseMobDiona
   abstract: true
   components:
-  - type: CollectiveMind
-    channel: DionsCollectiveMind
   - type: HumanoidAppearance
     species: Diona
   - type: Hunger
+    starvationDamage:
+      types:
+        Bloodloss: 0.5
     baseDecayRate: 0.0083
   - type: Thirst
     baseDecayRate: 0.0083
@@ -27,6 +28,7 @@
       Brute:
         sprite: Mobs/Effects/brute_damage.rsi
         color: "#75b1f0"
+  - type: Perishable
   - type: Butcherable
     butcheringType: Spike
     spawned:
@@ -96,13 +98,6 @@
   - type: BodyEmotes
     soundsId: DionaBodyEmotes
   - type: IgnoreKudzu
-  - type: IgniteOnHeatDamage
-    fireStacks: 1
-    threshold: 12
-  - type: GibAction
-    actionPrototype: DionaGibAction
-    allowedStates:
-    - Dead
 
 - type: entity
   parent: BaseSpeciesDummy

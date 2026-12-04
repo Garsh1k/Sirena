@@ -26,10 +26,7 @@
     shoes: ClothingShoesColorBlue
     id: ParamedicPDA
     ears: ClothingHeadsetMedical
-    belt: ClothingBeltMedicalEMTFilled
-    underwearb: ClothingUnderwearBottomBoxersSeniorDoctor # Sirena-Underwear
-  underweart: ClothingUnderwearTopSeniorDoctor # Sirena-Underwear
-  underwearb: ClothingUnderwearBottomPantiesSeniorDoctor # Sirena-Underwear
+    belt: ClothingBeltParamedicFilled
   innerClothingSkirt: ClothingUniformJumpskirtParamedic
   satchel: ClothingBackpackSatchelParamedicFilled
   duffelbag: ClothingBackpackDuffelParamedicFilled

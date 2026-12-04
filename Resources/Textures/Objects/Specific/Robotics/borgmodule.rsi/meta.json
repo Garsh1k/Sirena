@@ -153,9 +153,6 @@
 	  "name": "icon-uic"
 	},
     {
-      "name": "icon-syndicate"
-    },
-    {
       "name": "janitor"
     },
     {
@@ -173,11 +170,7 @@
     {
       "name": "syndicate"
     },
-	{ 
-      "name": "uic" 
-	},
-	{ 
-      "name": "ert" 
-	}
+	{ "name": "uic" },
+	{ "name": "ert" }
   ]
 }

@@ -52,9 +52,7 @@
         acts: [ "Destruction" ]
       - !type:PlaySoundBehavior
         sound:
-          collection: MetalGlassBreak
-  - type: Repairable
-    doAfterDelay: 8
+          path: /Audio/Effects/metalbreak.ogg
   - type: ActivatableUI
     key: enum.VendingMachineUiKey.Key
   - type: ActivatableUIRequiresPower
@@ -105,7 +103,7 @@
 - type: entity
   parent: VendingMachine
   id: VendingMachineCondiments
-  name: condiment station
+  name: Condiment Station
   description: Slather these thick gooey substances on your food for a full flavor effect.
   components:
   - type: VendingMachine
@@ -137,7 +135,7 @@
 - type: entity
   parent: VendingMachine
   id: VendingMachineAmmo
-  name: liberation station
+  name: Liberation Station
   description: An overwhelming amount of ancient patriotism washes over you just by looking at the machine.
   components:
   - type: VendingMachine
@@ -296,6 +294,9 @@
   - type: Advertise
     pack: ClothesMateAds
   - type: Speech
+  - type: Tag
+    tags:
+      - DroneUsable
   - type: Sprite
     sprite: Structures/Machines/VendingMachines/clothing.rsi
     layers:
@@ -326,6 +327,9 @@
   - type: Advertise
     pack: ClothesMateAds
   - type: Speech
+  - type: Tag
+    tags:
+    - DroneUsable
   - type: Sprite
     sprite: Structures/Machines/VendingMachines/winterdrobe.rsi
     layers:
@@ -882,7 +886,7 @@
 - type: entity
   parent: VendingMachineSeedsUnlocked
   id: VendingMachineSeeds
-  suffix: Hydroponics
+  suffix: Hyroponics
   components:
   - type: AccessReader
     access: [["Hydroponics"]]
@@ -1097,6 +1101,9 @@
     radius: 1.5
     energy: 1.6
     color: "#c73434"
+  - type: Tag
+    tags:
+      - DroneUsable
 
 - type: entity
   parent: VendingMachine
@@ -1192,6 +1199,9 @@
     radius: 1.5
     energy: 1.6
     color: "#d4ab33"
+  - type: Tag
+    tags:
+      - DroneUsable
 
 - type: entity
   parent: VendingMachine
@@ -1324,20 +1334,12 @@
   parent: VendingMachine
   name: vending machine
   abstract: true
-  placement:
-    mode: SnapgridCenter
-    snap:
-    - Wallmount
   components:
-  - type: Physics
-    canCollide: false
-  - type: Fixtures
   - type: Sprite
     drawdepth: WallMountedItems
     snapCardinals: false
-  - type: Rotatable
   - type: WallMount
-    arc: 175
+    arc: 180
   - type: Transform
     noRot: false
 
@@ -1936,7 +1938,7 @@
   parent: VendingMachine
   id: VendingMachineTankDispenserEVA
   suffix: EVA [O2, N2]
-  name: gas tank dispenser
+  name: Gas Tank Dispenser
   description: A vendor for dispensing gas tanks.
   components:
   - type: VendingMachine
@@ -1949,7 +1951,7 @@
   parent: VendingMachine
   id: VendingMachineTankDispenserEngineering
   suffix: ENG [O2, Plasma]
-  name: gas tank dispenser
+  name: Gas Tank Dispenser
   description: A vendor for dispensing gas tanks. This one has an engineering livery.
   components:
   - type: VendingMachine

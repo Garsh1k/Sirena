@@ -475,13 +475,6 @@
     Cloth: 300
 
 - type: latheRecipe
-  id: ClothingUniformJumpsuitQMFormal
-  result: ClothingUniformJumpsuitQMFormal
-  completetime: 4
-  materials:
-    Cloth: 300
-
-- type: latheRecipe
   id: ClothingUniformJumpskirtQM
   result: ClothingUniformJumpskirtQM
   completetime: 4
@@ -614,7 +607,7 @@
   result: ClothingOuterWinterCap
   completetime: 3.2
   materials:
-    Cloth: 500
+    Cloth: 300
     Durathread: 300
 
 - type: latheRecipe
@@ -622,7 +615,7 @@
   result: ClothingOuterWinterCE
   completetime: 3.2
   materials:
-    Cloth: 500
+    Cloth: 300
     Durathread: 300
 
 - type: latheRecipe
@@ -630,7 +623,7 @@
   result: ClothingOuterWinterCentcom
   completetime: 3.2
   materials:
-    Cloth: 500
+    Cloth: 300
     Durathread: 300
 
 - type: latheRecipe
@@ -638,15 +631,15 @@
   result: ClothingOuterWinterCMO
   completetime: 3.2
   materials:
-    Cloth: 500
-    Durathread: 500
+    Cloth: 300
+    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterHoP
   result: ClothingOuterWinterHoP
   completetime: 3.2
   materials:
-    Cloth: 500
+    Cloth: 300
     Durathread: 300
 
 - type: latheRecipe
@@ -654,7 +647,7 @@
   result: ClothingOuterWinterHoS
   completetime: 3.2
   materials:
-    Cloth: 500
+    Cloth: 300
     Durathread: 300
 
 - type: latheRecipe
@@ -662,7 +655,7 @@
   result: ClothingOuterWinterQM
   completetime: 3.2
   materials:
-    Cloth: 500
+    Cloth: 300
     Durathread: 300
 
 - type: latheRecipe
@@ -670,15 +663,15 @@
   result: ClothingOuterWinterRD
   completetime: 3.2
   materials:
-    Cloth: 500
-    Durathread: 400
+    Cloth: 300
+    Durathread: 300
 
 - type: latheRecipe
   id: ClothingNeckMantleCap
   result: ClothingNeckMantleCap
   completetime: 2.8
   materials:
-    Cloth: 200
+    Cloth: 150
     Durathread: 150
 
 - type: latheRecipe
@@ -686,7 +679,7 @@
   result: ClothingNeckMantleCE
   completetime: 2.8
   materials:
-    Cloth: 200
+    Cloth: 150
     Durathread: 150
 
 - type: latheRecipe
@@ -694,7 +687,7 @@
   result: ClothingNeckMantleCMO
   completetime: 2.8
   materials:
-    Cloth: 200
+    Cloth: 150
     Durathread: 150
 
 - type: latheRecipe
@@ -702,7 +695,7 @@
   result: ClothingNeckMantleHOP
   completetime: 2.8
   materials:
-    Cloth: 200
+    Cloth: 150
     Durathread: 150
 
 - type: latheRecipe
@@ -710,7 +703,7 @@
   result: ClothingNeckMantleHOS
   completetime: 2.8
   materials:
-    Cloth: 200
+    Cloth: 150
     Durathread: 150
 
 - type: latheRecipe # Corvax-Resprite: Old HOS mantle
@@ -729,7 +722,7 @@
   result: ClothingNeckMantleRD
   completetime: 2.8
   materials:
-    Cloth: 200
+    Cloth: 150
     Durathread: 150
 
 - type: latheRecipe
@@ -737,7 +730,7 @@
   result: ClothingNeckMantleQM
   completetime: 2.8
   materials:
-    Cloth: 200
+    Cloth: 150
     Durathread: 150
 
 
@@ -747,7 +740,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterClown
@@ -755,7 +747,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterMime
@@ -763,7 +754,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterCoat
@@ -771,7 +761,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterJani
@@ -779,7 +768,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 400
 
 - type: latheRecipe
   id: ClothingOuterWinterBar
@@ -787,7 +775,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterChef
@@ -795,7 +782,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterHydro
@@ -803,7 +789,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterAtmos
@@ -811,7 +796,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterEngi
@@ -819,7 +803,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterCargo
@@ -827,7 +810,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterMiner
@@ -835,7 +817,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterMed
@@ -843,7 +824,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 400
 
 - type: latheRecipe
   id: ClothingOuterWinterPara
@@ -851,7 +831,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 450
 
 - type: latheRecipe
   id: ClothingOuterWinterChem
@@ -859,7 +838,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 500
 
 - type: latheRecipe
   id: ClothingOuterWinterGen
@@ -867,7 +845,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 400
 
 - type: latheRecipe
   id: ClothingOuterWinterViro
@@ -875,7 +852,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 400
 
 - type: latheRecipe
   id: ClothingOuterWinterSci
@@ -883,7 +859,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 400
 
 - type: latheRecipe
   id: ClothingOuterWinterRobo
@@ -891,7 +866,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterSec
@@ -899,7 +873,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterSyndie
@@ -907,7 +880,6 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
 
 - type: latheRecipe
   id: ClothingOuterWinterSyndieCap
@@ -915,319 +887,3 @@
   completetime: 3.2
   materials:
     Cloth: 500
-    Durathread: 300
-
-- type: latheRecipe
-  id: ClothingHeadHatCaptain
-  result: ClothingHeadHatCaptain
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatCapcap
-  result: ClothingHeadHatCapcap
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatBeretHoS
-  result: ClothingHeadHatBeretHoS
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatHoshat
-  result: ClothingHeadHatHoshat
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatWarden
-  result: ClothingHeadHatWarden
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatBeretWarden
-  result: ClothingHeadHatBeretWarden
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatHopcap
-  result: ClothingHeadHatHopcap
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatQMsoft
-  result: ClothingHeadHatQMsoft
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatBeretRND
-  result: ClothingHeadHatBeretRND
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatBeretEngineering
-  result: ClothingHeadHatBeretEngineering
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatBeretQM
-  result: ClothingHeadHatBeretQM
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatBeretCmo
-  result: ClothingHeadHatBeretCmo
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatBeretMedic
-  result: ClothingHeadHatBeretMedic
-  completetime: 2
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: ClothingHeadHatBeretBrigmedic
-  result: ClothingHeadHatBeretBrigmedic
-  completetime: 2
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: ClothingHeadHatBeretSecurity
-  result: ClothingHeadHatBeretSecurity
-  completetime: 2
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: ClothingHeadHatBeretSeniorPhysician
-  result: ClothingHeadHatBeretSeniorPhysician
-  completetime: 2
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: ClothingHeadHatCentcom
-  result: ClothingHeadHatCentcom
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatCentcomcap
-  result: ClothingHeadHatCentcomcap
-  completetime: 2
-  materials:
-    Cloth: 100
-    Durathread: 50
-
-- type: latheRecipe
-  id: ClothingHeadHatSyndie
-  result: ClothingHeadHatSyndie
-  completetime: 2
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: ClothingHeadHatSyndieMAA
-  result: ClothingHeadHatSyndieMAA
-  completetime: 2
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: ClothingHeadPyjamaSyndicateBlack
-  result: ClothingHeadPyjamaSyndicateBlack
-  completetime: 2
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: ClothingHeadPyjamaSyndicatePink
-  result: ClothingHeadPyjamaSyndicatePink
-  completetime: 2
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: ClothingHeadPyjamaSyndicateRed
-  result: ClothingHeadPyjamaSyndicateRed
-  completetime: 2
-  materials:
-    Cloth: 100
-# Ties
-- type: latheRecipe
-  id: ClothingNeckTieRed
-  result: ClothingNeckTieRed
-  completetime: 2
-  materials:
-    Cloth: 200
-
-- type: latheRecipe
-  id: ClothingNeckTieDet
-  result: ClothingNeckTieDet
-  completetime: 2
-  materials:
-    Cloth: 200
-
-- type: latheRecipe
-  id: ClothingNeckTieSci
-  result: ClothingNeckTieSci
-  completetime: 2
-  materials:
-    Cloth: 200
-# Scarfs
-- type: latheRecipe
-  id: ClothingNeckScarfStripedGreen
-  result: ClothingNeckScarfStripedGreen
-  completetime: 2
-  materials:
-    Cloth: 200
-
-- type: latheRecipe
-  id: ClothingNeckScarfStripedBlue
-  result: ClothingNeckScarfStripedBlue
-  completetime: 2
-  materials:
-    Cloth: 200
-
-- type: latheRecipe
-  id: ClothingNeckScarfStripedRed
-  result: ClothingNeckScarfStripedRed
-  completetime: 2
-  materials:
-    Cloth: 200
-
-- type: latheRecipe
-  id: ClothingNeckScarfStripedBrown
-  result: ClothingNeckScarfStripedBrown
-  completetime: 2
-  materials:
-    Cloth: 200
-
-- type: latheRecipe
-  id: ClothingNeckScarfStripedLightBlue
-  result: ClothingNeckScarfStripedLightBlue
-  completetime: 2
-  materials:
-    Cloth: 200
-
-- type: latheRecipe
-  id: ClothingNeckScarfStripedOrange
-  result: ClothingNeckScarfStripedOrange
-  completetime: 2
-  materials:
-    Cloth: 200
-
-- type: latheRecipe
-  id: ClothingNeckScarfStripedBlack
-  result: ClothingNeckScarfStripedBlack
-  completetime: 2
-  materials:
-    Cloth: 200
-
-- type: latheRecipe
-  id: ClothingNeckScarfStripedPurple
-  result: ClothingNeckScarfStripedPurple
-  completetime: 2
-  materials:
-    Cloth: 200
-
-- type: latheRecipe
-  id: Carpet
-  result: FloorCarpetItemRed
-  completetime: 1
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: CarpetBlack
-  result: FloorCarpetItemBlack
-  completetime: 1
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: CarpetPink
-  result: FloorCarpetItemPink
-  completetime: 1
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: CarpetBlue
-  result: FloorCarpetItemBlue
-  completetime: 1
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: CarpetGreen
-  result: FloorCarpetItemGreen
-  completetime: 1
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: CarpetOrange
-  result: FloorCarpetItemOrange
-  completetime: 1
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: CarpetPurple
-  result: FloorCarpetItemPurple
-  completetime: 1
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: CarpetCyan
-  result: FloorCarpetItemCyan
-  completetime: 1
-  materials:
-    Cloth: 100
-
-- type: latheRecipe
-  id: CarpetWhite
-  result: FloorCarpetItemWhite
-  completetime: 1
-  materials:
-    Cloth: 100

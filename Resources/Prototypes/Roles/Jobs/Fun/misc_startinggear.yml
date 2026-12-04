@@ -1,6 +1,6 @@
 #Misc outfit startingGear definitions.
 
-#Skeleton Biker - Just a skeleton now
+#Skeleton Biker
 - type: startingGear
   id: SkeletonBiker
   equipment:
@@ -13,6 +13,8 @@
     shoes: ClothingShoesBootsJack
     id: PassengerPDA
     ears: ClothingHeadsetGrey
+    pocket1: VehicleSkeletonMotorcycle
+    pocket2: VehicleKeySkeletonMotorcycle
   innerClothingSkirt: ClothingUniformJumpskirtColorBlack
   satchel: ClothingBackpackSatchelFilled
   duffelbag: ClothingBackpackDuffelFilled
@@ -35,7 +37,7 @@
     pocket1: SpiderCharge
     pocket2: PinpointerStation
     belt: EnergyKatana
-    suitstorage: OxygenTankFilled
+    suitstorage: YellowOxygenTankFilled
     underwearb: ClothingUnderwearBottomBoxersSpaceNinja # Sirena-Underwear
   underweart: ClothingUnderwearTopSpaceNinja # Sirena-Underwear
   underwearb: ClothingUnderwearBottomPantiesSpaceNinja # Sirena-Underwear
@@ -140,7 +142,6 @@
     mask: ClothingMaskGasSyndicate
     eyes: ClothingEyesHudSyndicate
     ears: ClothingHeadsetAltSyndicate
-    neck: SyndicateWhistle
     gloves: ClothingHandsGlovesCombat
     outerClothing: ClothingOuterHardsuitSyndieCommander
     shoes: ClothingShoesBootsCombatFilled
@@ -408,13 +409,6 @@
   innerClothingSkirt: ClothingUniformJumpskirtBrigmedic
   satchel: ClothingBackpackSatchelBrigmedicFilled
   duffelbag: ClothingBackpackDuffelBrigmedicFilled
-
-# Aghost
-- type: startingGear
-  id: MobAghostGear
-  equipment:
-    back: ClothingBackpackSatchelHoldingAdmin
-    id: AdminPDA
 
 #Head Rev Gear
 - type: startingGear

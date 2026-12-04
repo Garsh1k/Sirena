@@ -1,5 +1,5 @@
 ent-MiningWindow = mining window
     .desc = { ent-Window.desc }
-ent-MiningWindowDiagonal = { ent-ShuttleWindow }
+ent-MiningWindowDiagonal = diagonal mining window
     .suffix = diagonal
     .desc = { ent-ShuttleWindow.desc }

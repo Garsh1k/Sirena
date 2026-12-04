@@ -9,8 +9,6 @@
       - id: WeaponShotgunDoubleBarreledRubber
       - id: DrinkShaker
       - id: ClothingEyesHudBeer
-      - id: HandLabeler
-        amount: 1
       - id: DrinkBottleBeer
         prob: 0.5
       - id: DrinkBottleBeer
@@ -35,7 +33,7 @@
   - type: StorageFill
     contents:
       - id: CrowbarRed
-      - id: VariantCubeBox
+      - id: MonkeyCubeBox
       - id: BoxMousetrap
         amount: 2
       - id: SprayBottleWater

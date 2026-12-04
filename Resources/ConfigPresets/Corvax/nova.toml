@@ -1,6 +1,6 @@
 ﻿[game]
 hostname = "🛰️ Corvax — Нова 🪐 [TTS]"
-desc = "[Требуется 40 часов на другом сервере Corvax!]\nКорвакс — первый русскоязычный проект в Space Station 14.\nНа этом сервере высокие требования к RP.\nИмеется интеграция TTS (Text-To-Speech)."
+desc = "[Требуется 40 часов на другом сервере Corvax!]\nКорвакс первый русскоязычный проект в Space Station 14.\nНа этом сервере высокие требования к RP.\nИмеется интеграция TTS (Text-To-Speech)."
 map_pool = "CorvaxDefaultMapPool"
 maxplayers = 120
 soft_max_players = 60
@@ -11,7 +11,6 @@ enabled = true
 show_reason = true
 min_account_age = 0
 min_overall_hours = 40
-custom_reason = "Для доступа на этот сервер вам необходимо отыграть на другом сервере Corvax как минимум 40 часов."
 
 [rules]
 time = 10.0

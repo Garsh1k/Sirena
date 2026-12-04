@@ -34,6 +34,8 @@ ent-ClothingUnderwearBottomBoxersRD = боксеры НР
     .desc = Как бы вам не хотелось, но они не из плазмы.
 
 # for seniors
+ent-ClothingUnderwearBottomBoxersSeniorSec = боксеры инструктора СБ
+    .desc = Стандартные боксеры инструктора СБ
 
 ent-ClothingUnderwearBottomBoxersSeniorScience = боксеры ведущего учёного
     .desc = Стандартные боксеры ведущего учёного
@@ -41,9 +43,5 @@ ent-ClothingUnderwearBottomBoxersSeniorScience = боксеры ведущего
 ent-ClothingUnderwearBottomBoxersSeniorEnginer = боксеры ведущего инженера
     .desc = Стандартные боксеры ведущего инженера
 
-#for jobs
-ent-ClothingUnderwearBottomBoxersSeniorDoctor = боксеры медицинского работника
-    .desc = В них намного легче спасать жизни
-
-ent-ClothingUnderwearBottomBoxersSeniorSec = боксеры служителя закона
-    .desc = В них явно была использована дешевая ткань
+ent-ClothingUnderwearBottomBoxersSeniorDoctor = боксеры ведущего врача
+    .desc = Стандартные боксеры ведущего врача

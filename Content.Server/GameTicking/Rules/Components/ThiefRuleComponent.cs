@@ -1,7 +1,8 @@
-using Content.Shared.Random;
-using Content.Shared.Roles;
 using Robust.Shared.Audio;
 using Robust.Shared.Prototypes;
+using Content.Shared.Roles;
+using Robust.Shared.Player;
+using Content.Shared.Preferences;
 
 namespace Content.Server.GameTicking.Rules.Components;
 
@@ -11,22 +12,10 @@ namespace Content.Server.GameTicking.Rules.Components;
 [RegisterComponent, Access(typeof(ThiefRuleSystem))]
 public sealed partial class ThiefRuleComponent : Component
 {
-    [DataField]
-    public ProtoId<WeightedRandomPrototype> BigObjectiveGroup = "ThiefBigObjectiveGroups";
-
-    [DataField]
-    public ProtoId<WeightedRandomPrototype> SmallObjectiveGroup = "ThiefObjectiveGroups";
-
-    [DataField]
-    public ProtoId<WeightedRandomPrototype> EscapeObjectiveGroup = "ThiefEscapeObjectiveGroups";
-
-    [DataField]
-    public float BigObjectiveChance = 0.7f;
-
     /// <summary>
     /// Add a Pacified comp to thieves
     /// </summary>
-    [DataField]
+    [DataField] // Corvax-MRP
     public bool PacifistThieves = true;
 
     /// <summary>
@@ -38,6 +27,8 @@ public sealed partial class ThiefRuleComponent : Component
     [DataField]
     public ProtoId<AntagPrototype> ThiefPrototypeId = "Thief";
 
+    public Dictionary<ICommonSession, HumanoidCharacterProfile> StartCandidates = new();
+
     [DataField]
     public float MaxObjectiveDifficulty = 2.5f;
 
@@ -48,13 +39,12 @@ public sealed partial class ThiefRuleComponent : Component
     /// Things that will be given to thieves
     /// </summary>
     [DataField]
-    public List<EntProtoId> StarterItems = new() { "ToolboxThief", "ClothingHandsChameleonThief" };
+    public List<EntProtoId> StarterItems = new List<EntProtoId> { "ToolboxThief", "ClothingHandsChameleonThief" }; //TO DO - replace to chameleon thieving gloves whem merg
 
     /// <summary>
-    /// All Thieves created by this rule
+    /// All Thiefes created by this rule
     /// </summary>
-    [DataField]
-    public List<EntityUid> ThievesMinds = new();
+    public readonly List<EntityUid> ThiefMinds = new();
 
     /// <summary>
     /// Max Thiefs created by rule on roundstart

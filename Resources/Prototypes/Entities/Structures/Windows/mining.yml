@@ -28,7 +28,7 @@
       behaviors:
       - !type:PlaySoundBehavior
         sound:
-          collection: WindowShatter
+          collection: GlassBreak
       - !type:SpawnEntitiesBehavior
         spawn:
           ShardGlassReinforced:
@@ -44,7 +44,7 @@
   - type: Appearance
   - type: DamageVisuals
     thresholds: [4, 8, 12]
-    damageDivisor: 6
+    damageDivisor: 36
     trackAllDamage: true
     damageOverlay:
       sprite: Structures/Windows/cracks.rsi
@@ -54,6 +54,7 @@
 - type: entity
   parent: ShuttleWindow
   id: MiningWindowDiagonal
+  name: diagonal mining window
   suffix: diagonal
   placement:
     mode: SnapgridCenter
@@ -66,7 +67,7 @@
     state: state0
   - type: IconSmooth
     mode: Diagonal
-    key: walls #corvax smooth
+    key: windows
     base: state
   - type: Icon
     sprite: Structures/Windows/mining_diagonal.rsi

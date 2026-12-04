@@ -1,7 +1,5 @@
 alerts-low-oxygen-name = [color=red]Низкий уровень кислорода[/color]
 alerts-low-oxygen-desc = В воздухе, которым вы дышите, [color=red]недостаточно кислорода[/color]. Используйте [color=green]дыхательную маску и баллон[/color].
-alerts-low-nitrogen-name = [color=red]Низкий уровень азота[/color]
-alerts-low-nitrogen-desc = В воздухе, которым вы дышите, [color=red]недостаточно азота[/color]. Используйте [color=green]дыхательную маску и баллон[/color].
 alerts-high-toxin-name = [color=red]Высокий уровень токсинов[/color]
 alerts-high-toxin-desc = В воздухе, которым вы дышите, [color=red]слишком много токсинов[/color]. Используйте [color=green]дыхательную маску и баллон[/color] или покиньте отсек.
 alerts-low-pressure-name = [color=red]Низкий уровень давления[/color]
@@ -63,7 +61,7 @@ alerts-pulling-desc = Вы что-то тянете. Щелкните по ик�
 alerts-bleed-name = [color=red]Кровотечение[/color]
 alerts-bleed-desc = У вас [color=red]кровотечение[/color].
 alerts-pacified-name = [color=green]Пацифизм[/color]
-alerts-pacified-desc = Вы чувствуете себя умиротворенно и не можете вредить живым существам.
+alerts-pacified-desc = Вы чувствуете себя умиротворенно и не можете атаковать кого-либо напрямую.
 alerts-suit-power-name = Заряд костюма
 alerts-suit-power-desc = Запас энергии вашего костюма космического ниндзя.
 alerts-magboots-name = Магнитные ботинки

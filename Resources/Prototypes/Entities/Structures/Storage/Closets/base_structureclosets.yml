@@ -3,7 +3,6 @@
   parent: BaseStructureDynamic
   name: closet
   description: A standard-issue Nanotrasen storage unit.
-  abstract: true
   components:
   - type: ResistLocker
   - type: Transform
@@ -33,7 +32,7 @@
       types:
         Blunt: 5
     soundHit:
-      collection: MetalThud
+      path: /Audio/Effects/bang.ogg
   - type: InteractionOutline
   - type: Physics
   - type: Fixtures
@@ -75,7 +74,7 @@
         acts: ["Destruction"]
       - !type:PlaySoundBehavior
         sound:
-          collection: MetalBreak
+          path: /Audio/Effects/metalbreak.ogg
           params:
             volume: -6
       - !type:SpawnEntitiesBehavior
@@ -88,8 +87,6 @@
     stateBaseClosed: generic
     stateDoorOpen: generic_open
     stateDoorClosed: generic_door
-  - type: StaticPrice
-    price: 50
 
 # steel closet base (that can be constructed/deconstructed)
 - type: entity
@@ -116,7 +113,7 @@
   - type: ResistLocker
   - type: Weldable
   - type: WallMount
-    arc: 175
+    arc: 180
   - type: StaticPrice
     price: 50
   - type: Transform
@@ -163,7 +160,7 @@
         acts: ["Destruction"]
       - !type:PlaySoundBehavior
         sound:
-          collection: MetalBreak
+          path: /Audio/Effects/metalbreak.ogg
           params:
             volume: -6
       - !type:SpawnEntitiesBehavior
@@ -180,7 +177,6 @@
   components:
   - type: AccessReader
   - type: Lock
-  - type: LockVisuals
   - type: Sprite
     sprite: Structures/Storage/wall_locker.rsi
     layers:
@@ -189,7 +185,7 @@
     - state: generic_door
       map: ["enum.StorageVisualLayers.Door"]
     - state: locked
-      map: ["enum.LockVisualLayers.Lock"]
+      map: ["enum.StorageVisualLayers.Lock"]
       shader: unshaded
     - state: welded
       visible: false
@@ -223,7 +219,7 @@
       visible: false
       map: ["enum.WeldableLayers.BaseWelded"]
     - state: locked
-      map: ["enum.LockVisualLayers.Lock"]
+      map: ["enum.StorageVisualLayers.Lock"]
       shader: unshaded
   - type: MovedByPressure
   - type: DamageOnHighSpeedImpact
@@ -231,7 +227,7 @@
       types:
         Blunt: 5
     soundHit:
-      collection: MetalThud
+      path: /Audio/Effects/bang.ogg
   - type: InteractionOutline
   - type: Physics
   - type: Fixtures
@@ -272,7 +268,7 @@
         acts: ["Destruction"]
       - !type:PlaySoundBehavior
         sound:
-          collection: MetalBreak
+          path: /Audio/Effects/metalbreak.ogg
           params:
             volume: -6
       - !type:SpawnEntitiesBehavior
@@ -283,6 +279,7 @@
   - type: Appearance
   - type: EntityStorageVisuals
     stateBase: base
+    stateLocked: locked
+    stateUnlocked: unlocked
     stateDoorOpen: base
     stateDoorClosed: door
-  - type: LockVisuals

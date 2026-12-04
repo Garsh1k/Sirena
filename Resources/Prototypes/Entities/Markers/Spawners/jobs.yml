@@ -78,7 +78,7 @@
 # Civilian
 
 - type: entity
-  id: SpawnPointPassenger
+  id: SpawnPointAssistant # TODO rename, but requires map changes.
   parent: SpawnPointJobBase
   name: passenger
   components:
@@ -91,7 +91,7 @@
 
 - type: entity
   id: SpawnPointTechnicalAssistant
-  parent: SpawnPointJobBase
+  parent: SpawnPointAssistant
   name: technical assistant
   components:
   - type: SpawnPoint
@@ -103,7 +103,7 @@
 
 - type: entity
   id: SpawnPointMedicalIntern
-  parent: SpawnPointJobBase
+  parent: SpawnPointAssistant
   name: medical intern
   components:
   - type: SpawnPoint
@@ -115,7 +115,7 @@
 
 - type: entity
   id: SpawnPointSecurityCadet
-  parent: SpawnPointJobBase
+  parent: SpawnPointAssistant
   name: security cadet
   components:
   - type: SpawnPoint
@@ -127,7 +127,7 @@
 
 - type: entity
   id: SpawnPointResearchAssistant
-  parent: SpawnPointJobBase
+  parent: SpawnPointAssistant
   name: research assistant
   components:
   - type: SpawnPoint
@@ -139,7 +139,7 @@
 
 - type: entity
   id: SpawnPointServiceWorker
-  parent: SpawnPointJobBase
+  parent: SpawnPointAssistant
   name: service worker
   components:
   - type: SpawnPoint

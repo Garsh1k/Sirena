@@ -1,8 +1,6 @@
 using System.Numerics;
 using Content.Shared.Hands.Components;
 using Content.Shared.Interaction;
-using Content.Shared.Inventory.VirtualItem;
-using Content.Shared.Tag;
 using Robust.Shared.Containers;
 using Robust.Shared.Map;
 
@@ -10,7 +8,6 @@ namespace Content.Shared.Hands.EntitySystems;
 
 public abstract partial class SharedHandsSystem
 {
-    [Dependency] private readonly TagSystem _tagSystem = default!;
     private void InitializeDrop()
     {
         SubscribeLocalEvent<HandsComponent, EntRemovedFromContainerMessage>(HandleEntityRemoved);
@@ -29,14 +26,8 @@ public abstract partial class SharedHandsSystem
         var didUnequip = new DidUnequipHandEvent(uid, args.Entity, hand);
         RaiseLocalEvent(uid, didUnequip);
 
-        if (TryComp(args.Entity, out VirtualItemComponent? @virtual))
-            _virtualSystem.DeleteVirtualItem((args.Entity, @virtual), uid);
-    }
-
-    private bool ShouldIgnoreRestrictions(EntityUid user)
-    {
-        //Checks if the Entity is something that shouldn't care about drop distance or walls ie Aghost
-        return !_tagSystem.HasTag(user, "BypassDropChecks");
+        if (TryComp(args.Entity, out HandVirtualItemComponent? @virtual))
+            _virtualSystem.Delete((args.Entity, @virtual), uid);
     }
 
     /// <summary>
@@ -129,7 +120,7 @@ public abstract partial class SharedHandsSystem
 
             if (!isInContainer
                 || !ContainerSystem.TryGetContainingContainer(userXform.ParentUid, uid, out var container, skipExistCheck: true)
-                || !ContainerSystem.Insert((entity, itemXform), container))
+                || !container.Insert(entity, EntityManager, itemXform))
                 TransformSystem.AttachToGridOrMap(entity, itemXform);
             return true;
         }
@@ -157,29 +148,25 @@ public abstract partial class SharedHandsSystem
             return false;
 
         DoDrop(uid, hand, false, handsComp);
-        ContainerSystem.Insert(entity, targetContainer);
+        targetContainer.Insert(entity);
         return true;
     }
 
     /// <summary>
-    ///     Calculates the final location a dropped item will end up at, accounting for max drop range and collision along the targeted drop path, Does a check to see if a user should bypass those checks as well.
+    ///     Calculates the final location a dropped item will end up at, accounting for max drop range and collision along the targeted drop path.
     /// </summary>
     private Vector2 GetFinalDropCoordinates(EntityUid user, MapCoordinates origin, MapCoordinates target)
     {
         var dropVector = target.Position - origin.Position;
         var requestedDropDistance = dropVector.Length();
-        var dropLength = dropVector.Length();
 
-        if (ShouldIgnoreRestrictions(user))
+        if (dropVector.Length() > SharedInteractionSystem.InteractionRange)
         {
-            if (dropVector.Length() > SharedInteractionSystem.InteractionRange)
-            {
-                dropVector = dropVector.Normalized() * SharedInteractionSystem.InteractionRange;
-                target = new MapCoordinates(origin.Position + dropVector, target.MapId);
-            }
-
-            dropLength = _interactionSystem.UnobstructedDistance(origin, target, predicate: e => e == user);
+            dropVector = dropVector.Normalized() * SharedInteractionSystem.InteractionRange;
+            target = new MapCoordinates(origin.Position + dropVector, target.MapId);
         }
+
+        var dropLength = _interactionSystem.UnobstructedDistance(origin, target, predicate: e => e == user);
 
         if (dropLength < requestedDropDistance)
             return origin.Position + dropVector.Normalized() * dropLength;
@@ -202,7 +189,7 @@ public abstract partial class SharedHandsSystem
         if (TerminatingOrDeleted(uid) || TerminatingOrDeleted(entity))
             return;
 
-        if (!ContainerSystem.Remove(entity, hand.Container))
+        if (!hand.Container.Remove(entity, EntityManager))
         {
             Log.Error($"Failed to remove {ToPrettyString(entity)} from users hand container when dropping. User: {ToPrettyString(uid)}. Hand: {hand.Name}.");
             return;

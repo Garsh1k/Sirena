@@ -149,10 +149,7 @@ public sealed class CharacterUIController : UIController, IOnStateEntered<Gamepl
         if (briefing != null)
         {
             var briefingControl = new ObjectiveBriefingControl();
-            var text = new FormattedMessage();
-            text.PushColor(Color.Yellow);
-            text.AddText(briefing);
-            briefingControl.Label.SetMessage(text);
+            briefingControl.Label.Text = briefing;
             _window.Objectives.AddChild(briefingControl);
         }
 
@@ -187,7 +184,7 @@ public sealed class CharacterUIController : UIController, IOnStateEntered<Gamepl
 
         if (CharacterButton != null)
         {
-            CharacterButton.SetClickPressed(!_window.IsOpen);
+            CharacterButton.Pressed = !_window.IsOpen;
         }
 
         if (_window.IsOpen)

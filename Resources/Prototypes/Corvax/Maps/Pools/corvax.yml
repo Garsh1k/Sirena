@@ -1,4 +1,4 @@
-- type: gameMapPool
+﻿- type: gameMapPool
   id: CorvaxMapPool
   maps:
     - CorvaxDelta
@@ -7,9 +7,5 @@
     - CorvaxGate
     - CorvaxSilly
     - CorvaxOutpost
-    - CorvaxAstra
-    - CorvaxGelta
-    - CorvaxMaus
-    - CorvaxIshimura
-    - CorvaxPaper
     - Box
+

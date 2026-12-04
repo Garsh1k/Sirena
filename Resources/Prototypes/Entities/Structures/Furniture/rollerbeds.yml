@@ -22,8 +22,7 @@
         visible: false
     - type: MovedByPressure
     - type: DamageOnHighSpeedImpact
-      soundHit:
-        collection: MetalThud
+      soundHit: /Audio/Effects/bang.ogg
     - type: InteractionOutline
     - type: Physics
     - type: Fixtures
@@ -70,7 +69,7 @@
             True: {visible: false}
             False: {visible: true}
     - type: StaticPrice
-      price: 120
+      price: 200
 
 - type: entity
   parent: RollerBed

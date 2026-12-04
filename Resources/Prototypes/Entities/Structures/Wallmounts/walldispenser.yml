@@ -4,11 +4,11 @@
   description: Wallmount reagent dispenser.
   placement:
     mode: SnapgridCenter
-    snap:
+    snap: 
     - Wallmount
   components:
   - type: WallMount
-    arc: 175
+    arc: 180
   - type: Sprite
     sprite: Structures/Storage/tanks.rsi
     state: cleanerdispenser
@@ -50,7 +50,7 @@
         solution: tank
       - !type:PlaySoundBehavior
         sound:
-          collection: MetalBreak
+          path: /Audio/Effects/metalbreak.ogg
       - !type:DoActsBehavior
         acts: ["Destruction"]
   - type: SolutionContainerManager
@@ -79,11 +79,3 @@
         reagents:
         - ReagentId: WeldingFuel
           Quantity: 1000
-  - type: ReagentTank
-    tankType: Fuel
-  - type: DamageOnToolInteract
-    tools:
-    - Welding
-    weldingDamage:
-      types:
-        Heat: 20

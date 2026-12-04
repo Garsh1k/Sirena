@@ -23,6 +23,11 @@ using Robust.Shared.Audio;
 using Robust.Shared.Containers;
 using Robust.Shared.Player;
 using Robust.Shared.Timing;
+using Content.Shared.DoAfter;
+using Content.Server.Emp;
+using Content.Server.DeviceLinking.Events;
+using Content.Server.DeviceLinking.Systems;
+using Content.Shared.Inventory;
 using Robust.Shared.Audio.Systems;
 
 namespace Content.Server.Light.EntitySystems
@@ -82,7 +87,7 @@ namespace Content.Server.Light.EntitySystems
             if (light.HasLampOnSpawn != null)
             {
                 var entity = EntityManager.SpawnEntity(light.HasLampOnSpawn, EntityManager.GetComponent<TransformComponent>(uid).Coordinates);
-                _containerSystem.Insert(entity, light.LightBulbContainer);
+                light.LightBulbContainer.Insert(entity);
             }
             // need this to update visualizers
             UpdateLight(uid, light);
@@ -122,20 +127,19 @@ namespace Content.Server.Light.EntitySystems
                 var burnedHand = light.CurrentLit && res < lightBulb.BurningTemperature;
                 if (burnedHand)
                 {
+                    // apply damage to users hands and show message with sound
+                    var burnMsg = Loc.GetString("powered-light-component-burn-hand");
+                    _popupSystem.PopupEntity(burnMsg, uid, userUid);
+
                     var damage = _damageableSystem.TryChangeDamage(userUid, light.Damage, origin: userUid);
 
-                    // If damage is null then the entity could not take heat damage so they did not get burned.
                     if (damage != null)
-                    {
+                        _adminLogger.Add(LogType.Damaged, $"{ToPrettyString(args.User):user} burned their hand on {ToPrettyString(args.Target):target} and received {damage.Total:damage} damage");
 
-                        var burnMsg = Loc.GetString("powered-light-component-burn-hand");
-                        _popupSystem.PopupEntity(burnMsg, uid, userUid);
-                        _adminLogger.Add(LogType.Damaged, $"{ToPrettyString(args.User):user} burned their hand on {ToPrettyString(args.Target):target} and received {damage.GetTotal():damage} damage");
-                        _audio.PlayEntity(light.BurnHandSound, Filter.Pvs(uid), uid, true);
+                    _audio.PlayEntity(light.BurnHandSound, Filter.Pvs(uid), uid, true);
 
-                        args.Handled = true;
-                        return;
-                    }
+                    args.Handled = true;
+                    return;
                 }
             }
 
@@ -178,7 +182,7 @@ namespace Content.Server.Light.EntitySystems
                 return false;
 
             // try to insert bulb in container
-            if (!_containerSystem.Insert(bulbUid, light.LightBulbContainer))
+            if (!light.LightBulbContainer.Insert(bulbUid))
                 return false;
 
             UpdateLight(uid, light);
@@ -199,7 +203,7 @@ namespace Content.Server.Light.EntitySystems
                 return null;
 
             // try to remove bulb from container
-            if (!_containerSystem.Remove(bulb, light.LightBulbContainer))
+            if (!light.LightBulbContainer.Remove(bulb))
                 return null;
 
             // try to place bulb in hands
@@ -207,21 +211,6 @@ namespace Content.Server.Light.EntitySystems
 
             UpdateLight(uid, light);
             return bulb;
-        }
-
-        /// <summary>
-        ///     Replaces the spawned prototype of a pre-mapinit powered light with a different variant.
-        /// </summary>
-        public bool ReplaceSpawnedPrototype(Entity<PoweredLightComponent> light, string bulb)
-        {
-            if (light.Comp.LightBulbContainer.ContainedEntity != null)
-                return false;
-
-            if (LifeStage(light.Owner) >= EntityLifeStage.MapInitialized)
-                return false;
-
-            light.Comp.HasLampOnSpawn = bulb;
-            return true;
         }
 
         /// <summary>
@@ -251,17 +240,6 @@ namespace Content.Server.Light.EntitySystems
         /// </summary>
         public bool TryDestroyBulb(EntityUid uid, PoweredLightComponent? light = null)
         {
-            if (!Resolve(uid, ref light, false))
-                return false;
-
-            // if we aren't mapinited,
-            // just null the spawned bulb
-            if (LifeStage(uid) < EntityLifeStage.MapInitialized)
-            {
-                light.HasLampOnSpawn = null;
-                return true;
-            }
-
             // check bulb state
             var bulbUid = GetBulb(uid, light);
             if (bulbUid == null || !EntityManager.TryGetComponent(bulbUid.Value, out LightBulbComponent? lightBulb))

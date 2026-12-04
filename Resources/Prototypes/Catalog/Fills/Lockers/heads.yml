@@ -5,7 +5,12 @@
   components:
   - type: StorageFill
     contents:
+      - id: ClothingNeckCloakQm
       - id: BoxFolderQmClipboard
+      - id: ClothingHeadsetCargo
+      - id: ClothingUniformJumpsuitQMTurtleneck
+      - id: ClothingUniformJumpskirtQMTurtleneck
+      - id: ClothingHandsGlovesColorBrown
       - id: CargoRequestComputerCircuitboard
       - id: CargoShuttleComputerCircuitboard
       - id: CargoShuttleConsoleCircuitboard
@@ -17,7 +22,6 @@
       - id: RubberStampQm
       - id: ClothingHeadsetAltCargo
       - id: BoxEncryptionKeyCargo
-      - id: PrinterDocFlatpack # Corvax-Printer
       # Sirena-Underwear-Start
       - id: ClothingUnderwearBottomBoxersQM
       - id: ClothingUnderwearBottomPantiesQM
@@ -35,6 +39,8 @@
       - id: NukeDisk
       - id: PinpointerNuclear
       - id: CaptainIDCard
+      - id: ClothingHeadHatCaptain
+      - id: ClothingNeckCloakCap
       - id: ClothingOuterHardsuitCap
       - id: ClothingMaskGasCaptain
       - id: WeaponDisabler
@@ -47,42 +53,14 @@
         prob: 0.25
       - id: ClothingBeltSheathFilled
       - id: DoorRemoteCommand
+      - id: ClothingNeckCloakCapFormal
+      - id: ClothingUniformJumpsuitCapFormal
+      - id: ClothingUniformJumpskirtCapFormalDress
       - id: RubberStampCaptain
       - id: WeaponAntiqueLaser
       - id: JetpackCaptainFilled
       - id: MedalCase
-      # Sirena-Underwear-Start
-      - id: ClothingUnderwearBottomBoxersCap
-      - id: ClothingUnderwearBottomPantiesCap
-      - id: ClothingUnderwearTopBraCap
-      - id: ClothingUnderwearSocksRich
-      # Sirena-Underwear-End
-
-- type: entity
-  id: LockerCaptainFilled
-  suffix: Filled, AntiqueLaser
-  parent: LockerCaptain
-  components:
-  - type: StorageFill
-    contents:
-      - id: ClothingOuterArmorCaptainCarapace
-      - id: NukeDisk
-      - id: PinpointerNuclear
-      - id: CaptainIDCard
-      - id: WeaponDisabler
-      - id: CommsComputerCircuitboard
-      - id: ClothingHeadsetAltCommand
-      - id: SpaceCash1000
-      - id: PlushieNuke
-        prob: 0.1
-      - id: CigarGoldCase
-        prob: 0.25
-      - id: ClothingBeltSheathFilled
-      - id: DoorRemoteCommand
-      - id: RubberStampCaptain
-      - id: WeaponAntiqueLaser
-      - id: JetpackCaptainFilled
-      - id: MedalCase
+      - id: ClothingHeadHatCapcap
       # Corvax-Resprite-Start
       - id: ClothingHeadCaptainHat
       - id: ClothingOuterCoatCaptain
@@ -95,7 +73,7 @@
       # Sirena-Underwear-End
 
 - type: entity
-  id: LockerCaptainFilledNoLaser
+  id: LockerCaptainFilled
   suffix: Filled
   parent: LockerCaptain
   components:
@@ -105,6 +83,9 @@
       - id: NukeDisk
       - id: PinpointerNuclear
       - id: CaptainIDCard
+      - id: ClothingHeadHatCaptain
+      - id: ClothingNeckCloakCap
+      - id: ClothingHandsGlovesCaptain
       - id: WeaponDisabler
       - id: CommsComputerCircuitboard
       - id: ClothingHeadsetAltCommand
@@ -115,9 +96,24 @@
         prob: 0.25
       - id: ClothingBeltSheathFilled
       - id: DoorRemoteCommand
+      - id: ClothingNeckCloakCapFormal
+      - id: ClothingUniformJumpsuitCapFormal
+      - id: ClothingUniformJumpskirtCapFormalDress
       - id: RubberStampCaptain
+      - id: WeaponAntiqueLaser
       - id: JetpackCaptainFilled
       - id: MedalCase
+      - id: ClothingHeadHatCapcap
+      # Corvax-Resprite-Start
+      - id: ClothingHeadCaptainHat
+      - id: ClothingOuterCoatCaptain
+      # Corvax-Resprite-End
+      # Sirena-Underwear-Start
+      - id: ClothingUnderwearBottomBoxersCap
+      - id: ClothingUnderwearBottomPantiesCap
+      - id: ClothingUnderwearTopBraCap
+      - id: ClothingUnderwearSocksRich
+      # Sirena-Underwear-End
 
 - type: entity
   id: LockerHeadOfPersonnelFilled
@@ -126,6 +122,8 @@
   components:
   - type: StorageFill
     contents:
+      - id: ClothingNeckCloakHop
+      - id: ClothingHeadHatHopcap
       - id: HoPIDCard
       - id: ClothingHeadsetCommand
       - id: BoxPDA
@@ -133,6 +131,7 @@
       - id: BoxHeadset
       - id: IDComputerCircuitboard
       - id: WeaponDisabler
+      - id: ClothingOuterWinterHoP
       - id: CigarGoldCase
         prob: 0.25
         # Fuck the HoP they don't deserve fucking cigars.
@@ -146,7 +145,6 @@
         prob: 0.5
       - id: ClothingOuterCoatHOP # Corvax-Resprite
       - id: AccessConfigurator
-      - id: PrinterDocFlatpack # Corvax-Printer
       # Sirena-Underwear-Start
       - id: ClothingUnderwearBottomBoxersHOP
       - id: ClothingUnderwearBottomPantiesHOP
@@ -162,10 +160,14 @@
     contents:
       - id: ClothingOuterHardsuitEngineeringWhite
       - id: ClothingMaskBreath
+      - id: ClothingUniformJumpsuitChiefEngineerTurtle
+      - id: ClothingUniformJumpskirtChiefEngineerTurtle
       - id: OxygenTankFilled
       - id: NitrogenTankFilled
+      - id: ClothingNeckCloakCe
       - id: ClothingEyesGlassesMeson
       - id: ClothingBeltChiefEngineerFilled
+      - id: ClothingHeadHatBeretEngineering
       - id: ClothingShoesBootsMagAdv
       - id: ClothingHandsGlovesColorYellow
       - id: CigarCase
@@ -191,9 +193,13 @@
   components:
   - type: StorageFill
     contents:
+      - id: ClothingNeckCloakCe
       - id: ClothingEyesGlassesMeson
       - id: ClothingBeltChiefEngineerFilled
+      - id: ClothingHeadHatBeretEngineering
       - id: ClothingHandsGlovesColorYellow
+      - id: ClothingUniformJumpsuitChiefEngineerTurtle
+      - id: ClothingUniformJumpskirtChiefEngineerTurtle
       - id: CigarCase
         prob: 0.15
       - id: DoorRemoteEngineering
@@ -218,10 +224,11 @@
     contents:
       - id: MedkitFilled
       - id: ClothingHandsGlovesNitrile
-      - id: ClothingEyesHudMedical
+      - id: ClothingEyesHudMedical #Sirena HUD add
       - id: ClothingHeadsetAltMedical
       - id: ClothingCloakCmo
       - id: ClothingBackpackDuffelSurgeryFilled
+      - id: ClothingOuterCoatLabCmo
       - id: ClothingMaskSterile
       - id: ClothingHeadHatBeretCmo
       - id: ClothingOuterHardsuitMedical
@@ -246,10 +253,13 @@
     contents:
       - id: MedkitFilled
       - id: ClothingHandsGlovesNitrile
-      - id: ClothingEyesHudMedical
+      #- name: ClothingEyesHudMedical #Removed until working properly
       - id: ClothingHeadsetAltMedical
+      - id: ClothingCloakCmo
       - id: ClothingBackpackDuffelSurgeryFilled
+      - id: ClothingOuterCoatLabCmo
       - id: ClothingMaskSterile
+      - id: ClothingHeadHatBeretCmo
       - id: Hypospray
       - id: HandheldCrewMonitor
       - id: DoorRemoteMedical
@@ -273,20 +283,24 @@
       - id: ResearchComputerCircuitboard
       - id: ProtolatheMachineCircuitboard
       - id: CircuitImprinterMachineCircuitboard
+      - id: ClothingNeckCloakRd
+      - id: ClothingHeadsetMedicalScience
       - id: ClothingOuterHardsuitRd
       - id: HandTeleporter
       - id: DoorRemoteResearch
+      - id: ClothingHeadHatBeretRND
+      - id: ClothingHandsGlovesColorPurple
       - id: ClothingBeltUtilityFilled
       - id: RubberStampRd
-      - id: BoxEncryptionKeyScience
       - id: ClothingHeadsetAltScience
-      - id: EncryptionKeyBinary
+      - id: BoxEncryptionKeyScience
       # Sirena-Underwear-Start
       - id: ClothingUnderwearBottomBoxersRD
       - id: ClothingUnderwearBottomPantiesRD
       - id: ClothingUnderwearTopBraRD
       - id: AnomalyPinpointer
       # Sirena-Underwear-End
+
 
 - type: entity
   id: LockerResearchDirectorFilled
@@ -298,19 +312,23 @@
       - id: ResearchComputerCircuitboard
       - id: ProtolatheMachineCircuitboard
       - id: CircuitImprinterMachineCircuitboard
+      - id: ClothingNeckCloakRd
+      - id: ClothingHeadsetMedicalScience
       - id: HandTeleporter
       - id: DoorRemoteResearch
+      - id: ClothingHeadHatBeretRND
+      - id: ClothingHandsGlovesColorPurple
       - id: ClothingBeltUtilityFilled
       - id: RubberStampRd
-      - id: BoxEncryptionKeyScience
       - id: ClothingHeadsetAltScience
-      - id: EncryptionKeyBinary
+      - id: BoxEncryptionKeyScience
       # Sirena-Underwear-Start
       - id: ClothingUnderwearBottomBoxersRD
       - id: ClothingUnderwearBottomPantiesRD
       - id: ClothingUnderwearTopBraRD
       - id: AnomalyPinpointer
       # Sirena-Underwear-End
+
 
 - type: entity
   id: LockerHeadOfSecurityFilledHardsuit
@@ -321,11 +339,15 @@
     contents:
       - id: ClothingEyesHudSecurity
       - id: WeaponDisabler
+      - id: ClothingHeadHatBeretHoS
       - id: ClothingHeadHatCapHoS # Corvax-SecFashion
         prob: 0.5
+      - id: ClothingHeadHatHoshat
+      - id: ClothingNeckCloakHos
       - id: ClothingOuterCoatHoSTrench
-      - id: ClothingMaskNeckGaiter
       - id: ClothingOuterCoatHoSGreatcoat # Corvax-Resprite
+      - id: ClothingUniformJumpskirtHoSAlt
+      - id: ClothingUniformJumpsuitHoSAlt
       - id: ClothingOuterHardsuitSecurityRed
       - id: ClothingMaskGasSwat
 #      - id: ClothingShoeSlippersDuck # Corvax-Resprite: Need more space for style
@@ -339,6 +361,8 @@
       - id: CigarGoldCase
         prob: 0.50
       - id: DoorRemoteSecurity
+      - id: ClothingUniformJumpskirtHosFormal
+      - id: ClothingUniformJumpsuitHosFormal
       - id: RubberStampHos
       - id: SecurityTechFabCircuitboard
       - id: JetpackSecurityFilled
@@ -361,11 +385,27 @@
     contents:
       - id: ClothingEyesHudSecurity
       - id: WeaponDisabler
+      - id: ClothingHeadHatBeretHoS
       - id: ClothingHeadHatCapHoS # Corvax-SecFashion
         prob: 0.5
+      - id: ClothingHeadHatHoshat
+      - id: ClothingNeckCloakHos
       - id: ClothingOuterCoatHoSTrench
-      - id: ClothingMaskNeckGaiter
       - id: ClothingOuterCoatHoSGreatcoat # Corvax-Resprite
+      - id: ClothingUniformJumpskirtHoSAlt
+      - id: ClothingUniformJumpsuitHoSAlt
+      - id: ClothingUniformJumpsuitHoSBlue
+        prob: 0.5
+      - id: ClothingUniformJumpsuitHoSGrey
+        prob: 0.5
+      - id: ClothingUniformJumpsuitHoSParadeMale
+        prob: 0.1
+      - id: ClothingUniformJumpskirtHoSParadeMale
+        prob: 0.1
+#      - id: ClothingShoeSlippersDuck # Corvax-Resprite: Need more space for style
+#        prob: 0.2
+      - id: DrinkVacuumFlask
+        prob: 0.8
       - id: ClothingBeltSecurityFilled
       - id: ClothingHeadsetAltSecurity
       - id: ClothingEyesGlassesSunglasses
@@ -373,6 +413,8 @@
       - id: CigarGoldCase
         prob: 0.50
       - id: DoorRemoteSecurity
+      - id: ClothingUniformJumpskirtHosFormal
+      - id: ClothingUniformJumpsuitHosFormal
       - id: RubberStampHos
       - id: SecurityTechFabCircuitboard
       - id: BoxEncryptionKeySecurity

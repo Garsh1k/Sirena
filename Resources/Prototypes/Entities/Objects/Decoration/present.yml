@@ -1,6 +1,6 @@
 - type: entity
   id: PresentBase
-  name: present
+  name: Present
   description: A little box with incredible surprises inside.
   abstract: true
   components:
@@ -20,7 +20,7 @@
 - type: entity
   id: PresentRandomUnsafe
   parent: [PresentBase, BaseItem]
-  suffix: Filled, any item
+  suffix: Filled Unsafe
   components:
   - type: RandomGift
     wrapper: PresentTrash
@@ -35,7 +35,7 @@
 - type: entity
   id: PresentRandomInsane
   parent: PresentRandomUnsafe
-  suffix: Filled, any entity
+  suffix: Filled Insane
   components:
     - type: RandomGift
       insaneMode: true
@@ -87,8 +87,6 @@
       - id: ToyAmongPequeno
         orGroup: GiftPool
       - id: PlushieDiona
-        orGroup: GiftPool
-      - id: PlushieArachind
         orGroup: GiftPool
       - id: ClothingNeckCloakMoth
         orGroup: GiftPool
@@ -260,9 +258,7 @@
         orGroup: GiftPool
       - id: FoodBoxDonkpocketPizza
         orGroup: GiftPool
-      - id: FoodBoxDonkpocketStonk
-        orGroup: GiftPool
-      - id: FoodBoxDonkpocketCarp
+      - id: FoodBoxDonkpocketGondola
         orGroup: GiftPool
       - id: FoodBoxDonkpocketBerry
         orGroup: GiftPool
@@ -359,6 +355,9 @@
       - id: ToyRubberDuck
         orGroup: GiftPool
       - id: BalloonSyn
+        orGroup: GiftPool
+      - id: WeaponPulseCarbine
+        prob: .001
         orGroup: GiftPool
       - id: RGBStaff
         orGroup: GiftPool

@@ -59,7 +59,7 @@
       - state: ai
   - type: ConditionalSpawner
     prototypes:
-      - MobPossumMortyOld
+      - MobPossumMorty
 
 - type: entity
   name: Raccoon Morticia Spawner
@@ -73,6 +73,20 @@
   - type: ConditionalSpawner
     prototypes:
       - MobRaccoonMorticia
+
+- type: entity
+  name: Drone Spawner
+  id: SpawnMobDrone
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: Mobs/Silicon/drone.rsi
+        state: shell
+  - type: ConditionalSpawner
+    prototypes:
+      - Drone
 
 - type: entity
   name: Fox Renault Spawner
@@ -765,21 +779,6 @@
     prototypes:
     - MobPenguin
 
-
-- type: entity
-  name: Hellspawn Spawner
-  id: SpawnMobHellspawn
-  parent: MarkerBase
-  components:
-  - type: Sprite
-    layers:
-    - state: green
-    - state: hellspawn
-      sprite: Markers/mobs.rsi
-  - type: ConditionalSpawner
-    prototypes:
-      - MobHellspawn
-
 - type: entity
   name: ore crab spawner
   id: SpawnMobOreCrab
@@ -792,10 +791,10 @@
       sprite: Mobs/Elemental/orecrab.rsi
   - type: RandomSpawner
     prototypes:
-      - MobSpawnCrabUranium
-      - MobSpawnCrabIron
-      - MobSpawnCrabQuartz
-      - MobSpawnCrabSilver
+      - MobUraniumCrab
+      - MobIronCrab
+      - MobQuartzCrab
+      - MobSilverCrab
 
 - type: entity
   name: luminous person spawner

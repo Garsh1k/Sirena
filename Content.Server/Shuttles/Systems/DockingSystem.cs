@@ -20,6 +20,7 @@ namespace Content.Server.Shuttles.Systems
     public sealed partial class DockingSystem : EntitySystem
     {
         [Dependency] private readonly IMapManager _mapManager = default!;
+        [Dependency] private readonly DoorBoltSystem _bolts = default!;
         [Dependency] private readonly DoorSystem _doorSystem = default!;
         [Dependency] private readonly FixtureSystem _fixtureSystem = default!;
         [Dependency] private readonly PathfindingSystem _pathfinding = default!;
@@ -362,7 +363,7 @@ namespace Content.Server.Shuttles.Systems
                     doorA.ChangeAirtight = false;
                     if (TryComp<DoorBoltComponent>(dockAUid, out var airlockA))
                     {
-                        _doorSystem.SetBoltsDown((dockAUid, airlockA), true);
+                        _bolts.SetBoltsWithAudio(dockAUid, airlockA, true);
                     }
                 }
             }
@@ -374,7 +375,7 @@ namespace Content.Server.Shuttles.Systems
                     doorB.ChangeAirtight = false;
                     if (TryComp<DoorBoltComponent>(dockBUid, out var airlockB))
                     {
-                        _doorSystem.SetBoltsDown((dockBUid, airlockB), true);
+                        _bolts.SetBoltsWithAudio(dockBUid, airlockB, true);
                     }
                 }
             }
@@ -469,7 +470,7 @@ namespace Content.Server.Shuttles.Systems
                 return;
 
             if (TryComp<DoorBoltComponent>(dockUid, out var airlock))
-                _doorSystem.SetBoltsDown((dockUid, airlock), false);
+                _bolts.SetBoltsWithAudio(dockUid, airlock, false);
 
             if (TryComp(dockUid, out DoorComponent? door) && _doorSystem.TryClose(dockUid, door))
                 door.ChangeAirtight = true;

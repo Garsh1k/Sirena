@@ -9,6 +9,7 @@
     state: buckshot
   - type: Projectile
     deleteOnCollide: false
+    canPenetrate: true
     damage:
       types:
         Blunt: 4
@@ -28,6 +29,7 @@
     state: buckshot
   - type: Projectile
     deleteOnCollide: false
+    canPenetrate: true
     damage:
       types:
         Piercing: 45
@@ -45,10 +47,10 @@
     state: buckshot-flare
   - type: Projectile
     deleteOnCollide: false
+    canPenetrate: true
     damage:
-      types:
-        Blunt: 1
-        Heat: 2
+      groups:
+        Burn: 4
   - type: IgniteOnCollide
     fireStacks: 3
     count: 10
